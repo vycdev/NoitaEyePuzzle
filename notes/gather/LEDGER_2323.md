@@ -299,3 +299,37 @@ every territory read out, no outside corner left on a named property, and lane 1
 **2026-12-11 03:30 UTC**; the remaining "not yet visited" notes are explicitly a do-not-page list. Nothing was
 fetched, run, fitted or computed; no ledger byte changed in this sitting; no arithmetic at 83, 1,027, the window
 lengths or the panel counts was performed. Nothing remains open on this step's body.
+
+## Continuation 9 — continuation-11 replay at the later tip, 2026-12-08 18:52–19:0x UTC
+
+The tenth sitting began at 18:52:50 UTC, read this note, `git log -3` and the receipts, and found the body
+already complete at a clean tree (`HEAD = origin/main = 8ba6d3c86`). No `notes/gather/GATHER_2323.md` exists;
+this `LEDGER_2323.md` is the step's note and the receipts sit under `results/gather_2323_20261208/`, as the
+Outputs section specifies. `notes/IDEAS.md` still hashes `a7976e687aa872c535fbf5ac0aa8a3b20214f624` and still
+counts **613** id-anchored rows; no ledger byte changed in this sitting.
+
+New receipt: `results/gather_2323_20261208/verify_continuation_8.tsv` (blob
+`0cbbc000db403e6fad14f242c490e9c2e87559d3`), produced by
+`results/gather_2323_20261208/scripts/verify_head_c11.py` (blob
+`04f85230bca9e98361daeca23748cc47d12eb476`): **70 checks, 0 fails**. Parent `6ad7007fc^`: 605 rows, 0 anchored
+rows and 1 paste per id, line 2401 `I2237-10`, `I2237-18` at 8 naive cells, `I2258-1` at 4, journal strike
+phrase present. At the tip: 613; each of the eight ids exactly one anchored five-cell row; the seven live
+statuses and the `I2237-10` strike verbatim; every cost cell verbatim equal to the last cell of its own gather
+row; `I2237-18` carrying the four escaped pipes (`\|u\| = \|v\| = h`) and parsing to five cells; `I2258-1`
+still equal to its old line plus ` unrun |`; `I2240-9`/`-14`/`-26` byte-identical to the parent at 10/6/6 naive
+cells; the conversion commit still 11 added / 9 removed and it touched no docket file. All three standing
+checks pass (artifact budget; research map 332 nodes / 7 routes / 105 scoped exclusions; node test 11 pass,
+0 fail).
+
+`notes/pending/` now holds **two** files, `step2321_IDEAS_ROWS.md` (lane 3, running) and
+`step2324_IDEAS_ROWS.md` (2324 already committed as `c146d0b7e`); both were left untouched, not read, not
+folded and not deleted, per this task's rule for a running step, so the lane-1 fold remains owed to the step
+that ends those runs.
+
+The appended reading floor again had no admissible target. This step's body says "no reading floor applies",
+fixes the output at **0 sources / 0 information / 0 ideas**, forbids opening any Eye-derived file, and calls an
+early close correct once the edit, receipts and audit are committed. `~/eyeloop/RESEARCH_STATE.md` reports every
+territory read out, no outside corner on a named property, and lane 1's next delta sweep not due before
+**2026-12-11 03:30 UTC**; its "not yet visited" list is a do-not-page list. Nothing was fetched, run, fitted or
+computed; no arithmetic at 83, 1,027, the window lengths or the panel counts was performed. **The docket cell
+for `I2237-10` still has to be struck by lane 2 from `docket_align.tsv`.**
