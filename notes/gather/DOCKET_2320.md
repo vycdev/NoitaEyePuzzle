@@ -1030,3 +1030,48 @@ touches this note and `results/gather_2320_20261208/continuation7/` only.
   would each count it.
 - The reading gate is closed by `RESEARCH_STATE:99` rather than by the absence of material; if the owner
   wants the sweep moved earlier, that is a change to the 72-hour rule, not to this repair.
+
+## Continuation of the same step (ninth session, same 2-hour limit)
+
+**Clock.** This session started at **17:49:48 UTC** (`date -u` before any tool) and closed at
+**17:57 UTC**; the whole step ran **16:17:01–17:57 UTC, about 100 minutes** of its 120-minute cap.
+That is the true duration the brief asked for, recorded from a real start rather than inferred.
+
+**Reading order, followed as far as the rules allow.** The continuation names four reading places in
+order. The first three are already in this note: `notes/IDEAS.md`, `notes/GATHER_SHORTLIST.md`, the
+journal headings for every touched id, the two 2318/2307 receipts and `LEDGER_2318.md` stage 4. The
+fourth, lane 1's not-yet-visited list in `~/eyeloop/RESEARCH_STATE.md`, was re-read at `:57` and `:99`:
+every territory is "read out", and lane 1's delta sweep is "not before **2026-12-11 03:30 UTC**". The
+step is listed among those with **no reading floor**. No source met in this step remains unread, and
+the "most promising references met so far" are the gather notes already consumed row by row. **0 new
+public sources were opened**; stopping before the 18:06 mark is a rule, not a shortage of time.
+
+**Close controls, five of five, at 17:51–17:52 UTC.**
+
+- (a) `awk END{NR-1}` on `results/gather_2307_20261208/docket.tsv` = **40**. **Pass.**
+- (b) `docket_costs.tsv` verdict column = **3 agree / 25 differ / 12 no ledger row**. **Pass.**
+- (c) `grep -cE '^\| *I[0-9]' notes/IDEAS.md` = **605** (post-fold; 604 before the step). **Pass.**
+- (d) `notes/pending/` absent (`test -d` fails). **Pass**, no fold owed, none opened.
+- (e) `I2298-8`'s cost cell begins `1 h`; `I2298-4`'s begins `2 h`. **Pass.**
+
+**Output set, counted at HEAD.** `recon.tsv` 40 data rows, `orphans.tsv` 12, `cost_alignments.tsv` 28,
+`cost_corrections.tsv` 4, `new_rows.tsv` 1, `docket_align.tsv` 40 rows with 40 distinct ids and 0
+duplicates,`audit.tsv` 53, `COUNTS.txt` present. The docket alignment's action column contains 11
+"update docket cell", 23 keep/pointer, 2 unresolved, 2 strike, 2 not-a-ledger-idea = 40, matching the
+stage-4 paragraph. The shortlist's rank 9 is the corrected `1 h` line and the twenty keep their 2299
+order; the older refresh blocks below are untouched, as stage 5 says.
+
+**Ledger and file state.** Ledger broad rows **605 before and after** this session (595 canonical);
+`notes/GATHER_SHORTLIST.md`, the docket and every lane-2/lane-3 note were not edited this session. The
+step's only ledger diff remains the first session's: 4 cost cells, the 16-line folded block and the
+two-line daily summary. Nothing was tested, measured or computed about the eyes.
+
+**Counts for the whole step: 0 sources, 0 information items, 0 ideas.**
+
+**Limits (ninth session).** Same as the eighth: the reading gate is closed by `RESEARCH_STATE:99`
+rather than by exhausted material; moving it is an owner change to the 72-hour sweep rule, not a repair
+to this step. The 40-row alignment is a receipt for lane 2, not an edit to its docket.
+
+**Close.** `date -u` at close: **17:57 UTC**. Nine sessions, about 100 minutes of the 120-minute cap.
+`notes/pending/` absent; controls 5/5; no public source, no Eye file, no network, no image. This commit
+touches this note and `results/gather_2320_20261208/COUNTS.txt` only.
