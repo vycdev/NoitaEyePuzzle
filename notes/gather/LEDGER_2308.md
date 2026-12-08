@@ -255,6 +255,33 @@ ledger step with no reading floor, 0 sources, 0 information items and 0 ideas, f
 not to sit out a clock, so no source was read and the counts stay 0 / 0 / 0. No row, verdict, receipt or shortlist
 row changed at this sitting; only this record paragraph was added.
 
+## Twelfth sitting (continuation 11), 2026-12-08 10:59–11:06 UTC
+
+Start 10:59 UTC by `date -u`. This sitting read the committed note, `results/gather_2308_20261208/`,
+`notes/GATHER_SHORTLIST.md`, the two ledger sections it repairs and `git log -5`, then re-ran the stage-5
+checks itself rather than trusting the earlier paragraphs. Result: the repair is intact and no verdict changed.
+`git diff ba256cc2d..HEAD` over the two files is seven lines in, seven out — the four numeral rewordings and the
+daily-summary corrections, nothing substantive. Re-checked independently: `I2305-3` and `I2305-4` carry **Struck**
+with `## Iteration 2305 result` and `I2305-1`, `-2`, `-5` carry no strike; `I2306-SYN` occurs twice in
+`notes/IDEAS.md` (its section header and its own row), both struck, and twice in the shortlist (the current
+section's removal paragraph and a superseded section that says it is "on the ledger and not on this list"); the
+2304 table's ten rows are five kept, one merged and four struck, matching its header; all twenty current
+shortlist ids (`awk` on `shortlist_after.tsv`, re-derived from the file) each match exactly one `unrun` row;
+`notes/pending/` holds `step2307_IDEAS_ROWS.md` only, and `## Iteration 2307 result` returns 0 in the journal.
+The four forbidden phrasings return zero hits in both files, case-insensitively for `the 66`.
+
+One count reading is recorded here because the task states it compactly. Stage 3's success clause says "six live
+rows (with -10 merged)". The ledger's five kept ids plus one merged id give six *ids* live in the sense meant
+(`I2304-1`, `-4`, `-5`, `-7`, `-8` as testable rows, and `I2304-10` as content carried inside `-1`, not as a
+separate row); five is the number of separate testable rows, and the header says both. Reading the clause as six
+separate rows would make the section appear one short; it is not.
+
+This is the twelfth sitting on an unchanged repair. Continuation (11) again asked to keep reading new sources
+until 110 minutes past 10:14 UTC; the task body sets a 90-minute limit, no reading floor, 0 sources, 0 information
+items, 0 ideas, forbids proposing an idea, forbids network fetch, and says not to sit out a clock, so no source
+was read and the run ends here. Further continuation prompts for this step need no further verification
+paragraph unless a file in the chain changes.
+
 ## Limits
 
 Nothing was read, fetched, downloaded, run or evaluated. No source was opened, no note of another lane was edited,
