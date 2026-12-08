@@ -2,17 +2,18 @@
 
 Summary in plain English: I checked every row the 2303 synthesis calls accepted against the journal's own
 strike and merge lists, and sixteen of the 173 are struck or merged, so the accepted count is 157 rather
-than 173 and those sixteen rows carry 29 citation sites inside the claims, limits and ranked tests. I then
+than 173 and those sixteen rows carry 29 citation sites inside the claims, limits and ranked tests (30
+across the synthesis, counting the one struck id cited only in the stage-7 log). I then
 wrote the two tables the record had never built — one saying what each of the eighteen printed counts
 actually counts, one saying how each of the four window registries defines a window, an equality and a
-length — and they show that only three counts have any stated conversion and that no registry has ever
-been crosswalked to another.
+length — and they show that only three counts have any stated cross-unit conversion and that no registry
+has ever been crosswalked to another.
 
 ## Tier 1 row for the ledger
 
 | Idea | Hypothesis | Expected observation | Test | Result | Numbers |
 | --- | --- | --- | --- | --- | --- |
-| I2306-SYN | The 2303 acceptance figure and its registry/count contradiction can be repaired from the journal and the printed rows alone | The journal's strike and merge lists name rows the synthesis counts as accepted, and the counts lack stated units | Check every cited id against the journal entries from 2026-12-02 onward; register the counts and the four registries | **Record defect** — repaired in place; no new measurement and nothing readable | 175 ids audited (173 rows + fact4 + fact12); 16 struck or merged (13 struck, 3 merged); 29 citation sites; accepted rows 157; 18 counts registered, 3 with a stated conversion; 4 registries, 0 crosswalks; 13 contradictions given verdicts |
+| I2306-SYN | The 2303 acceptance figure and its registry/count contradiction can be repaired from the journal and the printed rows alone | The journal's strike and merge lists name rows the synthesis counts as accepted, and the counts lack stated units | Check every cited id against the journal entries from 2026-12-02 onward; register the counts and the four registries | **Record defect** — repaired in place; no new measurement and nothing readable | 184 ids audited (173 rows + 11 non-row ids); 17 struck or merged (14 struck, 3 merged); 30 citation sites (29 inside claims/limits/ranking); accepted rows 157; 19 count rows registered, 3 with a stated cross-unit conversion; 4 registries, 0 crosswalks; 13 contradictions given verdicts |
 
 ## New idea rows
 

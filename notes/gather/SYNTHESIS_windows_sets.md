@@ -394,7 +394,8 @@ here. Receipts: `results/gather_2306_20261208/` (`acceptance.tsv`, `counts_units
    I2291-1, -3, -5, -6, -7 (2291, 2026-12-08 00:08), I2300-4 (2300, 07:06), I2301-10 (2301, 07:56) and
    I2302-1 (2302, 08:11). Thirteen are struck and three are merged (I2234-3 into I2234-7, I2240-3 into
    I2240-21, I2301-10 into I2301-3). They account for **29 citation sites** across the claims, the
-   contradictions, the limits and the ranking. The task brief named two of them (I2300-4, I2301-10); the
+   contradictions, the limits and the ranking (30 across the whole note: `I2280-6`, struck at 2280, is
+   cited once in the stage-7 log). The task brief named two of them (I2300-4, I2301-10); the
    other fourteen were found by checking every cited id against the journal.
 2. **M15 has no accepted support.** Both its rows (I2228-3, I2230-2) were struck as already covered by
    the C07 two-colouring. C07's tested object, however, is the c1/body16 transition graph
@@ -412,9 +413,17 @@ here. Receipts: `results/gather_2306_20261208/` (`acceptance.tsv`, `counts_units
    panel count is as printed; only row counts, citations and the two unsupported sub-points changed.
 6. **The two registers C1/C8/C9 asked for now exist** (`counts_units.tsv`, `registries.tsv`). Eighteen
    counts (plus 250, found in fact 46 and not reconciled with 246) each have a unit and a source row;
-   three have a stated conversion (281->246; 378->269->246; 5/9/26->dedup variants). No registry states a
+   three (281, 269, 378) have a stated conversion into another unit, the 378 one only as the F2239-10
+   aggregate crosswalk, and the gap census has a same-unit dedup. No registry states a
    crosswalk to another. C1, C3, C8, C9, C11 and C12 are naming/count/coordinate problems; C2, C4, C5,
    C6, C7, C10 and C13 survive a crosswalk as disagreements about the glyphs (C4 and C7 already settled).
 7. **Receipt defect, noted not fixed:** `merged_claims.tsv` holds 20 rows but repeats M2 and M10 and
    omits M4 and M12, which the table above carries. The claim count of twenty is therefore a count of
    table rows, not of receipt rows.
+8. **The ids that are not source rows.** Eleven further cited ids were registered although they are not in
+   `source_rows.tsv`: `fact4` and `fact12` (kept EYE_FACTS rows), `F2229-11`, `F2300-7`, `F2302-1` and
+   `F2302-2` (kept at their own steps), `I2303-1`…`-4` (the four standing stage-6 ideas, untested) and
+   `I2280-6` (struck at 2280 at a two-glyph head). Only `I2280-6` changes anything: it is struck where
+   the fifth-sitting log names it as a synonym hit, and the log's point — that no property row was added —
+   is unaffected. The audit therefore covers 184 ids: 167 kept, 14 struck, 3 merged; the accepted
+   screened-row count is still 157.

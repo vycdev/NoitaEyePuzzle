@@ -1,36 +1,48 @@
 # Audit: which window-synthesis rows are still accepted, and what each count counts
 
-Lane 3, step 2306, one sitting. Clock: `date -u` start **2026-12-08 09:05:12 UTC**, close **09:44 UTC**
-(39 minutes). Audit and record repair only: no network fetch, no test, no formula evaluated, no arithmetic
+Lane 3, step 2306, two sittings. Clock: `date -u` start **2026-12-08 09:05:12 UTC**, first close **09:44 UTC**;
+continuation sitting **09:47–10:02 UTC**, final close **10:02 UTC** (57 minutes of the two-hour limit). Audit
+and record repair only: no network fetch, no test, no formula evaluated, no arithmetic
 at 83, 1,027, the window lengths or the panel counts, no research code written or run, no Eye input read
 or hashed. Receipts: `results/gather_2306_20261208/`.
+
+The continuation prompt asked for further reading until 110 minutes had passed. The task's own rule — no
+reading floor, stop when the two registers are complete, do not pad — governs, and the lane's
+not-yet-visited list is empty and its sweep frozen to 2026-12-11, so no source was re-opened. The
+continuation was used instead to finish the id audit: nine further cited ids were found without a verdict
+and the conversion flags were regularized so the summary's number matches the register. No scratch exists
+above 1 GiB; the two untracked `generated/` folders are earlier steps' work and were left untouched.
 
 ## Answer
 
 Nothing readable appeared and nothing was run. The synthesis's acceptance figure was wrong: **157 of the
 173 screened rows are accepted, not 173**. Sixteen rows are struck or merged by the journal's own review
 entries, and they are not marginal — they carry **29 citation sites** across the merged claims, the
-contradictions, the limits and the ranked tests. Three of the sixteen are merges into a kept row, so the
-point survives; the other thirteen are strikes, and for two claims the strike removes the only support:
+contradictions, the limits and the ranked tests (30 across the whole synthesis, once the stage-7 log's
+I2280-6 is added). Three of the sixteen are merges into a kept row, so the
+point survives; the other thirteen are strikes, and in three places the strike removes the only support:
 M15 (the two-class bipartite test) loses both of its rows, and the "openings longer than any in-game pair"
 and partial-word sub-points of M14 and M18 lose their only rows. The C1/C8/C9 contradiction asked for a
-unit table and a convention table; both now exist. Eighteen counts each have a stated unit and source row,
-but only **three** have any stated conversion to another unit, and **none of the four registries states a
-crosswalk** to another. The contradictions split as the synthesis said — six naming/count/coordinate
-problems, seven that survive a crosswalk as disagreements about the glyphs — with one important caveat
-found on the way: the row that closed the two-class test as "already covered" points at a run on a
-different graph.
+unit table and a convention table; both now exist. Nineteen count rows (the eighteen named plus 250) each
+have a stated unit and source row, but only **three counts (281, 269, 378) have a stated conversion into
+another unit** — 378 only as an aggregate crosswalk — and **none of the four registries states a
+crosswalk** to another. The contradictions split as the
+synthesis said — six naming/count/coordinate problems, seven that survive a crosswalk as disagreements
+about the glyphs — with one important caveat found on the way: the row that closed the two-class test as
+"already covered" points at a run on a different graph.
 
 ## Five-line summary
 
-1. **What was done:** checked every id the synthesis cites (173 source rows plus fact4 and fact12, 175
+1. **What was done:** checked every id the synthesis cites (173 source rows plus eleven non-row ids, 184
    ids) against the journal's strike and merge lists from 2026-12-02 onward, then built a unit register for
    the counts and a convention register for the four window registries.
-2. **What changed:** 16 of 175 cited ids are struck or merged (13 struck, 3 merged), 29 citation sites;
+2. **What changed:** 17 of 184 cited ids are struck or merged (14 struck, 3 merged) and account for 30
+   citation sites (29 inside claims, contradictions, limits and ranking; one in the stage-7 log);
    the accepted row count is 157; M15 has no accepted support; M14 and M18 each lose one sub-point; the
    rest are citation swaps to the kept row that carries the same point.
-3. **What the unit register says:** 18 counts (plus 250, which fact 46 uses where the panel has 246) each
-   have a unit and a source row; three have a stated conversion; the record never converts 336, 239, 28,
+3. **What the unit register says:** nineteen count rows (the eighteen named plus 250) each
+   have a unit and a source row; three counts (281, 269, 378) have a stated conversion into another unit,
+   378 only as the F2239-10 aggregate crosswalk; the record never converts 336, 239, 28,
    13, 60/841, 641, 13/288, 78 or the 651/540 class counts into the 246-pair unit.
 4. **What the registry register says:** the community 28, the seven-context chord system, the lab's 13 plus
    its four-wall passage, and our 18 each define window, equality and length differently; the lab is the
@@ -60,12 +72,21 @@ different graph.
 | I2301-10 | merged into I2301-3 | 2301 result, 12-08 07:56 | family count, not occurrences |
 | I2302-1 | struck | 2302 result, 12-08 08:11 | answered; restates I2301-13 |
 
+Eleven more ids are cited by the synthesis but are not rows of `source_rows.tsv`: `fact4` and `fact12`
+(EYE_FACTS rows cited in limits L2 and L7), `F2229-11`, `F2300-7`, `F2302-1` and `F2302-2`, and
+`I2303-1`…`-4` in the stage-6 idea list. All nine have a verdict and a journal pointer in
+`acceptance.tsv`. `I2280-6` is the one extra strike: it is cited only in the fifth-sitting log as a
+synonym hit, and the 2280 review voided it at a two-glyph head. `I2303-1`…`-4` stand untested at 2303.
+With them, **184 ids are audited: 167 kept, 14 struck and 3 merged**; the accepted *screened-row* count
+is still 157 of 173.
+
 ## What the registers show
 
 The counts fall into three families that the record never joins. (a) The copy-tie chain: 378 contract
 equalities (109 opening + 17 mask + 252 copy), 404 in the alternative 25-window generation, 365 published
 untrimmed, 269 after the four-glyph trim, 246 after 23 endpoint drops, 281 occurrences before
-deduplication. Only two links are stated: 281 -> 246 (fact 176, same sentence) and 269 -> 246 (F2242-14).
+deduplication. Three links are stated, all aggregate: 281 -> 246 (fact 176, same sentence), 269 -> 246
+(F2242-14), and 378/365 -> 269/246 only through the F2239-10 crosswalk; no per-pair join is printed.
 The 378 and 404 totals bundle opening and mask entries, so they are not the same quantity as 365/269/246,
 which is why C3 is a count problem rather than a disagreement. (b) The class counts: 651 classes under S3
 and 540 under U (fact 46), 641 tied pairs in the repair intersection (fact 57), 60 ties over 841 classes
