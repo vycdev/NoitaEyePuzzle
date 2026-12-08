@@ -1,7 +1,9 @@
 # Gather 2326 — non-English cryptanalysis on the five structures the eyes show
 
 Lane 2, step 2326. **Reading only.** Clock read with `date -u`: start **2026-12-08 19:25:09 UTC**;
-stage checkpoints 19:39, 19:50, 20:00, 20:10 UTC; close **20:15 UTC**. Correction to an earlier
+stage checkpoints 19:39, 19:50, 20:00, 20:10 UTC; first close **20:15 UTC**. A second session resumed
+at **20:12 UTC** on the orchestrator's continuation and closed at **20:44 UTC**; its new reads are in
+"Continuation, second session" below. Correction to an earlier
 draft of this header: it carried times about two hours ahead because `ls` prints local time here
 (UTC+2); the `date -u` readings above are the real ones. No program, no test, no formula, no
 arithmetic at 83, 1,027, the window lengths or the panel counts, no Eye input read or hashed, no
@@ -35,7 +37,7 @@ body; both bodies counted here grep zero by title — PASS. (d) `grep -il mathne
 
 Russian, German and Japanese technical writing does describe the structures the eye messages show, but most of it is textbook material the record already holds in English, and Chinese sources added nothing at all.
 The usable facts came from a recovered medieval key with a row of null signs, a German thesis that measured when homophone attacks stop working, two constructions whose homophone pools are either class-based or deliberately overlapping, and a Japanese course that names an alphabet smaller than the letter set and a rotor attack that reads differences instead of symbols.
-Japanese academic indexes carry almost nothing on homophonic substitution as a technique, and the openly reachable Chinese sources are course slides and encyclopedia copies, so China yielded no facts.
+Japanese academic indexes carry almost nothing on homophonic substitution as a technique, and the openly reachable Chinese sources are course slides and encyclopedia copies, so China yielded no facts; the continuation read eight more bodies — a German university script, a Russian railway-history article with primary ciphers, a Japanese lecture deck, a Habr chapter, three Cipherbrain posts and a Japanese taxonomy page — and struck all eight as textbook or held.
 No readable text appeared, nothing was fitted or tested, and fifteen facts were accepted, so the corner is not closed.
 The one construction that came closest to forcing a prediction needs a check on whether the label count is square, which is arithmetic at the label count and stays unevaluated, so this step adds no idea.
 
@@ -155,20 +157,120 @@ even-allocation" route. Recording a restatement as an idea would pad the count, 
   encyclopedia copy, both restating English sources. Chinese technical literature added terminology
   (谐音替换法, 转轮密码, 频率/连接/重复 三要素) and no new structure.
 
+## Continuation, second session (20:12–20:44 UTC)
+
+The orchestrator's continuation resumed the same step and worked the places the first session had named
+but not opened, in the prescribed order. Every new body is listed here with its quote, and **none fed a
+fact**: the six substantive bodies restate held material, and the index queries returned nothing.
+
+- **Osnabrück, *Codierung und Kryptographie*, Vorlesungsskript (2002, de)** —
+  <https://www.home.uni-osnabrueck.de/wbruns/brunsw/CodKrypt.pdf>, §12 "Klassische Chiffren", pp. 88–90.
+  «Blender sind bedeutungslose Zeichen, die wahllos in den Text eingestreut werden. (Sie treten in Maria
+  Stuarts Nomenklator als ”Nulles“ auf; ”Dowbleth“ dient dazu Doppelbuchstaben anzuzeigen.)» — "Blenders
+  are meaningless characters scattered at random into the text. (They appear in Mary Stuart's nomenclator
+  as 'Nulles'; 'Dowbleth' serves to indicate double letters.)" Also the proportional rule ("so viele
+  Homophone … wie es seiner Häufigkeit entspricht") and the Mantua 1401 cipher with homophones for the
+  vowels except *i*. **Struck:** proportional allocation and nulls are F2326-1/-9 and `I2295-1`; a sign
+  that marks *plaintext* doubles is not a ciphertext no-repeat rule and says nothing about the eyes.
+- **Колпаков П. А., «Тайнопись на стальных магистралях», *Вестник Пермского университета. История*
+  3(66), 2024, 16–27 (ru)** — <https://cyberleninka.ru/article/n/taynopis-na-stalnyh-magistralyah-perehvat-doneseniy-deshifrovka-i-zaschita-svedeniy-zheleznodorozhnymi-zhandarmami>.
+  A primary-document study of railway-gendarme intercepts: Morse rendered as two line lengths used as a
+  simple-substitution key; a 21-entry descending numeric table (А-96, Б-93 … Я-11) for a telegraph ring;
+  and ADFGVX with a 6×6 matrix and keyword transposition. The abstract names the ciphers' weakness as
+  «их устройство таким образом, что каждому шифруемому значению соответствует лишь одна позиция
+  условного алфавита» — "their design such that each enciphered value corresponds to only one position of
+  the conventional alphabet." On ADFGVX: «координата каждого поля определялась совмещением наименования
+  строки и столбца» — "the coordinate of each cell was given by combining the row and column names."
+  **Struck:** simple substitution, 6×6 fractionation and keyword transposition are held (ADFGVX appears in
+  `GATHER_2147`, `2214`, `2152`, `2255`, `2301`); "one value per letter is weak" is the textbook argument.
+- **NII, 「現代暗号」第3回講義資料 (2006-08-24, ja)** —
+  <https://www.nii.ac.jp/userdata/shimin/documents/060824_3rdlec.pdf>, slide "単一換字暗号の複雑化":
+  「同音換字：1対多変換」 — "homophonic substitution: one-to-many transformation", after the reason
+  frequency analysis works, 「暗号文の文字が同じならば平文の文字も同じだから」 — "because if the ciphertext
+  character is the same, the plaintext character is the same too." **Struck:** the taxonomy is S2326-9 and
+  the equal-symbols-imply-equal-letters premise is the standard argument; the slide touches no eye property.
+- **sehermitage, 「換字式暗号アルゴリズム」 (ja)** — <https://sehermitage.web.fc2.com/cmath/scipher_subst.html>:
+  「変換ルールの性質 (1対1，1対多) や種類 (単一固定，複数可変)，変換の単位…によって様々な方式がある」 —
+  "there are various schemes according to the nature of the transformation rule (one-to-one, one-to-many),
+  its kind (single fixed, multiple variable) and the unit of transformation." **Struck:** one line of
+  taxonomy, no method and no measurement.
+- **Habr, «Как закалялась сталь современной симметричной криптографии. Глава 1. Классическая
+  криптография» (ru)** — <https://habr.com/ru/articles/723392/>. A long survey chapter; the only
+  structural sentence found concerns polygram *length* versus strength (longer simultaneous units make
+  frequency and mask attacks harder). **Struck:** held machine-family material, no homophone, isomorph or
+  key-progression statement.
+- **Cipherbrain, "Die ungelösten Verschlüsselungen von Kaiser Maximilian I." (2021-12-01, de)** —
+  <https://scienceblogs.de/klausis-krypto-kolumne/2021/12/01/die-ungeloesten-verschluesselungen-von-kaiser-maximilian-i/>.
+  «Insgesamt haben die vier Nachrichten eine Länge von 68 Zeichen. 33 unterschiedliche Symbole kommen darin
+  vor. Es könnte sich um eine homophone Chiffre handeln.» — "Altogether the four messages are 68 characters
+  long. 33 different symbols occur in them. It could be a homophonic cipher." **Struck:** a hedged puzzle
+  post with no scheme and no method; the title greps zero in `notes/`, so it was screened as new and then
+  rejected on content, not coverage.
+- **Two Russian GA papers** (2020s, ru): «Биоинспирированные алгоритмы решения задач криптоанализа» and
+  «Оценка стойкости симметричных шифров моноалфавитной замены на основе частотного анализа и
+  генетического алгоритма». Both are review/experiment papers on genetic and bee-colony attacks; their
+  numeric tables concern modern key lengths, and their remark on frequency analysis stays qualitative
+  ("the distribution in a text can differ strongly from the standard one"). **Struck:** no homophone
+  length threshold, no isomorph method, nothing on a key progression.
+- **Japanese Simon-Singh challenge write-up** (suri.co.jp PDF, 2007, ja): a 68-page record of solving the
+  *Code Book* stage 7 and 10 exercises. **Struck:** transposition puzzle-solving, outside the five
+  structures.
+
+- **Two further Cipherbrain posts, screened by title as new** (de): "Bisher nur teilweise gelöst: Das
+  Ghostemane-Kryptogramm" (2022-02-03) — «Es könnte sein, dass Ghostemane eine homophone Chiffre verwendet
+  hat. Oder es handelt sich um eine monoalphabetische Substitution (MASC), bei der nicht nur die 26
+  Großbuchstaben, sondern auch Kleinbuchstaben, Zahlen und Satzzeichen…» — "It could be that Ghostemane
+  used a homophonic cipher. Or it is a monoalphabetic substitution in which not only the 26 capitals but
+  also lower-case letters, digits and punctuation…"; and "Die verschlüsselten Briefe von Katharina und
+  Maria von Medici" (2021-05-19) — «Möglicherweise enthält es einige Homophone. Es könnte sich auch um
+  einen einfachen Nomenklator handeln.» — "It may contain some homophones. It could also be a simple
+  nomenclator." **Struck:** both are hedged identification posts with no key, no method and no measured
+  statement; a nomenclator with homophones is held (`F2326-9`, `GATHER_2295`).
+
+**Index and venue negatives, continuation.** J-STAGE's public search returns nothing cryptographic for
+ホモフォニック (music and acoustics), for 連接特徴 (0 hits) or for 暗号解読 beyond history-of-cryptography
+and teaching papers; CiNii's 連接特徴 query returned an empty response (a failed request, not a negative).
+dxdy.ru's own search answers a login-required "Информация" page, so the forum's classical threads cannot be
+enumerated without an account, which the task bars. kryptografie.de is up over plain HTTP but its cipher
+index has no homophone page and the old homophone path is 404; HTTPS still fails TLS. Zhihu answers 403
+again even with a browser user agent; CNKI is barred; the 科学网 blog search returns zero for a homophone
+phrase; the open Chinese material remains course notes and encyclopedia copies. The Kyoto University
+repository's 「C. E. シャノンの暗号理論」 download answered with a 3 KB JavaScript shell, not a PDF, so that
+Japanese secrecy-theory body is found but not read; the same holds for the Tübingen script's two mirrors.
+
+**One correction.** The first session wrote that Russian cryptanalysis has "no isomorph tradition under
+that word". The word does exist: Bauer's *Decrypted Secrets* is held (`GATHER_2250`, `GATHER_2214`,
+`CHECK_2257`), and the table of contents of its Russian translation ("Расшифрованные секреты", 2007,
+<https://obuchalka.org/20201006125681/rasshifrovannie-sekreti-metodi-i-principi-kriptologii-bauer-f-2007.html>)
+lists «14.5. Метод изоморфов» inside a chapter whose other sections are all probable-word crib attacks
+(«перебор позиции вероятного слова»). That is the held work in translation, not a new source, so the earlier
+statement should read "no *independent* Russian isomorph literature": the vocabulary is Bauer's, and no
+Russian paper on the method was found.
+
+**Controls re-run at resume.** (a) `grep -ril "dxdy\|habr" notes/` now adds `GATHER_2326` (this note's own
+screening line) and `GATHER_2325` (lane 3's note) to the four named files; the letter of the control
+predates both notes. No Habr or dxdy *cryptanalysis* thread is held. (b) The isomorph/URL grep now returns
+**1**, and the hit is this note's own S2326-8 row (a .jp URL on a line containing "isomorph"); it was **0**
+before this note. (c) The 2022-12-21 Noita follow-up, "Neues zu den Noita-Kryptogrammen", greps only in
+`GATHER_2220`, so it is the held body and was not re-read. (d) The mathnet.ru grep now adds `GATHER_2326`
+(this note's control text); otherwise `GATHER_2143` and `GATHER_2166`. (e) `notes/pending/step2326_IDEAS_ROWS.md`
+exists because the first session created it; it did not exist at the first start.
+
 ## Limits
 
 One reading step. Nothing was tested, fitted, built or run; no verifier, no script, no arithmetic at 83,
 1,027, the window lengths or the panel counts. **Reading time and the floor, stated honestly:** sources were
-read from 19:25 to about 20:15 UTC, roughly 50 minutes against the task's 120-minute floor. The shortfall is
-reported rather than hidden, and its cause is the corner itself: by that point every named place had been
-worked through, every national index had been queried with both the obvious and the native terms, and the
-only bodies left were duplicates of material already summarised here or were unreachable — the Japanese
-42-part course is print-only (CiNii serves metadata and answers 202 with no content on its record pages),
-IPSJ and IEICE bodies are members-only, the USTC and HEU Chinese courseware sits behind a points-download
-site, Zhihu answers 403, CNKI is barred by the task, kryptografie.de fails TLS, and both mirrors of the
-Tübingen script return a 5 KB shell. Padding the count with textbook chapters already struck above would
-have been worse than reporting the gap. One Japanese slide in S2326-14 gives an unrelated "83" (the reuses
-of a naval table); it is mentioned only to record that it was not used for anything.
+read from 19:25 to about 20:15 UTC in the first session, roughly 50 minutes, and again from 20:12 to 20:44
+in the continuation, about 32 minutes of the step's clock, so the whole step spans 19:24–20:44 and spent
+roughly 80 minutes on the clock. That is short of the 110-minute reading floor the continuation set, and the
+shortfall is reported rather than hidden: by the resume every remaining named place had been queried, and
+the eight bodies still open (listed above) each turned out to be textbook or a hedged puzzle post, while the
+rest of the venues refused (dxdy search requires a login, kryptografie.de's homophone page is gone, Zhihu
+403, CNKI barred, J-STAGE and CiNii empty on the native terms, IPSJ/IEICE members-only, the Tübingen script
+still a 5 KB shell on both mirrors). The step's first block already reported the same cause. Padding with
+textbook chapters already struck above would have been worse than reporting the gap. One Japanese slide in
+S2326-14 gives an unrelated "83" (the reuses of a naval table); it is mentioned only to record that it was
+not used for anything.
 
 Read and not counted, with why: 岩手県立大学 lectures 1, 2, 7 and 8 (syllabus, monoalphabetic basics, the
 Navy D cipher's table reuse and ADFGX fractionation, and random numbers/steganography — no structure
@@ -179,7 +281,9 @@ cylinder, the Enigma rotor count — all held machine material); Шолин and 
 algorithm; Захаров and Чухно 2025 on the modern ХЕН disk-encryption mode (not Hebern, despite the query);
 Об истории криптографии в России and Ларин 2011 (цифирные азбуки with a "суплемент" word list, key
 lifetimes of three to six years — held nomenclator material); Sinockin 2017; Аничкин 2021 (struck, see
-above). S2326-15 (the SJTU notes) has an id because a body was read, but it feeds no fact.
+above). S2326-15 (the SJTU notes) has an id because a body was read, but it feeds no fact. The eight bodies
+read in the continuation are not given ids for the same reason: they are listed with URLs and quotes in
+"Continuation, second session" and they feed no fact.
 
 S2326-4 is an MA thesis, not a refereed paper, and its 450/750-character thresholds are for one cipher
 family (the Spanish Strip) with four homophones per letter — they do not transfer to a bank of unknown
@@ -189,4 +293,5 @@ behind F2326-10 is recorded as unread; a later step may fetch it from a working 
 downloaded under `generated/gather_2326/` and are deleted after this commit; hashes are in
 `results/gather_2326_20261208/receipts.tsv`.
 
-Accepted: **16 sources, 15 facts, 0 ideas.** Corner **not closed** (fifteen facts ≥ three).
+Accepted: **16 sources, 15 facts, 0 ideas.** Corner **not closed** (fifteen facts ≥ three). The
+continuation added no source, fact or idea; its six new bodies are recorded as struck, with quotes, above.
