@@ -33,7 +33,7 @@ review is used only as the brief quotes it; the album-ring rows and the maker re
 in `GATHER_2262`, `GATHER_2265`, `GATHER_2268`, `GATHER_2287`, `GATHER_2296`, `GATHER_2299` and `GATHER_2302`,
 not re-read at source. Receipts: `results/gather_2305_20261208/` (twenty-four files). No scratch was created.
 
-**Eighth sitting (continuation, 09:44–10:10 UTC).** The earlier session ended early; this sitting did not re-read
+**Eighth sitting (continuation, 09:44–09:55 UTC; the earlier draft of this paragraph printed 10:10, which the file clocks correct).** The earlier session ended early; this sitting did not re-read
 any source already in the table. It screened the one id range no earlier pass had compared row by row — every
 I-row of `GATHER_2256`–`GATHER_2259`, the mark-tradition and invented-script notes, of which the pass-2 maker
 terms had met only four rows — and then the F-rows of the same four notes. That found **ten live I-rows and two
@@ -45,6 +45,16 @@ refreshed the shortlist, which the earlier session had left because the task's s
 `~/eyeloop/RESEARCH_STATE.md` still says every territory is read out, so no network source was opened and none
 exists to open; the remainder of the continuation's reading time went to the id diff, not to held re-reads.
 Counts after this sitting: **223 live rows, 45 claims, 31 contradictions, 24 limits, 138 ranked tests.**
+
+**Ninth sitting (continuation, 09:56–10:00 UTC).** This sitting read nothing new and screened nothing: the
+continuation again asked for "sources not yet in the note", and `~/eyeloop/RESEARCH_STATE.md` (last written
+09:53) still records every territory read out, so none exists to open without a new reading. It corrected one
+bookkeeping error — the eighth-sitting line above had printed an end time of 10:10 UTC that the file clocks
+placed at 09:55 — re-checked the ledger state (no pending file remains for a step with a journal entry; the
+2301, 2302, 2303 and 2304 rows are folded or struck with pointers; the shortlist is refreshed; this step's own
+five rows wait in `notes/pending/step2305_IDEAS_ROWS.md` for lane 1 to fold after 2305's journal entry), and
+re-ran the two required checks, both of which pass (research map: 332 nodes, 11/11 tests; artifact budget: no
+staged results). No commit carried research content; the tree was already at `85c9219b0` on origin/main.
 Runner counts: **0 sources, 0 information items, 0 tests**; five ideas, each new reasoning from named rows
 (I2305-1…-5 in `notes/pending/step2305_IDEAS_ROWS.md`).
 
