@@ -11,11 +11,12 @@ radix-5 rANS, no arithmetic double replacement, no 42-state signed walk); nothin
 order or the East/West sets, and no counted fact is contradicted.
 
 Continuation session (same step, 04:14–04:55 UTC): fifteen further bodies opened, seven read in full.  It
-adds seven information items (the three-marker north/east/south exit signature with its nulls; the canonical
+adds nine information items (the three-marker north/east/south exit signature with its nulls; the canonical
 83→42 decoders rejected; the no-repeat enumerative rank code selects nothing; no digit-level
 cross-panel allocator; the ≤42-fiber cover closure; three `42+41` machines closed; the public
-25-cell automaton replay) and one idea
-(trie-ordered 42 orbits).  Totals for the whole step: 14 sources, 14 information, 5 ideas.
+25-cell automaton replay; no panel order separates reset from continuation; no header-dispatched
+checksum) and one idea
+(trie-ordered 42 orbits).  Totals for the whole step: 16 sources, 16 information, 5 ideas.
 
 | # | Idea | Test | Expected | Result |
 |---|---|---|---|---|

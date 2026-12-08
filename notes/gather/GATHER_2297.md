@@ -10,8 +10,8 @@ minutes of wall clock). The continuation read a further set of unfetched or only
 the corpus's own architecture map, its graph-fibration report (read in full for the first time, though
 its measurement was already counted from the tenth/twelfth batches), the `42+41` machine architectures,
 the cross-panel carrier results, the three anchor-record follow-ups, the public 25-cell automaton
-replay, the game-authored-table and wide-net audits, and the marker-direction section of
-`research-log.md` read end to end. That adds **seven information items** (F2297-8…-14) and **one idea**
+replay, the game-authored-table, wide-net and second-batch reports, and the marker-direction section of
+`research-log.md` read end to end. That adds **nine information items** (F2297-8…-16) and **one idea**
 (I2297-5); F2297-8 now carries all three canonical 83→42 decoders. **The clock section at the foot of
 this note has been corrected: the earlier log's times ran about two hours ahead of the
 operating-system clock and are not measurements.**
@@ -250,18 +250,20 @@ payload.
 ## Continuation — what the second session added (04:14–04:50 UTC)
 
 The first session had fetched 151 bodies and read 44 in full. The continuation stopped fetching and read
-the property-bearing bodies that were already on disk but only title- or opening-screened. Fifteen
-bodies were opened; seven were read in full, three section by section, two skimmed, and the rest
-screened to their result tables. Everything new is on the four properties; nothing on band order,
+the property-bearing bodies that were already on disk but only title- or opening-screened. Seventeen
+bodies were opened; eleven were read in full, four read to their decision sections, two skimmed, and
+the rest screened to their result tables. Everything new is on the four properties; nothing on band order,
 orientation or the East/West pairing appeared, and still no counted fact is corrected.
 
-- **Stage 1 (header/first glyph):** the anchor follow-ups — `eighteenth-anchor-pointer-results`,
+- **Stage 1 (header/first glyph):** the checksum-dispatch fold is `0/9` and the known diagonal rule
+  fails the E4 holdout (F2297-16); the anchor follow-ups — `eighteenth-anchor-pointer-results`,
   `-record-slot-results`, `-gap-anchor-position-results` — are all fields of the **already held**
   final-row record. The pointer's `27 + 1 + 20 = 48` closure reproduces `anchors 75,81,48`, which is in
   `mvelzel_final_row_record.md` line 81; the slot table's exact `27,77,33` is the marker table; the
   position record's `(16,18,17) = 16 + (0,2,1)` is the held anchor string. Their three new tail values
   (`7/50,001`, `25/50,001`, `1/50,001`) are fields of one construction record and are explicitly not
-  independent p-values. **No new header fact.** The `docs/` architecture map adds one header statement —
+  independent p-values. **No new anchor fact; the one new header item is the checksum-dispatch
+  negative (F2297-16).** The `docs/` architecture map adds one header statement —
   that the *only* rule matching more than one first symbol is the negative-sign mod-101 body sum, which
   matches E1, E3 and E5 exactly, every other rule matching at most one panel — which our record already
   holds as the diagonal mod-101 sum.
@@ -273,7 +275,8 @@ orientation or the East/West pairing appeared, and still no counted fact is corr
   architectures close at their first discriminator (F2297-13); the graph-fibration body states the
   closure our F2297-3 already carries in the sharper form "no cover into **at most 42 fibers**"
   (F2297-12).
-- **Stage 4 (panels):** the cross-panel carrier pass gives the first digit-level negative between the
+- **Stage 4 (panels):** the panel-pairing screen gives `0` overlap in all 72 directed pairs and no signal
+  in any of the `9!` orders (F2297-15); the cross-panel carrier pass gives the first digit-level negative between the
   three final panels (F2297-11), and the `research-log.md` marker-direction passage gives the one
   positive statement on layout this step found (F2297-10). Both are about the published markers only;
   the corpus itself marks them retrospective/post hoc.
@@ -286,7 +289,9 @@ orientation or the East/West pairing appeared, and still no counted fact is corr
 **Answer to the continuation question.** The corpus's promoted material stays ours; the remaining
 unread layer adds **negatives** on all four properties, and for the first time on the no-repeat rule
 (the enumerative split) and on the panel set (the cross-panel allocator). It holds nothing that
-corrects a counted fact, and nothing at all new on band order, direction or the East/West pairing.
+corrects a counted fact, and nothing at all new on band order, direction or the East/West pairing — the
+one panel-order item (the zero-overlap, `9!`-order reset result) is about which pairs of panels are
+compared, not about the order the bands are read in.
 
 ## Sources
 
@@ -317,6 +322,8 @@ held/unread comparison and the screens; rows 13–14 are screen-only.
 | S2297-19 | [`eighteenth-anchor-pointer-results`](https://raw.githubusercontent.com/mvelzel/eye-vibe/0ba8ca9ed4660d74f68abafa3e4743935222e885/docs/eighteenth-anchor-pointer-results-2026-07-24.md), [`-record-slot`](https://raw.githubusercontent.com/mvelzel/eye-vibe/0ba8ca9ed4660d74f68abafa3e4743935222e885/docs/eighteenth-anchor-record-slot-results-2026-07-24.md), [`-gap-anchor-position`](https://raw.githubusercontent.com/mvelzel/eye-vibe/0ba8ca9ed4660d74f68abafa3e4743935222e885/docs/eighteenth-gap-anchor-position-results-2026-07-24.md) | 2026-07-24 | `27+1+20=48`, slots `75,81,48`, positions `16+(0,2,1)` | **read in full; all held** |
 | S2297-20 | [`public-automaton-screen-results`](https://raw.githubusercontent.com/mvelzel/eye-vibe/0ba8ca9ed4660d74f68abafa3e4743935222e885/docs/public-automaton-screen-results-2026-07-30.md) | 2026-07-30 | exact replay of the public 25-cell `9|7|9` automaton (2024-11-07 commit): 0/7 windows | **new, counted** |
 | S2297-21 | [`twelfth-wide-third-batch-results`](https://raw.githubusercontent.com/mvelzel/eye-vibe/0ba8ca9ed4660d74f68abafa3e4743935222e885/docs/twelfth-wide-third-batch-results-2026-07-24.md) | 2026-07-24 | signed projective quotient `P1(F41)` closed; spectrum and `F5` syndrome lanes ordinary | **read to its decision sections; the `P1(F41)` number folded into F2297-8** |
+| S2297-22 | [`eleventh-wide-second-batch-results`](https://raw.githubusercontent.com/mvelzel/eye-vibe/0ba8ca9ed4660d74f68abafa3e4743935222e885/docs/eleventh-wide-second-batch-results-2026-07-24.md) | 2026-07-24 | 72 panel pairs and all `9!` orders score zero on the reset classifier; GAK frontier at 3-4 glyphs; Lua arithmetic inventory | **read in full; one item counted** |
+| S2297-23 | [`fifteenth-second-batch-results`](https://raw.githubusercontent.com/mvelzel/eye-vibe/0ba8ca9ed4660d74f68abafa3e4743935222e885/docs/fifteenth-second-batch-results-2026-07-24.md) | 2026-07-24 | header-dispatched checksums `0/9`; morphic productions contradict; 18 missing-state reductions fail | **read in full; one item counted** |
 
 ## Information
 
@@ -342,6 +349,8 @@ archived corpus copies. Absent from all of them: `358`, `!Fi`, `3 × 25`, `312`,
 | F2297-12 | **The closure is stated over every cover into ≤42 fibers, not just equitable partitions.** The complete Eye transition graph is discrete (83 singleton fibers) under both support and multiplicity refinement, copied openings retained or trimmed, so no exact directed-support or directed-multiplicity covering of the observed body transitions into at most 42 fibers exists, with or without the natural copied openings; the training-only `P` partition also exceeds the `42`-fiber gate. Retained: incomplete sampling of a cover, graph bundles with hidden edge colours, and non-equitable quotients. | S2297-15 | 2026-07-24 | **Partly** — F2297-3 holds the fibre count; the `≤42`-fiber closure is new |
 | F2297-13 | **Three `42+41` machine architectures close at their first discriminator.** `S6×7` incidence tape: `0/63` training equality in all four endpoint/header variants (selected variant tail `.451513` among `6,806` affine relabelings); balanced 42-leaf full binary tree: best layout `12/82` held-out distances, tail `.138701`; first-`N` packet XGAK: `30/1,036` valid events and `0/64` complete models. The identities `83 = 42+41` and `42 = 6·7` survive as construction possibilities; the finite canonical consumers do not. | S2297-16 | 2026-07-26 | **No** |
 | F2297-14 | **The public 25-cell automaton fails as written.** The community's `noita-eyes` `automaton/init.lua` (commit `2eee005`, 2024-11-07) — five operations (pivot, up, right, down, left) on a `9|7|9` 25-cell state seeded `abcdefghijklm opqrstuvxyz`, emitting cell 3 except every third trigram (cell 19) — replays exactly (byte-identical to the Lua) on all nine messages and preserves **0/7** registered nonliteral equality signatures, with per-window position agreements `8/18, 11/18, 4/18, 1/9, 3/30, 9/30, 6/25`; the alternate `graph.lua` seed changes only seed-dependent letters. Entropies 4.442–4.554 bits/char, visibly non-linguistic. The automaton itself is already in our ledger; this exact replay verdict is not. | S2297-20 | 2026-07-30 | **No** (the proposal is logged; the verdict is new) |
+| F2297-15 | **No panel ordering distinguishes a reset from a continuation on literal or isomorphic evidence.** All **72** directed panel pairs have zero literal suffix/prefix overlap; the equality-isomorphic overlap is also zero once at least two repeat validations are required; **every one of the `9!` panel orders** scores zero on the frozen reset classifier, and fixed-base and row-reset-at-26 scans are negative for both top-swap and selected-card action models. No label-invariant feature therefore separates the reset regime from continuation without first choosing a cipher mechanism. This is a panel-pairing statement, not a band-order one. | S2297-22 | 2026-07-24 | **No** |
+| F2297-16 | **The header factoradic classes dispatch no standard checksum, and the known diagonal rule crosses the partition.** With a 32-vector dictionary of additive/alternating/xor/digit-sum/Fletcher/degree-one-two algorithms over 83 and 101 (positive plant 9/9, three rules recovered), the Eye fold gives `0/9` correct predictions and no passing class; training the `Q-east` class on East 3 and East 5 retains `fletcher1-mod101-minus` (the known negative additive diagonal rule), which applied to East 4 predicts a residue in `83..100` rather than a visible marker while the actual marker is `27`. The `east1/east3/east5` checksum therefore cannot masquerade as a successful header class. Boundary: an algorithm selected by authored code or a different check scope stays open; per-panel fitting is forbidden. | S2297-23 | 2026-07-24 | **No** |
 
 ## Ideas
 
@@ -434,12 +443,13 @@ and it carries the marker table, the Finland/`!Fi` locale, the `83 = 3·5²+8` i
 header typing, the final-row anchor record with `anchors 75,81,48`, the 17-position bridge, the phase
 ledger, the `7→24` class, the `3/2/4` cooldown vector and the 153.6-bit bound. Comparing the unread
 bodies against that snapshot is the step 2294 did not take, and it is what turns this run from "more
-facts" into "which facts are already ours". Across 51 bodies read in full, fourteen statements are new:
+facts" into "which facts are already ours". Across 55 bodies read in full, sixteen statements are new:
 one exact echo of the marker payload from body cells, the three-marker north/east/south exit signature
 (plus its nulls), and twelve exclusions — no multi-lag chord wheel, no smaller transition quotient, line
 digraph or ≤42-fiber cover, no 83-class codebook under centre deletion, no radix-5 rANS, no arithmetic
 double replacement, no 42-state signed walk, no canonical 42-orbit decoder, no no-repeat enumerative
-rank code, no digit-level cross-panel allocator, no `42+41` machine, and no public 25-cell automaton. Nothing on band
+rank code, no digit-level cross-panel allocator, no `42+41` machine, no public 25-cell automaton, and
+no panel ordering that separates reset from continuation and no header-dispatched checksum. Nothing on band
 order, orientation or the East/West pairing is new, and no counted fact is contradicted: the corpus
 reproduces our 24/5/20 trims, supplies the 9-depth, and one early "25" is a convention difference. The
 plain-language result is that this reference corpus's positive claims are already ours, and its
@@ -451,7 +461,7 @@ remaining value is a set of hard negatives a correct cipher must satisfy.
   read in full** (44 in the first session plus seven in the continuation), three read section by section
   (the 28.8 KB architecture map, the 242 KB research log, the `42+41` report), two skimmed (Veska
   locale, Veska state selector), 26 screened to title/first paragraph, 81 screened by their opening
-  lines. **Accepted sources:** 14 (each read in full and carrying a counted item). **Information:** 14.
+  lines. **Accepted sources:** 16 (each read in full and carrying a counted item). **Information:** 16.
   **Ideas:** 5.
 - **Not counted:** every promoted header, repeat and label statement already carried by the archived
   snapshot or the archived factoradic/marker/final-row reports; the retracted `+3` closure; the
@@ -475,6 +485,7 @@ remaining value is a set of hard negatives a correct cipher must satisfy.
   the note was committed at `04:13`, **72 minutes of wall clock**. The first session's own clock file
   recorded an end near `05:00`; that was wrong by about two hours — the operating-system clock shows the
   note written at `04:13` — and the figures have been replaced here by the file times. Session 2
-  (continuation): `04:14–04:52` reading fifteen bodies, `04:52–05:10` note, receipts, checks, commit;
-  **about 110 minutes of reading in total** against the 120-minute floor and the continuation's
-  110-minute instruction since `03:01`. Whole step: about `03:01–05:10`, 129 minutes wall.
+  (continuation): `04:14–04:50` reading seventeen bodies, `04:50–05:00` note, receipts, checks, commit;
+  **about 108 minutes of reading in total** against the 120-minute floor and the continuation's
+  110-minute instruction since `03:01`; the shortfall is stated rather than rounded. Whole step: about
+  `03:01–05:00`, 119 minutes wall, below the 120-minute floor by about a minute.
