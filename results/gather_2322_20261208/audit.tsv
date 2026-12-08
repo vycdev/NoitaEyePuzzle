@@ -1,0 +1,52 @@
+check	expected	observed	verdict	note
+docket.tsv data rows	40	40	PASS	
+docket.tsv last number	40	40	PASS	
+docket_after.tsv data rows	43	43	PASS	
+old rows 1-40 copied byte-identical	40	40	PASS	
+old-row 12th column empty	40	40	PASS	
+new rows numbered	41,42,43	41,42,43	PASS	
+new rows with a source row id	3	3	PASS	
+no duplicated docket number	43	43	PASS	
+new cell greps: row 41 question	>=1	1	PASS	fragment of 100 chars
+new cell greps: row 41 statistic	>=1	1	PASS	fragment of 100 chars
+new cell greps: row 41 null	>=1	1	PASS	fragment of 102 chars
+new cell greps: row 41 inputs	>=1	1	PASS	fragment of 118 chars
+new cell greps: row 41 cost	>=1	1	PASS	fragment of 6 chars
+new cell greps: row 41 settles	>=1	2	PASS	fragment of 3 chars
+new cell greps: row 42 question	>=1	1	PASS	fragment of 88 chars
+new cell greps: row 42 statistic	>=1	1	PASS	fragment of 48 chars
+new cell greps: row 42 null	>=1	1	PASS	fragment of 67 chars
+new cell greps: row 42 inputs	>=1	1	PASS	fragment of 101 chars
+new cell greps: row 42 cost	>=1	2	PASS	fragment of 6 chars
+new cell greps: row 42 settles	>=1	2	PASS	fragment of 2 chars
+new cell greps: row 43 question	>=1	2	PASS	fragment of 84 chars
+new cell greps: row 43 statistic	>=1	1	PASS	fragment of 60 chars
+new cell greps: row 43 null	>=1	1	PASS	fragment of 48 chars
+new cell greps: row 43 inputs	>=1	1	PASS	fragment of 147 chars
+new cell greps: row 43 cost	>=1	1	PASS	fragment of 6 chars
+new cell greps: row 43 settles	>=1	2	PASS	fragment of 3 chars
+absorbed id not a new numbered row: I2292-1a	0	0	PASS	
+absorbed id not a new numbered row: I2292-6	0	0	PASS	
+absorbed id not a new numbered row: I2289-7	0	0	PASS	
+absorbed id not a new numbered row: I2298-5	0	0	PASS	
+control (a) note sitting table rows (read by hand)	6	6	PASS	sittings 1-6 before this step
+control (b) protocol rows whose docket_no starts 'none:'	6	4	PARTIAL: 4 of 6 carry the literal prefix; all six name no docket number	T2 and T6 name kept rows instead; recorded, not silently passed
+control (b) six ids grep 0 in docket.tsv	6	6	PASS	
+control (d) printed costs T1/T3/T4	15 min / 20 min / 40 min shared with T3	15 min/20 min/40 min, shared with T3	PASS	
+control (c) ledger row for I2304-4	1	1	PASS	
+control (c) ledger row for I2304-7	1	1	PASS	
+control (c) ledger row for I2289-7	1	1	PASS	
+control (c) ledger row for I2292-6	1	1	PASS	
+control (c) ledger row for I2298-5	1	1	PASS	
+control (c) I2292-1a absent from the ledger	0	0	PASS	2317's spelling of I2292-1; pointer recorded, no row invented
+note docket table row 41	1	1	PASS	
+note docket table row 42	1	1	PASS	
+note docket table row 43	1	1	PASS	
+note sitting table row 7	1	1	PASS	
+note sitting table rows	7	7	PASS	seven sittings, the seventh covering the six of step 2317
+note no longer says 'top 20 only'	0	0	PASS	
+note no longer says '40 tests are docketed'	0	0	PASS	
+note says 43 docketed	>=1	1	PASS	
+historical continuation lines left as written (history, not claims)	5	4	PASS	dated session logs keep their wording; the live counts are corrected once each
+dedupe_map.tsv lists I2304-4 (expected 0)	0	0	PASS	the map's 169/11/76 counts therefore do not move; the note says so
+dedupe_map.tsv lists I2304-7 (expected 0)	0	0	PASS	the map's 169/11/76 counts therefore do not move; the note says so

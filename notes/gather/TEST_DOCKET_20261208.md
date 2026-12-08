@@ -20,9 +20,9 @@ citations); no substantive claim, count or verdict in that note changed.
    (72) and the opening merge (138) into one deduplicated, strike-audited, costed docket, and repaired
    the three cross-note citations the 2304 review flagged.
 2. **The result:** the three merges' ranked tallies total 242 entries (32 + 72 + 138); adding the 26
-   tests printed only in their notes gives 255 distinct test ids, of which 40 are docketed (38
-   runnable live tests and 2 live but blocked by the image rule); six sittings cover the top twenty;
-   nothing was run.
+   tests printed only in their notes gives 255 distinct test ids, of which 43 are docketed (41
+   runnable live tests, two of them with a cost unknown, and 2 live but blocked by the image rule);
+   seven sittings cover the top twenty and the seventh sitting's six tests; nothing was run.
 3. **The strikes:** 14 ids are struck and 3 merged in the window merge's `acceptance.tsv` (the audit's
    screened-row tally is 13 struck plus the stage-7 `I2280-6`), 37 correction rows covering 36 ids are
    non-live in the opening's own status files, and 4 are struck or restated in the no-repeat merge. A
@@ -41,13 +41,14 @@ citations); no substantive claim, count or verdict in that note changed.
 The three merges' ranked tallies total **242 entries (32 + 72 + 138), which resolve to 229 distinct
 ids in the ranking receipts; 26 further tests are printed only in the notes, so 255 distinct test ids
 are recoverable by name** (all 138 of the opening's tests are named in its receipts; only twelve are
-printed in its top table). After the strikes **40 tests are docketed (38 runnable live and 2
-image-blocked)**; the full map has 256 rows — 169 kept (40 docketed, 129 live but below the cut), 11
-merged and 76 dropped — covering the
-255 named test ids plus the one struck `I2280-6`, which is named only in the stage-7 log. The
-continuation audit moved twenty-eight below-cut ids from kept to dropped or merged because
-`notes/IDEAS.md` records them as struck, removed, absorbed or answered; the opening merge still ranks
-them, but the strike wins.
+printed in its top table). After the strikes **43 tests are docketed (41 runnable live, two of them
+with a cost unknown, and 2 image-blocked)**; the full map has 256 rows — 169 kept (40 docketed as the
+2307 table stood, 129 live but below the cut), 11 merged and 76 dropped — covering the 255 named test
+ids plus the one struck `I2280-6`, which is named only in the stage-7 log. Rows 41–43 come from two
+2304 idea rows, `I2304-4` and `I2304-7`, which that map does not list and whose counts it therefore
+does not move; the map is unchanged by this step. The continuation audit moved twenty-eight below-cut
+ids from kept to dropped or merged because `notes/IDEAS.md` records them as struck, removed, absorbed
+or answered; the opening merge still ranks them, but the strike wins.
 The duplicates are of two kinds: six ids are ranked in two of the three merges' lists
 (`I2256-15`, `I2267-12`, `I2281-10`, `I2294-5`, `I2291-6`, `I2301-20`), two more (`I2267-3`, `I2295-2`)
 are ranked on one side and cited on the other, and one family is split across four
@@ -113,9 +114,22 @@ computed: each cost is the row's own figure or is labelled an estimate by the no
 | 38 | I2288-8 | reciprocal raw pairs traversed oppositely | 45 min | L10 | live |
 | 39 | I2274-18 | tail-to-head continuation of messages | not stated | L8 | live |
 | 40 | I2244-5 | pair-distance distribution against a state-machine null | about 1 h | M29 | live |
+| 41 | I2304-7 (sitting 7, T1) | Simpson flatness of the nine bodies' label counts against independent label draws at the same length | 15 min (2317's estimate; the idea row gives no time) | C16 | live |
+| 42 | I2304-4 (sitting 7, T3) | distinct-value count and gap-freeness of the 1,036-group cover under the two tied charts | 20 min printed; the pass rebuilds the chart menu, which gathering mode bars, so the real cost is unknown | C5 | live, cost unknown |
+| 43 | I2304-4 (sitting 7, T4) | value counts and gap-freeness over the 36 published orders, including the 0-84 order | 40 min shared with T3, through the same barred build | C11 | live, cost unknown |
+
+**Absorbed, not numbered.** Three of the seventh sitting's six tests are kept rows that already exist
+below the cut, so they get no docket number and are pointed at rather than duplicated. **T2** is kept
+rows `I2292-1` (2305 rank 7, 60 min) and `I2292-6` (2305 rank 8, 60 min), which 2305 says to run
+together, about 1 h; 2317 spells the first `I2292-1a` and the ledger row is `I2292-1`, so the pointer
+is recorded and no row is invented for the spelling. **T5** is `I2289-7` (2303 rank 23, 60 min by
+2303's estimate), its endpoint-on-cut restriction, run inside that straddle pass. **T6** is
+`I2298-5` (2303 rank 53, 1–2 h as its own row states; 90 min in 2303's cost column).
 
 The full field-by-field docket, including the statistic, its null and the exact inputs, is
-`docket.tsv`; the two blocked rows are kept because the owner may read images where this lane may not.
+`docket.tsv` for rows 1–40; rows 41–43 are in this note's table, in that file's own columns, in
+`results/gather_2322_20261208/docket_after.tsv`, and the two blocked rows are kept because the owner
+may read images where this lane may not.
 Every cost in that table names its owner in the `cost_owner` column; rows 33 and 39 are unpriced in
 their source and carry "estimate by 2305". The order follows the notes' printed orders, not a fresh
 rate sort. `F2288-26` sits at 27 only because it replaces the struck `I2274-8` in the same note's
@@ -124,7 +138,7 @@ named here, `I2277-13` and `I2279-1`, are themselves struck or answered at their
 marked dropped in the map, as are the other twenty-eight non-live below-cut ids the continuation audit
 found.
 
-## The sittings (top 20 only)
+## The sittings (the top twenty, plus the seventh sitting)
 
 | sitting | inputs | tests | total cost | stopping rule |
 |---|---|---|---|---|
@@ -134,11 +148,19 @@ found.
 | 4 | the 83-value trigram support and the 42 excluded shapes | 7 | 15 min | one membership pass |
 | 5 | published cells and images of the panels (test 18's base form needs only the cells) | 15, 18 | about 1.4 h | blocked in this clone by the image rule |
 | 6 | English and Finnish corpora plus simulated deck-cipher plants | 19 | 2–3 h | stop when the shortfall is inside or outside the retraction's bands |
+| 7 | the nine bodies' label stream and the recorded percentiles, the published cells, the rowlayout receipts and, for two tests, a quoted census and quoted order definitions; one margin is not held | 41, 42, 43 (T1, T3, T4), plus T2, T5, T6 run as kept rows at `I2292-1`/`I2292-6`, `I2289-7` and `I2298-5` | 245 min printed (4 h 5 min); a 95-minute first slice | run in 2313's rank order; stop when T1's flat-draw placement and the T3/T4 count verdict are recorded, and do not start T6's margin half |
+
+**Flag on sitting 7's two prices.** Both figures include T3/T4's chart-menu rebuild, which gathering
+mode bars, so the sitting is not 4 h 5 min of lawful work here and its 95-minute first slice is not
+either: the lawful part is T1, T5 and T2 at their printed 15, 20 and 60 minutes, with T3 and T4
+costed as unknown until the menu can be rebuilt or the 4,320 charts are read elsewhere.
 
 Every test 1–20 sits in exactly one sitting; sitting 1 is not a new test but the shared stream the
-six counting tests all read. Nothing was evaluated to join them: the joins are the rows' own stated
-inputs. (Step 2316: the sitting section lists 21 tests, including `I2234-1` — docket test 31 — in
-sitting 1; the per-sitting protocols and materials are in `notes/gather/SITTING_PACK_2314.md`.)
+six counting tests all read. The seventh sitting's six tests sit in no earlier sitting: three were
+written by 2313 after this docket closed (rows 41–43) and three are kept rows below the cut, pointed
+at above rather than numbered again. Nothing was evaluated to join them: the joins are the rows' own
+stated inputs. (Step 2316: the sitting section lists 21 tests, including `I2234-1` — docket test 31 —
+in sitting 1; the per-sitting protocols and materials are in `notes/gather/SITTING_PACK_2314.md`.)
 
 ## What the tests cannot settle
 
@@ -323,3 +345,10 @@ image-blocked), six sittings for the top twenty, seventeen unsettled entries, ze
 information items, zero ideas. Nothing was run, fetched or evaluated, including no arithmetic at 83,
 1,027, the window lengths or the panel counts, so nothing readable appeared. `notes/gather/GATHER_2307.md`
 does not exist in this clone; this note is the step's state file, as the twelfth continuation recorded.
+
+## Changelog
+
+**2026-12-08, step 2322:** rows 41–43 and the seventh sitting added (40 → 43 tests, six → seven
+sittings, the sitting section no longer says it holds the top twenty only, and T3/T4's barred build
+is priced as unknown); nothing else changed, and `results/gather_2307_20261208/docket.tsv` and the
+40 rows it holds are untouched.

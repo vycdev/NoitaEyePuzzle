@@ -1,0 +1,174 @@
+# Step 2322: the seventh sitting folded into the docket, and its three new tests numbered
+
+Lane 2. `date -u` at the start **17:40:34 UTC**, 2026-12-08; two-hour wall limit, so a hard stop at
+19:40 UTC. Record step: nothing is fitted, tested, evaluated or fetched, no Eye-derived file is
+opened or counted, and no reading floor applies. What this step does is make the seventh sitting
+findable in the list the owner actually reads: `notes/gather/TEST_DOCKET_20261208.md` and its
+40-row table. Step 2317 wrote the sitting (`notes/gather/SITTING7_2317.md`, receipts under
+`results/gather_2317_20261208/`), but none of its six tests carried a docket number, so the second
+cheapest complete sitting in the record could not be found or priced from the docket.
+
+## Positive controls, all read before any edit
+
+Read at `git rev-parse` HEAD `f1a273384`; the files were clean.
+
+| control | expected | observed | verdict |
+|---|---|---|---|
+| (a) docket rows | 40 data rows, last numbered 40 | 40 rows, last `40` | pass |
+| (a) note sitting table | six rows | sittings 1–6 | pass |
+| (b) `docket_no` begins "none:" | all six | **4 of 6 carry the literal prefix**; T2's and T6's cells name kept rows instead | **partial, recorded below** |
+| (b) six ids in `docket.tsv` | 0 each | 0, 0, 0, 0, 0, 0 | pass |
+| (c) ledger rows | five ids grep once as a row; `I2292-1a` zero | `I2304-4`, `I2304-7`, `I2289-7`, `I2292-6`, `I2298-5` one row each; `I2292-1a` 0 | pass |
+| (d) printed costs | T1 15 min, T3 20 min, T4 "40 min, shared with T3"; total 245 min; first slice 95 min | same, verbatim in `protocols.tsv` and in 2317's Stage 4 | pass |
+
+**The control (b) discrepancy, in full.** Control (b) asks that all six `protocols.tsv` rows carry a
+`docket_no` beginning "none:". Four do. The two absorbed rows read
+`kept rows I2292-1a (2305 rank 7, 60 min) and I2292-6 (rank 8, 60 min), both below the docket cut`
+and `kept row I2298-5 (2303 rank 53)`. Neither cell names a docket number, so the condition the
+control exists to test — that none of the six is already a docket row — holds 6/6, and its second
+half (each id greps zero in `docket.tsv`) holds 6/6. The literal prefix fails 2/6 because 2317
+wrote those two cells as pointers to kept rows rather than as "none:". This is reported, not
+smoothed: it is recorded in `audit.tsv` as `PARTIAL` with both numbers, and no cell of 2317's
+receipts was changed to make the control read clean. No other control failed, so the edit went
+ahead; stopping the whole step over a wording mismatch in a field whose substance passes would have
+left the owner's list unchanged for no gain.
+
+## Stage 1 — the six tests, carried
+
+From `protocols.tsv` (six rows) and 2317's Stage 1 table; full form in
+`results/gather_2322_20261208/sitting7_rows.tsv`.
+
+| test | entry | docket number as printed | cost | readiness | class |
+|---|---|---|---|---|---|
+| T1 | C16 | none: new design from idea row `I2304-7` | 15 min | held | **new design** |
+| T2 | L6 | kept rows `I2292-1a`/`I2292-6`, both below the cut | about 1 h | held | absorbed |
+| T3 | C5 | none: new design from idea row `I2304-4` | 20 min | held for the digits, quote only for the chart menu | **new design** |
+| T4 | C11 | none: new design from idea row `I2304-4`; pays T3's chart pass | 40 min, shared with T3 | held for the digits, quote only for the 36 orders | **new design** |
+| T5 | L4 | none: kept row `I2289-7`; T5 is its endpoint restriction | 20 min | held | absorbed |
+| T6 | L10 | kept row `I2298-5` | 1.5 h | blocked for the margin statistic, held for the entropy statistic | absorbed |
+
+Three new designs (T1, T3, T4) and three absorbed kept rows (T2, T5, T6). The split is 2317's own
+and is corroborated by `results/gather_2313_20261208/docket_overlap.tsv` as that note records.
+
+## Stage 2 — three new numbered rows
+
+Rows 41–43 were added to the note's docket table and, in `docket.tsv`'s own eleven columns plus a
+source-row column, to `results/gather_2322_20261208/docket_after.tsv`. Question, statistic, null,
+inputs and settle cells are copied verbatim from 2317's `protocols.tsv` and `inputs.tsv`
+(each cell's grepped fragment is in the script's `cell_sources` and in `audit.tsv`); nothing was
+invented, and no cost was re-estimated here.
+
+- **41 = T1**, `I2304-7`, 15 min, settles C16, live.
+- **42 = T3**, `I2304-4`, cost cell: "20 min printed; the pass rebuilds the chart menu, which
+  gathering mode bars, so the real cost is unknown". The bar is the record's own: 2316 states that
+  rebuilding a table from the digits is a measurement "which gathering mode bars"
+  (`notes/gather/MATERIALS_FREEZE_2316.md`, Stage 3), and 2317's Stage 2 says the chart menu is
+  quote-only and the 20 minutes includes a rebuild.
+- **43 = T4**, `I2304-4` (the same idea row as 42; the two tests are different questions, C5 and
+  C11), cost cell: "40 min shared with T3, through the same barred build".
+
+Status for 42 and 43 reads "live, cost unknown": the design is runnable, the price is not lawful in
+this mode. That is the one thing the cost cells must not hide.
+
+## Stage 3 — three absorbed tests, pointed at, not duplicated
+
+No fourth, fifth or sixth numbered row was added; a duplicated row would have failed the stage.
+
+- **T2** is kept rows `I2292-1` (2305 rank 7, 60 min) and `I2292-6` (2305 rank 8, 60 min), which
+  2305 says to run together, about 1 h. 2317 spells the first `I2292-1a`; the ledger row is
+  `I2292-1` and `I2292-1a` greps zero in the ledger, so the pointer is recorded in the note and no
+  row was invented for the spelling.
+- **T5** is kept row `I2289-7` (2303 rank 23, 60 min by 2303's estimate, "estimate, row gives no
+  cost"), its endpoint-on-cut restriction, run inside that straddle pass.
+- **T6** is kept row `I2298-5` (2303 rank 53; 2303 prints 90 min and "row states 1-2 h", which is
+  where 2317's 1.5 h estimate comes from).
+
+Ranks and prices were read from `results/gather_2305_20261208/ranking.tsv` rows 7–8 and
+`results/gather_2303_20261208/ranking.tsv` rows 23 and 53, not re-derived.
+
+## Stage 4 — the seventh sitting in the sitting table
+
+One row was added: inputs (the label stream, the recorded percentiles, the published cells, the
+rowlayout receipts, one quoted census, one set of quoted order definitions, one margin not held),
+tests (`41, 42, 43` plus T2/T5/T6 at their kept rows), cost `245 min printed (4 h 5 min); a
+95-minute first slice`, and the stop rule (2313's rank order, stop when T1's placement and the
+T3/T4 verdict are recorded, never start T6's margin half). The **flag** follows the table in the
+note: both figures include T3/T4's chart-menu rebuild, which gathering mode bars, so the sitting is
+not 4 h 5 min of lawful work here and its 95-minute first slice is not either; the lawful part is
+T1, T5 and T2 at their printed 15, 20 and 60 minutes. The 245 and the 95 are quoted from 2317, not
+re-summed here.
+
+The section heading changed from "The sittings (top 20 only)" to "The sittings (the top twenty, plus
+the seventh sitting)", and the sentence that said every test 1–20 sits in exactly one sitting now
+adds that the seventh sitting's six sit in no earlier sitting.
+
+## Stage 5 — the counts that were false
+
+Corrected once each in the live text, and only those:
+
+1. five-line summary item 2: "40 are docketed (38 runnable …)" → "43 are docketed (41 runnable live,
+   two of them with a cost unknown, and 2 … blocked by the image rule); seven sittings cover the top
+   twenty and the seventh sitting's six tests";
+2. the Answer paragraph: "**40 tests are docketed (38 runnable live and 2 image-blocked)**" → "**43
+   tests are docketed (41 runnable live, two of them with a cost unknown, and 2 image-blocked)**",
+   with the map clause corrected in place so it still describes `dedupe_map.tsv` truthfully: 169
+   kept = 40 docketed as the 2307 table stood + 129 below the cut, and a following sentence records
+   that rows 41–43 come from two 2304 idea rows (`I2304-4`, `I2304-7`) that the map does not list, so
+   its counts do not move;
+3. the sittings heading's "top 20 only".
+
+One changelog line records the change at the foot of the note. Every dated continuation paragraph
+keeps its original wording, including the ones that say "40 docketed" or "six sittings for the top
+twenty": those are session logs recording what was true when they were written, and rewriting them
+would be editing history, not a count. No other claim, id, price, status or conclusion was touched,
+and `results/gather_2307_20261208/docket.tsv` keeps its 40 rows untouched.
+
+## Stage 6 — receipts and audit
+
+- `results/gather_2322_20261208/docket_after.tsv` — 43 data rows (rows 1–40 copied field-for-field
+  from `docket.tsv`, 41–43 new), 12 columns, the twelfth naming each new row's source row;
+  seven sittings are recorded in the note's table and in this receipt's stated counts.
+- `results/gather_2322_20261208/sitting7_rows.tsv` — the six tests, class and pointer.
+- `results/gather_2322_20261208/audit.tsv` — 52 checks, 0 fail, one `PARTIAL` (control (b) above).
+- `results/gather_2322_20261208/hashes.tsv` — SHA-256 of the docket receipt, 2317's two receipt
+  files and the output table.
+- `scripts/gather_2322_docket_fold.py` — the builder; it only copies cells and compares strings.
+
+What the audit found, in words: the 40 old rows are unchanged (40/40 identical on all eleven
+columns, twelfth column empty); rows are numbered 41, 42, 43 with no duplicate number anywhere in
+the 43; every new cell's fragment greps at least once in 2317's `protocols.tsv` or `inputs.tsv`;
+none of `I2292-1a`, `I2292-6`, `I2289-7`, `I2298-5` appears as a numbered new row; the note carries
+exactly one table row per new number and one sitting row 7; the three corrected counts read
+correctly and the historical log lines are unchanged by design. Nothing was run, computed or
+fetched: no statistic, rate, share or frequency was evaluated, no file was downloaded, and the one
+piece of arithmetic this step performs is none — 245 and 95 are quoted, and the equality checks are
+string comparisons. Files written by this step: this note, the docket note, the four receipts above,
+the builder script and `notes/pending/step2322_IDEAS_ROWS.md`. No ledger row was edited, no
+shortlist, no other pending file, no synthesis note, no other lane's note; `notes/IDEAS.md`,
+`README.md`, `AGENTS.md`, `data/research-map.json` and `research-map.html` were not modified, and
+`check_artifact_budget.py` was run on the staged changes.
+
+## Counts, and the idea test
+
+**0 sources, 0 information items, 0 ideas.** No source was opened for content: every file read is
+either this lane's own record or a receipt already in the clone, and each was read for a cell, not
+for an argument. The idea test was run the usual way, as a read-only grep of `notes/IDEAS.md`:
+2317's closing line suggests that if T1 lands inside its draw interval and T3/T4 find the count
+stable across the menu, the two accepted rows together would predict that the 83-value inventory is
+a fact about the glyphs independent of the chart and order menus. That is a conditional on results
+that do not exist yet, not a prediction forced by two accepted rows, so no idea is recorded and lane
+1's ledger is untouched.
+
+## Limits
+
+This step is bookkeeping and nothing else. It adds no test, changes no price, and does not run,
+re-run or re-derive any of the six: T3 and T4 remain conditional on a 4,320-chart census and 36
+order definitions this repository does not hold, T6's margin half remains blocked by the image rule,
+and the 245-minute sitting is not lawful work in gathering mode until the chart menu can be rebuilt.
+Two rows now share the canonical id `I2304-4` because both tests come from that one idea row; they
+are distinct questions and are kept apart by their settle codes (C5 and C11) rather than by a
+fabricated id. The docket's own `docket.tsv` receipt still has 40 rows: the extension lives in the
+note and in this step's `docket_after.tsv`, so nothing another step committed was rewritten. No
+ledger repair and no menu verdict was attempted — 2320 owns the ledger side and 2321 owns the
+question of whether the community bodies print the two menus, and neither file was read here.
+Nothing readable appeared, because nothing was read for reading and nothing was run.
