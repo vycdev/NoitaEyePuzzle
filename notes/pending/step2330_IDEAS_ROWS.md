@@ -4,7 +4,7 @@ Lane 1, step 2330, 2026-12-08/09. Reading only. **Zero rows.** The step accepted
 text splits into a keyed string table reachable by a translator and text baked into image files) and no idea.
 The fact is architectural: it says which channel the panels are *not* in, and forces no prediction about the
 published glyphs, their order, their counts, the East/West split or the makers' habits. Nothing in the step's
-seventy-four sources pairs with it to force one either.
+one hundred and three sources pairs with it to force one either.
 
 **Two-sentence summary (plain English).** I read the Turkish and Brazilian-Portuguese community record for
 anything about the eye wall and found neither language discusses it: the Turkish side is price-and-hardware
@@ -27,3 +27,10 @@ footprints whole: eight Turkish lines (seven pages and one archived-image URL) a
 with exactly one page in each edition that names the game and no article, draft, talk page or deletion
 debate ever carrying the title. None of it states anything about the panels, so the file stays a zero-row
 declaration and the corner closes at one fact and no idea.
+
+**After the sixth sitting (still zero rows).** A sixth pass on 2026-12-08 23:33–23:34 UTC ran the only two
+searches the corner still had open — the Turkish `sembolün`, whose earlier fetch had written a zero-byte body
+and so had *not* been counted as a zero, and the Portuguese `glifos`, never asked — and both answered "No
+results were found for your search terms." With that the Turkish Steam word set is 4 of 4 zeros and the
+Portuguese 9 of 9, and the step's source list stands at one hundred and three rows. No fact, no idea: the
+file stays a zero-row declaration and the corner closes at one fact and no idea.

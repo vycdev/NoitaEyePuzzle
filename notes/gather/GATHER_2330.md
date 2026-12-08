@@ -66,6 +66,13 @@ redlink. It found the one thing this corner can state with precision — the gam
 language and exactly one page in each edition that refers to it** — and **accepted no fact about the eyes and
 no idea**. §8 is its record; the corner closes at one fact and no idea, as before.
 
+**Six sittings.** A sixth sitting (from 23:33:13 UTC, the reading window's close) re-opened the note and read
+nothing listed. Only two searches were still legitimately unread: the Turkish `sembolün` (whose earlier fetch
+had written a zero-byte body, so it had *not* been counted as a zero) and the Portuguese `glifos` (never
+asked). Both answer "No results were found for your search terms.", which completes the Turkish word set at
+4 of 4 zeros and the Portuguese at 9 of 9 (S2330-103). It **accepted no fact and no idea**; §9 is its record,
+and the corner closes with one fact, zero ideas and zero Tier 1 rows.
+
 **What "read" required here.** Both corners turned out to be *venue* corners more than *text* corners: the
 Turkish and Brazilian discussion forums that would hold a long thread are behind a Cloudflare challenge
 for this reader, and the two dictionary-style long-form venues that are reachable hold the Finnish word
@@ -848,6 +855,30 @@ One last check covers the sister projects rather than the encyclopedias: the exa
 alike, so neither language's quote or source library holds a page containing the word at all. (Their
 plain `srsearch` is the usual tokeniser noise — 576 and 8,677 hits in Portuguese, all `noite`.)
 
+## Stage 9 — the sixth sitting (from 23:33 UTC, the reading window's close)
+
+The sixth sitting was handed the continuation from 21:48 and told to stop reading **at 23:38** (`date -u`
+read at 23:33:13 and again at 23:33:57). It re-read nothing listed above and did not re-enter any layer the
+five earlier sittings had closed. Two searches were still legitimately unread, and both were run:
+
+- the Turkish word **`sembolün`**, which the fifth sitting had *tried* but which had written a zero-byte
+  body — it is the one word of the four word sets whose result was therefore unknown rather than zero;
+- the Portuguese word **`glifos`**, which no set had asked, and the last plain word for "glyphs" in either
+  language.
+
+Both answered "No results were found for your search terms." (`200`; 6,897 and 6,868 bytes as transferred,
+30,653 and 30,426 bytes decoded, the marker greppable in the decoded body). That completes the Turkish set at 4 of 4 zeros and leaves the Portuguese set complete at 9 of 9.
+Neither is a body, so neither adds a source claim; they are one row (S2330-103) for coverage.
+
+What remained after them was nothing: the brief's places are all either read or walled with the wall named,
+and lane 1's own not-yet-visited list holds only the delta sweep of the makers and the game, which may not
+run before **2026-12-11 03:30 UTC**. The sitting therefore did not open a new page, and says so rather than
+padding the count.
+
+**Corner result, unchanged and now final for this step: one accepted fact (F2330-1), zero ideas, zero Tier 1
+rows**, and no statement in either language about the panels, the nine bodies, any glyph count, the East/West
+split or the makers' habits. The corner closes here and no later pass should reopen it.
+
 ## Table 1 — Sources
 
 Every row was opened on 2026-12-08 UTC. "Walled" means the page returned a challenge page to this reader
@@ -960,6 +991,7 @@ and no body was obtained; such rows are listed for coverage and carry no content
 | S2330-101 | [tr.wikipedia Filistin Askısı](https://tr.wikipedia.org/wiki/Filistin_Ask%C4%B1s%C4%B1) raw wikitext — the eighth page of the Turkish footprint, unread when S2330-66 closed it at seven | 2026-12-09 | tr | Its only "Noita" is a **domain name in an archived image URL** (`chronicon.com/noita/images/art/strapado.jpg`); with it the Turkish footprint is **8 of 8** read |
 
 | S2330-102 | `insource:"noita"` on [tr.wikiquote](https://tr.wikiquote.org/w/api.php?action=query&list=search&srsearch=insource%3A%22noita%22&srprop=snippet&format=json), pt.wikiquote, tr.wikisource, pt.wikisource; plain `srsearch=noita` on the same four | 2026-12-09 | tr/pt | Exact query: **0 hits on all four** — no quote or source page contains the word; plain search is tokeniser noise (`Noite`, `Histórias da meia-noite`, 8,677 pt.wikisource hits) |
+| S2330-103 | Steam hub [discussion search](https://steamcommunity.com/app/881100/discussions/search/) for `sembolün` (tr, the word whose earlier fetch wrote 0 bytes) and `glifos` (pt, unasked by any set) | 2026-12-09 (sixth sitting) | tr/pt | Both: "No results were found for your search terms." (200; 6,897 and 6,868 bytes transferred, 30,653 and 30,426 decoded) — Turkish set complete at 4 of 4 zeros, Portuguese at 9 of 9; no body |
 
 ## Table 2 — Information
 
@@ -1010,7 +1042,7 @@ nine messages or the East/West split.
 ## Close of the corner
 
 **Fewer than three accepted facts: one fact, no idea, so this corner is closed here and will not be
-reopened.** That holds after five sittings and one hundred and two listed sources. The corner's value is a *negative
+reopened.** That holds after six sittings and one hundred and three listed sources. The corner's value is a *negative
 map* rather than a claim: in both languages the eye wall is absent from the dictionary layer (Uludağ has
 the album, Ekşi's game heading is walled, the Turkish Wiktionary gives the Finnish word, the Portuguese one
 has no entry), from the forum layer that is reachable (purchase and hardware chatter only), from the
@@ -1048,8 +1080,9 @@ resolve. That is the whole reachable corner: no in-language body remains that th
 
 ## Limits, audit and clock
 
-**What was read, and what a later step can rely on.** Eighty-six rows are listed in Table 1 (the first
-sitting's thirty-one, the continuation's thirty-one, the third sitting's twelve, this sitting's twelve). Of the first thirty-one, **twenty-three pages
+**What was read, and what a later step can rely on.** One hundred and three rows are listed in Table 1 (the
+first sitting's thirty-one, the continuation's thirty-one, the third sitting's twelve, the fourth's twelve,
+the fifth's sixteen and the sixth's one). Of the first thirty-one, **twenty-three pages
 across twelve rows were read as bodies**: the Turkish translation mod and its ten comments
 (S2330-3), the Turkish GitHub README and its rights file (S2330-4), the Turkish-images mod (S2330-5), eight
 Technopat threads (S2330-6), the Donanımhaber page (S2330-7), the three Uludağ entries (S2330-8), both
@@ -1121,19 +1154,21 @@ boundaries of the first sitting (21:56 … **22:27:10** at its close), then agai
 start (**22:28:22**) and at fifteen more boundaries (**22:29:04 … 22:47:37**), then at the third sitting's
 start (**22:54:40**) and at six more samples (**22:57:47 … 23:04:18**), then again at the fourth sitting's
 start (**23:08:39**) and at ten more samples (**23:09:14 … 23:14:27**), then at the fifth sitting's start
-(**23:18:11**) and at eleven more samples (**23:20:05 … 23:32:05**); the full list is
+(**23:18:11**) and at eleven more samples (**23:20:05 … 23:32:05**), then at the sixth's start
+(**23:33:13**) and at two more samples (**23:33:57 … 23:34:33**); the full list is
 `results/gather_2330_20261208/CLOCK.md`. The first sitting is **about 39 minutes of wall clock, of which
 about 29 were reading**; the continuation is about 25 minutes to the close of reading (22:28:22–22:53:28),
 of which about 23 were reading; the third sitting is ten minutes (22:54:40–23:04:13), of which about eight
 were reading; the fourth is seven minutes to its close of reading (23:08:39–23:15:35), of which about six
 were reading; the fifth is fourteen minutes to its close of reading (23:18:11–23:32:05), of which about twelve were
-reading. The whole step is therefore **about 104 minutes of wall clock and about 78 minutes of reading**,
-which is **short of the step's 120-minute floor**. All four continuation sittings, which the orchestrator
-asked to run on to fixed clock marks (22:47, 23:04, 23:15 and 23:38), closed early because the corner's
-reachable bodies ran out; the fifth closed at 23:32 with both encyclopedias' word footprints read whole,
-not at its deadline, and it added no layer it had not opened.
+reading; the sixth is two minutes to its close of reading (23:33:13–23:34:33), both of them reading. The
+whole step is therefore **about 106 minutes of wall clock and about 80 minutes of reading**,
+which is **short of the step's 120-minute floor**. All five continuation sittings, which the orchestrator
+asked to run on to fixed clock marks (22:47, 23:04, 23:15, 23:32 and 23:38), closed early because the corner's
+reachable bodies ran out; the sixth had only two unread searches left to run and ran them, and the corner's
+last unread layer was entered at 23:32, not at the deadline.
 
-That is a claim, so it is supported rather than asserted. All four sittings opened every public
+That is a claim, so it is supported rather than asserted. All six sittings opened every public
 in-language layer the brief names; the first read every body that answered whole. The continuation then did three
 things a search failure would not survive: it **enumerated Technopat by sitemap** and found the complete
 Noita corpus is nine threads, all price or hardware; it **swept the Donanımhaber sitemap window** (276

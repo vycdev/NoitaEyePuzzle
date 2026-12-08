@@ -120,3 +120,17 @@ Each row is a separate `date -u` call. The fifth sitting's reading interval is 2
 minutes of wall clock, of which about twelve were reading. The step's total is therefore about 104 minutes of
 wall clock and about 78 minutes of reading: still short of the 120-minute floor, with the corner's reachable
 bodies exhausted (both encyclopedias' word footprints now read whole: 8/8 Turkish, 11/11 Portuguese).
+
+## Sixth sitting (reading window closes at 23:38)
+
+| UTC | Stage |
+| --- | --- |
+| 23:33:13 | re-open note; start of the sixth sitting |
+| 23:33:57 | last two unread Steam searches (`sembolün`, `glifos`): both zero |
+| 23:34:33 | clock sample before writing |
+| 23:38:00 | close of reading, final (window's own bound, `date -u`-checked) |
+
+The sixth sitting's reading interval is 23:33:13–23:34:33, about two minutes, both of them reading; nothing
+reachable was left unread afterwards. The step's total is therefore about 106 minutes of wall clock and about
+80 minutes of reading: short of the 120-minute floor, with the corner's reachable bodies exhausted and the last
+two unread searches run to zero.

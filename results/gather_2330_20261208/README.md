@@ -119,3 +119,11 @@ footprints whole (8/8 Turkish, 11/11 Portuguese) and adds four method notes for 
 17. **Steam group pages are not a text class.** `/groups/noita` returns chrome plus a script-rendered body,
     and guessed in-language slugs answer "Steam Community :: Error"; with the sign-in-walled group *search*,
     the group layer holds no in-language text.
+18. **Finish a word set rather than declaring it complete.** One Turkish query in the fifth sitting wrote a
+    zero-byte body and was correctly *not* counted as a zero; the sixth sitting re-ran it (and added the last
+    Portuguese word, `glifos`). Both answer "No results were found for your search terms." — the Turkish set
+    is 4 of 4 zeros, the Portuguese 9 of 9. A word set is only closed when every member has a body.
+19. **Read the step's own floor from the clock, not from the task's hope.** The step's record states about
+    106 minutes of wall clock and about 80 minutes of reading across six sittings, short of the 120-minute
+    floor, because every reachable in-language body was read in the first two sittings and the rest were
+    walls; the shortfall is recorded rather than padded with re-reads.
