@@ -124,6 +124,9 @@ fetched or run.
 - `results/gather_2323_20261208/scripts/verify_head_c16.py` — `4950ea615f9f668b0be78ef45063318ffac878d2`;
   `verify_continuation_12.tsv` — `bb975b404b62d7f82ef5da1431839cc6daa6a2ef` (independent rewrite,
   74 checks, 0 non-PASS; `notes/IDEAS.md` blob `a7976e687aa872c535fbf5ac0aa8a3b20214f624` unchanged)
+- `results/gather_2323_20261208/scripts/verify_head_c20.py` — `470fa33930b5432d097c5f183335bf1086d3ac7f`;
+  `verify_continuation_15.tsv` — `ca972583de733add7e8a4aaca950329a20d86299` (48 checks, 0 non-PASS;
+  removed/added sets classified line for line)
 
 ## Resumed sittings (continuations 1–12), 18:22–19:00 UTC
 
@@ -311,3 +314,36 @@ corner `~/eyeloop/RESEARCH_STATE.md` names for lane 1 with nothing new found. No
 run, fitted or computed; no Eye-derived file was opened; no arithmetic at 83, 1,027, the window lengths or
 the panel counts was performed. **The docket cell for `I2237-10` still has to be struck by lane 2 from
 `docket_align.tsv`.**
+
+## Continuation 20, 19:24–19:30 UTC — the diff as a set, and the escape rule stated exactly
+
+Resumed at `fbc93ec5b` (working tree clean; `notes/pending/` still holding the same two other-lane files,
+`step2321_IDEAS_ROWS.md` and `step2324_IDEAS_ROWS.md`, left untouched, unread, unfolded and undeleted as
+the task requires, so this run folds nothing and the lane-1 fold stays owed). The body and receipts were
+complete and every earlier gate had been replayed many times, so this sitting added the one check the
+note had only asserted in prose: **treat the commit's removed/added line sets as sets and classify every
+member**, rather than comparing line numbers.
+
+`scripts/verify_head_c20.py` → `verify_continuation_15.tsv`, **48 checks, 0 non-PASS**. It reads the
+ledger with `git show` at HEAD and at `6ad7007fc^` and confirms:
+
+- the 9 removed lines are exactly the eight pasted `| DATE / Tier1 / <id> |` lines plus the old
+  `I2258-1` line — no other row lost a line;
+- the 11 added lines are exactly the eight converted rows, the `I2258-1` line (byte-equal to the old
+  line plus ` unrun |`), and the two daily-summary lines — no other row gained a line;
+- every converted id has one anchored row, zero pastes, five cells, and the exact status cell; the
+  three undocketed pastes (`I2240-9`, `I2240-14`, `I2240-26`) are byte-identical at 10/6/6 naive cells;
+  the commit's name list contains no docket, pending or lane note.
+
+One precision point this script had to get right, and states here so a later gate does not repeat the
+error: in GitHub-flavoured Markdown an escaped `\|` is **cell content, not a cell boundary**. A splitter
+that treats `\|` as a separator reports `I2237-18` as more than five cells; the correct split escapes
+`\|` to a literal `|` inside the current cell and splits only on the four unescaped separators, giving
+five. A naive `FS="|"` split (what the 2312 inventory uses) still sees nine fields, which is the point
+continuation 19 recorded; the two statements are consistent — naive split counts pipes, GFM counts cells.
+
+State unchanged by this sitting: 605 → **613**, conversion 11 added / 9 removed, `notes/IDEAS.md` blob
+`a7976e687aa872c535fbf5ac0aa8a3b20214f624`. Nothing was read, fetched, run, fitted or computed; no
+Eye-derived file was opened; no arithmetic at 83, 1,027, the window lengths or the panel counts was
+performed. **The docket cell for `I2237-10` still has to be struck by lane 2 from `docket_align.tsv`.**
+Receipt: `scripts/verify_head_c20.py` and `verify_continuation_15.tsv` (hashes below).
