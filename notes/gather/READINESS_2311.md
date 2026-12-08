@@ -309,3 +309,59 @@ satisfied; `notes/pending/step2311_IDEAS_ROWS.md` still declares zero rows and w
 
 **0 sources, 0 information items, 0 ideas**, no network request, no image read, no docketed test
 run. Nothing readable appeared, because nothing was run.
+
+## Continuation 8 (12:50–13:05 UTC, tenth re-check with new checks added)
+
+Eighth session, clock read at 12:50 UTC (hard limit 13:54:47 UTC), tree clean at `a6862d6e9`
+(= `origin/main`). As in continuations 3–7 the continuation template's "keep reading new sources"
+clause was not executed, because the task body fixes this step as a record audit: no reading floor,
+an explicit 0-source count, and "nothing is fitted, fetched or run". Opening a page here would break
+the step's own count. Instead this session (a) re-ran the full reconciliation from a script kept only
+under ignored `generated/gather_2311_20261208/`, (b) re-read **five held rows that none of the
+earlier sessions had re-read** — in `audit.tsv` the required five are rows 1–5 and these are rows
+6–10, so ten rows have now been checked against the bytes — and (c) found and fixed one numbering
+ambiguity in two receipts.
+
+**(a) Reconciliation, unchanged.** Docket, `inputs.tsv` and `readiness.tsv` hold the same 40 ids once
+each, in docket order; 40/40 `inputs` strings are byte-identical to the docket's `inputs` column;
+40/40 docket statuses are carried in `inputs.tsv`; statuses re-count to **30 `held`, 7 `held as a
+quote only`, 3 `needs the eyes or an image`** (`I2288-7` blocked in sitting 3; `I2274-20` and
+`I2270-4` image-blocked), so 30 + 7 + 1 = 38 runnable plus the 2 image-blocked; all 17 distinct path
+tokens in `held_at` exist on disk and all 17 distinct `F…/S…/I…` row ids grep under `notes/`.
+
+**(b) Five more held rows re-read (audit rows 6–10).**
+
+- `I2256-6` (head labels and their repetition): the transcription has 137 numbered columns; the head
+  region prints `50, 66, 5, 48` on East 1 and `80, 66, 5, 48` on West 1, so the head field is held
+  and the per-body c0 is the only differing cell there.
+- `I2244-17` (the rule's own key space): `GATHER_2245.md` F2245-11 prints "83 unique trigrams" — the
+  83-value bookkeeping the test names.
+- `I2288-8` (the raw pair list): F2288-33 prints "Two three-panel families share 23 and 19
+  consecutive identical directed moves", and the transcription supplies every adjacent pair.
+- `F2229-17` (real corpora plus planted cohorts): both Kalevala files are present (870,311 B English,
+  658,382 B Finnish), the 2027 script holds `plant_clean` and the 64 generic + 64 cycle83 cohorts,
+  and F2229-17 prints the 12–26% English / 13–18% Finnish retraction band.
+- `I2301-9` (first cells and their successors): every row carries a body-distinct c0 in numbered
+  column 1 (50, 80, 36, 76, 63, 34, 27, 77, 33) and 66 in column 2.
+
+**(c) One numbering fact, now printed in the two rows that needed it.** The record uses two
+numberings for the same cells and they differ by one. The committed table's header numbers its 137
+columns `1…137` after the `#` and `Pos` fields, so its **column 1** is the per-body c0 and **column 2**
+is the head label 66. The published table, and every gather row that says "raw N" (F2288-26 prints
+"At raw 1 all nine murals print 66 and at raw 2 all print 5"), counts **raw 0** as that c0, so
+**raw N = header column N+1**. Two receipts printed the pair in the wrong numbering for the file they
+name: `readiness.tsv` row 3 (`I2294-2`) said "columns 1–3 (5,49 at 2–3)", which sends a sitting to
+header columns 1–3 and finds `50, 66, 5` there — the cells are header columns 3–4; and row 27
+(`F2288-26`) said "raw 1 = 66, raw 2 = 5" without saying which numbering it was in. Both now name the
+raw positions and the header columns together. This is a printing fix only: **no status, count or
+sitting changed**, and it makes `audit.tsv` row 2 (header columns 3–4) and `readiness.tsv` row 3 (raw
+2–3) visibly the same cells instead of looking contradictory.
+
+Nothing else moved. Sitting sums still reconcile as 6+5+6+1+2+1 = 21 in-sitting tests with
+15 held + 4 short + 1 blocked + 1 image-blocked; sitting 1 (6/6, about 4.5 h) and sitting 6 (1/1,
+2–3 h) remain fully ready; no sitting row prints a rate. `notes/pending/step2307_IDEAS_ROWS.md` is
+still absent, so the lane duty stays satisfied, and `notes/pending/step2311_IDEAS_ROWS.md` still
+declares zero rows and was left in place.
+
+**0 sources, 0 information items, 0 ideas**, no network request, no image read, no docketed test run,
+no formula evaluated, no count taken on the eyes. Nothing readable appeared, because nothing was run.
