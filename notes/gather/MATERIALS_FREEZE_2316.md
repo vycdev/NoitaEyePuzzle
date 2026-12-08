@@ -2,7 +2,8 @@
 
 Lane 2, step 2316, 2026-12-08. Start read with `date -u` at 14:58 and work begun
 15:00:42 UTC; the two-hour limit gives a deadline of 17:00:42 UTC, and every stage
-below finished well inside it (note written by 15:10 UTC). Record only: nothing
+below finished well inside it (first session's note and receipts committed by 15:07
+UTC, the continuation re-check below closed by 15:12 UTC). Record only: nothing
 fitted, nothing tested, no count taken on the eyes, no statistic recomputed, no
 formula evaluated, no arithmetic at 83, the window lengths or the panel counts,
 no image read, no network request. Read exactly: the three step-2314 pack files
@@ -172,6 +173,70 @@ pushed; the run then stops.
 5. **Nothing readable appeared, and nothing was looked for:** zero tests, zero
    statistics, zero network requests, zero images; the work is a manifest, a
    transcription and a check, costing 0 sources, 0 information items and 0 ideas.
+
+## Continuation session — independent re-check of the same freeze
+
+The first session of this step stopped after committing and pushing the note and
+receipts above. A second session picked the step up at 15:08 UTC on the same day,
+read what was already written and added no research work: it re-ran the stage-6
+audit from scratch with a separate checker (`verify_continuation.py`) rather than
+trusting the earlier receipt, and confirmed the pack's gap ledger against this
+note's per-sitting sheet. Clock at the re-check: 15:10 UTC, i.e. ten minutes into
+the two-hour limit; the step closes at 15:12 UTC, long before 17:00:42.
+
+`verify_continuation.tsv` (written by that checker) reports every row of stage 6
+again, independently of the original build script:
+
+| check | value |
+|---|---|
+| manifest rows | 23 |
+| files present at pack commit `00eb5d9f9` | 22 (the 23rd row, "published panel images", declares itself absent: photographs, no committed bytes) |
+| manifest rows whose recomputed hash disagrees with the row | 0 |
+| drift between `00eb5d9f9` and start `4d8b1e072` | 0 |
+| paths named by `materials.tsv`/`protocols.tsv` that the manifest omits | 0 |
+| protocol ids, and distinct ids | 21 / 21 |
+| `held_at_verbatim` mismatches against `readiness.tsv` | 0 |
+| stream rows | 1,027 |
+| stream body lengths | 98/102/117/101/136/123/118/119/113 (match the printed set) |
+| positions numbered 1..n within each body | yes |
+| stream sha256 equals `stream_manifest.json` | yes |
+| pairs built | 0 |
+
+Two defects were found in the *checker*, not in the record, and both were fixed
+before the verdict: `git rev-parse <rev>:<path>` echoes its own argument on a
+missing path, so an object-id shape test is required; and the step-4 photograph
+row is legitimately byte-less, so "absent" is a pass only when the manifest itself
+says `present_pack=no`. Neither correction touched a manifest cell, a hash, a
+protocol, the stream or the docket.
+
+Three structural facts about the pair spec were re-read from the receipts without
+running any alignment: `results/fixsize_2041_20261128/STAGE0.json` carries 18
+window entries and prints `unique_pairs` 246; `results/windowimply_2013_20261128/STAGE0.json`
+carries 18 layout windows, 30 `extra_removals` (3 `same-alignment injectivity`,
+27 `composed chart injectivity`) and prints `unique_aligned_pairs` 246. So the
+spec's frozen inputs and its two check targets are exactly what the receipts hold.
+No pair was matched, relabelled or counted.
+
+Gap reconciliation: `results/gather_2314_20261208/gaps.tsv` has 9 rows — 7
+`quote only` (`I2240-12`, `I2251-2`, `I2251-4`, `I2258-1`, `I2288-9`, `I2248-1`,
+`I2247-8`) and 3 `eye/image` (`I2288-7`, `I2274-20`, `I2270-4`), which is the
+pack's own 7 + 3. Of these, 6 attach to a sitting (2 in sitting 2, 2 in sitting 3,
+1 in sitting 4, 1 in sitting 5) and sit in the stage-5 sheet; the three gap-only
+quote rows belong to no sitting. The sheet's extra claim that `I2290-10`'s base
+form is held while its strong form needs images is verbatim in `protocols.tsv`
+(`readiness_status` `held`; `open_this` … "the strong form needs published
+images"). The sitting checklists' ordered test lists agree, sitting by sitting,
+with the sheet's ordered tests.
+
+Explicit zeros for this step, both sessions: **0 sources added, 0 information
+items, 0 ideas, 0 tests run, 0 statistics computed, 0 pair matches, 0 network
+requests, 0 image reads, 0 files edited outside this step's outputs except the one
+docket sentence.** Files read across the step: the three 2314 pack files
+`materials.tsv`, `protocols.tsv`, `gaps.tsv`; `sitting_checklists.tsv`;
+`readiness.tsv`; `data/derived/trigrams.csv`; the two `STAGE0.json` receipts;
+`data/raw/ngraham_trigrams.csv` shape only; the docket paragraph edited; and this
+step's own receipts. No pending rows are owed. Nothing readable appeared because
+nothing was read for meaning.
 
 ## What the owner's sitting decision now rests on
 
