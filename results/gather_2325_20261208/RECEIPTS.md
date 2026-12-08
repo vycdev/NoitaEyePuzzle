@@ -4,10 +4,12 @@ Reading-only step. No test, count, score, fit or formula at 83, 1,027, the windo
 no Eye input read, hashed or measured; no game file, image or audio read; no login, post or contact.
 
 - Clock start: `date -u` **2026-12-08 19:10:00 UTC** (session 1); session 2 (continuation) ran **20:00:43 →
-  20:32 UTC**, session 3 (continuation) **20:33:40 → 20:57 UTC**, all on the same note under the same step.
-  Reading span **19:10–20:32 with a 15-minute overlap plus 20:33–20:57**, about **106 minutes** of wall clock
+  20:32 UTC**, session 3 (continuation) **20:33:40 → 20:48:27 UTC (its commit)**, session 4 (continuation)
+  **20:49–20:58 UTC, clock audit only, no page read**, all on the same note under the same step.
+  Reading span **19:10–20:32 with a 15-minute overlap plus 20:33–20:48**, about **94 minutes** of wall clock
   (≈31 bodies and 75 result pages). Hard stop 22:10 UTC not reached; the continuation's 20:59 reading mark was
-  missed by two minutes because the reachable places were exhausted (see the note's Limits).
+  missed by 11 minutes because the reachable places were exhausted (see the note's Limits and the clock
+  correction appended below).
 - Note: `notes/gather/GATHER_2325.md` (blob `1cd04271f90d4ad3ebe26444b6290a865ca5c066`).
 - Pending rows: `notes/pending/step2325_IDEAS_ROWS.md` (zero rows).
 - All fetched pages were written under ignored `generated/gather_2325/` and deleted after the commit; no bulk
@@ -260,3 +262,20 @@ Same fetch path (`urllib`, desktop UA, `sleep 2` between requests, one request a
 | 20:16–20:21 | Second Steam sweep (загадка/надпись/алтарь/руны), six thread bodies read, DCinside extra keywords, Naver blog queries |
 | 20:21–20:26 | Naver cafe/지식iN/blog result sets read, DCinside 18182/18197/15783 read, YouTube metadata read, Steam глазные/зрачок |
 | 20:26–20:32 | Quote audit (7/7 quotes grep in the fetched bodies), note and receipts written, checks, commit |
+
+
+## Clock correction (session 4, 20:49–20:58 UTC)
+
+Session 3's last two checkpoint rows above read `20:48–20:52` and `20:52–20:57`. They were written ahead of the
+clock and **do not stand**: `git log -1 --format=%ct` gives `1796762907` = **20:48:27 UTC** and the note's mtime
+is the same second, so session 3's work — including its quote audit, note write-up, artifact check and
+commit — finished at 20:48:27, not 20:57. The two rows are left visible for the record and should be read as
+belonging to the 20:44–20:48:27 span. Consequence: total elapsed from the 19:10 start to that commit is
+**99 minutes**, of which reading is about **94**; the step is therefore **21 minutes short of the brief's
+120-minute floor** and **11 minutes short of the continuation's 110-minute mark**, and neither figure is
+claimed. Session 4 read no new source; it re-ran the eleven-domain screen (same result: no counted body is
+named), re-checked lane 3's "Not yet visited" line, verified that `generated/gather_2325/` is deleted, and
+recorded this correction. The four accepted facts and the zero accepted ideas are unaffected.
+- Screen re-run in session 4 gives the same verdict with higher counts (pikabu 7, dtf 7, arca.live 2, naver 2,
+  dcinside 9 files): every extra file is another lane's note (GATHER_2326, GATHER_2327), not a body this step
+  counts. No counted body is named by the screen.
