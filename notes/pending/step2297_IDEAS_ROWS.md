@@ -16,7 +16,7 @@ adds nine information items (the three-marker north/east/south exit signature wi
 cross-panel allocator; the ≤42-fiber cover closure; three `42+41` machines closed; the public
 25-cell automaton replay; no panel order separates reset from continuation; no header-dispatched
 checksum) and one idea
-(trie-ordered 42 orbits).  Totals for the whole step: 16 sources, 16 information, 5 ideas.
+(trie-ordered 42 orbits).  Totals for the whole step: 15 sources, 16 information, 5 ideas.
 
 | # | Idea | Test | Expected | Result |
 |---|---|---|---|---|

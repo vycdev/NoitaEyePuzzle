@@ -462,7 +462,8 @@ remaining value is a set of hard negatives a correct cipher must satisfy.
   read in full** (44 in the first session plus seven in the continuation), three read section by section
   (the 28.8 KB architecture map, the 242 KB research log, the `42+41` report), two skimmed (Veska
   locale, Veska state selector), 26 screened to title/first paragraph, 81 screened by their opening
-  lines. **Accepted sources:** 16 (each read in full and carrying a counted item). **Information:** 16.
+  lines. **Accepted sources:** 15 (S2297-1…-7, -15…-18, -20…-23), each carrying a counted item; all read in full
+except S2297-17 (section by section) and S2297-21 (decision sections). **Information:** 16.
   **Ideas:** 5.
 - **Not counted:** every promoted header, repeat and label statement already carried by the archived
   snapshot or the archived factoradic/marker/final-row reports; the retracted `+3` closure; the
