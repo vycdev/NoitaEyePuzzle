@@ -17,7 +17,7 @@ Gamereactor edition of the held GDC interview, the GamePro archive probe, the fo
 the Spanish/Portuguese/German/Polish interview-term screens, and the cross-check that narrowed F2302-1); and the
 **fourth sitting 07:44–07:52** (Stage 10: the two Wayback recoveries that turn title-only bodies into read bodies,
 the VK Play archive check and three more interview-term screens). Reading
-figure: **about 108 minutes of source reading** across the four sittings. The named outlets published a small, finite set of Noita bodies and every reachable one is now
+figure: **about 110 minutes of source reading** across five sittings (the fifth is the 07:50–07:56 close-out). The named outlets published a small, finite set of Noita bodies and every reachable one is now
 read; what is left behind the maker-interview question is reviews, sale notes, store copy and news relays that carry
 no maker speech, and the last unreached bodies are behind external blocks (below). Re-reading held works or counting
 title-only items would earn nothing, and the brief forbids padding. Checkpoints
@@ -365,6 +365,22 @@ three largest remaining independent outlets (S2302-68).
 **Result of the fourth sitting:** the slice remains read out at two Information rows and one Idea. Two formerly
 title-only bodies are now read and neither carries maker speech; the reading figure is about 108 minutes.
 
+## Stage 11 — fifth sitting (07:50–07:56 UTC), close-out
+
+This sitting began at 07:50 after the fourth sitting's commit, re-read the note, the receipts and `git log -3`, and
+ran `date -u` at 07:53: the brief's 110-minute reading mark (06:03 plus 110 minutes) had passed, so reading stopped
+there as instructed. One last screen was taken in the minute before the mark and it is the same homograph story as
+the Spanish and Portuguese sets: a Japanese Google News query for the katakana form **ノイタ インタビュー** returns
+アニメ「ノイタミナ」 interviews by the dozen — a television block whose name begins with the same three katakana —
+and the only Noita row is GameWith's 4,966-hour **player** review, not a maker interview (S2302-69). No new source
+passes the maker-speech filter, and nothing in this sitting is counted.
+
+Two bookkeeping amendments were made with the note: the endpoint rows that carried a path rather than a clickable
+address (S2302-29, -49, -59, -61, -62, -67) now carry their query URLs, and the reading figure is stated as about
+110 minutes across five sittings. The step stays at two Information rows and one Idea. It does not reach the
+brief's 120-minute floor; the shortfall is the finite size of the slice plus the external blocks in `REFUSALS.md`,
+not an early stop, and padding with re-reads or title-only items is forbidden.
+
 ## Sources
 
 | ID | Body | Date | What was read |
@@ -397,7 +413,7 @@ title-only bodies are now read and neither carries maker speech; the reading fig
 | S2302-26 | Steam `appdetails` for app 881100, locales `japanese`, `schinese`, `russian`, `german`, `polish`, `spanish`, `portuguese` | 2026-12-08 | Store copy, all locales |
 | S2302-27 | German, Chinese and Russian Wikipedia raw articles (`Noita (Computerspiel)`, `Noita`, `Noita`) | 2026-12-08 | Full wikitext and citation lists |
 | S2302-28 | Wayback CDX one-day index of `famitsu.com/news/201811/14*` (138 captures, 29 article bases) and the 29 live titles | 2026-12-08 | Index and titles |
-| S2302-29 | Search endpoints: GCORES `gapi/v1/search`, indienova `/games/noita` and `/gamedb/search`, 游研社 `/search`, IGN Russia `/search`, GamePro `/suche`, Gry-Online `/szukaj`, IGN Brasil `/busca`, 3DJuegos `/buscar`, Vandal `/buscar` | 2026-12-08 | Responses |
+| S2302-29 | Search endpoints: GCORES [`gapi/v1/search`](https://www.gcores.com/gapi/v1/search?keyword=Noita), indienova [`/games/noita`](https://indienova.com/games/noita) and [`/gamedb/search`](https://indienova.com/gamedb/search?q=Noita), 游研社 [`/search`](https://www.yystv.cn/search?keyword=Noita), IGN Russia [`/search`](https://ru.ign.com/search?q=Noita), GamePro [`/suche`](https://www.gamepro.de/suche?q=noita), Gry-Online [`/szukaj`](https://www.gry-online.pl/szukaj.asp?nazwa=noita), IGN Brasil [`/busca`](https://br.ign.com/busca?q=noita), 3DJuegos [`/buscar`](https://www.3djuegos.com/buscar/?q=noita), Vandal [`/buscar`](https://vandal.elespanol.com/buscar/noita) | 2026-12-08 | Responses |
 | S2302-30 | [denfaminicogamer, Epilogue 2 news](https://news.denfaminicogamer.jp/news/240409n) | 2024-04-09 | Full body |
 | S2302-31 | [denfaminicogamer, 1.0 release news](https://news.denfaminicogamer.jp/news/201016h) | 2020-10-16 | Full body |
 | S2302-32 | [doope, Early-Access launch](https://doope.jp/2019/0995805.html) | 2019-09-25 | Full body (store-copy translation) |
@@ -417,7 +433,7 @@ title-only bodies are now read and neither carries maker speech; the reading fig
 | S2302-46 | [StopGame, early-version preview](https://stopgame.ru/show/106535/noita_preview_po_ranney_versii) | 2019-10-30 | Full body |
 | S2302-47 | [GCORES discussion 3247](https://www.gcores.com/discussions/3247) and two GCORES talks (202923, 210613) | 2024-03-29 / 2024-01-23 | Titles and public snippets; user posts |
 | S2302-48 | [33bits, Noita review](https://portal.33bits.net/analisis-noita/) | 2020-10-30 | Cloudflare block; title/URL only |
-| S2302-49 | Google News targeted eye-term queries in Japanese, Chinese, Russian, German, Polish, Spanish and Portuguese (`Noita 目 メッセージ`, `眼睛 密文`, `глаза шифр`, `Augen Rätsel`, `oczy`, `ojos`, `olhos`) | 2026-12-08 | Result counts and titles (zero relevant) |
+| S2302-49 | [Google News targeted eye-term queries](https://news.google.com/rss/search?q=Noita+%E7%9B%AE+%E3%83%A1%E3%83%83%E3%82%BB%E3%83%BC%E3%82%B8&hl=ja&gl=JP&ceid=JP:ja) in Japanese, Chinese, Russian, German, Polish, Spanish and Portuguese (`Noita 目 メッセージ`, `眼睛 密文`, `глаза шифр`, `Augen Rätsel`, `oczy`, `ojos`, `olhos`) | 2026-12-08 | Result counts and titles (zero relevant) |
 | S2302-50 | Steam news API, app 881100, `count=200`, full contents searched for `sheep`, `polymorph` and `transmut` | 2026-12-08 | 101 items; polymorph hits are patch notes and one review, not the sheep-removal rationale |
 | S2302-51 | [Game Spark, 2017 announcement](https://www.gamespark.jp/article/2017/07/25/74790.html) | 2017-07-25 | Full body |
 | S2302-52 | [Game Spark, Early-Access date](https://www.gamespark.jp/article/2019/08/30/92566.html) | 2019-08-30 | Full body |
@@ -427,16 +443,17 @@ title-only bodies are now read and neither carries maker speech; the reading fig
 | S2302-56 | [Famitsu, Early-Access introduction](https://www.famitsu.com/news/201909/30184271.html) | 2019-09-30 | Full body |
 | S2302-57 | [Famitsu, "Indie Pick"](https://www.famitsu.com/news/201912/02188113.html) | 2019-12-02 | Full body |
 | S2302-58 | [Famitsu, Steam winter-sale round-up](https://www.famitsu.com/article/202412/28269) | 2024-12-20 | Title/date only (sale list) |
-| S2302-59 | Google News targeted interview-term queries: Japanese `Noita インタビュー`, `ノイタ 開発者`; Chinese `Noita 采访`, `诺伊塔`, `Noita 触乐`, `Noita 游戏葡萄`; Russian `Noita интервью`, `Noita разработчики`; English controls `Noita Interview`, `Nolla Games Interview` | 2026-12-08 | Title/date screens; zero non-English maker interview |
+| S2302-59 | [Google News targeted interview-term queries](https://news.google.com/rss/search?q=Noita+%E3%82%A4%E3%83%B3%E3%82%BF%E3%83%93%E3%83%A5%E3%83%BC&hl=ja&gl=JP&ceid=JP:ja): Japanese `Noita インタビュー`, `ノイタ 開発者`; Chinese `Noita 采访`, `诺伊塔`, `Noita 触乐`, `Noita 游戏葡萄`; Russian `Noita интервью`, `Noita разработчики`; English controls `Noita Interview`, `Nolla Games Interview` | 2026-12-08 | Title/date screens; zero non-English maker interview |
 | S2302-60 | [4Gamer, CEDEC 2021 marketing talk report](https://www.4gamer.net/games/423/G042319/) (game-page item, 2021-08-27) | 2021-08-27 | Title and lede only; a journalist's talk, keyword-tagged Noita |
-| S2302-61 | 4Gamer `/search/?q=Noita` (209-byte shell), Wayback CDX `4gamer.net/games/423/G042319/*` ("Temporarily Offline"), GCORES `gapi/v1/search?keyword=Nolla` (`record-count: 0`), indienova `/search?q=Nolla` (1,167-byte shell) | 2026-12-08 | Route responses |
-| S2302-62 | Google News `Noita GDC` and `Noita デモ 2019` queries (Japanese edition) | 2026-12-08 | Only the held 4Gamer 2019-03-22 body; no second report |
+| S2302-61 | [4Gamer `/search/?q=Noita`](https://www.4gamer.net/search/?q=Noita) (209-byte shell), [Wayback CDX `4gamer.net/games/423/G042319/*`](https://web.archive.org/cdx/search/cdx?url=4gamer.net/games/423/G042319/*&output=json&limit=20) ("Temporarily Offline"), [GCORES `gapi/v1/search?keyword=Nolla`](https://www.gcores.com/gapi/v1/search?keyword=Nolla) (`record-count: 0`), [indienova `/search?q=Nolla`](https://indienova.com/search?q=Nolla) (1,167-byte shell) | 2026-12-08 | Route responses |
+| S2302-62 | [Google News `Noita GDC`](https://news.google.com/rss/search?q=Noita+GDC&hl=ja&gl=JP&ceid=JP:ja) and [Noita デモ 2019](https://news.google.com/rss/search?q=Noita+%E3%83%87%E3%83%A2+2019&hl=ja&gl=JP&ceid=JP:ja) queries (Japanese edition) | 2026-12-08 | Only the held 4Gamer 2019-03-22 body; no second report |
 | S2302-63 | AUTOMATON round-ups: [Weekly Indie Pick](https://automaton-media.com/articles/iotw/20170729-51604/), [IGF nominees](https://automaton-media.com/articles/newsjp/20190104-82662/), [Steam 2020 best-of](https://automaton-media.com/articles/newsjp/20201228-147735/), [writers' GOTY 2020](https://automaton-media.com/articles/columnjp/20201231-147753/) | 2017-07-29 / 2019-01-04 / 2020-12-28 / 2020-12-31 | Full bodies (WordPress API content), no maker quotation about writing |
 | S2302-64 | doope Noita body set: [2019 IGF awards](https://doope.jp/2019/0387508.html), [2020 GDC nominations](https://doope.jp/2020/0198999.html), [2020 GDC awards](https://doope.jp/2020/03101226.html), [2020 release date](https://doope.jp/2020/0995854.html), [1.0 release](https://doope.jp/2020/10108574.html), [2020 Steam Awards finalists](https://doope.jp/2020/12111853.html), [annual best-of](https://doope.jp/2020/12112023.html), [2020 Steam Awards winners](https://doope.jp/2021/01112134.html), [DICE nominations](https://doope.jp/2021/01112774.html), [DICE winners](https://doope.jp/2021/04115532.html), [Epilogue 2](https://doope.jp/2024/04109515.html), [Magicraft](https://doope.jp/2024/11150430.html), [Sandustry](https://doope.jp/2025/06157110.html) | 2019-03 → 2025-06 | Full bodies; award/product/store-copy news, no maker speech |
 | S2302-65 | Steam `appdetails` app 881100, locales `tchinese` and `koreana`; [Kanobu, Noita catalogue page](https://kanobu.ru/games/noita/) | 2026-12-08 / undated | Store copy (1,824 and 1,022 characters) and catalogue text (4,919); no eye or writing statement |
 | S2302-66 | [Gamereactor 中国, 《Noita》- Arvi Teikari 訪談](https://www.gamereactor.cn/video/439393/Noita-+Arvi+Teikari/) | 2019-04-25 | Full page text (170 lines): the held English interview's two-sentence Chinese blurb and clip catalogue; no transcript, no reported sentence, no 眼/秘密/謎/密碼. A localised duplicate of S2164-15, so one source, not two |
-| S2302-67 | Route screens: Wayback availability and domain CDX for `gamepro.de` (`*noita*`, `spiele/noita*`, URL filter `noita`); Japanese site searches at GAME Watch, Inside, gamebiz and Dengeki Online; Google News editions with `Noita entrevista` (es, pt), `Noita Intervall`/`Noita Interview` (de) and `Noita wywiad` (pl) | 2026-12-08 | Zero archived GamePro body, four 404 skill shells, and 53/76/0/1 results of which none is a Noita item (the Spanish and Portuguese sets are the homograph *noite*) |
+| S2302-67 | Route screens: [Wayback availability and domain CDX for `gamepro.de`](https://web.archive.org/cdx/search/cdx?url=gamepro.de&matchType=domain&filter=urlkey:.*noita.*&output=json&limit=20); Japanese site searches at [GAME Watch](https://game.watch.impress.co.jp/search/?q=Noita), [Inside](https://www.inside-games.jp/search?q=Noita), [gamebiz](https://gamebiz.jp/search?q=Noita) and [Dengeki Online](https://dengekionline.com/search/?q=Noita); [Google News editions with `Noita entrevista` (es)](https://news.google.com/rss/search?q=Noita+entrevista&hl=es&gl=ES&ceid=ES:es), [(pt)](https://news.google.com/rss/search?q=Noita+entrevista&hl=pt-BR&gl=BR&ceid=BR:pt-419), [(de)](https://news.google.com/rss/search?q=Noita+Interview&hl=de&gl=DE&ceid=DE:de) and [(pl)](https://news.google.com/rss/search?q=Noita+wywiad&hl=pl&gl=PL&ceid=PL:pl) | 2026-12-08 | Zero archived GamePro body, four 404 skill shells, and 53/76/0/1 results of which none is a Noita item (the Spanish and Portuguese sets are the homograph *noite*) |
 | S2302-68 | [33bits, Noita review, Wayback capture](https://web.archive.org/web/20260808035512/https://portal.33bits.net/analisis-noita/) (2020-10-30); [GameStar, Noita im Steam Sale, same-day Wayback capture](https://web.archive.org/web/20240409134212/https://www.gamestar.de/artikel/noita-im-steam-sale,3411480.html) (2024-04-09); Wayback availability for `vkplay.ru/media/review/noita-nabornaya-finka/`; Google News editions `Noita AnaitGames` (es), `Noita Arkade` (pt), `Noita интервью Nolla` (ru) | 2026-12-08 (bodies 2020-10-30 and 2024-04-09) | Full bodies (8,240 and 9,692 characters of text); no eye/writing vocabulary, no maker quotation ("El juego no tiene historia"). VK Play has no archived snapshot; the three interview-term queries return zero article rows |
+| S2302-69 | [Google News Japanese query `ノイタ インタビュー`](https://news.google.com/rss/search?q=%E3%83%8E%E3%82%A4%E3%82%BF%20%E3%82%A4%E3%83%B3%E3%82%BF%E3%83%93%E3%83%A5%E3%83%BC&hl=ja&gl=JP&ceid=JP:ja) | 2026-12-08 | RSS titles: アニメ「ノイタミナ」 interviews and one GameWith 4,966-hour player review; no maker interview |
 
 ## Information
 
@@ -522,14 +539,14 @@ title-only bodies are now read and neither carries maker speech; the reading fig
    interview at the same GDC already records the deferred lore, so only the books-and-diaries plan is new.
 4. The first is about how the game's writing was to be delivered, the second about gameplay, and neither is about
    the eye wall; the Japanese press's lack of a maker interview is the dated shape fact that surrounds the first.
-5. The slice is read out after about 108 minutes across four sittings; a fourth sitting recovered two formerly
+5. The slice is read out after about 110 minutes across five sittings; a fourth sitting recovered two formerly
    blocked bodies (the 33bits review and GameStar's 2024 sale note) from archive and found no maker speech in
-   either, nothing readable appeared, nothing was tested, and the only new idea is a position test for whether the
-   wall ends like a monument rather than a diary.
+   either, and the fifth stopped at the reading mark, nothing readable appeared, nothing was tested, and the only
+   new idea is a position test for whether the wall ends like a monument rather than a diary.
 
 ## Limits
 
-- **Reading time** is about 108 minutes across four sittings (clock span 06:03:53–07:52 UTC), under the brief's
+- **Reading time** is about 110 minutes across five sittings (clock span 06:03:53–07:53 UTC, close-out to 07:56), under the brief's
   120-minute floor, and the remaining
   shortfall is an external-block limitation rather than an early stop. Every reachable Noita body in the named
   outlets is read; the bodies not read are title-only behind Cloudflare 403 (GameStar's 2024 and 2022 pages, 33bits),

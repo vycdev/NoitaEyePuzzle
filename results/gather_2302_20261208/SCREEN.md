@@ -82,3 +82,10 @@ across `notes/gather/*.md`:
 | Google News es/pt/de/pl interview-term sets | **No Noita item** | `Noita entrevista` 53 (es) and 76 (pt) results, all the homograph *noite* or unrelated; German 0; Polish 1 (an unrelated *Devil's Hunt* interview) |
 
 The held/unread list is unchanged by this sitting: no new held item and no new counted source.
+
+## Fifth sitting — screens appended 2026-12-08 07:51 UTC
+
+| Outlet | Finding |
+| --- | --- |
+| Google News `ノイタ インタビュー` (ja) | 100-item RSS: mostly アニメ「ノイタミナ」 interviews (same three katakana prefix), one GameWith 4,966-hour **player** review; no maker interview, no Noita press body |
+| GameWith | one player review; a user account, not maker speech, so dropped |

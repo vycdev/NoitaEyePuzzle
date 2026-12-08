@@ -46,3 +46,11 @@
   0 and 1 results; none is a Noita item. The Spanish and Portuguese sets are dominated by the homograph *noite*.
 - **Gamereactor 中国 (`gamereactor.cn/video/439393`)**: reachable (200, 78,672 bytes) but carries only the held
   English interview's two-sentence Chinese blurb and clip catalogue — a localised duplicate, not a second source.
+
+## Fifth-sitting refusal and close-out (2026-12-08, 07:50–07:56 UTC)
+
+- **Google News, Japanese `ノイタ インタビュー`**: 100-item RSS (56,751 bytes) dominated by アニメ「ノイタミナ」
+  interviews — the anime block's name begins with the same three katakana — plus one GameWith 4,966-hour player
+  review. No Noita maker interview; the homograph mirrors the Spanish/Portuguese *noite* result. Reading stopped at
+  the brief's 110-minute mark (07:53 UTC); the 120-minute floor was not reached for the reasons already listed, and
+  no title-only item was counted.

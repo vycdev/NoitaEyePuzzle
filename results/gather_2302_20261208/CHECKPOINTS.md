@@ -57,3 +57,15 @@ sitting returned a dated negative. Hard stop 09:03:53 UTC.
 
 Reading figure after four sittings: **about 108 minutes** (clock span 06:03:53–07:52). The 110-minute mark was met
 as a clock span; the 120-minute floor was not, for the reasons above. No held body was re-read for credit.
+
+## Fifth sitting (same step, same lane, 2026-12-08, close-out)
+
+| Clock (`date -u`) | Stage |
+| --- | --- |
+| 07:50:40 | sitting start; note, receipts, `git log -3`, `~/eyeloop/RESEARCH_STATE.md` and pending files read |
+| 07:51–07:53 | last screen (Google News `ノイタ インタビュー`); `date -u` at 07:51:58 and 07:53 showed the 110-minute mark reached, so reading stopped |
+| 07:53–07:58 | note close-out (Stage 11, endpoint URLs on six rows, S2302-69), receipt amendments, checks, commit |
+
+Reading figure after five sittings: **about 110 minutes** (clock span 06:03:53–07:53 UTC). The brief's 110-minute
+reading mark was met; the 120-minute floor was not, for the finite-slice and external-block reasons above. Nothing
+new was counted. Hard stop 09:03:53 UTC.
