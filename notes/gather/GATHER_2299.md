@@ -10,13 +10,14 @@ attempt here by design.
 Clock: start `date -u` **2026-12-08 03:59:54 UTC**; hard stop 06:59:54 UTC. Session one, in order: the screen at
 04:02, the Mastodon pagination at 04:03, the parent-post routes 04:06–04:12, the Finnish press 04:12–04:38, the
 maker language sweep and the Finnish-Wikipedia checks 04:36–04:41, the delta 04:41–04:42, the Steam store page and
-the developers' association 04:43. Session two (continuation **04:49–05:49 UTC**) read only new material: the Yle
-index probe and the two Yle topic pages 05:12–05:14, the museum pages 05:15–05:17, the extra Finnish outlets
-05:20–05:21, the Bluesky account search 05:24, Harjola's Bluesky feed 05:26, the Harjola/Purho Mastodon
-re-pagination with replies and boosts 05:30–05:33, and the Nifflas Bluesky archive 05:35–05:40. Reading figure by
-`date -u`: **about 70 minutes of source reading across both sessions** (about 40 in the first, about 30 of body and
+the developers' association 04:43. Session two (continuation **04:49–05:01 UTC**) read only new material: the Yle
+index probe and the two Yle topic pages 04:50–04:52, the museum pages 04:51–04:52, the extra Finnish outlets
+04:52–04:53, the Bluesky account search 04:53, Harjola's Bluesky feed 04:54, the Harjola/Purho Mastodon
+re-pagination with replies and boosts 04:55, and the Nifflas Bluesky archive 04:56–04:57. Reading figure by
+`date -u`: **about 50 minutes of source reading across both sessions** (about 40 in the first, about 10 of body and
 archive reading in the second), under the brief's 120-minute floor, and the shortfall is a finding rather than an
-omission — every unread text body in the named outlets was read out by 04:38, Yle refused six routes and its
+omission — the continuation's 110-minute checkpoint (05:49) was not reached because the last unread text closed at
+04:57, every unread text body in the named outlets was read out by 04:38, Yle refused six routes and its
 indexed corpus holds no game article, Dome.fi is a dead host, the thread's other half is deleted and its author's
 Bluesky begins after the date, so reaching 120 minutes would have meant re-reading held works (which earns nothing
 by the brief's own rule) or reading audio (which this step may not). The rest of the window goes to this note, the
@@ -124,7 +125,7 @@ judgement.
 | Wayback CDX for the reply page | exactly one capture, 2023-12-25 16:03:31; the saved HTML is the JavaScript shell (26,668 B) and renders no thread |
 | Wayback CDX for `mastodon.gamedev.place/@Nifflas*` | 68 distinct status captures, newest ids `1119…`/`1124…`/`1132…` (2024); **none in the 2023-12 id range**, and one profile capture (2022-11-04) |
 | `nifflas.com` | does not resolve (000) |
-| Nifflas's Bluesky (`nifflas.bsky.social`) | **paginated to exhaustion, 2026-12-08 05:35–05:40: 4,161 posts, oldest `2024-10-01T07:52:09Z`**, so it cannot hold a 2023-12-19 post; a case-insensitive scan of all 4,161 texts for *cipher, diary, alphabet, glyph, rune, cryptogram, substitution, encrypt, decrypt, writing system* returns 7 hits, all 2026 remarks about game text rendering and one game-history quip, none a cipher post |
+| Nifflas's Bluesky (`nifflas.bsky.social`) | **paginated to exhaustion, 2026-12-08 04:56–04:57: 4,161 posts, oldest `2024-10-01T07:52:09Z`**, so it cannot hold a 2023-12-19 post; a case-insensitive scan of all 4,161 texts for *cipher, diary, alphabet, glyph, rune, cryptogram, substitution, encrypt, decrypt, writing system* returns 7 hits, all 2026 remarks about game text rendering and one game-history quip, none a cipher post |
 
 So the parent is **unrecoverable from public archives**: it was posted by a person who is not one of the Noita
 makers and who has since left the fediverse, on an account deleted from the host and an instance that no longer
@@ -132,7 +133,7 @@ exists. This is a dated route failure with every route named, not a refusal by a
 The substantive half of the step's question is therefore answered by the reply alone, which is already held
 (F2296-17) and is reproduced above in full for the first time with its URL.
 
-**The last remaining route, closed (2026-12-08 05:35–05:40).** The continuation session paginated Nifflas's Bluesky
+**The last remaining route, closed (2026-12-08 04:56–04:57).** The continuation session paginated Nifflas's Bluesky
 author feed to exhaustion: 4,161 posts, oldest 2024-10-01, newest 2026-12-07 21:27. Since the parent post is
 2023-12-19, no copy of it can exist there, and a scan of all 4,161 texts for the vocabulary of writing systems finds
 only seven hits — six 2026 remarks about rendering mixed writing systems in his game engine and one quote from a
@@ -195,15 +196,15 @@ story**, so the non-disclosure was a per-outlet, informal arrangement rather tha
 No Finnish-language interview with the makers exists in any of these outlets' reachable archives: Pelit's search
 returns five Noita articles, three of them notices and one a review, and none an interview (F2299-10).
 
-**The Yle question, settled as far as an index can settle it (05:12–05:17).** The six Yle search endpoints remain
+**The Yle question, settled as far as an index can settle it (04:50–04:52).** The six Yle search endpoints remain
 404 (refusals below), and the two Yle topic ids that a search engine associates with the word (18-265134,
 18-274059) turned out on inspection to be the children's-television topics, not the game. One DuckDuckGo lite query,
 `site:yle.fi noita`, returned ten results, every one either the children's character *Noita Nokinenä*, a
 witch-history item, or an archive page; no Noita-game article appears in that indexed corpus (F2299-19). The
 endpoint then served a bot challenge, so this is one query, not a date-scoped exhaustive scan, and it is recorded
-with that limit. Three further Finnish outlets were tested at 05:20–05:21 and none holds a game body: Skrolli's site
+with that limit. Three further Finnish outlets were tested at 04:52–04:53 and none holds a game body: Skrolli's site
 search returns one 2018 BBS-history article that uses the ordinary word, Tamperelainen returns no Noita hit, and
-Konsolifin refuses with 403. None is counted as a source. The museum pages were re-opened at 05:15–05:17 (the
+Konsolifin refuses with 403. None is counted as a source. The museum pages were re-opened at 04:51–04:52 (the
 Pelimuseo front page, the changing-exhibitions list and the Noita exhibition page): no new body, no PDF, and the
 exhibition page is the held S2216-6 (○).
 
@@ -227,7 +228,7 @@ the makers have **no Finnish-language post about Noita or about writing anywhere
 one Finnish-language maker speech of length (the museum's 2021 creator interview, 6,963 s) is audio with no caption
 track and is out of scope by rule (F2299-9).
 
-**Two coverage corrections from the continuation read (05:30–05:33).** First, the table above originally omitted
+**Two coverage corrections from the continuation read (04:55–04:56).** First, the table above originally omitted
 Harjola's Bluesky; it is held by 2296 (S2296-23), all 35 items English, so it is marked ○ and adds no row — the
 account set is complete with it. Second, Purho's Mastodon archive was re-paginated with replies and boosts included
 and to exhaustion: 315 statuses, 95 of them replies, the same four Finnish ones, so the 43-status gap between 315
@@ -272,9 +273,9 @@ appeared in the course of the second session's reading.
 | S2299-25 | Finnish Wikipedia API: the game article's wikitext, its 6-row revision list, the talk page, four maker-title lookups, `list=search` for three Finnish phrases | 2026-12-08, 04:38–04:41 UTC |
 | S2299-26 | The delta endpoint set of Stage 5 (Mastodon, Bluesky `getAuthorFeed`, Steam `ISteamNews`, blog index, itch RSS, YouTube RSS) | 2026-12-08, 04:41–04:42 UTC |
 | S2299-27 | Steam, the Noita store page in the Finnish locale (`?l=finnish&cc=fi`) | 2026-12-08, 04:43 UTC |
-| S2299-28 | Bluesky public API, `app.bsky.feed.getAuthorFeed` for `nifflas.bsky.social`, paginated to exhaustion; 4,161 posts, 2024-10-01 → 2026-12-07, and every text scanned for the vocabulary of writing systems | 2026-12-08, 05:35–05:40 UTC |
-| S2299-29 | DuckDuckGo lite, one `site:yle.fi noita` query (ten results, none the game), before the endpoint served a bot challenge | 2026-12-08, 05:13 UTC |
-| S2299-30 | Mastodon accounts/statuses API re-pagination with `exclude_replies=false&exclude_reblogs=false` for `@olli_harjola` (98, oldest 2024-11-21) and `@PetriPurho` (315, oldest 2022-11-04), and `@olli_harjola`'s Bluesky feed (35) | 2026-12-08, 05:26–05:33 UTC |
+| S2299-28 | Bluesky public API, `app.bsky.feed.getAuthorFeed` for `nifflas.bsky.social`, paginated to exhaustion; 4,161 posts, 2024-10-01 → 2026-12-07, and every text scanned for the vocabulary of writing systems | 2026-12-08, 04:56–04:57 UTC |
+| S2299-29 | DuckDuckGo lite, one `site:yle.fi noita` query (ten results, none the game), before the endpoint served a bot challenge | 2026-12-08, 04:51 UTC |
+| S2299-30 | Mastodon accounts/statuses API re-pagination with `exclude_replies=false&exclude_reblogs=false` for `@olli_harjola` (98, oldest 2024-11-21) and `@PetriPurho` (315, oldest 2022-11-04), and `@olli_harjola`'s Bluesky feed (35) | 2026-12-08, 04:54–04:56 UTC |
 
 ## Information
 
@@ -322,11 +323,11 @@ the eyes' own label behaviour is what distinguishes those families, and nothing 
 
 - **Yle**, 2026-12-08 (four probes around the press read): `/haku?query=`, `/search?query=`, `/uutiset/haku?query=`, `/aihe/noita`,
   `/api/search?query=` and `/haku/?haku=` all return the site's 404 page (10,859 B); `/uutiset?query=noita` returns
-  the 632-KB news front page with the query ignored. Four more probes in the continuation (05:12): `/haku?q=noita`,
+  the 632-KB news front page with the query ignored. Four more probes in the continuation (04:50): `/haku?q=noita`,
   `/haku/?query=noita&page=1`, `/api/search?query=noita&limit=20` and `/search?query=noita` are all 404 too. Yle's
   text archive cannot be addressed anonymously from here; this is a **route refusal**, not an absence of coverage
   at the endpoint level — but the index probe below adds a body-level negative for the indexed set (F2299-19).
-- **Yle topic pages**, 2026-12-08 05:12: the ids a search engine maps to "Noita" (`/t/18-265134/fi`,
+- **Yle topic pages**, 2026-12-08 04:50: the ids a search engine maps to "Noita" (`/t/18-265134/fi`,
   `/t/18-274059/fi`) are the children's-television topics — their item lists are *Sanapyramidi* and *Missä päin?* —
   not the game, so they are not a hidden route to a game article.
 - **Google News RSS**, 2026-12-08: four queries (`noita`, `noita yle`, `noita site:v2.fi`, `noita site:pelaaja.fi`)
@@ -346,13 +347,13 @@ the eyes' own label behaviour is what distinguishes those families, and nothing 
   than new fields:** io-tech's site search returns 100 `noita` hits and **none is the game** (every hit is the ordinary
   Finnish word), and Mikrobitti no longer exists under its own name — `mikrobitti.fi` now 301-redirects to
   `iltalehti.fi/bitti`, so its Noita-era archive is unaddressable and unread. Neither is counted as a source.
-- **Three further Finnish outlets, 2026-12-08 05:20–05:21, all negatives:** Skrolli's `?s=noita` returns one 2018
+- **Three further Finnish outlets, 2026-12-08 04:52–04:53, all negatives:** Skrolli's `?s=noita` returns one 2018
   BBS-history article where the word is ordinary; Tamperelainen's `?s=noita` returns a 200 page with no Noita hit;
   Konsolifin's `haku?q=noita` returns 403. No body, no source row.
-- **DuckDuckGo lite**, 2026-12-08 05:13: the one `site:yle.fi noita` query returned ten results (all children's
+- **DuckDuckGo lite**, 2026-12-08 04:51: the one `site:yle.fi noita` query returned ten results (all children's
   television, witch history or archive pages); the next four queries were answered with a bot challenge, so no
   further index query is claimed. The single answered query is S2299-29 and the negative it supports is F2299-19.
-- **Nifflas's Bluesky**, 2026-12-08 05:35–05:40: the feed ends at 4,161 posts and its oldest is 2024-10-01, so the
+- **Nifflas's Bluesky**, 2026-12-08 04:56–04:57: the feed ends at 4,161 posts and its oldest is 2024-10-01, so the
   2023-12-19 parent cannot be there; seven writing-system hits, all 2026 rendering remarks. This is a dated route
   closure (F2299-18), not a refusal by a rights-holder.
 - **Paywalls and logins not bypassed:** Helsingin Sanomat (held), Instagram, Facebook, Steam post history (all held);

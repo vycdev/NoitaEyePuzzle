@@ -5,7 +5,7 @@ Yle (broadcaster), 04:46-04:48: /haku?query=, /search?query=, /uutiset/haku?quer
   front page with the query ignored. Route refusal, not an absence of coverage; matches 2287's pair of 404s.
 Google News RSS, 04:50: four queries (noita / noita yle / noita site:v2.fi / noita site:pelaaja.fi) each return
   zero <item> elements; endpoint not serving this client, so not counted as a date-scoped negative.
-Wayback Machine, 04:05-05:12: CDX 504 on four broad queries; "Temporarily Offline" page on six narrower ones;
+Wayback Machine, 04:06-04:40: CDX 504 on four broad queries; "Temporarily Offline" page on six narrower ones;
   only the queries cited in the note answered.
 Dome.fi, 04:44: no response on either scheme (curl 000, exit 28) - host gone.
 Gamereactor Suomi search, 04:52: /haku/?search=noita and /etsi/?q=noita both 404.
@@ -17,12 +17,12 @@ io-tech site search, 2026-12-08: 100 hits for 'noita', none of them the game (al
 Mikrobitti, 2026-12-08: mikrobitti.fi 301-redirects to iltalehti.fi/bitti, so its archive is unaddressable.
 
 Continuation session, 2026-12-08:
-Yle, 05:12: /haku?q=, /haku/?query=noita&page=1, /api/search?query=noita&limit=20, /search?query=noita -> 404.
+Yle, 04:50: /haku?q=, /haku/?query=noita&page=1, /api/search?query=noita&limit=20, /search?query=noita -> 404.
 Yle topic ids 18-265134 and 18-274059 -> children's-television topics (Sanapyramidi, Missä päin?), not the game.
-DuckDuckGo lite, 05:13: one site:yle.fi noita query answered (ten results: children's character, witch history,
+DuckDuckGo lite, 04:51: one site:yle.fi noita query answered (ten results: children's character, witch history,
   archive pages; no game article); next four queries got a bot challenge, so only one query is claimed.
-Skrolli, 05:20: skrolli.fi/?s=noita -> one 2018 BBS-history article, ordinary word; no game body.
-Tamperelainen, 05:20: tamperelainen.fi/?s=noita -> 200 page, zero Noita hits.
-Konsolifin, 05:21: konsolifin.net/haku?q=noita -> 403.
-Nifflas, 05:35-05:40: nifflas.com does not resolve; nifflas.lp1.nl serves a login form and was not entered;
+Skrolli, 04:52: skrolli.fi/?s=noita -> one 2018 BBS-history article, ordinary word; no game body.
+Tamperelainen, 04:52: tamperelainen.fi/?s=noita -> 200 page, zero Noita hits.
+Konsolifin, 04:52: konsolifin.net/haku?q=noita -> 403.
+Nifflas, 04:56-04:57: nifflas.com does not resolve; nifflas.lp1.nl serves a login form and was not entered;
   Bluesky archive 4,161 posts, oldest 2024-10-01 -> cannot hold the 2023-12-19 parent.
