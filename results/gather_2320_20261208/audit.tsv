@@ -1,0 +1,24 @@
+check	value	method
+ledger rows before	604	grep -cE '^\| *I[0-9]' notes/IDEAS.md at HEAD
+ledger rows after	605	same grep in the worktree
+pending files before	0	notes/pending/ does not exist
+pending files after	0	notes/pending/ still does not exist
+lines added to IDEAS.md	22	git diff --numstat: 4 replaced halves + 18 new lines (2 daily summary, 16 folded-row block)
+lines removed from IDEAS.md	4	the four replaced cost lines
+existing lines changed	4	I2295-4, I2248-1, I2251-2, I2251-4
+changed fields per line	1	each of the four lines differs in pipe field 5 only (fielddiff.py: changed fields=[4], 0-based)
+status or verdict cells changed on existing rows	0	fielddiff reports no other field
+rows added	1	I2242-7, transcribed from GATHER_2242.md:295
+rows deleted	0	
+new-row cells verbatim in the gather note	3/3	hypothesis, prediction and cost compare equal to the note's cells
+new id hits in IDEAS.md before	0	grep -cF 'I2242-7' at HEAD
+new id hits in IDEAS.md after	1	grep -cF 'I2242-7' in the worktree (row only; the block prose says 'the id')
+cost cells corrected	4	3 of the declared 25, plus I2248-1 outside it (disclosed)
+cost cells left byte-identical	21	20 of the 25 whose ledger figure already matches, and 2 unresolved inside the 25
+cost cells unresolved	2	I2294-2 and I2277-10: their notes print no time figure
+shortlist lines changed	1	notes/GATHER_SHORTLIST.md:24 cost only (I2295-4, rank 9)
+arithmetic at 83, 1,027, the window lengths or the panel counts	0	none performed
+tests run	0	
+network requests	0	
+image reads	0	
+Eye input reads	0	

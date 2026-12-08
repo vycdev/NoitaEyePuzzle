@@ -21,7 +21,7 @@ that paragraph was written, and the cell now carries it. The 2308 removals stand
 6. **I2278-5** — 25 min, positions only. The cheapest form of the head reading: is the slot after the greeting the most variable one, as a relation slot is.
 7. **I2246-1** — 25 min, naming-free. One shared value between two letter-moves kills every Latin-square description at once.
 8. **I2246-15** — 25–30 min, naming-free. Exactly one fixed label and one shared cycle type, or the whole diagonally-cyclic family dies.
-9. **I2295-4** — 30 min, shuffled pool. The gap histogram separates an adjacency-only rule from a window rule, and needs no key.
+9. **I2295-4** — 1 h, shuffled pool (cost from its own gather row, step 2320). The gap histogram separates an adjacency-only rule from a window rule, and needs no key.
 10. **I2305-2** — 30 min once a candidate list is frozen. If the wall is a carried inscription, a crib starts at position 2 with no leading gap.
 11. **I2259-8** — 30 min, bookkeeping. These makers avoid inventing languages, so a crib would be a sentence rather than a table.
 12. **I2305-5** — 40 min, with a c0-label shuffle control. Label 66 identical in all nine leaves c0 as the only per-panel selector, and this tests it with a control.
