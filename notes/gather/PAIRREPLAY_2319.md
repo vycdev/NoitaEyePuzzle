@@ -7,7 +7,9 @@ the three named files only for their field schemas and adding the checks in
 runner and added the randomised and mutation controls; a fifth pass
 (17:10–17:30 UTC) added the frozen-receipt pins and the real-target stop rule, and
 a sixth pass (17:16–17:24 UTC) re-ran every committed runner from a fresh session
-and recorded what a re-check can and cannot prove.
+and recorded what a re-check can and cannot prove, and a seventh pass
+(17:22–17:30 UTC) pinned every delivered file by blob hash so the record does not
+depend on a commit id.
 This is a build-and-record
 step: no reading floor, no fit, no
 Eye file opened, no count taken on any Eye-derived file. The only real inputs
@@ -484,3 +486,45 @@ The step closes here. Its own rule is 0 sources and no reading floor, and the
 deliverable — the program, the four planted cases with their stated answers,
 the one command, and an audit that says plainly what is unproven — is committed,
 reproduces on a second machine session, and is **unproven on real data**.
+
+## Seventh pass (17:22–17:30 UTC): blob pins for the record, no commit id
+
+A seventh runner continuation arrived after the sixth pass had closed the work.
+Nothing new was read (this step's rule is 0 sources), so the pass only did what
+the closeout still lacked: it named the delivered files by blob hash, so the
+record survives any rebase that rewrites commit ids. Blob hashes under
+`results/gather_2319_20261208/`:
+
+| file | blob |
+|---|---|
+| `pairreplay.py` | `857261305294f8d4da6fdb62f9f05913a5661f9f` |
+| `check_targets_2319.py` | `f7c56f594a59619b1b7d6ca6691384e7cd33b5a9` |
+| `run_planted_2319.py` | `8da6e856529332b5a83c4103cc63bae21bce2e2b` |
+| `pin_and_stop_2319.py` | `df2aaba6e669bf9eb12c6ede2751e5cccafa1d80` |
+| `controls.tsv` | `9b0e921d3c5a134af4310329fb4e017026e7f2c0` |
+| `controls_extra_2319.tsv` | `6a37934b77dfaf5a3a492d1184a04212ac619189` |
+| `controls_targets_2319.tsv` | `38884d9c2692fd8df8a57109270e748a6cfc2174` |
+| `controls_property_2319.tsv` | `b693b7f87de147c1d66b903ed1fa52f9c02959fe` |
+| `controls_csv_2319.tsv` | `162a9555b13b74b2540194b0ef5e842bec635ed5` |
+| `receipt_arith_2319.tsv` | `b7d45a523bec5deef97cbae3aa23a2ad8b3b9d48` |
+| `pins_2319.tsv` | `2750c07311bc78c98e7ce2ebf1a5310103f00f26` |
+| `reverify_2319.tsv` | `e4edcf071ea088229f6d8dd114a8f13c660813fa` |
+| `audit.tsv` | `8cc98393f8a331688365e683eb39fc8e1ebe7c46` |
+| `planted/expected_p1.tsv` | `3acd4d5113d09289a12c6dd3fd00cce03bb8917c` |
+| `planted/expected_p2.tsv` | `480524fe791d64e84d568ab477c8f75e30274784` |
+| `planted/bodies_p1.tsv` | `8af7c42cb99a545b6191fe2955d40a78f0f9f3ec` |
+| `planted/windows_p1.json` | `140f5acec2912069372a3978d3179b80c34e8f54` |
+| `planted/removals_p2.json` | `9bfb8fd684b60b4c254ba112b14f10e0670563d7` |
+| `planted/bodies_p4.tsv` | `b657f5903d9e15e76f988193efcf14ae05a80a15` |
+
+Each blob was confirmed identical on `origin/main`, so the record names what all
+lanes can fetch. `run_planted_2319.py` was re-run once more in this pass: exit 0,
+all 15 rows PASS (P1 12, P2 11, P3a/P3b exit 2, P4 0, C1–C8, R0 exit 2, R1 246),
+`controls.tsv` and `audit.tsv` unchanged. Fresh greps over `pairreplay.py` and
+`planted/` returned 0 hits for the alphabet size, the stream length, 1,027, 246
+and the window widths, and 0 hits for `ngraham`, `data/raw`, `data/derived`,
+`messages.json`, `trigrams`, `East`, `West` or `canonical_stream`. No Eye file
+was opened; no network request; no statistic about the puzzle. The scratch
+`generated/` and `__pycache__` directories were deleted before this commit. The
+program and checker remain **unproven on real data**; the command above is still
+the one unrun command.
