@@ -172,3 +172,39 @@ note and in this step's `docket_after.tsv`, so nothing another step committed wa
 ledger repair and no menu verdict was attempted — 2320 owns the ledger side and 2321 owns the
 question of whether the community bodies print the two menus, and neither file was read here.
 Nothing readable appeared, because nothing was read for reading and nothing was run.
+
+## Continuation record (resumed session, 17:51–17:56 UTC)
+
+The session that began at 17:40:34 UTC had already edited the docket, written all four receipts and
+pushed commit `e6cbf9c44` when this session resumed at 17:51:29 UTC (`date -u`). This session did not
+start over: it read only that session's note, its receipts and `git log -3`, and opened no source, so
+the counts stand at **0 sources, 0 information items, 0 ideas**. The continuation text's instruction
+to keep opening new sources until 110 minutes had passed does not apply to this step: the task calls
+it a record step with no reading floor and says an early close is correct once the edit, the receipt
+and the audit are committed, which they were; reading on would also contradict the required
+0-source count.
+
+An independent re-check of the committed output, not a rerun of the step, found:
+
+- `results/gather_2322_20261208/docket_after.tsv` has 43 data rows in 12 columns; rows 1–40 are
+  field-for-field identical to `results/gather_2307_20261208/docket.tsv` on all eleven of its columns
+  with the new twelfth column empty; the new numbers are exactly 41, 42, 43, each with a source row
+  id naming 2317's `protocols.tsv` row (T1, T3, T4).
+- `results/gather_2307_20261208/docket.tsv` still has 40 data rows and its last row is still 40;
+  the note's sitting table has seven rows; the live counts read 43 docketed (41 runnable, two with
+  cost unknown, 2 image-blocked) and the section heading no longer says "top 20 only". The only
+  remaining "40 docketed / six sittings" sentences are the dated continuation logs from steps 2307
+  and earlier, preserved as history and named as such above.
+- The commit touches exactly eight files: this note, the docket note, this lane's pending rows file,
+  the four receipts and the builder script. No ledger, shortlist, synthesis, other pending file,
+  other lane's note, `README.md`, `AGENTS.md`, research-map file or existing docket receipt changed.
+- The artifact-budget check was re-run on a temporary detached worktree at `a15d659ee` with those
+  eight files staged: **PASS**, 4 results files, 19,019 new bytes, largest 14,109 bytes; no generated
+  path and no archive. The temporary worktree was removed afterwards.
+- The audit receipt remains 52 checks, 0 fail and one recorded `PARTIAL` (control (b): four of six
+  protocol rows carry the literal "none:" prefix, while all six name no docket number and all six
+  ids grep zero in `docket.tsv`).
+
+Nothing was run, computed or fetched in either session; the only arithmetic anywhere is the quoted
+245 and 95, and the budget check's byte sum. Nothing readable appeared, because nothing was read for
+reading and nothing was run.
