@@ -1,6 +1,6 @@
 # Synthesis: the first glyph (label 66), the five splits, and the makers' hiding habits
 
-Lane 1, step 2305. **Synthesis of our own accepted record.** Four sittings. The first began `date -u`
+Lane 1, step 2305. **Synthesis of our own accepted record.** Five sittings. The first began `date -u`
 **2026-12-08 08:15:45 UTC** and committed pass 1 at 08:25 (72 rows, 12 claims, 11 contradictions, 29 tests); the
 second began 08:26 and ran a second pass, stopping once the widened terms stopped yielding new live rows (the
 runner's 110-minute reading floor was not padded, per the task's no-padding rule): pass 2 re-screened with a wider
