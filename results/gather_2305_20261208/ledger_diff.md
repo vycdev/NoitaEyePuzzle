@@ -92,3 +92,21 @@ the task's own success rule ("no pending file remains for a step with a journal 
   repaired). It is **left in place**: 2306's result entry is not yet in `RESEARCH_STATE.md` (which still lists
   2306 as in flight) and lane 3 may still append to it, so folding it now would risk dropping rows. The next
   lane-1 fold takes it together with this step's own file.
+
+## Closing sitting (tenth, continuation, 10:04–10:09 UTC)
+
+- Folded `notes/pending/step2305_IDEAS_ROWS.md`: five rows kept (I2305-1…-5), none struck, none run; the file's
+  header said "four rows" and listed five — typo noted in the new IDEAS section. Deleted the file.
+- Folded `notes/pending/step2306_IDEAS_ROWS.md`: one row kept (I2306-SYN, a completed record repair — 157 of 173
+  rows accepted, 30 citation sites, 19 count rows, 4 registries with 0 crosswalks). Not struck, because unlike
+  I2303-SYN its claim was testable and was tested; it is a record row, not a glyph prediction. Deleted the file.
+- `notes/pending/` is now empty; no pending file remains for any step with a journal entry (2301–2306).
+- `notes/GATHER_SHORTLIST.md`: added "Step 2305 refresh, part 3" (I2305-1, -3, -2, -4 enter the opening tail;
+  I2305-5 waits because it salvages an already-falsified selector family; I2306-SYN is a record row, not listed);
+  corrected the part-2 line that still said I2303-SYN was "withheld until 2306 marks it" — it is struck.
+- `notes/IDEAS.md`: new "Step 2305 fold" (five rows) and "Step 2306 fold" (one row) sections; the header comment
+  and the daily summary's closing sentence now name all five folds (2301, 2303, 2304, 2305, 2306).
+- Closing spot check: ten rows re-read against their notes (`correctness_check_pass9.tsv`), all ten match id, step
+  and claim: six kept (I2292-1, I2294-2, I2301-9, I2301-6, I2278-5, I2274-20), two struck (I2271-2, I2302-1),
+  two maker (I2262-2, I2265-1). Spot-check total 86.
+- Tallies unchanged: 223 rows, 45 claims, 31 contradictions, 28 limits, 138 tests; 0 sources, 0 information items.

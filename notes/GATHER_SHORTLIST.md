@@ -42,8 +42,9 @@ Waiting in the tail from the 2301 fold, one line each on why:
 ## Step 2305 refresh, part 2 — the 2303 and 2304 folds, and the eighth sitting (December 8, 2026) — **current**
 
 Refreshed by lane 1 in the same step, after the 2305 session's first refresh. Fourteen more rows enter the
-ledger and are eligible: **I2303-1…-4** (the window and East/West synthesis; I2303-SYN is withheld until 2306
-marks it) and **I2304-1…-10** (the no-repeat and 83-label synthesis). Nothing here is run and none is a plan.
+ledger and are eligible: **I2303-1…-4** (the window and East/West synthesis; I2303-SYN is struck on 2306's
+mark of 09:46 UTC — see the part-3 refresh below) and **I2304-1…-10** (the no-repeat and 83-label synthesis).
+Nothing here is run and none is a plan.
 Of the fourteen, none enters the opening-property twenty: three 2303 rows are window-property tests and the
 fourth (I2303-4) is a containment arm, and the 2304 rows are bookkeeping on the no-repeat rule and the label
 inventory, which is 2304's property rather than this one. Each keeps its own note's cost and stands where its
@@ -60,6 +61,24 @@ crib would be a sentence, 30 min, 2/h), **I2259-3** (placement-hiding and substi
 1/h), **I2259-1** (an ESA-style reading predicts a crib exists, 1–2 h, 0.7/h), **I2259-2** (a font predicts a
 bounded punctuation-bearing inventory matching a natural alphabet, 1–2 h, 0.7/h) and **I2259-15** (the key
 lives in the environment, not in text, 1–2 h, 0.7/h). None displaces the top three. The test count is now 138.
+
+## Step 2305 refresh, part 3 — this step's own five rows and 2306's record row (December 8, 2026) — **current**
+
+Refreshed by lane 1 at 2305's close, on the folds of `step2305_IDEAS_ROWS.md` (five rows, all kept) and
+`step2306_IDEAS_ROWS.md` (one record row, kept). Six rows enter the ledger and are eligible; **I2303-SYN** is
+struck on 2306's mark. Nothing here is run and none is a plan.
+
+Entering the opening-property tail, with the synthesis's own cost and rank: **I2305-1** (is label 5 a field
+label or a body letter? the `66 5` pair at 1–2 against a `5, 49` pair at 2–3 on six panels, 20 min, cheap and
+it forks the head reading either way), **I2305-3** (constant cells 2–3 on the six against variation among them,
+20 min), **I2305-2** (a carried inscription quotes, so a frozen crib starts at position 2, 30 min once a
+candidate list exists, 2/h) and **I2305-4** (a late-tuned hint layer shows as one body's head differing in hand
+or spacing, 40 min, images deferred). **I2305-5** (c0 as the only remaining per-panel selector, 40 min) waits in
+the tail, because the per-panel-selector reading it revises was already falsified once by the one-glyph result
+and the row is a salvage of that family rather than a fresh test of the panels.
+
+**I2306-SYN** is a record repair (the 2303 accepted count is 157, not 173), not a test of the panels; it is on the
+ledger and not on this list.
 
 ## Step 2302 refresh — the 2297 and 2298 folds (December 8, 2026) — superseded at 2305
 

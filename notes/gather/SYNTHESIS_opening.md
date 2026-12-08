@@ -31,7 +31,7 @@ handful of plain text substitutions and text-matching commands (one `perl -pi`, 
 to list and dedupe ids and row lines) were issued, none of which computed a statistic or read an input. `ORCHESTRATOR.md` is not in this clone, so the sixth-pass
 review is used only as the brief quotes it; the album-ring rows and the maker records are used as already quoted
 in `GATHER_2262`, `GATHER_2265`, `GATHER_2268`, `GATHER_2287`, `GATHER_2296`, `GATHER_2299` and `GATHER_2302`,
-not re-read at source. Receipts: `results/gather_2305_20261208/` (twenty-five files). No scratch was created.
+not re-read at source. Receipts: `results/gather_2305_20261208/` (twenty-seven files at the close). No scratch was created.
 
 **Eighth sitting (continuation, 09:44–09:55 UTC; the earlier draft of this paragraph printed 10:10, which the file clocks correct).** The earlier session ended early; this sitting did not re-read
 any source already in the table. It screened the one id range no earlier pass had compared row by row — every
@@ -349,7 +349,9 @@ rows. No pending file remains for a step with a journal entry except this step's
 had "no journal entry yet". By this sitting both notes exist in this clone (`SYNTHESIS_windows_sets.md` and
 `SYNTHESIS_norepeat_labels.md`), and both pending files say in their first line that they await lane 1's fold. The
 instruction to leave them is followed, so two pending files now exist for steps with journal entries; the next
-lane-1 step should fold them, and this note records why they were not folded here.
+lane-1 step should fold them, and this note records why they were not folded here. **Closed in the closing
+sitting:** all four are folded (2303's four rows with its SYN row struck on 2306's mark, 2304's ten rows kept),
+and this step's own five rows and 2306's one record row are now on the ledger too; `notes/pending/` is empty.
 
 ## Stage 8 — correctness check (23 rows, in `correctness_check.tsv`)
 
@@ -778,3 +780,29 @@ here measures anything on the panels.
 Two no-op `print` statements were issued by mistake across the sittings (one in pass 2, one in pass 3, the latter
 inside a shell heredoc): both read and computed nothing, and no formula at any cipher parameter was evaluated.
 Nothing on disk exceeds the receipt files; no ignored scratch was kept.
+
+## Closing sitting (tenth, continuation, 10:04–10:09 UTC) — the last ledger duty and the close
+
+No source was read and nothing was screened: the continuation asked again for "sources not yet in the note", and
+`~/eyeloop/RESEARCH_STATE.md` still records every territory read out, so the only remaining work on this step was
+the lane-1 ledger duty that Stage 7 had explicitly deferred to "the next lane-1 step".
+
+**Ledger.** Folded `notes/pending/step2305_IDEAS_ROWS.md` — five rows, all kept (the file's header said "four" and
+listed five; that typo is corrected in the ledger section), none struck, none run — and
+`notes/pending/step2306_IDEAS_ROWS.md` — one row, I2306-SYN, kept as a completed record repair (the 2303 accepted
+count is 157 of 173 rows, sixteen struck or merged; 30 citation sites; 19 count rows and four registries with no
+crosswalk), not as a glyph prediction, which is why it is not struck the way I2303-SYN was. Both files are deleted
+and `notes/pending/` is now empty; `notes/GATHER_SHORTLIST.md` carries a part-3 refresh (four of this step's rows
+enter the opening tail, I2305-5 waits because it salvages an already-falsified selector family, I2306-SYN is a
+record row and not listed as a test) and the earlier "withheld until 2306 marks it" line for I2303-SYN is corrected
+to its strike. `notes/IDEAS.md` gains a Step 2305 fold section and a Step 2306 fold section, and its daily summary's
+closing sentence now names all five folds.
+
+**Tallies unchanged by this sitting:** 223 live rows (124 head, 58 splits, 35 maker, 6 neither), 45 merged claims,
+31 contradictions, 28 limits, 138 ranked tests gathered from 0 sources and 0 information items. Spot checks stay at
+the 76 rows already recorded (23 in the pass-1/2 receipt and 53 in passes 3–8); this sitting adds 10 new ones
+against their notes as a no-code closing check — six kept rows, two struck rows (I2271-2, I2302-1), two maker rows
+(I2262-2, I2265-1) — and all ten matched id, step and claim (`correctness_check_pass9.tsv`).
+
+The checks pass (research map 332 nodes, 11/11 tests; artifact budget clean with no staged results). Nothing
+readable appeared; no test, formula, fit or measurement was run in any sitting of this step.
