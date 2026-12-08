@@ -18,3 +18,9 @@ self_consistent_wrong_ledger_refused	no	no	D4 exits 0 with a smaller count; only
 target_checker_cases_pass	6	6	invented receipts plus one rehearsal; table in controls_targets_2319.tsv
 independent_arith_reading_a	246	246	second implementation, no import of the program
 independent_arith_reading_b	not the target	213	global removal reading contradicted by the receipts
+property_cases_pass	160	160	60 given + 60 extend valid vs independent oracle, 40 invalid
+property_mutation_controls	3	3	global-removal, no-widening, ignore-declared-loss all caught
+property_table_deterministic	yes	yes	same SHA-256 across repeated runs
+committed_runners_rerun	4	4	planted, shapes, targets, arith unchanged in third pass
+body_path_present_by_name_only	yes	yes	git ls-files name listing; no content read, no hash
+noita_substring_note	0 eye paths	0	only the clone directory name NoitaEyePuzzle appears inside absolute paths in control logs

@@ -3,7 +3,9 @@
 Step 2319, 2026-12-08. Tool only: **0 sources, 0 information items, 0 ideas**.
 Start 16:05:38 UTC; a second pass ran 16:24–16:41 UTC in the same step, reading
 the three named files only for their field schemas and adding the checks in
-"Second pass" below. This is a build-and-record step: no reading floor, no fit, no
+"Second pass" below; a third pass ran 16:39–16:52 UTC, re-ran every committed
+runner and added the randomised and mutation controls. This is a build-and-record
+step: no reading floor, no fit, no
 Eye file opened, no count taken on any Eye-derived file. The only real inputs
 read are the two frozen receipts and the build specification that names them
 (`results/gather_2316_20261208/pairs_build_spec.md`); the printed targets
@@ -238,6 +240,50 @@ cannot catch on its own — a self-consistent but wrong ledger (D4). Cases T1–
 receipts with the R1 rehearsal table; all six pass. Like the program, the checker
 is **unproven on real data**.
 
+## Third pass: randomised differential test and mutation control
+
+The hand cases above fix a handful of shapes. To widen the sweep without any
+puzzle file, `run_property_2319.py` generates 160 seeded cases (seed 2319) with
+invented bodies, windows and ledgers, and checks the program against an oracle
+built on a different data structure — a map from coordinate to the set of
+windows still carrying it, instead of one coordinate set per window.
+
+| class | cases | expected | observed | verdict |
+|---|---|---|---|---|
+| valid, `given` | 60 | count and coordinate set equal the oracle, labels at every printed row equal the body labels | 60/60 equal, 0 bad labels | PASS |
+| valid, `extend` | 60 | same, with every window first shrunk by equal margins and the margins listed as ledger entries | 60/60 equal | PASS |
+| invalid: declared loss that does not happen | 10 | exit 2, no table written | 10/10 | PASS |
+| invalid: pair absent from its window | 10 | exit 2, no table written | 10/10 | PASS |
+| invalid: loss not declared, extra declared loss | 10 | exit 2, no table written | 10/10 | PASS |
+| invalid: pair listed under a window the list lacks | 10 | exit 2, no table written | 10/10 | PASS |
+
+The 120 valid cases carry 238+145 window entries over 538+341 surviving
+coordinates; 120 of the removals are ordinary in-window removals and 224 are
+extend-mode margin entries, so both modes are exercised with non-empty ledgers.
+`controls_property_2319.tsv` holds all 160 rows, and the table is byte-identical
+across repeated runs (SHA-256 `2d53396e2305a9853aa6705837447f24e5f4b0da3e5da5c071643b0f84ae0303`).
+
+A differential test that passes on a broken program proves nothing, so
+`run_mutants_2319.py` patches a copy of the program in three places and requires
+the test to fail each time:
+
+| mutant | rule broken | observed | verdict |
+|---|---|---|---|
+| global-removal | a listed occurrence leaves every window at once, not only its own | test fails, 3/160 cases | PASS (caught) |
+| no-widening | `extend` keeps the stored span instead of widening to the ledger occurrences | test fails, 48/160 cases | PASS (caught) |
+| ignore-declared-loss | the declared-loss check is disabled | test fails, 18/160 cases | PASS (caught) |
+
+The global-removal mutant is the same semantic slip the second pass found in its
+own first draft, so the test now catches exactly the reading the receipts pin.
+All three mutants live under the ignored `generated/` area; `pairreplay.py`
+itself was never modified.
+
+One precondition of stage 4 was checked by name only, no content read: the body
+path in the authorised command, `data/raw/ngraham_trigrams.csv`, is a tracked
+file in this clone (`git ls-files` name listing), so the command's first argument
+resolves here without regenerating anything. Whether its 9 rows actually align
+to 246 pairs remains the one unknown the authorised run tests.
+
 ## Observed results
 
 Runner: `results/gather_2319_20261208/run_planted_2319.py` (exit 0, verdict PASS).
@@ -285,10 +331,14 @@ trigram table was opened, hashed or passed to the program.
 
 0 sources, 0 information items, 0 ideas. Runs: 14 fully synthetic planted runs,
 17 extended synthetic shape cases (D0–D16), 6 target-checker cases (T0–T5), 2
-receipt-geometry rehearsals with invented labels, and 2 independent arithmetic
-passes over the two receipts. 0 Eye files opened, 0 network requests, 0
-statistics about the puzzle. The program and the checker remain **unproven on
-real data**. All writes are repository-local; run outputs went under the ignored
+receipt-geometry rehearsals with invented labels, 160 randomised differential
+cases, 3 mutant runs of that suite (480 further program invocations), and 2
+independent arithmetic passes over the two receipts. All 202 committed checks
+PASS, and the four runners were re-run from the committed files in the third
+pass with unchanged tables. 0 Eye files opened (the body path in stage 4 was
+checked by `git ls-files` name listing only), 0 network requests, 0 statistics
+about the puzzle. The program and the checker remain **unproven on real data**.
+All writes are repository-local; run outputs went under the ignored
 `results/gather_2319_20261208/generated/` area, which was deleted after the runs.
 
 The continuation asked for further reading in the same session. This step's own
@@ -299,8 +349,10 @@ quoted at the top.
 
 Files added in this continuation pass, all under
 `results/gather_2319_20261208/`: `run_shapes_2319.py`, `run_targets_2319.py`,
-`receipt_arith_2319.py`, `check_targets_2319.py`, `controls_extra_2319.tsv`,
-`controls_targets_2319.tsv`, `receipt_arith_2319.tsv`, and the planted inputs
+`receipt_arith_2319.py`, `check_targets_2319.py`, `run_property_2319.py`,
+`run_mutants_2319.py`, `controls_extra_2319.tsv`, `controls_targets_2319.tsv`,
+`receipt_arith_2319.tsv`, `controls_property_2319.tsv`, `controls_mutants_2319.tsv`,
+and the planted inputs
 `bodies_p1.csv`, `bodies_p1_short.csv`, `bodies_p1_interior.csv`,
 `receipt_fake_12.json`, `receipt_fake_12b.json`, `receipt_fake_11.json`,
 `removals_d1/d3/d4/d5/d8/d9/d12/d15/d16.json`, `windows_d6/d7/d13/d14/d15.json`.

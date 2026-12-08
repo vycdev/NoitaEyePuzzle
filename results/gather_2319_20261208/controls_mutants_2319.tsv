@@ -1,0 +1,4 @@
+mutant	rule broken	expected	observed	verdict
+global-removal	occurrences[wid].discard(pair)	test fails	exit 1, 3/160 cases fail	PASS
+no-widening	span[1] = min(span[1], pair[1])	test fails	exit 1, 48/160 cases fail	PASS
+ignore-declared-loss	if lost != declared:	test fails	exit 1, 18/160 cases fail	PASS
