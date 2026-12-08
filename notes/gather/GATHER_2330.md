@@ -738,10 +738,12 @@ localisation status* or *genre label* — none of which decides a named eye prop
 search result sets, catalogues, machine translations, English mods and walls, and the closest thing to a
 statement is the generic "símbolos enigmáticos" of a machine-translated listicle, which names no panel,
 count, split or maker habit. **The third sitting accepted no row either**: its twelve new sources
-(S2330-63 … S2330-74) are a failed patch-site census, a translation index without the game, seven
-encyclopedia pages that are an album, a single, an engine list and two awards rows, three walls, a thesis
-portal with no thesis, and two boilerplate video descriptions — not one of them states anything about the
-panels, the glyphs or the East/West split.
+(S2330-63 … S2330-74) are a failed patch-site census, a translation index without the game, eight
+encyclopedia pages whose word is an album, a single, an engine list and two awards rows, eight walled hosts, a
+thesis portal with no thesis, a Q&A layer that no longer exists, and four video search sets whose only
+in-language hits were re-reads — not one of them states anything about the panels, the glyphs or the
+East/West split. The two rows that could have paired with F2330-1 (the Turkish translation's string table and
+the Turkish-images texture swap) are the same architectural point, so they stay merged rather than promoted.
 
 | # | Source | Date read | Original + translation | Why it matters |
 |---|--------|-----------|------------------------|----------------|
