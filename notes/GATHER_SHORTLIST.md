@@ -5,8 +5,8 @@
 Refreshed by lane 1 at the 2305 synthesis. Fourteen 2301 rows enter the ledger and are eligible; six 2301 rows and
 **I2302-1** are struck (**I2302-1 dropped below**). Nothing here is run and none is a plan.
 
-The 2305 synthesis of the first glyph (label 66), the splits at 2, 5, 9, 20, 24 and the makers' habits ranked 66
-named tests by plausibility per hour (29 in pass 1, 32 in pass 2, nine added and four struck rows removed in pass
+The 2305 synthesis of the first glyph (label 66), the splits at 2, 5, 9, 20, 24 and the makers' habits ranked 86
+named tests by plausibility per hour (29 in pass 1, 32 in pass 2, 29 added and four struck rows removed in pass
 3). It changes this shortlist in one way: the split and head rows now have concrete cheap tests behind them.
 Entering near the top: **I2294-2** (four cells decide whether positions 2–3 are a header field, 10 min), **I2278-5**
 (are the cells after the head the most variable, as a greeting's relation slot is, 25 min), **I2278-3** (does type

@@ -49,10 +49,10 @@ New "Step 2305 refresh" section at the top; the 2302 refresh is marked supersede
 
 ## Third sitting (08:48–) — shortlist correction only
 
-- `notes/GATHER_SHORTLIST.md`: the 2305 refresh now says 66 tests (was 59) and lists the pass-3 top three
+- `notes/GATHER_SHORTLIST.md`: the 2305 refresh now says 86 tests (was 59) and lists the pass-3 top three
   (I2294-2, I2278-5, I2278-3). **I2274-23, I2290-6 and I2274-14 were listed there as entering tests and are
   struck rows**; the refresh now records that as an error corrected, alongside I2302-1 (already struck).
-- `notes/IDEAS.md`: the daily summary now carries 126 rows / 26 claims / 19 contradictions / 66 tests and the
+- `notes/IDEAS.md`: the daily summary now carries 146 rows / 32 claims / 21 contradictions / 86 tests and the
   pass-3 correction; the header comment records two no-op prints rather than one.
 - No pending file was folded or deleted in this sitting. `notes/pending/step2305_IDEAS_ROWS.md` now holds four
   rows: its own step's file is the one the task's stage 6 requires, and this note is its journal entry, so the
