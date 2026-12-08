@@ -91,7 +91,9 @@ with "no progress" made (S2293-6). The one maker statement about the room is old
 the record quoted the same post for the Z rune and "MYSTERY PRESERVED!!" only). So the maker had
 declared the six pillars decorative nine years before he added two more and inscribed them; the 2024
 addition is a second act on an object he had already called decoration, and no later statement revises
-that description.
+that description. This also corrects the parent note: 2290's table records "No maker statement" for the
+2024 inscription, which remains true of the **letters**, but a maker statement about the **room's
+pillars** does exist, from 2015, and the record had not read it.
 
 ## Stage 3 — the community record since the port
 
