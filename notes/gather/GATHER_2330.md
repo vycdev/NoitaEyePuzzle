@@ -73,6 +73,10 @@ asked). Both answer "No results were found for your search terms.", which comple
 4 of 4 zeros and the Portuguese at 9 of 9 (S2330-103). It **accepted no fact and no idea**; §9 is its record,
 and the corner closes with one fact, zero ideas and zero Tier 1 rows.
 
+**Seventh, closing session.** A final session re-opened the note at **23:38:35 UTC**, the continuation's
+110-minute bound, and by that rule read nothing further; its only additions are the clock total, this
+paragraph and §10's record. The corner stays closed at one fact and no idea.
+
 **What "read" required here.** Both corners turned out to be *venue* corners more than *text* corners: the
 Turkish and Brazilian discussion forums that would hold a long thread are behind a Cloudflare challenge
 for this reader, and the two dictionary-style long-form venues that are reachable hold the Finnish word
@@ -105,7 +109,8 @@ the walls named at the point they were hit rather than summarised away.
    question-and-answer venues, a fourth through the third Steam word set, GitLab, the two dictionaries'
    remaining headings and three more portal and forum hosts, and a fifth through the encyclopedias' own log
    and title layers — where neither edition has ever held an article about the game, and exactly one page in
-   each edition names it — all found the same silence.
+   each edition names it — all found the same silence; a sixth pass ran the last two unasked Steam words to
+   zero, and a seventh re-opened at the continuation's 110-minute mark and, by that rule, read nothing more.
 
 ## Stage 1 — screen (21:48–22:05 UTC)
 
@@ -879,6 +884,18 @@ padding the count.
 rows**, and no statement in either language about the panels, the nine bodies, any glyph count, the East/West
 split or the makers' habits. The corner closes here and no later pass should reopen it.
 
+## Stage 10 — the seventh (closing) session, 23:38 UTC
+
+This session re-opened the note and the receipts, read `git log -3` and ran `date -u` at **23:38:35 UTC**,
+which is **110 minutes after the step's 21:48:33 start** — the continuation's own bound for the end of
+reading. It therefore opened **no new page, search or host**: the rule for this sitting was to keep reading
+new sources only until that mark, and the mark had arrived. Everything the brief names is either read
+(§§2–9, one hundred and three rows) or walled with the wall recorded in `ROUTES.tsv`, and lane 1's own
+not-yet-visited list holds only the makers-and-game delta sweep, which may not run before **2026-12-11
+03:30 UTC**. Nothing was re-read, nothing was padded, and the corner's close stands: **one fact, zero
+ideas, zero Tier 1 rows.** This session's only work is the record-keeping below — the clock total, the
+pending-row note and the daily summary — not a fresh claim.
+
 ## Table 1 — Sources
 
 Every row was opened on 2026-12-08 UTC. "Walled" means the page returned a challenge page to this reader
@@ -1161,14 +1178,16 @@ about 29 were reading**; the continuation is about 25 minutes to the close of re
 of which about 23 were reading; the third sitting is ten minutes (22:54:40–23:04:13), of which about eight
 were reading; the fourth is seven minutes to its close of reading (23:08:39–23:15:35), of which about six
 were reading; the fifth is fourteen minutes to its close of reading (23:18:11–23:32:05), of which about twelve were
-reading; the sixth is two minutes to its close of reading (23:33:13–23:34:33), both of them reading. The
-whole step is therefore **about 106 minutes of wall clock and about 80 minutes of reading**,
-which is **short of the step's 120-minute floor**. All five continuation sittings, which the orchestrator
+reading; the sixth is two minutes to its close of reading (23:33:13–23:34:33), both of them reading; the
+seventh re-opened at **23:38:35** and read nothing, because the continuation's bound of 110 minutes after
+21:48:33 had arrived at that instant. The
+whole step is therefore **about 110 minutes of wall clock and about 80 minutes of reading**,
+which is **short of the step's 120-minute floor**. All six reading sittings, which the orchestrator
 asked to run on to fixed clock marks (22:47, 23:04, 23:15, 23:32 and 23:38), closed early because the corner's
 reachable bodies ran out; the sixth had only two unread searches left to run and ran them, and the corner's
 last unread layer was entered at 23:32, not at the deadline.
 
-That is a claim, so it is supported rather than asserted. All six sittings opened every public
+That is a claim, so it is supported rather than asserted. All six reading sittings opened every public
 in-language layer the brief names; the first read every body that answered whole. The continuation then did three
 things a search failure would not survive: it **enumerated Technopat by sitemap** and found the complete
 Noita corpus is nine threads, all price or hardware; it **swept the Donanımhaber sitemap window** (276

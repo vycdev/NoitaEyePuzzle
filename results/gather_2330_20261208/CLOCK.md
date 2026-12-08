@@ -134,3 +134,14 @@ The sixth sitting's reading interval is 23:33:13–23:34:33, about two minutes, 
 reachable was left unread afterwards. The step's total is therefore about 106 minutes of wall clock and about
 80 minutes of reading: short of the 120-minute floor, with the corner's reachable bodies exhausted and the last
 two unread searches run to zero.
+
+## Seventh (closing) session (continuation's 110-minute bound)
+
+| UTC | Stage |
+| --- | --- |
+| 23:38:35 | re-open note and receipts, `git log -3`; `date -u` reads the 110-minute bound after 21:48:33 |
+| 23:38:50 | stage check (`date -u`); no page, search or host opened, by the sitting's own rule |
+
+The seventh session read nothing and opened nothing: the continuation bound that ended reading arrived at its
+first clock sample. The step's total therefore stays at about 110 minutes of wall clock and about 80 minutes
+of reading.
