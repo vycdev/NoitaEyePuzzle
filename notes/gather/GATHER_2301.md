@@ -8,11 +8,11 @@ raw-file, one at a time, about 2 s apart, with a generic client name.
 
 **Counts: 69 counted sources (72 rows; one ○ re-read, two △ section-extensions of reports already counted, and one
 policy page noted-not-counted) covering about ninety-four bodies / 78 information items / 17 ideas (none tested).**
-A fourth sitting (07:10–07:24) added six rows on bodies the note listed as unread: `cipher-lab`'s
+A fourth sitting (07:10–07:18) added six rows on bodies the note listed as unread: `cipher-lab`'s
 `SCIENTIFIC_LIMITATIONS.md` in full, `glossa-lab` spec 122's claims and registration cascade, spec 100's round-7
 correction, `kaphtor`'s confidence and break-check documents, and the unread method (§5.1–5.4) and appendix
 (A.2–A.4) sections of 2610 and 2608. It added eight information items (F2301-71…78) and three ideas (I2301-15…17),
-and it struck one phantom entry: `glossa-lab` has no specs 124–127. A third sitting (06:53–07:14) added sixteen rows
+and it struck one phantom entry: `glossa-lab` has no specs 124–127. A third sitting (06:53–07:09) added sixteen rows
 (S2301-51…66) on bodies the first two sittings had not opened: three further bank target pages (Linear A KU-RO
 arithmetic, the Voynich plaintext moonshot, Khitan small script) and thirteen `open-indus` experiment folders
 outside the earlier selection (bilingual count gate, coin cross-read, pair/numeral/long-text, genre slot
@@ -1080,16 +1080,16 @@ AUC of 0.905, r ≈ 0.23 between the two series), which is the shape any edge cl
 | `open-indus` two-passage and gate folders (bilingual, coins, pairs, genre, detached, tablet×text, signlists) | 06:58–07:01 |
 | `open-indus` corpus facts (space/sealing, substitution, structure, internal phonetics, logograms) | 07:01–07:05 |
 | `open-indus` closer ownership red team and sign mapping | 07:05–07:09 |
-| **fourth sitting start** (this session began 07:10:29; first read at 07:12) | **07:12** |
-| 2610 §5.1–5.4 from the fetched HTML conversion; 2608 App. A.2–A.4 | 07:12–07:16 |
-| `cipher-lab` `SCIENTIFIC_LIMITATIONS.md` in full | 07:16 |
-| `glossa-lab` spec 122 claims + registration cascade; spec 100 round 7 | 07:18–07:20 |
-| `kaphtor` `docs/confidence.md` and `docs/human-review/break-check.md` | 07:20–07:22 |
-| note extended in place; clock and counts reconciled | 07:22–07:33 |
+| **fourth sitting start** (this session began 07:10:29) | **07:10** |
+| 2610 §5.1–5.4 from the fetched HTML conversion; 2608 App. A.2–A.4 | 07:11–07:14 |
+| `cipher-lab` `SCIENTIFIC_LIMITATIONS.md` in full | 07:14–07:15 |
+| `glossa-lab` spec 122 claims + registration cascade; spec 100 round 7 | 07:15–07:17 |
+| `kaphtor` `docs/confidence.md` and `docs/human-review/break-check.md` | 07:17–07:18 |
+| note extended in place; budget check; commit; push | 07:18–07:22 |
 
 **The 120-minute reading floor was not reached, and the receipts show it.** Measured reading time is
-**≈ 82 minutes**: 05:34:25–05:53:30 (the first session's own "reading done" checkpoint), 06:14:54–06:49 (the
-second sitting), 06:53:09–07:09 (the third), and 07:12–07:24 (the fourth, clocked at the start and at each block
+**≈ 76 minutes**: 05:34:25–05:53:30 (the first session's own "reading done" checkpoint), 06:14:54–06:49 (the
+second sitting), 06:53:09–07:09 (the third), and 07:11–07:18 (the fourth, clocked at the start and at each block
 boundary; the `date -u` rows above are observed, not reconstructed). The rest of each session was writing, quote
 verification against the fetched files, and checks. That is short of the 120 the step sets, and I record it as a
 shortfall rather than estimating it upward. The reason is not a missing source: every *named* place in the task was
