@@ -41,9 +41,9 @@ BEGIN{ FS="|"; h="#none"; h2="##none"; hstep="none"; h2step="none" }
   id=$2; gsub(/^ +| +$/,"",id)
   n=split($0,f,"|"); last=n; if (f[n] ~ /^ *$/) last=n-1
   nc=last-1
-  if (kind=="c6") cell=f[last]
-  else if (kind=="c4") cell=f[last]
-  else if (kind=="c5") cell=f[last]
+  # c6 tables are | Idea | Hypothesis | Expected | Test | Result | Numbers |, so the Result
+  # cell is the one before the last; every other table's status (when it has one) is last.
+  if (kind=="c6") cell=f[last-1]
   else cell=f[last]
   gsub(/^ +| +$/,"",cell)
   gsub(/\t/," ",cell)
