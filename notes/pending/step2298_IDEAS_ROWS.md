@@ -1,6 +1,6 @@
 # Step 2298 — pending IDEAS rows (lane 2, gathering only)
 
-**Seven rows offered, none tested.** The step read a delta that began 4 h 25 min wide (after 2026-12-07 23:10 UTC,
+**Eight rows offered, none tested.** The step read a delta that began 4 h 25 min wide (after 2026-12-07 23:10 UTC,
 the close of GATHER_2289) on this lane's paper, tool, repository and community surfaces, then the record-absent
 2026 bodies those surfaces turned up. Two continuations kept reading: the second took the delta to 04:52, the third
 re-ran the repository search on the *decipherment* vocabulary and found four record-absent decipherment programmes
@@ -19,6 +19,7 @@ items and clock: `notes/gather/GATHER_2298.md`.
 | I2298-6 | The no-repeat rule's anchor (a displayed line or the absolute stream) is separable by re-casting the line width, using the 19th-century Moustier altar pair where a maker's per-line suppression was argued from exactly that count (7 lines with a repeat, 11 when re-cast at 7 characters, 9 at 6). | Repeat counts and their offsets relative to row starts are invariant under re-casting if the rule is stream-anchored, and move if it is line-anchored; a third outcome (anchored on a page or panel) looks invariant and must then be argued from the panels. | Positions only: repeat count and offset distribution at the published width and at least two re-castings. | not run | — |
 | I2298-5 | Reading direction is testable without plaintext from line-margin alignment plus an initial-to-terminal entropy gradient, and the two panels per body make it a four-way test. | Exactly one of the four panel arrangements shows a consistent margin alignment and a monotone entropy gradient across all nine bodies; the split offsets carry an initial-entropy excess if I2298-1's positional story holds. | Margin agreement and initial/terminal entropy per arrangement per body; no key, no search. | not run | — |
 | I2298-7 | The 83 labels may be mixed at the level of value (letter-valued and element-valued labels together), which is visible as two populations of successor diversity and of positional freedom. | A bimodal per-label distinct-successor count, with the low-diversity class confined to one position class (at the splits or a panel boundary); a unimodal count with no confined label if the pool is letter-valued throughout; or counts too small to separate the shapes, leaving I2295-2 open. | Per-label distinct-successor histogram, a positional-restriction table, and comparison against the published Indus bands (34 % single-sign cores, 80 % stand-alone, syllabic ≤14 %/11 %) instead of an invented cut. | not run | — |
+| I2298-8 | The split points are an *edge-pairing* claim: the last label before a split and the first label after it (66) share mutual information above what their two marginals allow. | Edge-pair MI at the published splits exceeds an edge-composition null that keeps both edge marginals and breaks only their pairing, and the excess is confined to split-adjacent pairs (baseline at splits shifted by one, nothing under permuted pairing); uniform coupling or one-body coupling are the other two outcomes. | Two numbers per body: split-adjacent MI and within-unit MI, against shifted-split and permuted-pairing controls. | not run | — |
 
 ## Two-sentence summary for the ledger
 
@@ -29,8 +30,13 @@ record-absent decipherment programmes pushed inside the window. The record-absen
 up was the real find — four 2026 *Cryptologia* bodies, a reproduction harness with a per-family unicity gate and a
 61-trial negative campaign on Kryptos K4, a pre-registered Indus study that shows the order test passes for
 non-linguistic codes, a Linear A record that instantiates a mixed letter/logogram pool at 42 sign values, and an
-outside party's published acceptance protocol for this very puzzle — so no named-property fact changed but the
-standard a test must meet did, and nothing readable appeared and nothing was tested.
+outside party's published acceptance protocol for this very puzzle. Four further record-absent bodies from the fourth
+pass sharpen the standard again: a Voynich unit paper in which the recoverable order sits in 0.2 bits of coupling
+between the last glyph of one token and the first of the next (with the marginal-preserving null that tests it), a
+Voynich direction paper in which within-word and boundary directions differ, a target page for a real script whose
+inventory is 88–112 in one edition against 57–70 in the record's, and a methods gate whose false-graduation rate is
+0.6 % on 500 nulls and which reports "no power" as its own verdict. No named-property fact changed, nothing readable
+appeared, and nothing was tested.
 
 ## Record corrections (not ideas)
 
@@ -49,6 +55,12 @@ standard a test must meet did, and nothing readable appeared and nothing was tes
 - **`dspace.ut.ee` is a host-level refusal, not a path-level one**, and `histocrypt.org` now serves the 2027
   conference; its proceedings page says only that the 2027 volume will be available when published, so the 2026
   volume has no route from the conference site either. No 2026 HistoCrypt body is reachable from here.
+- **arXiv's per-entry `<updated>` field is not a revision date.** For arXiv 2608.17096 (a v1-only paper submitted
+  2026-08-17) the API returned `updated` 2026-12-08T05:06:07Z, the query time; a delta reading "revised after the
+  cut" off that field alone would report a false in-window paper. The abs page's submission history is the check.
+- **A matcher named on a target page may already be held under its paper title.** The V3R1T4S Cypro-Minoan page
+  names "Tamburini's CSA_OptMatcher"; it is the Frontiers in AI 2025 paper held as S2158-24, so only its 86.3 %
+  Cypriot-Syllabary/Greek figure and its not-yet-applied status are new.
 - **The Crossref created-date filter is not stable within one hour**, and the journal's own created-sort is the
   reliable check: `journals/0161-1194/works?sort=created` puts *Cryptologia*'s newest item at 2026-10-14T08:24Z, so
   the year listing used here was complete.

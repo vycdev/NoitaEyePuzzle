@@ -9,9 +9,9 @@ Clock (`date -u`): start **2026-12-08 03:35:40 UTC**. Floor 120 minutes of readi
 measured span is in [§Clock](#clock-and-limits). Delta window fixed at **after 2026-12-07 23:10 UTC** — the
 close of [GATHER_2289](GATHER_2289.md). The window is therefore only 4 h 25 min wide at start.
 
-**Counts: 39 sources / 43 information items / 7 ideas (none tested).**
+**Counts: 44 sources / 48 information items / 8 ideas (none tested).**
 
-**The paper window itself is empty; the repository window is not.** Nothing dated after 2026-12-07 23:10 UTC on any paper index bears on a named property, and the two in-window cipher deposits are solved-cipher editions, not new methods. But the first two sessions' "repository surface empty" claim was scoped to the *identification* vocabulary (Stage 2 searched `homophonic cipher`, `cipher identification`, `unknown cipher`, `classical cipher`); the third session searched the *decipherment* vocabulary and found five record-absent projects pushed inside the window, four of them substantive (**[§Third session](#continuation-third-session-04450501)**; S2298-34, -36, -37, -38). **Territory current as of 2026-12-08** for the paper and community surfaces; the repository surface is current through 04:55 UTC, when two further re-checks returned nothing new.
+**The paper window itself is empty; the repository window is not.** Nothing dated after 2026-12-07 23:10 UTC on any paper index bears on a named property, and the two in-window cipher deposits are solved-cipher editions, not new methods. But the first two sessions' "repository surface empty" claim was scoped to the *identification* vocabulary (Stage 2 searched `homophonic cipher`, `cipher identification`, `unknown cipher`, `classical cipher`); the third session searched the *decipherment* vocabulary and found five record-absent projects pushed inside the window, four of them substantive (**[§Third session](#continuation-third-session-04450501)**; S2298-34, -36, -37, -38). **Territory current as of 2026-12-08** for the paper and community surfaces; the repository surface is current through 05:07 UTC, when two further re-checks returned nothing new. The fourth session added three record-absent bodies from the same 2026 handles: two more target pages in the V3R1T4S bank and, from their citations, a Voynich unit-edge statistics paper and a Voynich direction paper (§[Fourth session](#continuation-fourth-session-05020525)).
 
 ## Answer in short (five lines)
 
@@ -44,13 +44,14 @@ close of [GATHER_2289](GATHER_2289.md). The window is therefore only 4 h 25 min 
    **16 of 29** dividers at AUC 0.763 and, reversed, **20 of 30** at AUC 0.864; the same paper's periodicity at
    lag 25 is **entirely due to one repeated passage**, falling from p=0.0010 to p=0.1015 when its second copy is
    deleted (F2298-4, -5, -17, -18).
-5. **Seven ideas are recorded unrun.** They change I2295-2/-3/-4/-5 from "which test" to "which null": a
+5. **Eight ideas are recorded unrun.** They change I2295-2/-3/-4/-5 from "which test" to "which null": a
    positional-entropy profile against the split points (I2298-1), a cross-face boundary statistic instead of a
    cross-row equality count (I2298-2), a spacing test that types the residual non-letter class rather than
    counting it (I2298-3), a plaintext-free phase-contradiction close on the 246 aligned pairs (I2298-4), a
    four-way panel-direction test built from margin alignment and an entropy gradient (I2298-5), a re-casting count
-   that separates a line-anchored from a stream-anchored no-repeat rule (I2298-6), and a distinct-successor test
-   for a mixed letter/element pool with published bands (I2298-7).
+   that separates a line-anchored from a stream-anchored no-repeat rule (I2298-6), a distinct-successor test
+   for a mixed letter/element pool with published bands (I2298-7), and an edge-pairing test at the splits whose
+   null keeps both edge marginals and breaks only their pairing (I2298-8).
 
 ## Stage 0 — the screen (03:36–03:52)
 
@@ -192,8 +193,9 @@ Nothing above changed a named-property *fact*. What changed is what a test of th
 satisfy, and that is carried in the Ideas table. Own ignored scratch, measured at close-out: `generated/gather_2298/`
 holds 140 files totalling 17 MB and `generated/gather_2298_third/` holds 56 files totalling 3.3 MB (HTML, XML, JSON
 and PDF fetches plus the derived tables), kept because every quotation in the Sources table re-derives from them.
-Both directories carry a local `.gitignore` of `*`, so nothing bulk is tracked. Nothing above 1 GiB existed;
-nothing was deleted.
+Both directories carry a local `.gitignore` of `*`, so nothing bulk is tracked. The fourth session's
+`generated/gather_2298_fourth/` adds 16 files totalling 7.1 MB (the 6.4 MB bank JSON dominates). Nothing above
+1 GiB existed; nothing was deleted.
 
 ## Second pass, after the note was first written (04:11–04:15)
 
@@ -342,6 +344,77 @@ deposit is still 03:42:58Z; both Stack Exchange sites' newest questions are stil
 17:00:51Z. Nothing in this pass changed a named-property fact; what it changed is the repository delta's status
 and, through F2298-37/-38/-39/-41, what the accepted ideas would have to control for.
 
+## Continuation, fourth session (05:02–05:25)
+
+This session was sent to read places named in the task not yet in the note, then the lane's not-yet-visited list,
+then the most promising references met so far. Three of the named places were already covered by the first three
+sessions (paper indexes, community pages, the released tool pages, the 2026 HistoCrypt routes). `~/eyeloop/RESEARCH_STATE.md`
+names no unvisited body for lane 2 (line 54: "2298 is its delta; afterwards current unless new material appears").
+What remained was the reference trail, and it produced three record-absent bodies on this lane's handles.
+
+**1. The two bank pages that 404'd on the first pass are in the bank, under different ids (S2298-40, F2298-45).**
+`bank/targets.json` (6.4 MB, 1,153 targets) carries `cypro-minoan-signary-crossscript` and
+`voynich-generator-heldout-fingerprints`; the earlier pass tried the *file-path* strings and got 404, which is the
+id/path mismatch F2298-35 already recorded. The Cypro-Minoan page is the closer of the two to the eyes' situation:
+a real script with about 250 objects whose inventory estimates are **88 to 112 or more** (Donnelly 2025: 112 plus
+variants) against the **57–70** the record already holds from Valério (S2158-29) — a factor-1.6 spread on the label
+count of one corpus — with 9–11 plausible phonetic values, no authoritative machine-readable corpus, and a success
+criterion that tests a *merge* of labels by whether cross-inscription recurrence rises ≥25 % on 30 % held out
+against a matched random-merge null. The page also names a matcher — Tamburini's CSA_OptMatcher (Frontiers in AI,
+2025-05-30; 86.3 % on the Cypriot Syllabary/Greek benchmark, never applied to Cypro-Minoan) — which turns out to be
+the 2025 paper the record already holds as S2158-24, so only the benchmark number and the not-yet-applied status are
+new (○ for the body).
+
+**2. The Voynich unit paper is the strongest new body (S2298-41, F2298-44), and it is about exactly the eyes'
+edge positions.** Rozanova & Temerev, arXiv 2608.17096v1 (submitted 2026-08-17), tests the three unstated
+assumptions — glyph = letter, token = word, blank = space — and finds the order "sits at the edges of tokens and at
+graded boundaries between them, not in the succession of tokens themselves": token identity predicts the next token
+by under 1 % of token entropy (matched controls 2–10 %), while the last glyph of one token and the first of the
+next share **0.2 bits** of mutual information, more than any prose control; conditional entropy is 2.7 bits against
+about 3.5 for Latin, Italian and English; uncertain separators behave as word-internal junctures and are physically
+narrower (AUC 0.905 from independent image coordinates, confirmed in a blind ink audit). The discriminating test is
+the one to copy: Naibbe and a self-citation generator both reproduce the low entropy, the unit scale, the weak token
+order and the null result of a calibrated substitution attack, but neither reproduces the edge coupling
+(essentially none in Naibbe) or the hapax-rich vocabulary (41 % and 59–60 % singleton types against 70 %). Its null
+design is stated precisely — "an edge-composition null preserves the observed left-edge and right-edge glyph
+distributions of each boundary class while breaking their pairing" — and its separator score is validated by a
+threshold learned on the remaining folios (86.7 % sensitivity, 80.1 % specificity, balanced 83.4 %), while the
+score's correlation with the physical box gap is r = −0.152 and non-monotonic, so the authors decline to call it a
+calibrated gap predictor.
+
+**3. Direction can dissociate by level (S2298-42, F2298-46).** Parisel, arXiv 2604.19762 (2026-03-26; cited by the
+Voynich target page and record-absent), reports two complementary layers in the manuscript's grapheme sequences: a
+character-level **right-to-left** optimisation in word-internal sequences and a **left-to-right** dependency at word
+boundaries, "a directional dissociation not observed in any of our four comparison languages (English, French,
+Hebrew, Arabic)". A slot-based generator and a Cardan grille fail its four-signature joint criterion across their
+full tested parameter spaces, with the author's own scope statement that untested generator classes are not ruled
+out. For this lane the point is narrow but real: a direction claim is not one number, and a test that pools
+within-unit and boundary transitions can cancel a real dissociation.
+
+**4. A gate with a published false-graduation rate, and "no power" as a verdict (S2298-43, F2298-47).** The
+falsification-first framework (Zenodo preprint, 2026-07-02, methods only) calibrates itself on 500 fabricated-language
+nulls, where its mechanically graded gate graduates 0.6 % (3/500), and demonstrates power by recovering Linear B
+inflection (9/16 affixes above the bigram floor) with the same test that finds nothing on Linear A — then reports the
+Linear A result as *no power* rather than as a negative. Its five outcome classes (null, no-power, supported-structural,
+circular, contamination-sensitive) and its conclusion that "identifiability, rather than corpus size, is the more
+fundamental present constraint" are the published form of the distinction this lane's accepted items keep needing.
+
+**5. A 2026 Linear A programme that separates the system question from the language question (S2298-44, F2298-48).** The `mickenordin/linear-a-collective` README (2026-10-30) is a scaffold, not a result — no corpus imported, knowledge base empty — but it states the position this lane keeps needing: at a script where sign forms transfer from a known syllabary, "what kind of system is this" is settled and only "what language does it encode" is open, with the corpus count itself ranging "several hundred to roughly 1,400 inscriptions depending on counting convention". The Voynich Collective it names as its sibling is **404** at that org (R2298-8), so the bank page's citation of "voynich-collective PR #16" could not be verified from here.
+
+**Screened, no item.** crypto.SE question 44880, *How to break homophonic substitutions and nomenclators with too
+many symbols?* (2017-03-20, record-absent) — its accepted answer's route is the record's own: equi-probable symbols
+do not flatten bigrams, and word-codewords sit between letter frequencies, which is the rationale F2295-1 already
+states, so the thread earns nothing. crypto.SE 117969, *Unclear cipher type in a video game* (2025-10-24), screened
+by title: one game's ciphertext with no inventory, alignment or short-text claim. API queries at 05:04–05:07
+(`homophonic`, `cipher alignment`, `undeciphered`) return no question after the cut, and puzzling.SE's newest `cipher`
+hits are 2026-12-05.
+
+**Index close at 05:07.** ePrint `/complete/` still ends at 2026/3184; arXiv `cs.CR`'s newest submission is still
+2026-12-06T14:50:14Z. **One correction from this pass:** the arXiv API's per-entry `<updated>` field is *not* a
+revision date. For 2608.17096 it read 2026-12-08T05:06:07Z — the query time — while the paper's submission history
+shows only `[v1] Mon, 17 Aug 2026`. A delta sweep that read "updated after the cut" off that field alone would
+report a false in-window paper; the abs page's submission history is the check.
+
 ## Sources (S2298-n)
 
 ▲ = read this step and counted; ○ = re-read of a held body (earns nothing); R = route refusal (earns nothing).
@@ -382,6 +455,8 @@ and, through F2298-37/-38/-39/-41, what the accepted ideas would have to control
 | S2298-33 | `lessthanzero/cipher-lab`: `projects/dagapeyeff/README.md` (the D'Agapeyeff reconstruction) and `cases/CASE-002-dorabella.md` | plaintext editions, the errata ledger, the verification list, and the Dorabella case | 2026-10; read 2026-12-08 | ▲ |
 | S2298-32 | *The mystery of Moustier* (the two cryptograms on the side altars of St Martin's Church, Frasnes-lez-Anvaing), `ciphermysteries.com` PDF | full body, 7 pp. | article 2013-04-02, PDF 2022-04; read 2026-12-08 | ▲ |
 | R2298-7 | `api.semanticscholar.org/graph/v1/paper/DOI:10.1080/01611194.2026.2716121` (the Naibbe rebuttal) | — | 04:31 | `openAccessPdf` CLOSED, `abstract` null |
+| R2298-8 | `api.github.com/repos/SoylentAquamarine/voynich-collective` (repo and PR #16) | — | 05:14 | 404; the bank page's cited reproduction stays unverified; not retried |
+| R2298-9 | `zenodo.org/record/21119212/files/falsification-first.pdf` | — | 05:16 | redirects to `/login/`; not attempted (abstract stands) |
 | R2298-1 | `dblp.org/search/publ/api` | — | 2026-12-08 03:44 | Anubis challenge; not bypassed |
 | R2298-2 | `dspace.ut.ee:443` (two bitstream paths, one landing handle) | — | 03:45 and 04:16 | TCP connect fails after 75 s |
 | R2298-3 | `core.ac.uk/download/745819416.pdf` | — | 04:16 | 403, Cloudflare |
@@ -394,6 +469,12 @@ and, through F2298-37/-38/-39/-41, what the accepted ideas would have to control
 | S2298-37 | `AXIOVEX/glossa-lab` (GitHub): `README.md` status banner and Phase-107/108/109 history; Zenodo `10.5281/zenodo.24376384` (preprint v11) abstract | README head; preprint abstract | repo created 2026-03-31, push 2026-12-08T00:53Z; preprint created 2026-11-19T17:56Z; read 04:52–04:54 | ▲ |
 | S2298-38 | `denoflore/ZFD` (GitHub): `README.md` (23 KB), the audit numbers and the evidence-status section | README head and status section | repo created 2026-02-01, last push 2026-12-08T04:35Z; read 04:53 | ▲ |
 | S2298-39 | Third-pass indexes: ePrint `/complete/`, arXiv (`cs.CR` plus six term queries), Crossref `journals/0161-1194` sorted by created, Zenodo and HAL `cipher` sorted by date, DataCite, both Stack Exchange sites, `histocrypt.org` and the three PhilAI pages | listings and dates | read 04:46–04:55 | ▲ (index) |
+| S2298-40 | `elder-plinius/V3R1T4S`, `bank/targets.json` (6.4 MB, 1,153 targets): entries `cypro-minoan-signary-crossscript` and `voynich-generator-heldout-fingerprints` | both entries in full (statement, success criterion, partial wins, status line) | bank last push 2026-12-07T16:15:33Z; page statuses "as of 2026-10-03"; read 05:05–05:08 | ▲ |
+| S2298-41 | Rozanova & Temerev, *A Glyph Is Not a Letter, a Token Is Not a Word, a Space Is Not a Space: What the Units of Voynichese Are Not*, arXiv 2608.17096v1 | abstract in full; §2.4 (edge-composition null, resampling), §3.2 and §3.9 (edge coupling, Table 7), §3.4 (separator validation), §5.2–5.3 | submitted 2026-08-17; read 05:07–05:09 | ▲ |
+| S2298-42 | Parisel, *Evidence of Layered Positional and Directional Constraints in the Voynich Manuscript: Implications for Cipher-Like Structure*, arXiv 2604.19762 | abstract in full | 2026-03-26; read 05:14 | ▲ |
+| S2298-43 | *Falsification-First Decipherment: A Decontaminated Inference Framework for Testing Undeciphered-Script Claims*, Zenodo `10.5281/zenodo.21119212` | abstract in full (OpenAlex) | deposited 2026-07-02; read 05:13 | ▲ |
+| S2298-44 | `mickenordin/linear-a-collective` — README (9.1 KB) of a 2026 multi-agent Linear A programme, sibling of the Voynich and Rongorongo collectives | README in full; repository metadata | created 2026-10-30T18:32Z, last push 18:43Z; read 05:14–05:15 | ▲ |
+| ○ S2298-24 | Tamburini, *On Automatic Decipherment … Coupled Simulated Annealing*, Frontiers in AI `10.3389/frai.2025.1581129` — named by S2298-40 as CSA_OptMatcher | title match only; the body is held as S2158-24 | 2025-05-30; matched 05:12 | ○ (earns nothing) |
 
 **Read or screened, not counted.** *Keys with nomenclatures in the early modern Europe* (Cryptologia 2022, `10.1080/01611194.2022.2113185`) is the journal version of the study 2295 read as a HistoCrypt 2022 paper (S2295-38), so it is a ○ re-read and earns nothing; its one line — over 1,600 keys from ten countries, with the nomenclature as the growing part — changes nothing I2298-3 does not already assume. *An artificial neural network approach to finding the key length of the Vigenère cipher* (2024) compares an ANN with the index of coincidence and twist algorithms for a known cipher family, which is not the eyes' situation: there the family is given and only the period is unknown. The Naibbe rebuttal is title-only (no abstract served). Screened by title with no item: `Celesteisscool/CipherFlow` (a dCode/CyberChef node-graph mirror), `JoeBoll/session-witness-prior-art` (TLS ciphertext logging), `nitsuah/kryptos` (dependency bump only), `agntn/ciphers` (cipher library), `bumpper/GemaCrypt` (gematria toolkit), `dbourdeau/cyphersolver` #1463 (a specific sign table), the 2022–2023 *Cryptologia* machine and SIGINT history and its reviews, the music-cipher and Ottoman-diplomacy papers, and *A rongorongo-inscribed artifact collected by Pascal Boucher* (an artifact description with no inventory numbers in its abstract).
 
@@ -450,6 +531,11 @@ repository, whose bitstreams are unreachable from here.
 | F2298-41 | **Corpus-level measurements that bound what any label claim can show.** On the Indus corpus (2,270 texts): the two standard editions "read 12.9 % of signs differently (95 % CI 11.1–14.9 %; 14.0 % out of sample)" and one text in three differs somewhere; a random split by object "leaves a near-copy of 37 % of test texts in training even after exact repeats are removed (median of 200 splits; 95 % range 33–42 %)", and of 62 % if exact repeats are not removed; planted-answer controls show that many questions "lie below the detection limit". For the eyes: any label-level claim inherits a transcription-error floor unless the transcription is checked, and a body-held-out split still leaks the shared header, so "held out by body" is not a clean test of a window or positional claim. | S2298-35 |
 | F2298-42 | **A self-auditing 2026 Voynich claim publishes numbers that refuse its own reading.** ZFD reports 621/735 (84.49 %) transcription agreement and 46,578/48,379 (96.28 %) "full-or-partial recipe matches", then states that the score "is unchanged by word-order permutation", that "no comparison survives the subsequent Holm diagnostic", that the corrected seven-language comparison "does not establish a Croatian advantage", and that zero pages meet its confirmed-translation parity gate; blind-decode controls retain 5/5 and 4/5 folios. The transfer is a control this lane should copy: a reading whose score does not move when word order is permuted is a bag-of-labels statistic, and a flat label pool makes that failure automatic. | S2298-38 |
 | F2298-43 | **The field's ceiling argument, in the words of a 2026 programme that applies it to itself.** Its research-state file names the failure it is trying to avoid — "about 60 internal-structure tests on the same ~5,000 texts, which the claim ladder says cannot reach sound values" — and backs the ladder with a coded table of 26 deciphered scripts in which the rule "outside names or values, or a known language plus word division" fits every row where the accounts settle it (24–26 of 26), with Hittite, Meroitic and Northeastern Iberian as counterexamples; the same rule fits 10 of 14 unread scripts, so it is necessary at most. Its own stated odds of success on the data in hand are about 1 %, and only a digraphic find changes them. This is F2295's "ceiling at a label count" reached independently, and it means an internal-structure result at the eyes cannot be a reading however strong its statistic. | S2298-34 |
+| F2298-44 | **Order in an unread text can live entirely at token edges, and the 2026 numbers include a null that tests exactly that.** In the Voynich transliteration the identity of one token predicts the next by under 1 % of token entropy (matched prose, cipher and pseudo-text controls 2–10 %), while the last glyph of one token and the first of the next share **0.2 bits** of mutual information, more than in any prose control; conditional entropy is 2.7 bits against about 3.5 for Latin, Italian and English, too regular for one-to-one substitution. The discriminating test uses two published accounts: Naibbe and a self-citation generator reproduce the low entropy, the unit scale, the weak token order and the null result of a calibrated substitution attack, but neither reproduces the edge coupling (essentially none in Naibbe, whose boundaries "fall between unrelated plaintext chunks") or the hapax-rich vocabulary (41 % and 59–60 % singleton types against 70 %). Its null is stated exactly: "an edge-composition null preserves the observed left-edge and right-edge glyph distributions of each boundary class while breaking their pairing", which asks how much of a boundary score is the marginal preferences at the two edges. Separator validation is folio-held-out (86.7 % sensitivity, 80.1 % specificity, balanced 83.4 %), and the glyph-derived score's correlation with the physical box gap is r = −0.152 and non-monotonic, so the authors decline to call it a calibrated gap predictor. | S2298-41 |
+| F2298-45 | **At the eyes' label count a real script's inventory is edition-dependent, and the published test for merging labels is recurrence, not entropy.** The Cypro-Minoan target page estimates "88 to 112 or more" signs (Donnelly 2025: 112 plus variants) against the 57–70 the record holds from Valério for the same corpus, with 9–11 plausible phonetic values via Linear A/B and the Cypriot syllabary, none definitive, and no authoritative machine-readable corpus (Olivier 2007 and Ferrara 2012-13 are print). Its success criterion for a label-merge is a **≥25 % rise in cross-inscription recurrence** of repeated sign-groups at least 3 long, fixed on ≤70 % of inscriptions and tested on the rest against a matched random-merge null at p < 0.01 after Bonferroni over lengths; its value-transfer arm requires ≥3 sign-groups matching a pre-frozen Cypriot/Ugaritic name list against a phonological-latitude-adjusted random-permutation null. The page also names the matcher for the value-transfer arm — Tamburini's CSA_OptMatcher, 86.3 % on the Cypriot Syllabary/Greek benchmark and never applied to Cypro-Minoan — which is the paper the record holds as S2158-24, so only the benchmark number and the not-yet-applied status are new. | S2298-40 |
+| F2298-46 | **A direction claim has two levels and they can point opposite ways.** In the Voynich grapheme sequences one 2026 study reports a character-level *right-to-left* optimisation inside words and a *left-to-right* dependency at word boundaries, "a directional dissociation not observed in any of our four comparison languages (English, French, Hebrew, Arabic)", and evaluates a slot-based generator and a Cardan grille against a four-signature joint criterion: neither reproduces all four across its full tested parameter space, with the author's explicit scope that untested generator classes are not excluded. The transfer is the design: a single pooled direction statistic can cancel a real dissociation between within-unit and boundary transitions, and a joint signature set is the published form of a direction claim. | S2298-42 |
+| F2298-47 | **A judging instrument can be calibrated, and its published verdicts include "no power" as a distinct outcome.** The falsification-first framework for undeciphered scripts (a methods paper that asserts no decipherment) combines a fabricated-language negative-control family, multiple-comparison deflation, a literature index separating published from not-indexed signs, and pre-registration with a mechanically graded gate; on a tested null the gate's false-graduation rate is **0.6 % (3/500)**, and "the identical morphology test finding no power on Linear A recovers Mycenaean (Linear B) inflection (9/16 affixes above the bigram floor)" — i.e. the same instrument was shown to have power on a known-answer sibling before its Linear A null was reported. Across probes it returns five differentiated outcomes: null, no-power, supported-structural, circular, contamination-sensitive. Its conclusion is the one that bears on this lane: "identifiability, rather than corpus size, is the more fundamental present constraint." | S2298-43 |
+| F2298-48 | **A 2026 programme at a script of the eyes' size separates "what system is this" from "what language does it encode", and its corpus count has the same edition spread as F2298-45.** The Linear A collective (created 2026-10-30, scaffold only, no corpus imported) states that Linear A "starts from a meaningfully more advanced position" because many signs share forms with Linear B, so the central open question is "**not** 'what kind of system is this' (it is accepted as a syllabary closely related to Linear B) but 'what language does it encode'" — with the corpus "several hundred to roughly 1,400 inscriptions depending on counting convention" and the borrowed values themselves uncertain for Linear-A-only signs. Its promotion standard requires explicit alternatives, a predeclared failure condition, reproducible evidence, sensitivity checks and independent adversarial review, and its skeptic role is aimed at "superficially plausible word-matches to almost any target language". For this lane the transfer is the separation: a claim that the eyes' labels are *readable* (a system claim) is a different claim from one that they encode Finnish or English (a language claim), and only the second is what a reading requires. | S2298-44 |
 
 ## Ideas (I2298-n, none tested)
 
@@ -463,8 +549,9 @@ repository, whose bitstreams are unreachable from here.
 | I2298-6 | **The no-repeat rule's *anchor* — a displayed line or the absolute stream — is separable by re-casting the line width, and the field has a worked example.** F2298-34 records a maker's alleged per-line suppression on a 19th-century altar pair, and the way it was argued was to re-cast the same text at 6, 7 and the original line width and watch the repeat count move non-monotonically (seven lines with a repeat at the original width, eleven when re-cast at seven characters, nine at six). I2295-4's window rule predicts a gap floor but cannot tell a displayed-line anchor from a stream anchor, because both produce the same floor; re-casting can. Prediction: the eyes' repeat structure will be invariant under re-casting if the rule is stream-anchored (adjacent only), and will shift at the published row boundaries if it is line-anchored — specifically, repeats will cluster relative to the row starts rather than relative to nothing, and the cluster will move when the row width is changed. A third admissible outcome is a rule anchored on something the text does not expose (a page, a panel, a hand movement), which would look invariant here and must then be argued from the panels rather than from the rows. | F2298-34; I2295-4 | One number per line width: the repeat count and its offset distribution relative to row starts, for the published width and at least two re-castings; a per-line rule moves and a stream rule does not. | 1 (positions only; no key, no search) |
 
 | I2298-7 | **The pool may be mixed at the level of value, not only of "letter or not", and the mixture now has a published test.** I2295-2 asks whether the pool is letter-valued or element-valued; F2298-38 supplies the measurement (stand-alone rate and core composition) and F2298-39 a published instance of a pool that is genuinely both (19 phonemic + 24 logogram values, only 5 resolved without the reading). Prediction: if a subclass of the eyes' labels carries whole-word or element value, those labels will show a *low* count of distinct successors and will recur in a single position class rather than freely; if the pool is letter-valued throughout, distinct-successor counts will be unimodal and no label will be confined to one slot class. A third outcome, which the Indus study's own multiple-testing record makes live, is a pool too small to separate the two shapes at this length, in which case the mixture claim is not testable here and I2295-2 stays open. | F2298-38, F2298-39; I2295-2 | A per-label distinct-successor histogram (one per body, pooled by label), a positional-restriction table, and comparison against the published Indus bands rather than an invented cut. | 1–2 (counts over published positions; no key, no search) |
+| I2298-8 | **The split points can be tested as an *edge-pairing* claim, and the 2026 Voynich body supplies both the statistic and its null.** F2298-44 shows that in an unread text the recoverable order can sit in the coupling between the last glyph of one unit and the first of the next (0.2 bits, above every prose control) while token identity carries under 1 %, and it validates a boundary score with an edge-composition null that keeps the left-edge and right-edge marginals and breaks only their pairing. The eyes publish a fixed first label (66) and splits at 2, 5, 9, 20 and 24, so the pair (last label before a split, label 66 after it) is directly measurable. Prediction: if the splits delimit maker units, that pair will carry mutual information above the product of its two marginals — measured against the edge-composition null — and the excess will be *confined* to split-adjacent pairs, falling to the marginal baseline when the splits are shifted by one position and to nothing when the pairing is permuted. Three outcomes are admissible: coupling at the splits and nowhere else (the splits are unit edges); coupling spread uniformly along the text (the rule is local and the splits are furniture); coupling in one body only (content, not design). The failure to avoid is reading a high pooled MI as edge structure when the marginals alone produce it, which is what the null is for. | F2298-44; I2295-4, I2298-1, I2298-2 | Two numbers per body — edge-pair MI at the published splits and at the two controls (shifted splits, permuted pairing) — plus a within-unit MI for comparison; the *difference* between the split value and the edge-composition null is the claim. | 1 (positions only; no key, no search) |
 
-Seven ideas, none tested. Each is a change to *what a test must satisfy*, which is what this step was asked for.
+Eight ideas, none tested. Each is a change to *what a test must satisfy*, which is what this step was asked for.
 Concretely, three facts the record already holds are the ones the new material moves: F2295-27's *even allocation*
 style (codes spread evenly to make cryptanalysis harder, with usage tallied) gains a decipherability demonstration
 in the Naibbe cipher (F2298-20), so a flat pool is no longer merely a permissible design but a documented one that
@@ -487,6 +574,19 @@ for judging a reading rather than a prediction: the DescryptTool's "stochastic s
 without recorded random seeds" is a practice constraint on any future run, and the record's freeze rules already
 carry it.
 
+**Amendments from the fourth session, carried into the rows above.** (a) I2298-5 must be run twice — once on
+within-unit transitions and once on transitions at the splits and panel breaks — because F2298-46 reports a
+directional dissociation between exactly those two levels in an unread text, and one pooled statistic can cancel a
+real dissociation. (b) I2298-2's boundary score should carry the edge-composition null alongside the interior-shift
+null: F2298-44's null keeps the two edge marginals and breaks only their pairing, which is the difference between
+"the score reads the boundary" and "the score reads which glyphs are common at edges". (c) F2298-45 puts a scope on
+any label-count claim at the eyes: the same small script's inventory is 57–70 in one edition and 88–112 in another,
+and the field's published test for whether two labels are one sign is a recurrence gain against a matched
+merge null — so "83 labels" is an edition fact until a merge test says otherwise, and I2298-7's bands inherit that
+caveat. (d) A null at the eyes on a short corpus is reported as **no power**, not as a negative, per F2298-47's
+outcome classes: the instrument must first recover a known-answer sibling (the owner gate's planted cases are exactly
+that) before its failure on the eyes counts as evidence against a family.
+
 ## Five-line summary
 
 The five and a half hours after the last sweep contained no new paper on any paper index this lane can reach and no
@@ -500,9 +600,13 @@ held: four 2026 *Cryptologia* bodies reached through the journal's year listing,
 (`lessthanzero/cipher-lab`) that states a per-family unicity gate and prints a 61-trial negative campaign on Kryptos
 K4, and the 2026 information-theoretic reconstruction study whose cross-row alignment test is null in three corpora
 while a boundary score transferred between the two faces of the Phaistos Disc recovers 16 of 29 and 20 of 30
-dividers. Seven recorded ideas turn the alignment, positional, residual-class, phase, direction and mixed-pool
+dividers; a fourth reading pass added four more record-absent bodies on the same handles — a Voynich
+unit-statics paper in which the recoverable order sits in 0.2 bits of coupling between the last glyph of one token
+and the first of the next (with the edge-marginal-preserving null that tests it and the two generators that fail it),
+a Voynich paper reporting opposite reading directions inside words and at word boundaries, and a target page for a
+real script whose inventory is 88–112 in one 2025 edition against 57–70 in the record's edition. Seven recorded ideas turn the alignment, positional, residual-class, phase, direction and mixed-pool
 questions into tests with stated nulls or an exact outcome, which is the one thing the accepted 2295 items were
-missing.
+missing; the eighth, added in the fourth pass, turns the split points into an edge-pairing claim with a marginal-preserving null.
 
 ## Clock and limits
 
@@ -546,13 +650,24 @@ missing.
 | `histocrypt.org` (2027 site) and three PhilAI pages | 04:49–04:50 |
 | index closes: ePrint, arXiv ×6, Crossref journal by created, Zenodo, HAL, DataCite, SE | 04:46–04:55 |
 | note amended, pending rows updated, budget check, commit, push | 05:01 |
+| fourth session starts; note, pending rows, receipts and `git log -3` read | 05:02:46 |
+| Stack Exchange queries (`homophonic`, `cipher alignment`, `undeciphered`, puzzling `cipher`); crypto.SE 44880 body and accepted answer | 05:03–05:04 |
+| bank `targets.json` (1,153 targets); Cypro-Minoan and Voynich-generator entries | 05:05–05:07 |
+| index close: ePrint 2026/3184; arXiv `cs.CR` 2026-12-06T14:50:14Z | 05:07:26 |
+| arXiv 2608.17096 abstract and §2.4/3.2/3.4/3.9, §5.2–5.3; submission-history check on the abs page | 05:07–05:09 |
+| OpenAlex lookup of CSA_OptMatcher → held S2158-24 (○); falsification-first preprint abstract; Parisel abstract | 05:12–05:14 |
+| Crossref *Cryptologia* 2027 filter: 0 items; `voynich-collective` search → Linear A collective; its README and metadata; the Voynich sibling 404s (R2298-8) | 05:14:59 |
+| note amended, pending rows updated, budget check | 05:15 |
+| Zenodo PDF for S2298-43: files path redirects to `/login/` (R2298-9, not attempted) | 05:16 |
+| commit amended and pushed | 05:17 |
+| commit and push | 05:15:27 |
 
 **Reading span, measured by the clock: 03:35:40 → 04:16 in the first session (41 min), 04:15:37 → 04:52 in the
-second (37 min, overlapping the first by a minute), and 04:45:22 → 05:01 in the third (16 min), for about
-90 minutes of reading and recording across the step.** The 120-minute floor and the continuation's 110-minute
-target were still not reached, and that is recorded rather than smoothed over. The reason changed with the third
-session: after the first two the pool looked dry because the repository search had used the wrong vocabulary; the
-third session's vocabularies produced four substantive record-absent bodies in ten minutes and then nothing further
-in two re-checks of every index. Padding with closed fields is what the count rule forbids, so the sweep stopped
-when the pool was dry rather than at the clock. The 180-minute hard stop was never approached. Nothing was run; no
-file outside this repository was written.
+second (37 min, overlapping the first by a minute), 04:45:22 → 05:01 in the third (16 min) and 05:02:46 → 05:15 in
+the fourth (12 min), for about 104 minutes of reading and recording across the step.** The 120-minute floor and the
+continuation's 110-minute target were still not reached, and that is recorded rather than smoothed over. The reason
+changed with the third session: after the first two the pool looked dry because the repository search had used the
+wrong vocabulary; the third session's vocabularies produced four substantive record-absent bodies in ten minutes,
+and the fourth, following the reference trail the step names, produced four more in fifteen. Padding with closed
+fields is what the count rule forbids, so the sweep stopped when the pool was dry rather than at the clock. The
+180-minute hard stop was never approached. Nothing was run; no file outside this repository was written.
