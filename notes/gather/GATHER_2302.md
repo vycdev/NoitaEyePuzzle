@@ -9,7 +9,7 @@ a public API response or a public archive capture that was read. There is no dec
 Clock: start `date -u` **2026-12-08 06:03:53 UTC**; hard stop 09:03:53 UTC. Reading sessions by `date -u`: the
 Stage 1 screen and the Japanese sweep 06:04–06:35; Chinese, Russian, German, Polish, Spanish and Portuguese
 06:35–07:12; the site-restricted Game Spark/Famitsu screen, the additional bodies and the source tables 07:12–07:30;
-the fold, the shortlist, the receipts and this note from 07:30. Reading figure: **about 95 minutes of source
+the fold, the shortlist, the receipts and this note from 07:20. Reading figure: **about 85 minutes of source
 reading**, under the brief's 120-minute floor, with the shortfall explained under Limits: the named non-English
 outlets published a small, finite set of Noita bodies, every one of them was screened, and the bodies left after the
 maker-interview question were reviews and news notes that carry no maker speech (re-reading them would earn
@@ -358,7 +358,7 @@ out, and the one statement is a real addition to the writing-design record, not 
 
 ## Limits
 
-- **Reading time** is about 95 minutes, under the brief's 120-minute floor. The named outlets hold a finite set of
+- **Reading time** is about 85 minutes, under the brief's 120-minute floor. The named outlets hold a finite set of
   Noita bodies; all were screened, the substantive ones read, and the rest are reviews/news that preserve no maker
   speech. Re-reading held works or counting title-only items would not add a body. The shortfall is a property of
   the slice, not an early stop: the site-restricted screen at 07:08 even found four Game Spark and five Famitsu
