@@ -83,8 +83,9 @@ is thin *in evidence*: only about fifteen of the 136 report a measurement of the
 definitions, nulls, provenance or ideas.
 
 One finding worth recording separately: `DEV_STATEMENTS.md` has **nothing** on either half — no
-developer statement mentions repeats, doubles, trigrams, orientations or an 83-label inventory.
-Everything the record holds is our own measurement or a community/lab claim quoted in a gather note.
+developer statement mentions repeats, doubles, trigrams, orientations or an 83-label inventory
+(the continuation re-checked the file: its only two hits for repeat/double concern repeated web
+requests, and it has none for trigram or orientation). Everything the record holds is our own measurement or a community/lab claim quoted in a gather note.
 
 ## Stage 2 — the merged claims (full table in `merged_claims.tsv`)
 
