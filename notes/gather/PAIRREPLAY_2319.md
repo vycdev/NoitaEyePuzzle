@@ -4,7 +4,9 @@ Step 2319, 2026-12-08. Tool only: **0 sources, 0 information items, 0 ideas**.
 Start 16:05:38 UTC; a second pass ran 16:24–16:41 UTC in the same step, reading
 the three named files only for their field schemas and adding the checks in
 "Second pass" below; a third pass ran 16:39–16:52 UTC, re-ran every committed
-runner and added the randomised and mutation controls. This is a build-and-record
+runner and added the randomised and mutation controls; a fifth pass
+(17:10–17:30 UTC) added the frozen-receipt pins and the real-target stop rule.
+This is a build-and-record
 step: no reading floor, no fit, no
 Eye file opened, no count taken on any Eye-derived file. The only real inputs
 read are the two frozen receipts and the build specification that names them
@@ -360,8 +362,9 @@ trigram table was opened, hashed or passed to the program.
 receipt-geometry rehearsals with invented labels, 160 randomised differential
 cases, 3 mutant runs of that suite (480 further program invocations), 3
 full-scale CSV loader cases (R2–R4), and 2 independent arithmetic passes over
-the two receipts. All 205 committed checks PASS, and the four runners were re-run from the committed files in the third
-pass with unchanged tables. 0 Eye files opened (the body path in stage 4 was
+the two receipts, plus 8 pin/stop checks in the fifth pass (`pins_2319.tsv`). All 213
+committed checks PASS, and the four runners were re-run from the committed files in the third
+pass, and again at HEAD in the fifth pass, with unchanged tables. 0 Eye files opened (the body path in stage 4 was
 checked by `git ls-files` name listing only), 0 network requests, 0 statistics
 about the puzzle. The program and the checker remain **unproven on real data**.
 All writes are repository-local; run outputs went under the ignored
@@ -405,3 +408,37 @@ close is correct at that point. Every place the step permits has been read (the 
 and the two receipts, quoted above), so the step closes here rather than opening
 files it forbids. The one command above has not been run and the program remains
 **unproven on real data**.
+
+## Fifth pass (17:10–17:30 UTC): frozen-input pins and the stop rule at real targets
+
+The last thing the authorised run depends on besides the bodies is that the two
+receipt files are still the frozen ones. `pin_and_stop_2319.py` checks that and the
+stop rule, and reads no body file. `pins_2319.tsv`, all eight rows PASS:
+
+| check | expected | observed |
+|---|---|---|
+| `results/fixsize_2041_20261128/STAGE0.json` blob | `1597835cf11a` (step-2316 manifest row) | `1597835cf11a` |
+| `results/windowimply_2013_20261128/STAGE0.json` blob | `a522dcd9e9dc` | `a522dcd9e9dc` |
+| body file manifest row | listed, not opened | listed; `git hash-object` never run on it |
+| replay with invented labels, exact authorised flags | exit 0 | exit 0 |
+| checker on that 246-row table and both real receipts | accepted | exit 0, `TARGET OK` |
+| the same table with one row dropped (245) | exit 2 naming both targets | exit 2, `table has 245 rows, target A is 246; table has 245 rows, target B is 246` |
+| both receipt files after the two checker runs | byte-identical | SHA-256 unchanged |
+
+So the stop rule is now exercised against the real targets, not only invented ones:
+a one-row error is caught by the receipt numbers themselves, and the receipts are
+untouched by a failed check. The pins tie the authorised command to the geometry the
+step-2316 record froze, so a drifting receipt is a stop before any body is read.
+
+Re-running all six earlier runners at HEAD (`run_planted_2319.py`, `run_shapes_2319.py`,
+`run_targets_2319.py`, `run_csv_rehearsal_2319.py`, `run_property_2319.py`,
+`receipt_arith_2319.py`) reproduced every table byte for byte — `git status` shows no
+change to `controls.tsv`, `audit.tsv`, `controls_property_2319.tsv`,
+`controls_extra_2319.tsv`, `controls_targets_2319.tsv`, `controls_csv_2319.tsv` or
+`receipt_arith_2319.tsv`. Greps re-run over `pairreplay.py` and `planted/` return 0
+hits for 83, 1027/1,027, 246, `ngraham`, `data/raw`, `data/derived`, `messages.json`,
+`trigrams`, `East`, `West` and `canonical_stream`. The `__pycache__` and
+`generated/` scratch were deleted before this commit; nothing under `generated/` is
+referenced by a committed table.
+
+Files added in this pass: `pin_and_stop_2319.py`, `pins_2319.tsv`.
