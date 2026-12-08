@@ -1,0 +1,12 @@
+check	file	value	result
+G0	notes/pending/step2313_IDEAS_ROWS.md	grep -cF '## Iteration 2313 result' = 3 (anchored '^## Iteration 2313 result$' = 1)	PASS (non-zero; gate stops only on 0)
+G1	notes/pending/step2313_IDEAS_ROWS.md	row lines '^| *I[0-9]' = 0; table-row lines '^|' = 0	PASS (no row ids to take; nothing to mistitle)
+G2	notes/pending/step2313_IDEAS_ROWS.md	owning step would be 2313 (no rows)	PASS (vacuous)
+G3	notes/pending/step2313_IDEAS_ROWS.md	one pending file, folded by deletion	PASS
+G4	notes/pending/step2313_IDEAS_ROWS.md	notes/gather/GATHER_2313.md absent; no row cites a note	PASS (vacuous)
+G5	notes/pending/step2313_IDEAS_ROWS.md	no destination heading needed (zero rows)	PASS (vacuous)
+G6	notes/pending/step2313_IDEAS_ROWS.md	## Iteration 2313 result exists; no rows carry a verdict	PASS (vacuous)
+G7	notes/pending/step2313_IDEAS_ROWS.md	no ids to test for duplicates	PASS (vacuous)
+G8	notes/pending/step2313_IDEAS_ROWS.md	no destination table written	PASS (vacuous)
+G9	notes/pending/step2313_IDEAS_ROWS.md	filed by id: nothing filed	PASS (vacuous)
+G10	notes/pending/step2313_IDEAS_ROWS.md	re-ran G1-G9 after deletion; notes/pending/ holds 0 files	PASS

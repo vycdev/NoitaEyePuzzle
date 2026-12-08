@@ -28,7 +28,7 @@ that paragraph was written, and the cell now carries it. The 2308 removals stand
 13. **I2256-1** — 45 min, descriptive. A mark pool skews and a script stays flat, so the shape-frequency profile is a system fingerprint.
 14. **I2280-7** — 45 min, positions only. A check covers a declared subset: an exact relation on a named subset that fails after relabelling.
 15. **I2292-2** — under 1 h, one positional pass. The labels flanking the head should be ones occurring nowhere else if the head is a boundary.
-16. **I2298-8** — unpriced; about 1 h by this step's estimate. Edge-pair mutual information at the splits against a null keeping both marginals, the sharpest split test.
+16. **I2298-8** — 1 h, its own gather row's printed cost (repriced at step 2318; previously unpriced). Edge-pair mutual information at the splits against a null keeping both marginals, the sharpest split test.
 17. **I2301-9** — 1 h, positions only. Successor dependence of the first label against a within-body shuffle, the sharpest form of the head question.
 18. **I2292-6** — 1 h, one label-frequency count plus a partner-pair check. Rotation versus lazy habit, read off the head label's rate.
 19. **I2292-1** — 1 h for the positional pass, images deferred. The head as a fixed table entry with a reserved class; it waits on I2305-1's census.

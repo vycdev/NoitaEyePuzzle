@@ -1,0 +1,605 @@
+id	nfields	class	cost_cell
+I2309-1	7	time	30–45 min
+I2309-2	7	time	15–30 min
+I2309-TC	7	time	2–4 h
+I2301-2	7	time	1 h, positions only
+I2301-3	7	time	1 h
+I2301-4	7	time	1–2 h
+I2301-5	7	time	1 h
+I2301-6	7	time	1 h, positions only
+I2301-7	7	time	1 h
+I2301-8	7	time	1 h
+I2301-9	7	time	1 h, positions only
+I2301-12	7	time	2 h once a reading exists
+I2301-13	7	time	1–2 h
+I2301-14	7	time	1 h
+I2301-16	7	time	1 h, image work deferred
+I2301-18	7	time	30–45 min, positions only
+I2301-19	7	time	1 h
+I2303-1	7	time	1.5 h, receipts exist
+I2303-2	7	time	45 min, published cells only
+I2303-3	7	time	30 min, coordinates published
+I2303-4	7	time	90 min
+I2304-1	7	bookkeeping	bookkeeping
+I2304-2	7	bookkeeping	bookkeeping, published counts
+I2304-3	7	bookkeeping	bookkeeping
+I2304-4	7	bookkeeping	bookkeeping
+I2304-5	7	bookkeeping	bookkeeping
+I2304-6	7	bookkeeping	bookkeeping
+I2304-7	7	bookkeeping	bookkeeping
+I2304-8	7	bookkeeping	bookkeeping
+I2304-9	7	bookkeeping	bookkeeping, published counts
+I2304-10	7	bookkeeping	bookkeeping
+I2305-1	7	time	20 min, published positions only
+I2305-2	7	time	30 min once a candidate list is frozen
+I2305-3	7	time	20 min, published positions only
+I2305-4	7	time	40 min, published images only
+I2305-5	7	time	40 min, published positions only, with a c0-label shuffle control
+I2306-SYN	6	bookkeeping	bookkeeping
+I2297-1	7	nonprice	unpriced (positions only)
+I2297-2	7	nonprice	unpriced (positions only)
+I2297-3	7	nonprice	unpriced (positions only)
+I2297-4	7	nonprice	unpriced (positions only)
+I2297-5	7	nonprice	unpriced (positions only)
+I2298-1	7	time	2 h (cost from its own gather row, step 2318)
+I2298-2	7	time	2–3 h (cost from its own gather row, step 2318)
+I2298-3	7	time	1 h (cost from its own gather row, step 2318)
+I2298-4	7	time	2 h (its own gather row's printed cost: "2 (equations over published positions; no key, no search)"). Pointer (step 2315): this row tests window phases, not a label colouring, and it is not the carrier of the panel check (that is `I2309-TC`).
+I2298-6	7	time	1 h (cost from its own gather row, step 2318)
+I2298-5	7	time	1–2 h (cost from its own gather row, step 2318)
+I2298-7	7	time	1–2 h (cost from its own gather row, step 2318)
+I2298-8	7	time	1 h (cost from its own gather row, step 2318)
+I2300-2	7	nonprice	unpriced (positions only)
+I2300-3	7	nonprice	unpriced (positions only)
+I2300-5	7	nonprice	unpriced (making side)
+I2302-1	7	time	30 min (position-only census; shuffled-panel null; start-of-panel labels as control)
+I2294-1	7	time	20 min: rank the nine and count ascending runs against all 9! orders
+I2294-2	7	time	10 min: read four cells
+I2294-3	7	time	15 min: four cells against four repeat sets
+I2294-5	7	time	2 h: tabulate countable Wall features by panel
+I2294-6	7	time	30 min: first and repeat positions, panel by panel
+I2295-2	7	time	45 min: analytic, no key
+I2295-3	7	time	1 h: label-frequency and neighbour pass
+I2295-4	7	time	30 min: gap histogram against a shuffled pool
+I2295-5	7	time	1 h once a reading exists
+I2292-1	7	time	Positional pass (a) on published positions, about 1 h, plus optional (b) a base-and-mark inventory, 2–4 h of image work. No key, no search.
+I2292-2	7	time	One positional pass on the published transcription against the no-double null. Under 1 h.
+I2292-3	7	time	Image work: base-plus-mark decomposition for head and body labels. 2–4 h.
+I2292-6	7	time	One count of label frequencies on the published positions plus the partner-pair check, about 1 h. No key, no search.
+I2292-8	7	time	Image work plus a positional pass, 2–4 h, needs a transcription-to-shape map.
+I2292-9	7	time	Positional pass for singleton and single-document labels, about 1 h, plus the graphic comparison costed for I2292-1.
+I2288-1	7	time	2 h, template crib over positions 18–30 with a word-boundary constraint; no key
+I2288-2	7	time	1 h, needs a frozen counting rule first
+I2288-5	7	time	45 min, positions only
+I2288-6	7	time	2 h, no key
+I2288-7	7	time	30 min, needs an image read (forbidden here)
+I2288-8	7	time	45 min, a count
+I2288-9	7	time	45 min
+I2289-1	7	time	1 h, synthetic plants first, no key
+I2289-2	7	time	about a day
+I2289-4	7	time	1 h, membership/rank count
+I2289-6	7	time	under 1 h
+I2289-7	7	time	under 1 h, permuted cut positions as null
+I2289-8	7	time	about 1 h
+I2290-7	7	bookkeeping	bookkeeping, no fitting
+I2290-8	7	bookkeeping	bookkeeping, no fitting
+I2290-9	7	time	shape and placement bookkeeping only; no fitting, no counts at 83, 1,027 or the window lengths; 45 min (cost from its own gather row, step 2318)
+I2290-10	7	time	shape and placement bookkeeping only; no fitting and no counts at 83, 1,027, the window lengths or the panel counts; 1 h (cost from its own gather row, step 2318)
+I2291-2	7	time	20 min against an existing candidate text, positions only
+I2285-1	7	time	30 min, positions only
+I2285-2	7	time	30 min, positions only
+I2285-3	7	time	45 min, positions only
+I2285-4	7	time	1 h, positions only
+I2285-5	7	time	45 min, positions only
+I2285-6	7	time	30 min, positions only
+I2285-7	7	time	45 min, positions only
+I2285-8	7	time	45 min, positions only
+I2285-9	7	time	45 min, positions only
+I2285-10	7	time	45 min, positions only
+I2283-1	7	time	20 min, published positions only
+I2284-1	7	time	20 min, published positions and transcription only; no images
+I2284-2	7	time	30 min, published positions only
+I2284-3	7	time	25 min, published positions and counts only; no images
+I2284-4	7	time	20 min, published positions and counts only; no images, no scoring
+I2280-7	7	time	45 min, published positions only
+I2281-1	7	time	45 min, positions and counts only
+I2281-2	7	time	1 h, positions only
+I2281-3	7	time	45 min, counts only
+I2281-4	7	time	1 h, positions only
+I2281-5	7	time	30 min, published positions only
+I2281-6	7	time	1 h, positions only, no scoring
+I2281-7	7	time	45 min, lengths and counts only
+I2281-8	7	time	30 min, published lengths only
+I2281-9	7	time	25 min, published positions only
+I2281-10	7	time	1 h, published positions only
+I2281-11	7	time	45 min, published positions only; no scoring
+I2281-12	7	time	1 h, published positions only; no scoring
+I2281-13	7	time	45 min, published positions only; no scoring
+I2278-1	7	time	30 min, positions and lengths only
+I2278-2	7	time	25 min, positions only
+I2278-4	7	time	20 min, positions only
+I2278-3	7	time	30 min, published positions and types only
+I2278-5	7	time	25 min, positions only
+I2278-6	7	time	45 min, positions only
+I2278-7	7	time	30 min, positions only
+I2278-8	7	time	30 min, published positions only
+I2278-9	7	time	25 min, positions and lengths only, order as published
+I2277-4	7	nonprice	One modular comparison per copy, unevaluated
+I2277-10	7	nonprice	One multiplicity count at the first non-shared position
+I2282-1	7	time	45 min, published positions only
+I2282-2	7	time	1–2 h, published positions and glyph classes only
+I2282-4	7	time	1 h, published positions only
+I2282-6	7	time	1 h, published positions only
+I2279-2	7	time	45 min, published positions only
+I2276-1	7	time	45 min, positions and types only
+I2276-2	7	time	30 min, positions only
+I2276-3	7	time	45 min plus a declared permutation search
+I2276-10	7	time	30 min, positions only
+I2276-12	7	time	35 min, positions only
+I2276-13	7	time	30 min, published positions only
+I2276-14	7	time	40 min, positions only
+I2274-1	7	time	30 min, positions and types only
+I2274-5	7	time	45 min, positions only
+I2274-18	7	time	45 min, positions only
+I2274-19	7	time	45 min, positions only, deferred
+I2274-20	7	time	45 min, published images only, deferred
+I2274-24	7	time	1 h, positions only
+I2275-7	7	time	45 min, in-game panel text and published positions
+I2275-8	7	time	30 min, positions only
+I2275-14	7	time	20 min, published frequencies only
+I2273-1	7	time	45 min, declared positions only
+I2273-2	7	time	1 h, positions only, no scoring
+I2273-4	7	time	1 h, positions only
+I2273-5	7	time	30 min, positions only
+I2273-9	7	time	1 h, positions only
+I2273-11	7	time	45 min, declared positions only
+I2273-12	7	time	1 h, positions only
+I2273-13	7	time	1 h, positions only
+I2273-15	7	time	45 min, declared positions only
+I2270-1	7	time	1 h, published maps only
+I2270-3	7	time	2 h
+I2270-4	7	time	1 h
+I2270-5	7	time	2 h
+I2270-6	7	time	2 h
+I2270-8	7	time	1 h
+I2270-10	7	time	2 h
+I2271-1	7	time	2 h, positions and types
+I2271-2	7	time	1.5 h, positions only
+I2271-3	7	time	1 h, positions only
+I2271-4	7	time	1 h, positions only
+I2271-5	7	time	1.5 h, positions only
+I2271-6	7	time	2 h, positions and types
+I2271-8	7	time	30 min, positions only
+I2271-9	7	time	1 h, positions only
+I2271-10	7	time	1 h, positions only
+I2271-12	7	time	1.5 h, positions only
+I2271-13	7	time	1.5 h, positions only
+I2272-1	7	time	1–2 h, published counts only
+I2272-2	7	time	2–3 h, census against matched synthetics
+I2272-3	7	time	3–4 h
+I2272-4	7	time	3–4 h, synthetic first
+I2272-5	7	time	2 h
+I2272-6	7	time	3 h, synthetic first
+I2272-7	7	time	1 h, position counts only
+I2272-9	7	time	1 h to tabulate; 2 h on synthetics
+I2272-10	7	time	2–3 h, synthetic first
+I2272-11	7	time	2 h, three synthetic corpora
+I2272-12	7	time	2 h, synthetics
+I2266-1	7	time	2 h, glyph types only
+I2266-2	7	time	2 h, positions and types
+I2266-3	7	time	2.5 h, positions only
+I2266-4	7	time	1.5 h, positions only
+I2266-6	7	time	2 h, published sequences
+I2266-7	7	time	2.5 h, positions only
+I2266-8	7	time	3 h, positions only
+I2266-9	7	time	2 h, positions and types
+I2266-11	7	time	1.5 h, positions and frequencies
+I2266-12	7	time	2 h, positions only
+I2266-13	7	time	1.5 h, positions only
+I2266-14	7	time	1 h, positions only
+I2266-15	7	time	1.5 h, positions only
+I2266-16	7	time	1.5 h, positions only
+I2266-17	7	time	1.5 h, positions only
+I2266-19	7	time	1.5 h, positions only
+I2266-20	7	time	1.5 h, positions and types
+I2266-23	7	time	1.5 h, positions and types
+I2267-1	7	time	1–2 h, bookkeeping on the published window maps; record only (cost from its own gather row, step 2318)
+I2267-2	7	time	1 h, bookkeeping (cost from its own gather row, step 2318)
+I2267-3	7	time	1 h (cost from its own gather row, step 2318)
+I2267-4	7	time	1–2 h, published maps only (cost from its own gather row, step 2318)
+I2267-5	7	time	45 min (cost from its own gather row, step 2318)
+I2267-6	7	time	1–2 h (cost from its own gather row, step 2318)
+I2267-7	7	time	1 h, shape-only, no naming (cost from its own gather row, step 2318)
+I2267-8	7	time	2 h, bookkeeping on published maps (cost from its own gather row, step 2318)
+I2267-9	7	time	1–2 h (cost from its own gather row, step 2318)
+I2267-10	7	time	45 min (cost from its own gather row, step 2318)
+I2267-11	7	time	1–2 h (cost from its own gather row, step 2318)
+I2267-12	7	time	2–3 h, published windows only (cost from its own gather row, step 2318)
+I2267-13	7	time	1 h, bookkeeping (cost from its own gather row, step 2318)
+I2267-14	7	nonprice	see note
+I2269-1	7	time	2 h, existing alignments
+I2269-2	7	time	2 h, no fit
+I2269-3	7	time	2.5 h, infer maps
+I2269-4	7	time	2 h, period scan
+I2269-5	7	time	2 h, cycle census
+I2263-1	7	time	2 h, shape descriptions under a new authorisation
+I2263-2	7	time	1.5 h, literature and record only
+I2263-3	7	time	2 h, shape descriptions only
+I2263-8	7	time	2.5 h, declared facts
+I2263-9	7	time	2 h, shape descriptions
+I2263-10	7	time	2 h, facts and positions
+I2263-13	7	time	1.5 h, declared facts
+I2263-14	7	time	1 h, declared counts
+I2263-19	7	time	2 h, record and positions
+I2263-20	7	time	1.5 h, declared facts
+I2263-22	7	time	1.5 h, declared facts
+I2263-23	7	time	1 h, declared counts
+I2263-24	7	time	1 h, declared counts
+I2263-26	7	time	2 h, record only
+I2263-27	7	time	1 h, declared positions
+I2263-29	7	time	1 h, declared facts
+I2264-1	7	time	2–3 h, synthetic only
+I2264-3	7	time	3 h
+I2264-4	7	time	2 h
+I2264-6	7	time	2 h
+I2264-10	7	time	1 h
+I2264-11	7	time	2 h
+I2264-12	7	time	1 h, argument only
+I2264-13	7	time	2 h
+I2264-14	7	time	2 h
+I2264-15	7	time	1 h, formula not evaluated
+I2264-16	7	time	2 h
+I2264-18	7	time	3 h
+I2264-19	7	time	2 h
+I2264-20	7	time	1.5 h
+I2264-21	7	time	2 h
+I2264-22	7	time	2 h
+I2265-1	7	time	45–60 min, public cover images, shape-only
+I2265-4	7	time	60 min, reading only
+I2265-5	7	time	60 min, words only
+I2265-8	7	time	30–45 min, public cover images, shape-only, no counts
+I2261-1	7	time	2 h
+I2261-5	7	time	2 h
+I2261-8	7	time	1 h
+I2261-9	7	time	1.5 h
+I2261-11	7	time	2 h
+I2261-13	7	time	1.5 h
+I2261-15	7	time	1 h
+I2261-18	7	time	1 h
+I2261-20	7	time	2 h
+I2261-21	7	time	1.5 h
+I2261-22	7	time	1.5 h
+I2261-25	7	time	1 h
+I2261-27	7	time	1 h
+I2261-29	7	time	45 min
+I2261-31	7	time	1 h
+I2260-1	7	time	2 h, including tiny plants (cost from its own gather row, step 2318)
+I2260-2	7	time	2 h (cost from its own gather row, step 2318)
+I2260-4	7	time	1 h (cost from its own gather row, step 2318)
+I2260-5	7	time	2 h (cost from its own gather row, step 2318)
+I2260-6	7	time	2 h (cost from its own gather row, step 2318)
+I2260-7	7	time	1 h (cost from its own gather row, step 2318)
+I2260-8	7	time	2 h, including tiny plants (cost from its own gather row, step 2318)
+I2260-9	7	time	2 h, tiny plants (cost from its own gather row, step 2318)
+I2260-11	7	time	1–2 h, tiny plants only (cost from its own gather row, step 2318)
+I2260-12	7	time	2 h, tiny plants (cost from its own gather row, step 2318)
+I2260-13	7	time	2 h, tiny plants (cost from its own gather row, step 2318)
+I2260-14	7	time	2 h, tiny plants (cost from its own gather row, step 2318)
+I2262-1	7	time	45–60 min
+I2262-2	7	time	45 min
+I2262-4	7	time	45 min
+I2262-5	7	time	45 min
+I2262-9	7	time	30 min
+I2257-1	6	time	Synthetic plants then read-only offset comparison; 1–2 h
+I2257-2	6	bookkeeping	Bookkeeping over published alignments; 45 min
+I2257-5	6	time	Synthetic dinome plants at the eyes' length; 1 h
+I2257-6	6	time	Synthetic fixed-gear plants then a read-only tally; 1 h
+I2257-7	6	time	Interval-pattern matching on a declared word list; 45 min
+I2257-9	6	time	Conditional distributions with volume checks and nulls; 1–2 h
+I2257-10	6	bookkeeping	Bookkeeping; 45 min
+I2257-11	6	time	Declared pairs with matched shuffles; 1 h
+I2257-12	6	time	Declared menu, phases and nulls; 1–2 h
+I2257-13	6	time	Synthetic fixed-gear plants then a read-only tally; 1 h
+I2257-14	6	bookkeeping	Bookkeeping with matched shuffles; 1 h
+I2257-15	6	bookkeeping	Bookkeeping on a declared menu; 1–2 h
+I2257-16	6	bookkeeping	Bookkeeping; 1 h
+I2257-17	6	bookkeeping	Bookkeeping on a declared menu; 1 h
+I2257-18	6	time	Synthetic plants first, then bookkeeping; 1–2 h
+I2258-1	6	time	15 min
+I2258-2	6	time	60–90 min
+I2259-1	7	time	1–2 h, reading only
+I2259-2	7	time	1–2 h, naming-free
+I2259-3	7	time	30–45 min, reading only
+I2259-4	7	time	1 h, bookkeeping
+I2259-6	7	time	1 h, design reading
+I2259-8	7	time	30 min, bookkeeping
+I2259-10	7	time	45 min, reading only
+I2259-11	7	time	45 min, reading only
+I2259-13	7	time	45 min, reading only
+I2259-15	7	time	1–2 h, reading only
+I2259-16	7	time	30–45 min, reading only
+I2259-18	7	time	45 min, reading only
+I2259-19	7	time	30–45 min, shape-only
+I2256-1	7	time	45 min, descriptive
+I2256-2	7	time	30–45 min, naming-free
+I2256-3	7	time	1–2 h, shape-only
+I2256-5	7	time	1 h, synthetic null
+I2256-6	7	time	1 h, naming-free
+I2256-7	7	time	45 min, reading only
+I2256-8	7	time	1 h
+I2256-15	7	time	1 h, with null
+I2255-4	7	time	1 h, synthetic calibration (cost from its own gather row, step 2318)
+I2255-8	7	time	1 h (cost from its own gather row, step 2318)
+I2255-9	7	time	1–2 h, exact-equality statistic only (cost from its own gather row, step 2318)
+I2255-10	7	time	1 h (cost from its own gather row, step 2318)
+I2255-14	7	time	1–2 h (cost from its own gather row, step 2318)
+I2255-15	7	time	1–2 h, synthetic only (cost from its own gather row, step 2318)
+I2255-16	7	time	1 h (cost from its own gather row, step 2318)
+I2255-17	7	time	2 h, synthetic only (cost from its own gather row, step 2318)
+I2255-18	7	time	1–2 h, synthetic only (cost from its own gather row, step 2318)
+I2255-20	7	time	1–2 h, reuses existing scored outputs, no new solver (cost from its own gather row, step 2318)
+I2255-21	7	time	1 h (cost from its own gather row, step 2318)
+I2255-22	7	time	1 h (cost from its own gather row, step 2318)
+I2250-1	7	time	45 min
+I2250-2	7	time	1 h
+I2250-3	7	time	1 h, needs a segmenter
+I2250-4	7	time	45 min
+I2250-5	7	time	30 min
+I2250-9	7	time	30 min
+I2250-10	7	time	45 min
+I2250-11	7	time	30 min
+I2245-1	7	time	1 h
+I2245-2	7	time	1.5 h
+I2245-3	7	time	2 h
+I2245-4	7	time	2 h
+I2245-5	7	time	2 h
+I2245-6	7	time	45 min
+I2245-7	7	time	2 h
+I2245-9	7	time	30 min
+I2245-11	7	time	2 h
+I2245-14	7	time	1.5 h
+I2245-17	7	time	2 h
+I2245-19	7	time	1 h
+I2245-21	7	time	2 h
+I2245-23	7	time	1.5 h
+I2245-25	7	time	2 h
+I2245-26	7	time	1 h
+I2245-27	7	time	1.5 h
+I2245-28	7	time	1 h
+I2245-29	7	time	20 min, read-only
+I2245-31	7	time	60 min, read-only, arithmetic only
+I2246-1	7	time	25 min, naming-free, no solver
+I2246-2	7	time	45–60 min
+I2246-3	7	time	half a day, own freeze
+I2246-4	7	time	30 min
+I2246-5	7	time	30 min, no run
+I2246-14	7	time	3–5 h, CSP
+I2246-15	7	time	25–30 min, naming-free
+I2246-16	7	time	2–3 h
+I2246-20	7	time	30 min per fit
+I2247-1	5	empty	
+I2247-3	5	empty	
+I2247-4	5	empty	
+I2247-5	5	empty	
+I2247-6	5	empty	
+I2248-1	7	time	45 min
+I2248-2	7	time	1 h
+I2248-3	7	time	1 h
+I2248-5	7	time	30 min (reading only)
+I2248-6	7	time	45 min
+I2248-7	7	time	1 h
+I2248-8	7	time	1–2 h
+I2248-9	7	time	45 min
+I2248-10	7	time	30–45 min
+I2248-11	7	time	45 min
+I2248-13	7	time	15–20 min, arithmetic on published pairs
+I2249-1	7	time	3–5 h
+I2249-3	7	time	4–6 h
+I2249-5	7	time	2 h
+I2249-6	7	time	2–3 h
+I2249-7	7	time	1.5–2 h
+I2249-8	7	time	3 h
+I2249-9	7	time	2–3 h
+I2249-10	7	time	2 h
+I2249-12	7	time	1.5–2 h
+I2249-13	7	time	1 h
+I2249-14	7	time	1.5–2 h
+I2251-1	7	time	45 min *(est.)*
+I2251-2	7	time	1 h *(est.)*
+I2251-3	7	time	30 min *(est.)*
+I2251-4	7	time	30 min *(est.)*
+I2251-7	7	time	45 min *(est.)*
+I2251-8	7	time	30 min *(est.)*
+I2251-9	7	time	1 h *(est.)*
+I2251-10	7	time	1 h *(est.)*
+I2251-11	7	time	30 min *(est.)*
+I2251-12	7	time	1–2 h *(est.)*
+I2251-13	7	time	1 h *(est.)*
+I2251-15	7	time	~20 min
+I2251-19	7	time	~45 min
+I2252-2	7	time	written argument, 30 min
+I2252-10	7	nonprice	written argument only
+I2253-1	7	time	1–2 h, formula and cost only
+I2253-2	7	time	1–2 h, with matched prose and verse nulls
+I2253-4	7	time	1 h, reading and re-framing
+I2253-6	7	time	1 h, re-tagging published proposals
+I2253-9	7	time	30–45 min, reading only
+I2253-11	7	time	30–45 min, re-reading proposals
+I2253-12	7	time	45 min, reading only
+I2253-13	7	time	45 min, reading and design only
+I2243-1	7	time	90 min, no solver
+I2243-2	7	time	45 min
+I2243-3	7	time	60 min
+I2243-4	7	time	75 min
+I2243-5	7	time	90 min
+I2244-1	7	time	2–3 h
+I2244-2	7	time	1–2 h
+I2244-3	7	time	1 h
+I2244-4	7	time	45 min
+I2244-5	7	time	1 h
+I2244-6	7	time	2–3 h
+I2244-7	7	time	1–2 h
+I2244-8	7	time	2 h
+I2244-9	7	time	1–2 h
+I2244-10	7	time	2 h
+I2244-11	7	time	1–2 h
+I2244-12	7	time	1–2 h
+I2244-15	7	time	1–2 h
+I2244-16	7	time	1 h
+I2244-18	7	time	2–3 h
+I2247-1	7	time	3–4 h, needs its own freeze
+I2247-2	7	time	90 min, needs one declared naming
+I2247-3	7	time	30 min, no naming
+I2247-4	7	time	45 min, no naming
+I2247-5	7	time	2 h, needs one declared naming
+I2247-6	7	time	1–2 h, needs its own freeze
+I2247-7	7	time	30 min, no naming
+I2247-8	7	time	30 min, no naming
+I2241-1	7	time	30 min with the owner's game; no extraction
+I2241-2	7	time	3 h; needs two dated builds and owner data approval
+I2241-3	7	time	2 h; two pinned executables, no game launch
+I2241-4	7	time	30 min with the owner's shipped folder
+I2241-5	7	time	1 h with the owner's game
+I2239-1	8	time	Frozen 900 s rerun on `SOFTWINDOW_20261128.md:21` subsets
+I2239-2	8	nonprice	Propagate the 246 ties with no deck and no move
+I2239-3	8	nonprice	Exhaustive generator check with opening tree and no doubles
+I2239-4	8	nonprice	Small exhaustive search over nine-leaf trees
+I2239-5	8	nonprice	Add suffix propagation to the 2029 bombe
+I2239-6	8	nonprice	Extend the frozen 1..6 scan (34^7 ≈ 5.3×10¹⁰ nodes with the same pruning)
+I2239-7	8	nonprice	SAT/ILP over the 18 saved maps
+I2239-8	8	nonprice	Source-only prediction then encryption
+I2239-9	8	nonprice	Count forced reset coordinates on retained sheets
+I2239-10	8	nonprice	Small DP over all compatible covers
+I2239-11	8	nonprice	New generator, same sheets, same ladder
+I2239-12	8	bookkeeping	Bookkeeping over the frozen grid
+I2239-13	8	nonprice	Fresh allocation + the same counter and pair deletion
+I2239-14	8	nonprice	Prune rows before the cutoff on the eight opened step-2095 sheets
+I2238-1	7	time	2 h, text only; shipped strings need the owner's data approval
+I2238-4	7	time	2 h; shipped strings
+I2238-5	7	time	3 h; needs two builds
+I2238-7	7	time	3 h; needs dated builds or asset manifests
+I2238-9	7	time	3 h; needs one other glyph set from shipped data
+I2238-11	7	time	1 h; index only
+I2238-12	7	time	2 h, text only; shipped data needs the owner's approval
+I2238-13	7	time	3 h; needs dated builds or asset manifests
+I2238-14	7	time	2 h, index work over placement records already read
+I2238-15	7	time	1.5 h, index work only
+I2238-17	7	time	1 h, index work; shipped-file checks need the owner's approval
+I2233-1	8	nonprice	Read `solution_spec.txt` whole; compare its four scripts with the two 2025-06-22 "solutions"
+I2233-2	8	nonprice	Read the two `eyestat_*_discord.md` posts; compare threshold 0.0015 with realized floor 0.00416
+I2233-3	8	nonprice	Read entries 100, 101, 023, 052, 094
+I2233-4	8	nonprice	Tabulate 14 instances from threads and payloads
+I2233-5	8	nonprice	Read `2-swap.md` theorem and its two-arm table
+I2233-6	8	nonprice	Compute CRC-32 of `lumikki`; test the crib against `xx-yy---zzz`
+I2233-7	8	nonprice	Read the math spec, the results post and the methodology post
+I2233-8	8	nonprice	Compare `CRYPTANALYSIS.md` §13 with the Karelian and English/Finnish reports
+I2233-9	8	nonprice	Read the docx report whole; check the three proofs against their premises
+I2233-11	8	nonprice	Read the A83-MCMC and MCMC-multi held-out tables
+I2233-12	8	nonprice	Read the 749-crib provenance table and the structural assumptions
+I2233-13	8	nonprice	Read the final report, the constraint assumptions and journal entry 070
+I2233-14	8	nonprice	Read `a83_solver.py` header and `a83_output.txt`
+I2233-15	8	nonprice	Compare the constraint report's structural assumptions with the final report
+I2233-16	8	nonprice	Read the 2026-07-12 geometry session; compare its scores with its own plant and null
+I2233-17	8	nonprice	Read entries 045 and 047
+I2233-18	8	nonprice	Read `eyestat/scans/queue.log` and one run log
+I2234-1	7	time	30 min
+I2234-4	7	time	1 h
+I2234-5	7	time	1 h
+I2234-7	7	time	3 h
+I2234-9	7	time	45 min
+I2234-10	7	time	45 min
+I2234-11	7	time	30 min
+I2234-12	7	time	2 h
+I2234-13	7	time	1 h
+I2234-14	7	time	2 h
+I2235-1	7	time	1.5 h
+I2235-2	7	time	2 h
+I2235-3	7	time	2 h
+I2235-4	7	time	1 h
+I2235-5	7	time	20 min
+I2235-6	7	time	30 min
+I2235-7	7	time	1 h
+I2232-1	6	time	~1 h, archive only.  — **Struck** (`## Iteration 2232 result`): a branch-name census whose own prediction is "none"
+I2232-2	6	time	~1.5 h, no game data.
+I2232-3	6	time	~2 h, community texts only.  — **Struck** (`## Iteration 2232 result`): near-duplicate of the provenance census
+I2232-4	6	time	~1 h if a transcript exists; 3–4 h with ASR.  — **Struck** (`## Iteration 2232 result`): reading plans, some already executed in this step's own continuations
+I2232-5	6	time	~1.5 h.  — **Struck** (`## Iteration 2232 result`): reading plans, some already executed in this step's own continuations
+I2232-6	6	time	~2 h, register + release notes only.
+I2232-7	6	time	~1.5 h, documents only.  — **Struck** (`## Iteration 2232 result`): overlaps the mod-gate chronology
+I2232-8	6	time	~1 h for two caption tracks.  — **Struck** (`## Iteration 2232 result`): reading plans, some already executed in this step's own continuations
+I2232-9	6	time	~1.5 h, documents only.  — **Struck** (`## Iteration 2232 result`): patch-line audit
+I2232-10	6	time	~1.5 h, documents only.
+I2232-11	6	time	~1 h, public tables only.
+I2232-12	6	time	~1.5 h, English texts only.  — **Struck** (`## Iteration 2232 result`): provenance bookkeeping
+I2232-13	6	time	~1 h, page listings only.  — **Struck** (`## Iteration 2232 result`): reading plans, some already executed in this step's own continuations
+I2232-14	6	time	~2 h, documents only.  — **Struck** (`## Iteration 2232 result`): silence baseline, a record statistic rather than a statement about the eyes
+I2232-15	6	time	~2 h if a lawful copy exists; 0 until then.
+I2232-16	6	time	~1 h, 38 public pages.  — **Struck** (`## Iteration 2232 result`): reading plans, some already executed in this step's own continuations
+I2228-1	7	time	2 h
+I2228-2	7	time	3 h
+I2228-3	7	time	1.5 h
+I2228-4	7	time	2 h
+I2228-5	7	time	1.5 h
+I2228-6	7	time	2 h
+I2219-1	5	empty	
+I2219-2	5	empty	
+I2219-3	5	empty	
+I2219-4	5	empty	
+I2219-5	5	empty	
+I2218-1	5	empty	
+I2218-2	5	empty	
+I2218-3	5	empty	
+I2218-4	5	empty	
+I2218-5	5	empty	
+I2217-1	5	empty	
+I2217-2	5	empty	
+I2217-3	5	empty	
+I2217-4	5	empty	
+I2217-5	5	empty	
+I2216-1	5	empty	
+I2216-2	5	empty	
+I2216-3	5	empty	
+I2214-1	5	empty	
+I2214-2	5	empty	
+I2214-3	5	empty	
+I2214-4	5	empty	
+I2214-5	5	empty	
+I2214-6	5	empty	
+I2214-7	5	empty	
+I2214-8	5	empty	
+I2214-9	5	empty	
+I2213-1	5	empty	
+I2213-2	5	empty	
+I2213-3	5	empty	
+I2213-4	5	empty	
+I2210-1	5	empty	
+I2210-2	5	empty	
+I2210-3	5	empty	
+I2210-4	5	empty	
+I2210-5	5	empty	
+I2210-6	5	empty	
+I2210-7	5	empty	
+I1: The opening tree removes most of the nominal carrier capacity.	5	empty	
+I2: Literal small signed numeric steps carry a shorter exact description.	5	empty	
+I2212-1	5	empty	
+I2212-2	5	empty	
+I2212-3	5	empty	
+I2212-4	5	empty	
+I2212-5	5	empty	
+I2212-6	5	empty	
+I2230-1 · Anchor-glyph test	8	nonprice	Fixed-offset glyph census at offsets 0–8 across the nine bodies, plus a matched random-deletion comparison
+I2230-2 · Two-class adjacency	8	nonprice	Bipartite check over the published aligned pairs, with known-copy positives
+I2230-3 · One-bit-per-run ceiling	8	nonprice	Descriptive distinct-label count per window, frozen and null-matched first
+I2230-4 · Public-model card accounting	8	nonprice	Compare recorded opening depth with simulated 4/6/8/83-card protocols matched on bodies and length
+I2230-5 · Repetition certificate	8	nonprice	Classify the 18 windows by identical-offset versus relabelled-only match
+I2230-6 · Public identity row	8	nonprice	Reconstruct a common order from label co-occurrence and test each window against it with count-matched shuffles
+I2231-1	7	time	3 h
+I2231-2	7	time	2 h
+I2231-3	7	time	1 h
+I2231-4	7	time	2 h
+I2231-5	7	time	3 h
+I2231-6	7	time	1 h
+I2231-7	7	time	1 h
+I2231-8	7	time	1 h
+I2231-9	7	time	2 h
+I2231-10	7	time	2 h
