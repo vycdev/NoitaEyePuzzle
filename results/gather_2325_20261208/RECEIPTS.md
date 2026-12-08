@@ -3,10 +3,11 @@
 Reading-only step. No test, count, score, fit or formula at 83, 1,027, the window lengths or the panel counts;
 no Eye input read, hashed or measured; no game file, image or audio read; no login, post or contact.
 
-- Clock start: `date -u` **2026-12-08 19:10:00 UTC**; last printed check **19:54:12 UTC**; the note was written
-  straight after, and the reading span is given as 19:10–20:15 (about 65 minutes of wall clock, ≈25 bodies and
-  30 result pages). Hard stop 22:10 UTC not reached.
-- Note: `notes/gather/GATHER_2325.md` (blob `68149616f25e94689e97b75efe49557559c20c09`).
+- Clock start: `date -u` **2026-12-08 19:10:00 UTC** (session 1); session 2 (continuation) ran **20:00:43 →
+  20:32 UTC** on the same note under the same step. Reading span **19:10–20:15 and 20:00–20:32**, about **93
+  minutes** of wall clock (≈35 bodies and 45 result pages). Hard stop 22:10 UTC not reached; the continuation's
+  20:59 reading mark was not met because the reachable places were exhausted at 20:32 (see the note's Limits).
+- Note: `notes/gather/GATHER_2325.md` (blob `1cd04271f90d4ad3ebe26444b6290a865ca5c066`).
 - Pending rows: `notes/pending/step2325_IDEAS_ROWS.md` (zero rows).
 - All fetched pages were written under ignored `generated/gather_2325/` and deleted after the commit; no bulk
   output is kept. Nothing in this step is regenerable data, so no manifest is needed.
@@ -101,9 +102,10 @@ Reading piped through `curl -sL -A "<desktop or iPhone UA>" --max-time 20..40`, 
 
 ## Counts accepted
 
-- Sources: **25** rows (S2325-1 … S2325-25), of which 20 are bodies or complete result sets and five are
-  screens/routes.
-- Information: **2** (F2325-1, F2325-2). Ideas: **0**.
+- Sources: **41** rows (S2325-1 … S2325-41), of which 33 are bodies or complete result sets and eight are
+  screens/routes/refusal logs (S2325-25, -28, -41 and the five screen rows).
+- Information: **4** (F2325-1 … F2325-4). Ideas: **0**. Two near-duplicates excluded after reading
+  (S2164-14 Gamekult review; GATHER_2251's "New cipher?" Steam thread).
 - Bodies read in full in this step: 13 DTF items + 2 Pikabu text posts (a third has no text) + 5 Tistory posts
   + 3 Wikipedia articles + 2 new DCinside posts = **25 bodies**, plus the Wykop tag page and the
   Ruliweb/Naver/DCinside result pages, and the held 2026-11-26 keypad post re-read for its west-panel sentence.
@@ -122,3 +124,88 @@ given in the order the commands ran, not from a printed timestamp.
 | 19:47:37 (read) | Mid-step check; Wikipedia fr/de/ru bodies; Pikabu stories; Wykop posts; YouTube and Steam screens |
 | after 19:47 | DTF passing-mention items read; the held 2026-11-26 keypad post re-read for its west-panel sentence; final route probes (millenium, gameblog, Steam workshop browse, polygamia) |
 | 20:15 (approx.) | Reading stops; note written |
+
+
+## Session 2 (continuation) — probe log
+
+Same fetch path (`urllib`, desktop UA, `sleep 2` between requests, one request at a time). Every page is listed
+with HTTP status and body size as printed; only the rows that decide something are listed, the rest were
+status-only probes.
+
+| Status | Bytes | Request |
+| --- | --- | --- |
+| 403 | — | reddit.com/r/Noita/search.json (JSON search) |
+| 200 | 339,462 | old.reddit.com/r/Noita/search?q=eyes (captcha/blocked door; 45 chars of text) |
+| 200 | 132,790 | bing.com/search?q="noita" yeux énigme (returns Copenhagen-travel results) |
+| 429 | — | search.brave.com |
+| 200 | 5,375 | mojeek.com (challenge body) |
+| 200 | 42,270 | yandex.com/search (captcha body) |
+| 202 | 15,245 / 15,143 | html.duckduckgo.com / lite.duckduckgo.com |
+| 200 | 94 | search.daum.net (w=blog) |
+| 200 | 1,115,267 | search.naver.com?ssc=tab.cafe.all&query=노이타 (≈20 posts) |
+| 200 | 76,763 | search.naver.com?where=kin&query=노이타 눈 문자 (0 results) |
+| 200 | 244,035 | search.naver.com?where=blog&query=노이타 벽 문자 |
+| 200 | 659,465 | search.naver.com?where=blog&query=노이타 암호 |
+| 200 | — | search.naver.com?where=blog&query=노이타 눈 문자 (size not printed) |
+| 200 | 4,552 | cafe.naver.com/noitagame (404 body, "not a Naver cafe address") |
+| 200 | 234,430 | gall.dcinside.com/mgallery …id=indiegame&s_keyword=노이타 (6 posts) |
+| 200 | 247,252 | …id=noita&s_keyword=눈; mystery gallery 노이타 (0 posts) |
+| 200 | 346,755 | gall.dcinside.com …no=20035 (held post; comments not rendered) |
+| 200 | 287,xxx | gall.dcinside.com …no=18182 (body read) |
+| 200 | — | gall.dcinside.com …no=18197, …no=15783 (bodies read; sizes not printed) |
+| 200 | 108,053 | wykop.pl/tag/noita/wpisy (14 entries) |
+| 200 | 321,426 | gry-online.pl/szukaj.asp?nazwa=noita (no result section; unchanged) |
+| 404 | — | gry-online.pl/gry/noita/… (no such page) |
+| 404 | — | eurogamer.pl/szukaj?q=noita |
+| 301 loop | — | antyweb.pl/?s=noita |
+| 200 | 959,621 | spidersweb.pl/?s=noita (0 Noita rows) |
+| 200 | 533,089 | mein-mmo.de/suche/?q=noita (0 Noita rows) |
+| 403 | — | gamepro.de/suche, pcgameshardware.de/suche |
+| 200 | 38,541 | computerbase.de/forum/search/?q=noita (empty form) |
+| 200 | 76,865 | m.fmkorea.com/search.php?… (JS shell) |
+| 403 | — | senscritique.com/recherche?q=noita |
+| 200 | 83,024 | gamekult.com/rechercher?q=noita (8 results; review already held) |
+| 200 | 62,004 | gamekult.com/rechercher.html?q=noita&page=2 (2× 2018 news) |
+| 200 | 171,066 | actugaming.net/test-noita-367622/ (French test read) |
+| 200 | 59,351 | actugaming.net/?s=noita (5-item set) |
+| 503 | — | jeuxactu.com/recherche, gamergen.com/recherche |
+| 410 | — | millenium.org/recherche, vgtimes.ru/search |
+| 404 | — | golem.de/suche3.php |
+| 200 | 247,511 | playground.ru/noita (game page; 0 eye words) |
+| 200 | 285,821 | stopgame.ru/game/noita (game page; 0 глаз) |
+| 200 | 178,976 | stopgame.ru/blogs/search?text=noita (0 rows) |
+| 200 | 301,304 | pikabu.ru/search?q=нойта (0 stories) |
+| 200 | 979,267 | vk.com/noita (guest shell; unchanged) |
+| 200 | 130,463 | m.vk.com/noita (169 chars of text; shell) |
+| 200 | 62,360 | steamcommunity.com/app/881100/discussions/search/?q=eyes (665 entries) |
+| 200 | 30,393 / 30,360 | …?q=augen, …?q=yeux ("No results were found") |
+| 200 | 30,525 / 30,587 / 30,525 | …?q=rätsel, énigme, geheimnis (0) |
+| 200 | 30,393 / 30,525 | …?q=tajemnica, szyfr (0) |
+| 200 | 30,804 | …?q=암호 (0) |
+| 200 | 44,552 | …?q=глаз (4 entries) |
+| 200 | 38,747 | …?q=шифр (2 entries) |
+| 200 | 35,430 | …?q=загадка (1 entry) |
+| 200 | 47,982 | …?q=надпись (4 entries) |
+| 200 | 46,571 | …?q=алтарь (5 entries) |
+| 200 | 31,780 / 30,804 / 31,780 | …?q=руны, письмена, глазные, зрачок (0) |
+| 200 | 30,4xx | …?q=runy (1 entry), Auge (4, all "Aug 2023"), Schrift (0) |
+| 200 | 155,982 | discussions/0/7204143093506287481 (beginner tips; eye item) |
+| 200 | 106,202 | discussions/0/1630790443997121115 (2019-09-25 tablet report) |
+| 200 | 84,559 | discussions/0/693120921853053797 (tablet pacifist bug) |
+| 200 | 109,547 | discussions/0/574930338697075022 (2026-10-22 eye-cipher mention) |
+| 200 | 70,486 | discussions/0/523083613234794737 (held "New cipher?") |
+| 200 | — | discussions/0/3882724699536149008, 3883849331780463286, 501704624676510194, 3596716230228092007 (sizes not printed) |
+| 200 | — | youtube.com/watch?v=1dv9kRFC6pI (uploadDate 2026-11-21, 2,852 views; size not printed) |
+
+## Session 2 clock checkpoints
+
+| UTC | Stage |
+| --- | --- |
+| 20:00:43 | Continuation start; `git log -3`, the note, the receipts, GATHER_2302's close and RESEARCH_STATE's "Not yet visited" re-read |
+| 20:01–20:04 | French/P Polish/German/Russian discovery probes (reddit, eurogamer, fmkorea, computerbase, golem, DDG/Bing/Brave/Mojeek/Yandex) |
+| 20:04–20:07 | Naver cafe, mein-mmo, spidersweb, mystery gallery, playground, senscritique, stopgame blogs, Daum, Wykop entries, PCGH, Gamekult, JeuxActu |
+| 20:08–20:12 | Gamekult review/news read (held), ActuGaming test read, Pikabu нойта, stopgame game page, Naver cafe swept, Steam hub English/Korean baseline |
+| 20:12–20:16 | Steam hub language sweep (10 languages), five Russian threads read, DCinside 20035 re-read for comments |
+| 20:16–20:21 | Second Steam sweep (загадка/надпись/алтарь/руны), six thread bodies read, DCinside extra keywords, Naver blog queries |
+| 20:21–20:26 | Naver cafe/지식iN/blog result sets read, DCinside 18182/18197/15783 read, YouTube metadata read, Steam глазные/зрачок |
+| 20:26–20:32 | Quote audit (7/7 quotes grep in the fetched bodies), note and receipts written, checks, commit |

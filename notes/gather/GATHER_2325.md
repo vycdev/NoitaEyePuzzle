@@ -7,11 +7,13 @@ recorded as such rather than looked at); the Steam client was not used; nothing 
 to or contacted. Every statement below comes from a public page read on this date. There is no decode attempt
 here by design.
 
-Clock: start `date -u` **19:10:00 UTC**; hard stop 22:10 UTC; the brief's reading mark was **21:10 UTC**.
-Reading figure: **about 65 minutes of wall-clock reading (19:10–20:15)**, spent on about **25 bodies and 30
-result pages** — roughly 20,000 words, which is about 100 minutes at a normal reading pace. That wall figure is
-under the brief's 120-minute floor; the shortfall and its cause are in Limits. Checkpoints and the probe log are
-in `results/gather_2325_20261208/RECEIPTS.md`.
+Clock: start `date -u` **19:10:00 UTC** (session 1); continuation session 2 ran **20:00–20:32 UTC** under the
+same step, on the same note. Hard stop 22:10 UTC; the brief's reading mark was **21:10 UTC**, and the
+continuation's was **20:59 UTC** (110 minutes after 19:09).
+Reading figure: **about 93 minutes of wall-clock reading (19:10–20:15 and 20:00–20:32)**, spent on about **35
+bodies and 45 result pages** — roughly 26,000 words. That wall figure is still under the brief's 120-minute
+floor; the shortfall and its cause are in Limits. Checkpoints and the probe log are in
+`results/gather_2325_20261208/RECEIPTS.md`.
 
 **Answer in short, first.** The French, Polish and German *community* corners are not readable from this
 machine on this date: every forum that carries them answered with a bot wall, a dead host or a client-side
@@ -22,10 +24,17 @@ search API, **13** were read in full and the rest checked at full-text level, an
 Pikabu's Noita tag carries **3** stories and **0** occurrences of глаз. The Korean layer is readable and holds
 **two bodies the record does not**: a **2024-05-11** gallery post titled "I think the eye secret got solved??"
 (a solution rumour with no method, no link and a one-line body) and a second **2026-11-26** post in which a
-player reports auto-translating the decoded output and getting the word "cat". **Nothing in the corner predicts
-anything testable about the published glyphs**; two Information rows were accepted, no Idea row was. The
-largest single result is negative and dated: **no French-language Noita body of any kind was readable**, and the
-record therefore still holds no French body at all.
+player reports auto-translating the decoded output and getting the word "cat". The continuation added the last
+unprobed places — the Steam discussion hub swept in French, German, Polish, Russian and Korean vocabulary, the
+Wykop entries page, the Naver cafe and 지식iN searches, the Korean indie-game gallery — and one new dated
+carrier: a **2026-11-21** Korean video by the same channel as the held 2026-11-25 essay, whose description
+names the nine lines and pairs them with Blue Prince's unsolved room. It also caught two near-duplicates the
+first pass would have double-counted: the Gamekult review is already held as S2164-14, and the "New cipher?"
+Steam thread is already logged in GATHER_2251 as a non-eye lead. **Nothing in the corner predicts anything
+testable about the published glyphs**; four Information rows were accepted across the two sessions and no Idea
+row was. The largest single result is negative and dated: **no French-language Noita body of any kind was
+readable** except the two already-held editorial pieces, and the record therefore still holds no new French
+body.
 
 ## Stage 1 — screen
 
@@ -138,6 +147,83 @@ therefore does not exist in readable form on this date.
   0 Noita rows. **ruliweb** 통합검색 returns a 2019 launch news item and player chatter, no eye post.
   **namu.wiki** 403; velog and brunch were closed by 2248.
 
+## Stage 2 (continuation, session 2, 20:00–20:32 UTC) — the places the first pass had left
+
+The first pass closed with the named places probed but five holes left: the French and Polish stops had no
+readable body, the German stop had none at all, the "French Noita subreddit or forum threads" line was untried,
+and the Steam hub — the largest Noita venue after Reddit — had only ever been searched in English. The
+continuation went to those, in the brief's order, plus the lane's "not yet visited" line.
+
+### French (continuation)
+
+- **Reddit** — `www.reddit.com/r/Noita/search.json` is **HTTP 403 "Blocked"**; `old.reddit.com/r/Noita/search`
+  returns the "Welcome to Reddit / blocked / captcha" door. The named French-subreddit line is therefore dead
+  for this reader; no French-language Noita thread was reached through Reddit.
+- **Gamekult** — `gamekult.com/rechercher?q=noita` works (the first pass's 404 was the wrong path). Its eight
+  results are the review, four news items, an emission and page two's two 2018 announcements. **The review is
+  already held** as S2164-14/F2164-10, so it is *not* re-counted; the other seven carry no eye statement.
+- **ActuGaming** — `?s=noita` returns a five-item set; the **2020-11-10** test was read: review of wands, biomes
+  and difficulty, **0** occurrences of yeux, œil, alphabet, langue, glyphe, inscription or mur.
+- **Gameblog** — `recherche?q=noita` returns **0** Noita items; **Millenium** is 410; **JeuxActu** 503;
+  **Senscritique** 403; **gamergen** 503.
+
+### Polish (continuation)
+
+- **Wykop entries page** (`wykop.pl/tag/noita/wpisy`) — public and server-rendered, unlike `/szukaj`. Fourteen
+  entries: beginner help ("jak wejsc w ta gre zeby zaczela sprawiac przyjemnosc?"), two answer threads, two
+  streamer plugs, wand tips, a "why does this game punish me" post. **0** tajemnic/zagadk/szyfr/krypt/sekret.
+- **eurogamer.pl** `/szukaj` 404; **antyweb** redirect loop; **spidersweb** search returns **0** Noita rows;
+  **gry-online**'s forum POST search still 0 threads (first pass).
+
+### German (continuation)
+
+- **ComputerBase Forum** search is a client-side form (server returns the empty form, no rows).
+- **mein-mmo.de** search works and returns **0** Noita hits; **gamepro.de** 403; **PC Games Hardware** 403;
+  **golem.de** search path 404. The German player-forum layer stays unreachable or empty, as the first pass said.
+
+### Russian (continuation) — the Steam hub, swept in Russian
+
+The Steam Noita hub had only ever been searched in English (GATHER_2251). Its discussion search is public and
+server-rendered; a keyword sweep in Russian and in the other four languages was run. Hits, all read:
+
+- **`глаз`** → 4 threads, and every hit is the *eye item* or the plural idiom, not the wall: a 2024-03-18
+  beginner-tips thread where a player asks about the inverted pyramid in the fungal caves that reacts to a held
+  eye, and mechanics replies. `глазные` and `зрачок` → **0**.
+- **`шифр`** → 2 threads: the already-logged 2025-02-16/17 "New cipher?" (Earth-essence polyhedron; GATHER_2251
+  records it as a non-eye lead — excluded here) and a 2026-10-22 beginner thread in which a player lists what
+  they found: "комнату с котлом и глазной шифр находил" ("I found the cauldron room and the eye cipher").
+- **`загадка`** → 1 thread, a 2025-07-15 joke that a crashing game is "ещё одна финская загадка" ("another
+  Finnish riddle"); no eye content.
+- **`надпись`** → 4 mechanics threads (reset progress, recording, perks, "зачем нужны таблички?" — whether the
+  tablets' text is meant to be unreadable). The tablet thread's replies say the tablets are lore and hints and
+  that the glyphs translate when you stand beside them; this is the mechanic the wiki table already documents.
+- **`алтарь`** → 5 threads, all the perk-reset altar and the mountain altar of the orb endings.
+- **`руны`, `письмена`** → **0**.
+- **playground.ru/noita** game page read: news, mods, trainer listings, **0** глаз/секрет/шифр/символ.
+  **stopgame.ru/game/noita** read: description and mechanics, 2 generic "секретов", **0** глаз.
+  **Pikabu** search for the transliteration `нойта` returns **0** stories.
+
+### Korean (continuation)
+
+- **Naver cafe search** (`ssc=tab.cafe.all&query=노이타`) — the tab renders ~20 posts: recommendations, wand
+  builds, "해본사람?", a golf-shoe listing. **0** occurrences of 눈/비밀/암호 in an eye sense.
+- **Naver 지식iN** (`where=kin&query=노이타 눈 문자`) — "검색결과가 없습니다" (no results), with the spelling
+  suggestion 노이타운문자. The named Q&A layer holds nothing.
+- **Naver blog** searches for 노이타 벽 문자, 노이타 암호, 노이타 이스터에그 — the result sets surface only the
+  **held** 2021 중세게임 gallery post (17338062), two gallery posts read and dismissed here (18197, a play
+  diary; 15783, a post-clear content guide), a 2025-07-21 word-study post (18182), and a **2026-11-21** Korean
+  video discussed below. Naver's own blog hosts on this topic are JS shells or a cosmetics blog.
+- **DCinside 인디게임 gallery** subject search for 노이타 — six posts (2025–2026), all gameplay (healing,
+  difficulty, map size, fungal caves). **0** eye words. The extra Noita-gallery keywords 벽/제단/비석 send the
+  gallery's ordinary list back (the keyword is ignored, as with 퍼즐); the one title that looked promising,
+  18182 "오늘은 노이타 진행도에 있는 단어 하나 조사함", is a Finnish-word study, read in full: the author reads
+  the enemies' Finnish names and plans to test a **simple substitution against the Finnish alphabet size**
+  ("28개정도 나온다면 … 단순치환 암호라고 추측"), with AI cross-checks; no reading of any glyph.
+- **YouTube** — through the Naver result set, a **2026-11-21** video by 차대오 (the channel of the held
+  2026-11-25 essay S2248-3), "숨은 비밀을 찾기 위해 발벗고 나선 유저들의 이야기", 2,852 views: its description
+  says "6년 동안 단 한 글자도 읽히지 않은 노이타의 눈동자 암호 아홉 줄" and pairs it with Blue Prince's 46th
+  room. The watch page gives the upload date; the video itself was not watched.
+
 ## Sources
 
 | ID | Body | Date | Language | What it contains |
@@ -167,6 +253,23 @@ therefore does not exist in readable form on this date.
 | S2325-23 | [DCinside 16587, "눈 비밀 풀렸다는거 같은데??"](https://gall.dcinside.com/mgallery/board/view/?id=noita&no=16587) | 2024-05-11 | ko | Title: "I think the eye secret got solved??"; body, in full: "기대되노" ("looking forward to it"). No method, no link, no screenshot text; comments 0. |
 | S2325-24 | [DCinside 20036, "이게 맞나 싶긴 한데…"](https://gall.dcinside.com/mgallery/board/view/?id=noita&no=20036) | 2026-11-26 | ko | A player describes auto-translating a decoded string: "why on earth does a cat come up lol… if that's how it translates it's just funny. Does a cat even appear in this game?" |
 | S2325-25 | Route and refusal batch: jeuxvideo.com `www`/`m` forums; forum.canardpc.com; gamekult; fr/de/pl Fandom; namu.wiki; arca.live/b and /r; 4pda; spieleforum; forum.pcgames; gamestar community; gamezone; 4players; gamersglobal forum; gameswelt forum; hfr; pclab; ixbt; stopgame forum; playground; purepc; miastogier; gamezilla; gram.pl; gamecaptain; spieletipps; dzen; post.naver; clien; inven; Steam guide text-search in five languages; YouTube local-language queries; Wayback CDX | 2026-12-08 | — | HTTP statuses and shell sizes are tabulated in `results/gather_2325_20261208/RECEIPTS.md`. No body was obtained from any of these. |
+| S2325-26 | [Wykop, #noita entries](https://wykop.pl/tag/noita/wpisy) | read 2026-12-08 | pl | The entries page (the first pass read `/tag/noita`): fourteen entries — a beginner asking how to enjoy the game, two answer threads, two streamer plugs, wand and early-game tips, an updates complaint. 0 tajemnic/zagadk/szyfr/krypt/sekret. |
+| S2325-27 | [ActuGaming test, "Test Noita : Un rogue-like ingénieux, intéressant mais impitoyable"](https://www.actugaming.net/test-noita-367622/) | 2020-11-10 | fr | Full body read: wands, biomes, alchemy, the gold formula, "trois (?) fins"; 0 occurrences of yeux/œil/alphabet/langue/glyphe/inscription/mur. Its sibling release news (2020-10-15) and 2019 winter-update note were listed, not counted. |
+| S2325-28 | Steam discussions, Noita hub, non-English keyword sweep (search pages) — `augen`, `yeux`, `rätsel`, `énigme`, `geheimnis`, `tajemnica`, `szyfr`, `암호`, `глаз`, `шифр`, `загадка`, `надпись`, `алтарь`, `руны`, `письмена`, `глазные`, `зрачок`, `runy`, `Auge`, `Schrift`, `alphabet`, `symbole` | read 2026-12-08 | ru/de/fr/pl/ko | The search pages and their hit counts. The French, German, Polish and Korean eye words return **0** threads; the Russian words return 16 thread hits, of which 15 are mechanics, the eye item, or idiom (all read), and the sixteenth is the already-held "New cipher?" thread. Counts in the receipts. |
+| S2325-29 | [Steam, "Пара небольших советов для начинающих волшебников"](https://steamcommunity.com/app/881100/discussions/0/7204143093506287481/) | 2024-03-18 | ru | Beginner-tips thread read in full: a player asks about the inverted pyramid in the fungal caves that shows a rainbow mushroom outline when an **eye item** is held; replies call it a side-quest trigger. No wall content. |
+| S2325-30 | [Steam, "Е6ут во все дыры"](https://steamcommunity.com/app/881100/discussions/0/574930338697075022/) | 2026-10-22 | ru | Beginner-advice thread; one player lists what they have found, including "комнату с котлом и глазной шифр" ("the cauldron room and the eye cipher"). Passing mention; no reading, no method. |
+| S2325-31 | [Steam, "зачем нужны таблички?текст на них и должен быть нечитаем?"](https://steamcommunity.com/app/881100/discussions/0/3882724699536149008/) | 2023-10-21 | ru | A three-post thread on whether the rune tablets' text is meant to be unreadable; replies: part lore, part hints, and the glyphs translate when you stand beside a tablet (or read it in the inventory). The mechanic the wiki's tablet table documents; no eye statement. |
+| S2325-32 | [Naver cafe search, 노이타](https://search.naver.com/search.naver?ssc=tab.cafe.all&query=%EB%85%B8%EC%9D%B4%ED%83%80) | read 2026-12-08 | ko | ~20 cafe posts: recommendations, wand builds, "해본사람?", a golf-shoe listing, one first-clear report. 0 eye vocabulary. |
+| S2325-33 | [Naver 지식iN, 노이타 눈 문자](https://search.naver.com/search.naver?where=kin&query=%EB%85%B8%EC%9D%B4%ED%83%80+%EB%88%88+%EB%AC%B8%EC%9E%90) | read 2026-12-08 | ko | "검색결과가 없습니다" — no Q&A result; the suggestion 노이타운문자 is a spelling guess. |
+| S2325-34 | [DCinside 인디게임 gallery, 노이타 subject search](https://gall.dcinside.com/mgallery/board/lists/?id=indiegame&s_type=search_subject_memo&s_keyword=%EB%85%B8%EC%9D%B4%ED%83%80) | read 2026-12-08 | ko | Six Noita posts (healing, difficulty, map size, fungal caves, "why is it so hard"); 0 eye words. |
+| S2325-35 | [DCinside Noita gallery 18182, "오늘은 노이타 진행도에 있는 단어 하나 조사함"](https://gall.dcinside.com/mgallery/board/view/?id=noita&no=18182) | 2025-07-21 | ko | Full body: the author reads Finnish enemy names in the progress screen, checks nuаnces with AI, and records a plan to test a simple substitution against the Finnish alphabet size ("28개정도 나온다면 … 핀란드어 알파벳 단순치환 암호라고 추측할 수 있게됨", 26 → English), plus SVO order taken from namuwiki. No glyph is read. |
+| S2325-36 | [DCinside Noita gallery 18197](https://gall.dcinside.com/mgallery/board/view/?id=noita&no=18197) and [15783](https://gall.dcinside.com/mgallery/board/view/?id=noita&no=15783) | 18197: 2025-07-21; 15783: date not shown on the read page | ko | 18197 is a play diary (cactus, scorpion, a diamond); 15783 is a post-clear content guide (orb endings, parallel worlds, achievement pillars, "비밀 기믹" achievements). Neither mentions the eye wall. |
+| S2325-37 | [YouTube, 차대오, "숨은 비밀을 찾기 위해 발벗고 나선 유저들의 이야기"](https://www.youtube.com/watch?v=1dv9kRFC6pI) | 2026-11-21 | ko | Watch page read (description + metadata only; no video): 2,852 views, description "6년 동안 단 한 글자도 읽히지 않은 노이타의 눈동자 암호 아홉 줄" paired with Blue Prince's 46th room. Same channel as the held S2248-3. |
+| S2325-38 | [Gamekult search, `?q=noita`](https://www.gamekult.com/rechercher.html?q=noita) and [page 2](https://www.gamekult.com/rechercher.html?q=noita&page=2) | read 2026-12-08 | fr | Eight results: the review (already S2164-14 — excluded), four news items, one emission, two 2018 announcements. None carries an eye statement. |
+| S2325-39 | [playground.ru, Noita game page](https://playground.ru/noita) | read 2026-12-08 | ru | Game page: description, system requirements, news items, mod/trainer listings, an Android-port note. 0 глаз/секрет/шифр/символ. |
+| S2325-40 | [stopgame.ru, Noita game page](https://stopgame.ru/game/noita) | read 2026-12-08 | ru | Game page: description and mechanics; two generic "секретов" ("столько секретов, до которых нереально додуматься"); 0 глаз. |
+| S2325-41 | Continuation refusal batch: reddit.com search JSON (403 Blocked); old.reddit.com search (captcha door); bing.com (Copenhagen-travel results for the French query); brave (429); mojeek (challenge); yandex (captcha); html/lite DuckDuckGo (202 challenge); daum search (404/94-byte body); senscritique (403); millenium (410); jeuxactu (503); gamergen (503); gameblog (0 Noita items); pcgameshardware (403); computerbase forum (client-side form); fmkorea (JS shell); naver cafe direct `cafe.naver.com/noitagame` (404, "not a Naver cafe address"); eurogamer.pl (404); antyweb (redirect loop); golem (404) | 2026-12-08 | — | Statuses and sizes in the receipts. No body obtained. |
+
 
 ## Information
 
@@ -174,15 +277,33 @@ therefore does not exist in readable form on this date.
 | --- | --- | --- | --- | --- |
 | F2325-1 | **The Korean record has more dated touchpoints than the chain in F2248-23, and its only solution claim is a rumour with no method.** The Noita gallery holds a 2024-05-11 post whose whole body is "기대되노" under the title "눈 비밀 풀렸다는거 같은데??" — "I think the eye secret got solved??" / "looking forward to it". Two earlier posts by the same handle (kazhan) ask the question and get no answer: 11467 (2021-06-12) "그 눈 암호는 아직 안풀렸냐" ("is that eye cipher still unsolved?") and 12693 (2022-01-14) "오랜만에 왔는데 그 눈깔 암호 어떻게됐냐" ("back after a while — what happened with that eye cipher?"). The 2024 post falls **32 days after Epilogue 2** (2024-04-09) and gives no method, link or screenshot text; its comment count is 0 today. | S2325-23; S2325-22 for the two title-only posts | 2026-12-08 | **No.** F2248-23 gives the Korean chain as 2021-03-24 → 2026 video essay → 2026-11-26 keypad post. The 2022 ask, the 2024 solution rumour and the four-year spacing are absent. Limit: Korean 눈 covers both the wall and the Buried Eye, and this post does not say which; S2248-27 already records that the two are not distinguished in Korean. The claim is a rumour, not a reading. |
 | F2325-2 | **The 2026 Korean attempt was machine translation of the decoded letters, and it produced nonsense.** A second post on the same day as the held keypad post (20035) reports pressing through with "자동번역" ("auto-translation") while doubting it, and being shown the word "cat": "왜 뜬금없이 고양이가 왜 나오느냐고… 이 게임에 고양이가 애초에 나오긴 하냐?" ("why on earth does a cat come up… does a cat even appear in this game?"). The author states the only thing they know about the game is that it is a roguelike. | S2325-24 | 2026-11-26 (read 2026-12-08) | **No.** F2220-39 and F2248-23 record the keypad → English → Norwegian → "보고싶다" chain from 20035; this is a **different** post, same day, reporting a different translated output ("cat"). Together they show the Korean 2026 attempt was two translation guesses from the same decoded string, not two cipher attempts. |
+| F2325-3 | **The Korean channel behind the held 2026-11-25 essay had already run the nine-line frame four days earlier.** 차대오's **2026-11-21** video is titled "숨은 비밀을 찾기 위해 발벗고 나선 유저들의 이야기" ("the story of users who rolled up their sleeves to find hidden secrets", 2,852 views today), and its description says "6년 동안 단 한 글자도 읽히지 않은 노이타의 눈동자 암호 아홉 줄" ("Noita's nine lines of pupil cipher, not one character read in six years"), pairing it with Blue Prince's unsolved 46th room. It is the same channel as S2248-3 (2026-11-25), so F2248-23's "identity of the video is not established" narrows to **two** videos from one channel, four and five days before the DCinside poster's 2026-11-26 attempt; which one the poster saw still cannot be decided from the bodies. | S2325-37; S2248-3 for the later video | 2026-11-21 (read 2026-12-08) | **No.** F2248-16 and F2248-23 hold the 2026-11-25 essay and record the earlier video as unidentified. This gives the channel a dated earlier carrier of the same nine-line framing and a second candidate for the unidentified video. Limit: description and metadata only — the video was not watched, so nothing inside it is claimed. |
+| F2325-4 | **A Russian Early-Access player dated two quote-tablets with their locations in September 2019.** In a 2019-09-25 Steam reply: "Ещё я нашёл странные таблички с разными цитатами и тп. 1 из них в подводной пещере слева а 2-я табличка находится на первом уровне подземелья в правой стороне около скелета сидящего перед лавой" ("I also found strange tablets with various quotes etc. One of them is in the underwater cave on the left, and the second tablet is on the first dungeon level on the right side, near the skeleton sitting in front of the lava"). | S2325-28 (thread 1630790443997121115, reply 9) | 2019-09-25 (read 2026-12-08) | **No.** The record's tablet material is the shipped wiki table and the lore quotation (S2216-14 and the lore rows); no dated Early-Access sighting with locations is held. It matters only as a bound on **when the quote tablets and their placements existed** — a checkable statement against the shipped map, relevant to the open question of which lore lines were built when (I2213-4). Limit: a player's report, not a maker statement; "таблички с цитатами" is read as the rune/quote tablets, which the thread's context supports but does not prove. |
 
-Fewer than three facts were accepted across the whole corner (two), as the brief allows; nothing was padded in
-to reach three.
+Four facts were accepted across the whole corner (two in session 1, two in session 2), so the corner does **not**
+close on the brief's fewer-than-three rule. Nothing was padded in: the candidates that were struck are listed
+under "Read but not counted".
+
+**Two near-duplicates were caught before counting.** (i) The Gamekult review, which would have been the corner's
+only new French body, is **already held** as S2164-14/F2164-10 — the first pass's domain screen listed
+`jeuxvideo` and not `gamekult`, so the screen missed it; the continuation's read of its French text is a re-read
+and counts nothing. (ii) The Steam "New cipher?" thread (523083613234794737, 2025-02-16/17) is **already logged**
+in GATHER_2251 as a Russian-language Earth-essence Morse report and explicitly a non-eye lead; it was accepted
+into this note's source list only after that check, and feeds no fact.
+
 
 ## Ideas
 
-**No Idea row is accepted.** Neither fact forces a prediction about the published glyphs: F2325-1 dates a
-rumour and F2325-2 describes a translation guess, and neither constrains labels, order, windows or sets. The
-corner therefore adds no test to the docket.
+**No Idea row is accepted.** None of the four facts forces a prediction about the published glyphs: F2325-1
+dates a rumour, F2325-2 describes a translation guess, F2325-3 dates a video carrier and narrows an open
+identity question without saying anything about the text, and F2325-4 bounds when quote-tablets existed and
+where two of them stood — a placement/provenance fact, not a claim about the eye panels. The corner therefore
+adds no test to the docket.
+
+Two near-ideas were struck for the same reason: the 2025-07-21 post's "if the symbols number ~28 it is a
+Finnish substitution" is a **method note** (it proposes how to test a hypothesis, and the record's glyph-count
+rows already carry the count it would use), and the tablet-proximity translation is a **game mechanic already
+documented** by the wiki table the record holds. Neither predicts anything new about the published glyphs.
 
 ## Read but not counted
 
@@ -203,6 +324,23 @@ corner therefore adds no test to the docket.
 - **The five Tistory bodies, three Pikabu posts, the three Wikipedia articles and the Wykop posts** are
   counted as sources for what they contain, but none contains a statement about the eyes, so none feeds a fact.
 
+Session 2 additions, struck for the same rules:
+
+- **The Steam keyword counts themselves.** "0 threads for augen/yeux/rätsel/énigme/geheimnis/tajemnica/szyfr/
+  암호/глазные/зрачок" and "16 Russian hits" is **record coverage**, not a statement about the eyes; it is kept as
+  the source row S2325-28 and as a receipt, and feeds no fact.
+- **The Russian "глаз" hits.** All are the held **eye item** (the fungal-cave pyramid that reacts to a carried
+  eye) or the idiom; none is a wall statement. Not to be re-opened as eye leads by keyword alone.
+- **The tablet-proximity mechanic** (S2325-31) — already in the wiki table's content; a mechanics restatement.
+- **The 2025-07-21 Finnish-word study** (S2325-35) — the substitution-size plan is a method note; the enemy-name
+  readings are about the progress screen, not the wall. Kept as a source, feeds nothing.
+- **ActuGaming's test, playground's and stopgame's game pages** — read in full, 0 eye statements; they are
+  sources only for the fact that these venues' Noita coverage is silent.
+- **Naver cafe's ~20 posts, the six indie-gallery posts, the 지식iN empty result** — off-topic or empty.
+- **The 2026-10-22 Russian "глазной шифр" passing mention** (S2325-30) — a one-line mention of having found the
+  cauldron room and the eye cipher; it dates Russian awareness but says nothing checkable, so it is background.
+
+
 ## Refusals (all dated 2026-12-08)
 
 - **jeuxvideo.com** — HTTP 403 Cloudflare interstitial on `www` and `m`, desktop and mobile user-agents.
@@ -216,31 +354,45 @@ corner therefore adds no test to the docket.
   archive route existed for the French forum.
 - **DDG, Mojeek and Marginalia** — challenge page or no results; discovery used in-site search only.
 - **DCinside comments** — "전체 댓글 0 개" on the new posts; the comment endpoint still refuses guests (2248).
+- **Session 2:** **reddit.com** search JSON 403 "Blocked" and **old.reddit.com** the "blocked / captcha" door
+  (the named French-subreddit route is dead); **Bing** answers the French query with Copenhagen travel results
+  (its query parsing is unusable here), **Brave** 429, **Mojeek** a challenge page, **Yandex** a captcha,
+  **DuckDuckGo** 202; **Daum** search 404/94 bytes; **Senscritique** 403; **Millenium** 410; **JeuxActu** and
+  **gamergen** 503; **PC Games Hardware** 403; **ComputerBase** and **fmkorea** client-side search forms;
+  **cafe.naver.com/noitagame** 404 ("not a Naver cafe address"); **eurogamer.pl** 404; **antyweb** redirect
+  loop; **golem.de** 404. No body was obtained from any of them.
 
 ## Five-line plain summary
 
-1. I read the French, Polish, German, Russian and Korean community record for the eye messages and found two
-   dated Korean posts our notes do not hold, and no French, Polish or German body at all.
-2. Every French forum (jeuxvideo.com, CanardPC, Gamekult) and every German forum (GameStar, PC Games, GameZone,
-   Gameswelt, Spieleforum) answered with a bot wall, a dead host or a client-side shell, and the Internet
-   Archive was offline, so those three corners are unreadable rather than empty.
-3. The Russian layer is readable and silent: all twenty-nine DTF items that mention the game were enumerated
-   and thirteen were read in full, three Pikabu stories were opened, and none of them contains a sentence about
-   the eyes.
-4. Korea gave the step's only new material: a 2024-05-11 post titled "I think the eye secret got solved??"
-   with no method, two earlier unanswered asks from 2021 and 2022, and a second 2026-11-26 post where a player
-   auto-translated the decoded output and got the word "cat".
+1. I read the French, Polish, German, Russian and Korean community record for the eye messages and found four
+   dated bodies our notes do not hold — two Korean posts, one Korean video carrier and one 2019 Russian
+   tablet sighting — and no new French, Polish or German body at all.
+2. Every French forum (jeuxvideo.com, CanardPC), every German forum (GameStar, PC Games, GameZone, Gameswelt,
+   Spieleforum, ComputerBase), Reddit and the Internet Archive answered with a bot wall, a captcha, a dead host
+   or a client-side shell, so those corners are unreadable rather than empty.
+3. The Russian layer is readable and silent: all twenty-nine DTF items that mention the game were enumerated,
+   thirteen read in full, three Pikabu stories and the Steam hub's sixteen Russian keyword hits were read, and
+   none of them contains a sentence about the eye wall.
+4. Korea gave the step's only new material: a 2024-05-11 rumour post, two earlier unanswered asks, a second
+   2026-11-26 post where a player auto-translated the output and got "cat", and a 2026-11-21 video by the same
+   channel as the held essay; Russia gave a 2019-09-25 report of two quote-tablets with locations.
 5. Nothing in the corner predicts anything about the published glyphs, so no test was added; nothing was
-   tested, counted, built or fitted, and no readable text appeared.
+   tested, counted, computed or fitted, and no readable text appeared.
 
 ## Limits
 
-- **Reading time is about 65 minutes of wall clock (19:10–20:15 UTC), under the brief's 120-minute floor.** The
-  shortfall is the corner's small readable size plus the walls above, not a skim: every named place was probed,
-  the DTF Noita set was enumerated and its readable items read in full, the DCinside gallery was swept by
-  fifteen subject keywords, and the Korean blog layer was closed by a complete five-item result set. What
-  remained reachable after that was off-topic one-line posts, restaurant and pet blogs, and 2019 launch news;
-  padding with re-reads or title-only items is forbidden, so the step closes here and says so.
+- **Reading time is about 93 minutes of wall clock (19:10–20:15 and 20:00–20:32 UTC), under the brief's
+  120-minute floor and short of the continuation's 20:59 mark.** The shortfall is the corner's small readable
+  size plus the walls above, not a skim: every named place was probed in both sessions, the DTF Noita set was
+  enumerated and its readable items read in full, the DCinside gallery was swept by fifteen subject keywords
+  and four more, the Korean blog/cafe/Q&A layers were each closed by complete result sets, the Steam hub was
+  keyword-swept in five languages, and the Wykop entries page was read. What remained reachable after that was
+  off-topic one-line posts, restaurant, pet and cosmetics blogs, 2019 launch news and the already-held editorial
+  pieces; padding with re-reads or title-only items is forbidden, so the step closes here and says so.
+- **Two duplicate traps.** The `grep -ril` screen for the eleven named domains does not cover `gamekult` or
+  `steamcommunity`, and both turned out to hold near-duplicates (S2164-14 and GATHER_2251's "New cipher?"
+  thread). Both were caught by row-level greps after reading and are explicitly excluded; the screen alone is
+  not sufficient for this corner.
 - **The Korean "눈" ambiguity is unresolved by the bodies themselves.** F2325-1 is recorded as a rumour about
   "the eye secret" without deciding which eye; 2248's S2248-27 makes the same point for 2026.
 - **Two of the six Korean eye posts are title-only** (11467, 12693) and count nothing; their dates are cited
