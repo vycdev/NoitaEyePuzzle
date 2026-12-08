@@ -4,8 +4,9 @@
 the close of GATHER_2289) on this lane's paper, tool, repository and community surfaces, then the record-absent
 2026 bodies those surfaces turned up. Four continuations kept reading: the second took the delta to 04:52, the third
 re-ran the repository search on the *decipherment* vocabulary and found four record-absent decipherment programmes
-pushed inside the window, the fourth followed the reference trail into four more bodies, and the fifth re-read the
-indexes at 05:19 (still empty) and added three record-absent in-window repositories. Nothing readable appeared and no named-property fact changed; what changed is what a test
+pushed inside the window, the fourth followed the reference trail into four more bodies, the fifth re-read the
+indexes at 05:19 (still empty) and added three record-absent in-window repositories, and a sixth, closing
+re-check at 05:24–05:27 found nothing new on any index. Nothing readable appeared and no named-property fact changed; what changed is what a test
 of those properties must satisfy, which is what the seven rows below carry. Full argument, sources, information
 items and clock: `notes/gather/GATHER_2298.md`.
 

@@ -1,0 +1,26 @@
+GATHER 2298 — index dates, sixth (closing) pass, 2026-12-08 05:24–05:27 UTC (lane 2)
+Delta window: after 2026-12-07 23:10 UTC (close of GATHER_2289). Window width at close: 6 h 17 min.
+
+route                                          newest on it                              read (UTC)
+---------------------------------------------  ----------------------------------------  ----------
+IACR ePrint /complete/                         2026/3184, last updated 2026-12-03        05:24
+arXiv cs.CR (10 newest, submittedDate)         2026-12-06T14:50:14Z (then 14:18:34Z,     05:26
+                                               13:28:12Z, 13:13:06Z, 12:37:41Z)
+GitHub repo search "decipher in:name,desc,      111 results; newest pushes 05:21:18Z      05:26
+readme pushed:>2026-12-07" sort=updated         dbourdeau/cyphersolver (held, screened),
+                                               05:22:11Z authorss81/redblue (a language),
+                                               05:15:19Z kuboes/ytdlp.cpp (a downloader)
+crypto.SE 5 newest (sort=creation)             2026-12-07T13:38:37Z (epoch 1796650717)   05:27
+puzzling.SE 5 newest (sort=creation)           2026-12-07T17:00:51Z (epoch 1796662851)   05:27
+GitLab search=cipher, by last_activity_at      2026-12-07T23:41:06Z JoeBoll/session-      05:27
+                                                witness-prior-art (held; off-surface),
+                                               ciphermail/* 21:43 / 14:16 / 13:03
+
+Verdict: no in-window body on a named property. No source row added; counts stay 47 / 51 / 8.
+F2298-2 (community window empty) stands: both SE newest questions predate the cut.
+Commands used (generic client name, pages kept under generated/gather2298_s6/, ignored):
+  curl -sS -A "..." https://eprint.iacr.org/complete/
+  curl -sSL -A "..." "https://export.arxiv.org/api/query?search_query=cat:cs.CR&sortBy=submittedDate&sortOrder=descending&max_results=10"
+  curl -sS -A "..." -H 'Accept: application/vnd.github+json' 'https://api.github.com/search/repositories?q=decipher+in:name,description,readme+pushed:%3E2026-12-07&sort=updated&order=desc&per_page=30'
+  curl -sS --compressed 'https://api.stackexchange.com/2.3/questions?site=crypto|puzzling&sort=creation&order=desc&pagesize=5'
+  curl -sS -A "..." 'https://gitlab.com/api/v4/projects?search=cipher&order_by=last_activity_at&sort=desc&per_page=15&simple=true'

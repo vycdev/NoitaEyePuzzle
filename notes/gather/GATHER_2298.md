@@ -11,7 +11,7 @@ close of [GATHER_2289](GATHER_2289.md). The window is therefore only 4 h 25 min 
 
 **Counts: 47 sources / 51 information items / 8 ideas (none tested).**
 
-**The paper window itself is empty; the repository window is not.** Nothing dated after 2026-12-07 23:10 UTC on any paper index bears on a named property, and the two in-window cipher deposits are solved-cipher editions, not new methods. But the first two sessions' "repository surface empty" claim was scoped to the *identification* vocabulary (Stage 2 searched `homophonic cipher`, `cipher identification`, `unknown cipher`, `classical cipher`); the third session searched the *decipherment* vocabulary and found five record-absent projects pushed inside the window, four of them substantive (**[§Third session](#continuation-third-session-04450501)**; S2298-34, -36, -37, -38). **Territory current as of 2026-12-08** for the paper and community surfaces; the repository surface is current through 05:07 UTC, when two further re-checks returned nothing new. The fourth session added three record-absent bodies from the same 2026 handles: two more target pages in the V3R1T4S bank and, from their citations, a Voynich unit-edge statistics paper and a Voynich direction paper (§[Fourth session](#continuation-fourth-session-05020525)). A fifth session re-checked the paper indexes at 05:19 (still empty) and read the three cipher repositories that had been pushed between 04:54 and 05:09 without being seen: a 96.9 % reading of a 1557 French letter with its four holes kept in the denominator, a line-organised Voynich claim whose measurements include a *line-level* no-repeat rule, and a 2026 project page that states the field's solve metric in its own words (§[Fifth session](#continuation-fifth-session-05170525)).
+**The paper window itself is empty; the repository window is not.** Nothing dated after 2026-12-07 23:10 UTC on any paper index bears on a named property, and the two in-window cipher deposits are solved-cipher editions, not new methods. But the first two sessions' "repository surface empty" claim was scoped to the *identification* vocabulary (Stage 2 searched `homophonic cipher`, `cipher identification`, `unknown cipher`, `classical cipher`); the third session searched the *decipherment* vocabulary and found five record-absent projects pushed inside the window, four of them substantive (**[§Third session](#continuation-third-session-04450501)**; S2298-34, -36, -37, -38). **Territory current as of 2026-12-08** for the paper and community surfaces; the repository surface is current through 05:07 UTC, when two further re-checks returned nothing new. The fourth session added three record-absent bodies from the same 2026 handles: two more target pages in the V3R1T4S bank and, from their citations, a Voynich unit-edge statistics paper and a Voynich direction paper (§[Fourth session](#continuation-fourth-session-05020525)). A fifth session re-checked the paper indexes at 05:19 (still empty) and read the three cipher repositories that had been pushed between 04:54 and 05:09 without being seen: a 96.9 % reading of a 1557 French letter with its four holes kept in the denominator, a line-organised Voynich claim whose measurements include a *line-level* no-repeat rule, and a 2026 project page that states the field's solve metric in its own words (§[Fifth session](#continuation-fifth-session-05170525)). A sixth, closing session (05:23–05:29) re-checked ePrint, arXiv, GitHub, both Stack Exchange sites and GitLab and found nothing new, so the window closed **6 h 17 min** wide with no in-window body on a named property (§[Sixth session](#continuation-sixth-session-05230529)).
 
 ## Answer in short (five lines)
 
@@ -478,6 +478,26 @@ inventory, alignment or window claim in its description.
 because the pool was dry and the next thing to read would have been a held body. Nothing in this session changed a
 named-property fact.
 
+## Continuation, sixth session (05:23–05:29)
+
+The last continuation resumed after the fifth session's commit and the 110-minute target was already reached at
+05:25:40, so this session is a closing re-check of the three surfaces that had produced in-window material, not a
+new reading pass. All five re-checks returned nothing new; **no source row is added, and the counts stay at
+47 sources / 51 items / 8 ideas.**
+
+| route | newest thing on it | read |
+|---|---|---|
+| IACR ePrint `/complete/` | newest entry still **2026/3184** (2026-12-03) | 05:24 |
+| arXiv `cs.CR`, 10 newest by `submittedDate` | newest still **2026-12-06T14:50:14Z** | 05:26 |
+| GitHub repository search `decipher in:name,description,readme pushed:>2026-12-07` (111 results) | newest pushes **05:21–05:22Z**: `dbourdeau/cyphersolver` (held, screened title), `authorss81/redblue` (a programming language), `kuboes/ytdlp.cpp` (a downloader) — none on a named property | 05:26 |
+| crypto.SE 5 newest / puzzling.SE 5 newest | crypto.SE **2026-12-07T13:38:37Z** (epoch 1796650717), puzzling.SE **2026-12-07T17:00:51Z** (epoch 1796662851) — both still before the cut, so F2298-2 stands unchanged | 05:27 |
+| GitLab `search=cipher` by last activity (15) | newest **2026-12-07T23:41:06Z** `JoeBoll/session-witness-prior-art` (held, off-surface: TLS session logging), then `ciphermail/*` mail gateways (21:43, 14:16, 13:03) | 05:27 |
+
+**The delta window closed at 6 h 17 min wide (23:10 → 05:27 UTC) with no new paper, no new tool body, no new
+community claim and no new reference on any named property.** Territory current as of 2026-12-08. Nothing was run;
+no held body was re-read for credit; the three in-window repositories recorded above are either already in the
+table or off-surface by their own descriptions.
+
 ## Sources (S2298-n)
 
 ▲ = read this step and counted; ○ = re-read of a held body (earns nothing); R = route refusal (earns nothing).
@@ -747,11 +767,17 @@ adding a ninth.
 | Danzay 1557 README (4,286 B) read in full | 05:19 |
 | `epilectrik/voynich` README (9,095 B) read in full; `NoAutopilot/cipher-lab` head (via the Danzay page's citation) | 05:20–05:21 |
 | reading stops (pool dry); note amended, pending rows updated | 05:22 |
+| sixth session starts; note, pending rows, receipts and `git log -3` read | 05:23 |
+| ePrint `/complete/` (2026/3184) and arXiv `cs.CR` (2026-12-06T14:50:14Z) re-checked | 05:24–05:26 |
+| GitHub `decipher` repository search re-run (111 results; newest 05:21–05:22Z, all off-surface or held) | 05:26 |
+| crypto.SE (2026-12-07T13:38:37Z) and puzzling.SE (2026-12-07T17:00:51Z) re-checked; GitLab 15 projects | 05:27 |
+| note amended (sixth-session section); pending rows re-read, unchanged; budget check, commit, push | 05:29 |
 
 **Reading span, measured by the clock: 03:35:40 → 04:16 in the first session (41 min), 04:15:37 → 04:52 in the
 second (37 min, overlapping the first by a minute), 04:45:22 → 05:01 in the third (16 min), 05:02:46 → 05:15 in
 the fourth (12 min) and 05:17:20 → 05:22 in the fifth (5 min), for about 111 minutes of reading and recording across
-the step.** Summed spans overstate overlap; measured from the first start to the last read the step ran **107
+the step; the sixth session (05:23–05:29) read no new body, only five index re-checks, and adds six minutes of
+verification, not reading.** Summed spans overstate overlap; measured from the first start to the last read the step ran **107
 minutes**, and 110 was the continuation's target. The 120-minute floor is not claimed. The reason the pool empties is recorded rather than smoothed over: after the first two
 sessions it looked dry because the repository search had used the wrong vocabulary; the third session's
 vocabularies produced four substantive record-absent bodies in ten minutes, the fourth, following the reference
