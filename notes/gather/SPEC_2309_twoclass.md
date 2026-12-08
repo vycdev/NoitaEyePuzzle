@@ -851,7 +851,9 @@ no count recomputed, no Eye input opened or hashed, no network.
 
 33. **The synthesis and its ranking both call that row uncosted, but its gather row gives a cost.**
     Stage 5 says "The most decisive item on the list is `I2298-4` … and it has no stated cost, so it
-    cannot be scheduled as it stands"; `results/gather_2303_20261208/ranking.tsv` rank 66 agrees
+    cannot be scheduled as it stands"; amended at step 2315, the same row is priced at 2 h by its own
+    gather row, so it can be scheduled, and the quoted "cannot be scheduled" clause is superseded.
+    `results/gather_2303_20261208/ranking.tsv` rank 66 agrees
     (`cost_minutes` = "unstated", `cost_basis` = "row gives no cost"). `GATHER_2298.md` row
     `I2298-4`'s cost cell reads: "2 (equations over published positions; no key, no search)". A
     booking error at the ranking stage; not repaired here, because stage 4's edit is confined to the

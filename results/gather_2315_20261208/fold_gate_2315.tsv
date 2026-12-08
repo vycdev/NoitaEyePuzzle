@@ -1,0 +1,6 @@
+# Step 2315 gate preflight, run over the three pending files before any edit.  Per-id, grep/awk only.
+# G0 is tested fresh here (the 2312 gate header freezes no journal fact).  Owning steps are the id digits.
+step	pending_file	lines_checked	rows_G1	G0_journal_entry	G4_source_note	G5_heading	G7_duplicate	G8_columns	verdict	reason
+2309	notes/pending/step2309_IDEAS_ROWS.md	75	2	1 PASS - ## Iteration 2309 result	PASS - names notes/gather/SPEC_2309_twoclass.md (exists); GATHER_2309.md does not exist, so the spec is the source note	PASS - new section names step 2315 and this file; rows filed by id 2309	0 - 0 - 0	c5	FOLDABLE	I2309-1 and I2309-2, cost 30-45 min and 15-30 min, status unrun as printed
+2311	notes/pending/step2311_IDEAS_ROWS.md	0	0	1 PASS - ## Iteration 2311 result	not reached - 0 rows	not reached	n/a	n/a	FOLDABLE, ZERO ROWS, FILE ALREADY ABSENT	deleted by commit 4648e4a92 (lane 2, step 2314) before this step; nothing left to delete, recorded not repeated
+2313	notes/pending/step2313_IDEAS_ROWS.md	12	0	0 FAIL - no journal result entry	n/a - declares 0 rows	n/a	n/a	n/a	REFUSED	header read (12 lines) only to confirm the zero-row declaration; step in flight; not edited, not deleted, nothing folded

@@ -256,8 +256,9 @@ by the ties), `I2240-21` (the triangulation that absorbed the struck `I2240-3`),
 (`I2234-14`, `I2228-1`, `I2234-7`; `I2234-8` and `I2234-3` are struck or merged at 2234) and the lab's
 (`I2291-1`, `I2291-3`, `I2291-5`, `I2291-6`, `I2291-7` — all struck at 2291; no lab idea on this
 property stands). The most decisive item on the list is `I2298-4` (the phase system:
-satisfiable, falsified by one pair, or partial), and it has no stated cost, so it cannot be scheduled
-as it stands — the one place where the record's own idea is stronger than its paperwork.
+satisfiable, falsified by one pair, or partial), and its own gather row prices it at 2 h (amendment,
+step 2315: the earlier reading that it had no stated cost is superseded), so it can be scheduled
+as it stands.
 
 ## Stage 6 — new ideas (four, in `notes/pending/step2303_IDEAS_ROWS.md`)
 

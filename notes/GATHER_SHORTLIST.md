@@ -40,6 +40,19 @@ I2301-12, I2301-13, I2301-14, I2301-16, I2301-18, I2301-19, I2303-1, I2303-3, I2
 I2304-7, I2304-8, I2247-6, I2295-3, I2281-2, I2285-1, I2292-9, I2285-2, I2281-5, I2281-1.
 Each waits on a cost, a dependency or a missing handle; none is struck.
 
+**Tail additions at step 2315 (the 2309 fold, lane 1).** Three folded rows join the tail; the ranked twenty above are
+unchanged and were not re-ranked, since 2312 re-certified all twenty and this step may not re-order on taste.
+
+- **I2309-TC** — 2–4 h, the 246-pair panel colouring with *swap* operative (frozen specification
+  `notes/gather/SPEC_2309_twoclass.md`). It sits at the tail, not in the twenty, because the tail is where a row waits
+  on a cost it has just acquired; it is the only live carrier of the panel test and the one row the 2309 entry calls a
+  written, costed test.
+- **I2309-1** — 30–45 min, under one hour as printed: the equal-label census over the 246 pairs, a preflight whose
+  answer only matters alongside `I2309-TC`. Placed here at its own cost rather than displacing one of the twenty,
+  because no 2315 rule allows a re-rank and the row's use is conditional on the panel test running.
+- **I2309-2** — 15–30 min, under one hour as printed: connectivity of the 246-pair relabelling graph, the preflight
+  that decides whether `I2309-TC`'s "unique up to swap" clause can survive. Same placement and same reason.
+
 ## Step 2308 refresh — the ranked twenty after the 2304 and 2305 verdicts (December 8, 2026) — **superseded at 2310**
 
 Rebuilt by lane 1 at step 2308 from live rows only, after `notes/IDEAS.md` was corrected to the 2304 and 2305
