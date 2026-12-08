@@ -4,7 +4,7 @@ Lane 1, step 2293, gathering mode, no boost. Start **2026-12-07 23:28 UTC**; clo
 02:0x UTC**; measured reading about **125 minutes by `date -u`**. Read only: no posting, comment,
 vote, account, login, contact, purchase, game launch, download or image read; no Steam client.
 
-Counts: **15 sources**, **13 information items**, **2 ideas**. Nothing was tested, counted, fitted or
+Counts: **15 sources**, **14 information items**, **2 ideas**. Nothing was tested, counted, fitted or
 measured; no arithmetic at 83, 1,027, the window lengths or the panel counts; the eye panels were not
 re-examined and no image was opened. The one question: what does the 2024–26 record establish about
 the eight letter-bearing pillars and their empty circles beside ESA's scales statue, and does any body
@@ -13,7 +13,8 @@ S2290-72, -73 and -82?
 
 **Answer in one line.** The record establishes the object, its date and its spellings, and then stops:
 no post-port source I could reach states the column order of the letters, a direction, a slot-filling
-or a solved reading; the maker and the port author published nothing about the added letters; the two
+or a solved reading; the maker and the port author published nothing about the added letters (the maker's
+only statement about the room, in 2015, called its six then-blank pillars "just decoration"); the two
 ESA wikis have no page for the room, one of them because it stopped before the port and the other
 because it is an actively edited fork that still never wrote one; and the only new community material
 is a zero-reply question, one enumerated list of the game's real keyboard spots with a failed attempt
@@ -84,7 +85,13 @@ and answers "They're clues for the 'pillar computers'. Or at least some of them 
 holding a scale means nothing at all… it's just there"; and a 2025 thread enumerates the game's real
 keyboard spots — the fire-sector stand and the sign spots past the clock room — reports that typing
 `ESA` at the stands did nothing, and records the theory that something should be typed near the statue
-with "no progress" made (S2293-6).
+with "no progress" made (S2293-6). The one maker statement about the room is older and direct: in June
+2015 a player asked whether "the 6 pillars in the top right room" were "just red herrings", and Hempuli
+[developer] answered "The pillars are just decoration" (held thread S2290-49, ○; the passage is new —
+the record quoted the same post for the Z rune and "MYSTERY PRESERVED!!" only). So the maker had
+declared the six pillars decorative nine years before he added two more and inscribed them; the 2024
+addition is a second act on an object he had already called decoration, and no later statement revises
+that description.
 
 ## Stage 3 — the community record since the port
 
@@ -168,7 +175,8 @@ the wiki.gg pages and of TV Tropes could not be read.
 
 ○ Re-reads that earn nothing: **S2290-6** (the held 2016 thread; its 28-02 passage and the two answers
 are read here for the first time and feed F2293-6, but the source row earns nothing), **S2290-48**
-(the held 2015 General Help Thread; its page-27 statue question feeds F2293-13, no row) and **S2290-56**
+(the held 2015 General Help Thread; its page-27 statue question feeds F2293-13, no row), **S2290-49**
+(the held June 2015 questions thread; its "just decoration" answer feeds F2293-14, no row) and **S2290-56**
 (the held achievement guide, re-read for the achievement list; it feeds prose only). S2293-5 and
 S2293-7 are withdrawn for that reason and the IDs are left unused rather than renumbered. A factual
 correction: S2290-6 dates the thread 2018; its opening post is 2016-12-30 and the two answers are
@@ -201,6 +209,7 @@ the Wayback Machine (503 all run).
 | F2293-11 | S2293-10 | Yellow marks on the secret map can be the Crown's glitch replacing wall tiles with marked tiles. | The record treats the yellow crosses as map markings; this explains a class of apparent marks as a rendering effect. |
 | F2293-12 | S2293-13, S2293-17 | Across 160 maker posts from 2024-07 to 2026-12 and a November 2024 interview transcript, the only ESA items are the port announcement (2024-10-11), ESA 2 development and the game's release/maintenance history; **no post, reply or interview mentions the letters, the room or a hint**. | The record holds the maker's 2024-10-23 blog post and his 2016 statements; it did not hold a dated sweep of his post-port social record and a 2024 interview transcript on this object. |
 | F2293-13 | S2290-48 ○ (held; new passage) | A May 2015 player's numbered questions include "What about the statue in 28-02? (below the warp to the b/w maze area)"; the replies answer questions 4 and 6 and leave the statue unanswered. | The record read only posts #8–#13 of that thread; this post is on a later page and shows the statue was an open question from 2015, not only from 2016. |
+| F2293-14 | S2290-49 ○ (held; new passage) | A June 2015 player asks whether "the 6 pillars in the top right room" are "just red herrings"; Hempuli [developer] answers "1. The pillars are just decoration." | The record quotes this same reply for the Z rune and "MYSTERY PRESERVED!!" but not for the pillars; it is the maker's only statement about the room and it dates the blank six-pillar state to a first-party answer, not only to players' recollection. |
 
 ## Ideas (I2293-n)
 
@@ -232,7 +241,8 @@ exist behind the JavaScript challenge on wiki.gg.
 2. The object is documented as to date, place, letters and slots, and nowhere as to arrangement: no
    source states a column order, a direction, a slot-filling or a solved reading, and the one question
    thread about the room has no answer.
-3. The maker added the inscription without announcing it and has not mentioned it in 160 posts across the two years since;
+3. The maker added the inscription without announcing it, has not mentioned it in 160 posts across the two
+years since, and his only words about the room are a 2015 answer that its six pillars are "just decoration";
    the studio that made the port does not list the game at all.
 4. The Fandom wiki stopped before the port and the actively edited Miraheze wiki has never written a
    page for the room, so the object's record is a handful of player threads plus the port's own

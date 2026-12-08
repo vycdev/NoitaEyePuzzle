@@ -13,7 +13,8 @@ Full argument and sources: `notes/gather/GATHER_2293.md`.
 
 The 2024 ESA record establishes a panel of readable letters with empty slots that its maker added without
 a note and left unsolved for two years, and it establishes nothing about how the panel is arranged or
-meant to be read: both wikis (one stopped before the port, one actively edited) have no page for the
+meant to be read; the maker's only words about the room are a 2015 answer that its six (then blank)
+pillars are "just decoration", which the 2024 inscription silently overrides: both wikis (one stopped before the port, one actively edited) have no page for the
 room, no post-port player thread claims a word, a filling, a direction or a solution, and neither the
 maker nor the port studio has said anything about the added letters. The two ideas keep only what the
 object actually suggests — that a form's fixed places fill per instance, and that a bank of letters can
