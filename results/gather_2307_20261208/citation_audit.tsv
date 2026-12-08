@@ -30,7 +30,7 @@ id-exists	I2288-9	row in the ranked list	notes/gather/SYNTHESIS_windows_sets.md	
 id-exists	I2256-6	row in the top table	notes/gather/SYNTHESIS_opening.md	85c9219b0	4	exists
 id-exists	I2244-17	row in the ranked tests	notes/gather/SYNTHESIS_norepeat_labels.md	85c9219b0	5	exists
 id-exists	I2248-1	row in the ranked list	notes/gather/SYNTHESIS_windows_sets.md	85c9219b0	5	exists
-id-exists	I2274-8	row in the top table	notes/gather/SYNTHESIS_opening.md	85c9219b0	5	exists
+id-exists	F2288-26	row in the ranked receipts / note	notes/gather/SYNTHESIS_opening.md	85c9219b0	3	exists
 id-exists	I2237-18	row in the ranked tests	notes/gather/SYNTHESIS_norepeat_labels.md	85c9219b0	5	exists
 id-exists	I2281-5	row in the ranked list	notes/gather/SYNTHESIS_windows_sets.md	85c9219b0	3	exists
 id-exists	I2301-9	row in the top table	notes/gather/SYNTHESIS_opening.md	85c9219b0	15	exists
@@ -39,19 +39,20 @@ id-exists	I2281-11	row in the ranked list	notes/gather/SYNTHESIS_windows_sets.md
 id-exists	I2240-16	row in the top table	notes/gather/SYNTHESIS_opening.md	85c9219b0	2	exists
 id-exists	I2247-8	row in the ranked tests	notes/gather/SYNTHESIS_norepeat_labels.md	85c9219b0	3	exists
 id-exists	I2281-13	row in the ranked list	notes/gather/SYNTHESIS_windows_sets.md	85c9219b0	4	exists
-id-exists	I2274-12	row in the top table	notes/gather/SYNTHESIS_opening.md	85c9219b0	1	exists
+id-exists	I2274-19	row in the ranked receipts / note	notes/gather/SYNTHESIS_opening.md	85c9219b0	3	exists
 id-exists	I2237-15	row in the ranked tests	notes/gather/SYNTHESIS_norepeat_labels.md	85c9219b0	2	exists
 id-exists	I2288-8	row in the ranked list	notes/gather/SYNTHESIS_windows_sets.md	85c9219b0	3	exists
 id-exists	I2274-18	row in the top table	notes/gather/SYNTHESIS_opening.md	85c9219b0	1	exists
 id-exists	I2244-5	row in the ranked tests	notes/gather/SYNTHESIS_norepeat_labels.md	85c9219b0	1	exists
 cost	all 40 docket rows	every cost cell names the row that states it or "estimate by 2304/2305"	results/gather_2307_20261208/docket.tsv	-	40 of 40	ok
-strike	all 40 docket rows	no docket row names a struck id as live	results/gather_2306_20261208/acceptance.tsv and results/gather_2305_20261208/status_corrections*.tsv	-	0 live-struck	ok
+strike	all 40 docket rows	no docket row names a struck id as live after repair	results/gather_2306_20261208/acceptance.tsv, results/gather_2305_20261208/status_corrections*.tsv and notes/IDEAS.md fold tables	-	2 found (I2274-8, I2274-12), both replaced; 0 live-struck after repair	repaired
+strike-audit	181 kept map ids at audit start	journal fold tables searched for struck, removed, absorbed, answered or merged ids	notes/IDEAS.md	-	30 non-live kept ids found: 2 docketed (I2274-8, I2274-12, replaced), 26 below-cut dropped (I2262-3, I2256-10,-11, I2274-2,-3,-4,-6,-7,-9,-13,-17,-21,-22, I2275-4,-5,-6,-13,-15,-16, I2276-11, I2277-1,-12,-13, I2278-8, I2279-1, I2288-4), 2 merged (I2256-14,-16); kept now 169	repaired
 reading-floor	the repaired note	110-minute	notes/gather/SYNTHESIS_norepeat_labels.md	-	0	claim removed
 dedupe-coverage	all 255 named ids plus I2280-6	one row per id in dedupe_map.tsv	results/gather_2307_20261208/dedupe_map.tsv	-	256 of 256	229 receipt ids and 26 note-only ids; the opening receipts name all 138; M42 is a claim id, not a test
 tally	acceptance.tsv	17 of 184 cited ids struck or merged (14 struck, 3 merged); the audited screened-row tally is 13 struck because I2280-6 was added in the stage-7 log	notes/gather/AUDIT_2306_counts.md	1dbe935d4	17	ok
 tally	status_corrections*.tsv	37 correction rows covering 36 distinct ids (23 + 12 + 2)	results/gather_2305_20261208/	-	37 rows / 36 ids	ok
 tally	shared ids	8 ids appear in two notes material (6 ranked on both sides, 2 ranked on one and cited on the other)	results/gather_2307_20261208/dedupe_map.tsv	-	8	ok
-tally	cheapest three costed tests	I2294-2 10 min; I2274-8 15 min; I2258-1 ~15 min (I2237-11 also 15-20 min)	results/gather_2307_20261208/docket.tsv	-	3	ok
+tally	cheapest three costed tests	I2294-2 10 min; F2288-26 15 min; I2258-1 ~15 min (I2237-11 also 15-20 min)	results/gather_2307_20261208/docket.tsv	-	3	ok
 tally	unsettled entries	17 rows in unsettled.tsv (6 contradiction + 7 limit from 2303 including L6/M15 + 4 limit from 2305); the docket note and this COUNTS said "fifteen" and were corrected to seventeen	this note and results/gather_2307_20261208/unsettled.tsv	-	17	corrected
 tally	sitting coverage	top-20 docket rows 1-20 each appear in exactly one sitting; passes.tsv names one extra row (31 I2234-1) inside sitting 1 because it reads the same stream	results/gather_2307_20261208/passes.tsv	-	20 of 20	ok
 tally	docket cost owners	each of the 40 docket rows fills cost_owner (source row, or "estimate by 2304/2305")	results/gather_2307_20261208/docket.tsv	-	40 of 40	ok
