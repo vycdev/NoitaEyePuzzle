@@ -91,7 +91,8 @@ fetched or run.
 ## Receipts (paths, blob hashes via `git hash-object`)
 
 - `notes/IDEAS.md` — `83fd9304af168446c2c5c29632c157f7d439c645` at the conversion commit (605 → 613 rows;
-  11 added, 9 removed); the only later change is the daily-summary word corrected in continuation 5
+  11 added, 9 removed); the only later change is the daily-summary word corrected in continuation 5, so the file
+  stands at `a7976e687aa872c535fbf5ac0aa8a3b20214f624` after continuation 6 (unchanged by it)
 - `results/gather_2323_20261208/paste_map.tsv` — `155e69f9adbb9820fc56b88ff0b647bcc060e26f`
 - `results/gather_2323_20261208/converted_rows.tsv` — `9bacc4414eb2c7c51f5e96b2ba7ccc5171925138`
 - `results/gather_2323_20261208/audit.tsv` — `06226e807227c62f2babf7594d1fc70646b73a73`
@@ -100,6 +101,7 @@ fetched or run.
 - `results/gather_2323_20261208/verify_continuation_2.tsv` — `ff2133a16f614ad6ba59d610ed66c143aa1caa5c`
 - `results/gather_2323_20261208/verify_continuation_3.tsv` — `cb7931506135a9b51f078dc76acaa0259a583df2`
 - `results/gather_2323_20261208/verify_continuation_4.tsv` — `1fa486d7561eab87c7ee0eefa1ab895fae1e6853`
+- `results/gather_2323_20261208/verify_continuation_5.tsv` — `3ae763283c310e63527742757d3aae4be04ddbea`
 - `results/gather_2323_20261208/scripts/{build_map.py,convert_rows.py,audit_rows.py}`
 
 ## Continuation — independent re-verification, 2026-12-08 18:22–18:2x UTC
@@ -194,3 +196,38 @@ receipts and audit are committed; `~/eyeloop/RESEARCH_STATE.md` still puts lane 
 than 2026-12-11 03:30 UTC and reports all three territories read out. No docket, pending file, lane-2 or lane-3
 note was written; nothing was fetched, run, fitted or computed; no arithmetic at 83, 1,027, the window lengths
 or the panel counts was performed.
+
+## Continuation 6 — shape audit of the whole count, two standing observations, 2026-12-08 18:39–18:4x UTC
+
+The seventh sitting (prompt continuation 8) used its time on one thing the earlier replays had not done: it asked
+what the **613** actually counts, cell by cell, across the whole file rather than at the eight target lines. New
+receipt: `results/gather_2323_20261208/verify_continuation_5.tsv`. Result: **613** counted, **603** matched by the
+stricter `^\| *I####-# *\|` anchor, **598** distinct strict ids. All eight target ids re-pass every Stage-5 gate at
+`7a207ef16` (one anchored row each, five cells each, the seven live statuses and the strike verbatim, `I2237-18`
+and `I2258-1` repaired, `I2240-9`/`-14`/`-26` still unanchored pastes, `notes/pending/` absent, clean tree at
+`origin/main`). Two shape observations are recorded here and **nothing was changed for either** — neither touches
+the seven or the docket, so both are for a later step's direction:
+
+1. **Ten of the 613 use a shape the strict anchor does not match.** Two carry a letter suffix (`I2309-TC` at
+   `:40`, `I2306-SYN` at `:115`), two are old colon-form numbered ideas (`I1:` at `:31130`, `I2:` at `:31135`),
+   and six write the id as a title label (`I2230-1 · … ` at `:46109–46114`). The ledger's own count reads them
+   because the count only requires a digit after `I`; a reader that anchors on `I` + four digits + `-` + digits
+   silently loses them.
+2. **Five strict ids appear twice.** `I2247-1`, `-3`, `-4`, `-5`, `-6` each have a two-cell verdict row at
+   `:1726–1730` (hypothesis + review result) and the four-cell idea row at `:1898–1903`. Both start `| I2247-n |`,
+   so the count sees ten rows for five tests. This is a review-table shape, not a 2323 edit, and it is the same
+   lost-row defect in the opposite direction: a verdict row is not an idea row.
+
+Byte check on the eight conversions, for the record: six of them differ from their pre-edit paste only by the
+date/step id cell and the appended status (`I2237-4`, `-9`, `-10`, `-11`, `-15`, `I2240-16`); `I2237-18` and
+`I2240-12` additionally carry the gather note's printed cost in place of the paste's "Rough cost:" wording, which
+Stage 1 discloses, and `I2237-18` carries the four escaped pipes. Nothing else in either line moved.
+
+The generic reading-floor appendage was not followed, for the sixth time and for the same reason: this step fixes
+the output at **0 sources / 0 information / 0 ideas**, forbids opening any Eye-derived file, and calls an early
+close correct once the edit, receipts and audit are committed. `~/eyeloop/RESEARCH_STATE.md` (line 57) states
+that all three territories are read out, that no outside corner remains on a named property, and that lane 1's
+next delta sweep is not due before **2026-12-11 03:30 UTC**; there is no admissible new source to read, so the
+floor cannot be filled honestly. No docket, pending file, lane-2 note or lane-3 note was written; no ledger byte
+changed in this sitting; nothing was fetched, run, fitted or computed, and no arithmetic at 83, 1,027, the window
+lengths or the panel counts was performed. Nothing remains open on this step's body.
