@@ -35,7 +35,9 @@ where two labels are joined when they sit at the two ends of one of the 246 copy
 vertex set is the same (the 83 labels); the edge rule, the unit and the quantifier are not. So the
 2228 and 2230 strikes do not close the panel test, and 2306's caveat is correct: the panel two-class
 question is **open and unrun**. 2306's headline "no accepted support left" is true of *support
-rows*, not of the question.
+rows for the label-colouring predicate*, not of the question; one accepted row on the same 246 pairs
+does exist — `I2298-4`, a window-phase equality system with windows as vertices, recorded in the
+fifth session below — and it is unrun.
 
 The record also contains no odd cycle on the aligned-pair graph. What it prints are triangles and a
 square on other graphs: fact 9's four triangles and three four-cycles are in the window-coordinate
@@ -130,9 +132,11 @@ from which it was folded says "with every aligned window map **sending one class
 aligned pairs" — is non-vacuous only under the swap reading: if every map *preserves* class, the
 constant colouring satisfies all pairs and the prediction is trivially false. The isolog's two
 alphabets are a row-coordinate class and a column-coordinate class, and a digraph moves one to the
-other, so the swap reading is also the one the source supports. This specification therefore uses
-uniform-cross (swap) as the operative predicate and records the wording defect for lane 1 (see the
-pending recommendation).
+other, so the swap reading is also the one the isolog supports. The nearest *historical colour*
+device (`F2284-16`, the 1174 devise read by composing words from same-colour letters) is the
+opposite, a preserve rule; the choice is therefore recorded rather than resolved (fifth session,
+item 49). This specification uses uniform-cross (swap) as the operative predicate and records the
+wording defect for lane 1 (see the pending recommendation).
 
 > No 2-colouring satisfies all 246 aligned pairs unless the generator has such a pairing; if one
 > exists it is unique up to the swap.
@@ -195,6 +199,9 @@ I2228-3, and I2228-3 cannot close I2230-2 either.
   three-cycles on the even rail and 3/24/94 on the odd rail." These are **return cycles of a
   directed step accumulator**, not cycles of the aligned-pair graph.
 - **C07** itself: the two length-3 cycles are in the **adjacency graph**, not the pair graph.
+- **`I2240-27`** (kept, rank 15): the overlapping-pair **commutativity** test on maps built from
+  the same aligned cells (`f∘g = g∘f`). It is cycle-shaped but a **square**, not an odd cycle, and
+  it is unrun; fact 34 partially covers it for maximal survivor sets. Fifth session, item 47.
 - **step 662** (found in the continuation read): the DICE parity-lock reading
   (`notes/DICE_PARITY_LOCK_20261030.md`) builds one label graph from a single c1 pass, "each
   remaining edge joins positions t,t+1 and therefore opposite fixed label parities", after deleting
@@ -249,6 +256,17 @@ The three units are not interchangeable. 246 is unique aligned pairs after the 2
 250 is independent equalities in the 651-class derivation; 336 is a traversal-led scoring ledger.
 The register states no conversion among them, and this note makes none.
 
+### The phase dual: the same pairs with windows as vertices
+
+`I2298-4` (kept, rank 66) reads the same 246 pairs as a **window-phase system**: "a pair at distance
+`d` requires the same label at the same offset", satisfiable iff the windows are one repeated passage
+under a declared rule, and falsified by a single pair otherwise. Its vertices are windows/phases, not
+labels; its constraints are same-label equalities, not class differences. It is therefore the dual of
+arm A on the same edge list — a fourth reading, not a fourth unit — and it does not decide a label
+colouring. Its own row gives cost `2` (hours), although the synthesis's Stage 5 prose calls it
+uncosted (fifth session, item 33). The specification keeps it as prior art for S2's body-phase
+variable and as a separate family-closure test.
+
 ### What a two-colouring would mean under each leading family
 
 - **Two-face state machine.** The 83 labels are read as states, split into two faces (41 on one, 42
@@ -263,7 +281,11 @@ The register states no conversion among them, and this note makes none.
   premise is a frozen choice, not an assumption to hide.
 - **Binary class carried by a deck.** The class is a card property (e.g. 41/42). If the two copies
   are the same card in a different state, the aligned map **preserves** class and predicts
-  `χ(a) = χ(b)` everywhere — always satisfiable, so it is not tested by a bipartite check. The
+  `χ(a) = χ(b)` everywhere. Trivially satisfiable by a constant colouring, but a *non-trivial*
+  split exists iff the graph has at least two connected components (`c(G) >= 2`), and it is then
+  not unique; `F2284-16`'s 1174 devise composes words from same-colour letters, so this is the
+  reading with a published analogue. It is not tested by a bipartite check; it is tested by the
+  component count (fifth session, item 49). The
   cross-class reading tests a stronger claim: every copy is exactly one class-changing action apart.
   A bipartite result would support that stronger claim only, not the plain deck-class family.
 - **Two-class label inventory.** The split is intrinsic to the 83 glyphs (shape, coordinate or a
@@ -290,6 +312,13 @@ class map `χ: V → {0,1}` satisfying the arm's constraints on every edge?
 
 No value of any formula is computed here. "Unique up to swap" is true only when `c(G) = 1`; for
 `c(G) > 1` the colouring has `2^{c(G)}` variants (a formula, not a count).
+
+**Prior art, distinguished.** `I2298-4` is the record's kept satisfiability test on the same 246
+pairs, but it asks whether the pairs are consistent *as literal copies* (window phases), not whether
+a label class map exists. Its S2 relative is also the body-phase `φ_b` in the parity row: both solve
+for a phase, but `I2298-4` constrains offsets while S2 constrains label colours. A result on any one
+of the three is not a result on the other two, and the specification never substitutes one for
+another.
 
 ### Edge rules (frozen before any run)
 
@@ -781,3 +810,247 @@ record observations are local-record reading, not counted information items. Not
 appeared, nothing was fitted, and no Eye input was opened or hashed.
 
 Close `date -u`: **2026-12-08 12:21 UTC**.
+
+## Fifth session — the kept phase row (record-only)
+
+Clock in `date -u` **2026-12-08 12:22 UTC**. Read only sources not already summarised above: the
+synthesis's Stage 1 pass history and Stage 5 ranked prose, `GATHER_2298.md` rows `I2298-4` and
+`F2298-30`, `GATHER_2295.md` rows `I2295-2` and `I2295-4`, the three redirect rows in
+`GATHER_2301.md`, `GATHER_2240.md` and `GATHER_2234.md`, `EYE_FACTS.md` facts 137 and 172 and the
+unnumbered 1247 prose-control paragraph, the `I2298-4` / `I2228-3` / `I2230-2` rows of
+`acceptance.tsv`, and the journal's Iteration 2306 result and Iteration 2309 plan. Nothing was run,
+no count recomputed, no Eye input opened or hashed, no network.
+
+### Sources (0 counted; local record only)
+
+| source | what was read | why it bears on the two-class question |
+|---|---|---|
+| `notes/gather/SYNTHESIS_windows_sets.md` | Stage 1 pass history; Stage 5's ranked prose and its closing list | shows when the two-class rows entered the screen and that a kept phase row (`I2298-4`) is ranked |
+| `notes/gather/GATHER_2298.md` | `I2298-4` (full row), `F2298-30` (the K4 precedent), the Stage 0 held-list line for `I2298-4` | the record's own kept satisfiability test on the 246 pairs |
+| `notes/gather/GATHER_2295.md` | `I2295-2` (the six-pair distance-28 anchor) and `I2295-4` (the no-repeat window rule) | the two anchors `I2298-4` would close by contradiction |
+| `notes/gather/GATHER_2301.md`, `GATHER_2240.md`, `GATHER_2234.md` | rows `I2301-3`, `I2240-21`, `I2234-7` | verify the three stage-4 redirect targets at their own rows |
+| `notes/EYE_FACTS.md` | fact 137 (FRESHANGLE, the 41-column clock), fact 172 (TIESIZE), the unnumbered 1247 prose-control paragraph | the other 41/42 objects and the tie-graph size fact |
+| `results/gather_2306_20261208/acceptance.tsv` | rows `I2298-4`, `I2228-3`, `I2230-2` | row status: kept versus struck, with the deciding entry |
+| `notes/gather/GATHER_2284.md`, `GATHER_2237.md`, `GATHER_2264.md` | `F2284-16` (the 1174 two-colour devise), `F2237-55` (the two-class occupancy law) and the m=1 application, `I2264-1` (the mute/read two-class model) | the closest published two-colour reading rule; a closed two-class expectation at N=83; one more object under the name |
+| `~/eyeloop/journal.md` | Iteration 2306 result (defects paragraph) and Iteration 2309 plan (stages) | the planner's own statement that the closure is void, and the ownership sentence for stage 4 |
+
+### Information (record observations, not counted items)
+
+32. **A kept row already owns the 246 pairs' satisfiability, with a different vertex set.**
+    `I2298-4` is `kept`, rank 66, "no strike or merge on record at its own review"
+    (`acceptance.tsv`). It proposes "a plaintext-free phase-contradiction close on the 246 aligned
+    pairs": under a declared window rule, "a pair at distance `d` requires the same label at the
+    same offset", so either the system is satisfiable and the windows are one repeated passage, or
+    one pair falsifies the rule family. Its vertices are **windows/phases**, its constraints are
+    same-label **equalities**, and its outcome is a statement about the literal-copy premise. It is
+    the **phase dual** of arm A on the same edge list. It does not decide I2228-3's label
+    colouring: a pair set can be phase-inconsistent and still admit a two-class relabelling map, and
+    a phase-consistent set can admit one too. So the precise statement is: **no accepted
+    label-colouring row; one accepted window-phase row exists, is unrun, and is the ranked table's
+    own "most decisive item"**.
+
+33. **The synthesis and its ranking both call that row uncosted, but its gather row gives a cost.**
+    Stage 5 says "The most decisive item on the list is `I2298-4` … and it has no stated cost, so it
+    cannot be scheduled as it stands"; `results/gather_2303_20261208/ranking.tsv` rank 66 agrees
+    (`cost_minutes` = "unstated", `cost_basis` = "row gives no cost"). `GATHER_2298.md` row
+    `I2298-4`'s cost cell reads: "2 (equations over published positions; no key, no search)". A
+    booking error at the ranking stage; not repaired here, because stage 4's edit is confined to the
+    named ranks and summary item 5. It is worth a lane-1 pointer because the "cannot be scheduled"
+    conclusion is what keeps the most decisive structural test out of the queue.
+
+34. **The phase system is a copy-premise test, not a class test.** `I2298-4`'s satisfiability needs
+    literal same-label agreement at the offset; the record already holds the literal-copy premise
+    refuted pairwise (M2: windows 8/9, 12/13 and clauses 10/11 conflict). Its likely outcome is
+    therefore falsification of the rule family, which says nothing about whether a class map χ
+    exists. That is why the specification keeps S2 (label colouring with parity) separate from
+    `I2298-4`'s window-phase equality system even though both use the 246 edges. `F2298-30`'s K4
+    precedent is the same shape: "two cribs at fixed positions gave contradictory equations at the
+    same phase for every period to 26", a period exclusion, not a label inventory.
+
+35. **The two-class rows entered the screen late and as singletons.** Stage 1's pass history: the
+    fourth pass "added the two-colour bipartition row (`I2230-2`)", the fifth "added the three
+    published bipartite forms (`F2228-10`)", while `I2228-3` came in with the earlier window
+    vocabulary. The two-class evidence was never accumulated as a family, which is consistent with
+    the strike being bookkeeping rather than a measurement, and is a reason a reinstatement or a new
+    row is the right repair rather than a re-run.
+
+36. **A 41/42 split also names a control-law generator and a clock modulus.** The unnumbered 1247
+    prose-control paragraph lists "a 41+42 split" among the C1 generator families ("support
+    2/3/5/10, powers of an 83-cycle, affine maps, a 41+42 split, or uniform involutions"), and
+    `EYE_FACTS.md` fact 137 (FRESHANGLE 1903) tested "one shared 41-column clock with non-adjacent
+    reader columns and one spare" and it failed (71 glyphs, 167 residual clashes, 14.73rd
+    percentile, lower-tail p = .1605). Neither is a 41/42 label inventory; with fact 141's row-bit
+    split and fact 23's conditional 1247 exclusion, the "41" in the record names at least four
+    different objects. Item 12's taxonomy gains two entries.
+
+37. **The tie-size fact measures the equality component's size, not the relabelling graph's
+    component count.** Fact 172 (TIESIZE 2034): "The Eye largest component fell in the central 90%
+    of every keyed arm", best complete endpoint AUC 0.6797, no size bracket. A large equality
+    component is thus unremarkable; it says nothing about how many connected components the 246
+    relabelling edges have, which is `I2309-2`'s prediction.
+
+38. **The three redirect targets exist and are null/counting rows.** `I2301-3` ("count repeats as
+    families", cost 2), `I2240-21` ("triangulate the null", 2–3 h) and `I2234-7` ("scan statistic,
+    the maximum over all body-pair offsets", 3 h) are all `kept`. The redirect therefore preserves
+    each question at a different unit or null level, and none of the three is a structural pair
+    test; the stage-4 pointers are correct.
+
+39. **No new territory was open.** The lane's `~/eyeloop/RESEARCH_STATE.md` still says every
+    territory is read out; this session therefore read only the row-level references the new
+    observations needed.
+
+40. **2306's own committed correction says the same thing, in its own words.** The synthesis's
+    Corrections item 2: "C07's tested object, however, is the c1/body16 transition graph …, not the
+    246 aligned pairs, so the panel-level two-colouring question is unowned rather than answered.
+    Restoring it needs one fresh accepted row naming the 246 pairs." Item 4: "L6 is left standing on
+    I2228-3 with the strike marked, because nothing kept carries the two-colouring point." So the
+    "headline" and the caveat are both in the same corrections block: the headline summarizes
+    support rows, the correction states the open question. `I2298-4` names the 246 pairs but carries
+    a phase predicate, so the restore condition — a row naming the pairs — is necessary but not
+    sufficient; the new row must name the **colouring** predicate.
+
+41. **The planner's 2309 plan and the executing prompt agree on stage 4 and differ on file
+    ownership.** The plan says "It writes only a new note and its own receipts: it does not edit the
+    synthesis, the docket, the ledger or any pending file another step owns", but its own stage 4
+    says "finish 2306's ranked-table repair", and the prompt repeats that order for
+    `SYNTHESIS_windows_sets.md`. The later, explicit instruction governs; the repair is confined to
+    the ranked prose and summary item 5, and no in-flight step owns the synthesis. Recorded so the
+    edit is not read as a lane violation.
+
+42. **The journal states the void closure itself.** Iteration 2306's result: "I2228-3's strike rests
+    on a misreading, I2230-2's strike inherits it, and the ledger's closure of the 246-pair
+    two-class question is void rather than settled", and it quotes the closing line it calls
+    mis-shaped: "the panel's two-class test has no accepted support left in this registry … reads as
+    closed when the finding is the opposite: the test was never run on the panel graph." Its 2309
+    plan asks "was the two-class test ever run on the graph the panel actually supplies — and if
+    not, what precisely would that test be, on which unit, against which null, at what cost?" This
+    session's stage-1 verdict matches the planner's own defect note; no claim is new. The same
+    paragraph records the ranked list as unrepaired with item 5 as a to-do — exactly what stage 4
+    closed.
+
+43. **The existing relabelling null is strongly length-dependent, so the pilot must match per
+    length.** `I2240-21`'s own row: "relabelled pairs expect order 100 at `L = 25` and under 1 at
+    `L = 34`". The specification's N1/N3 already say "same size and length profile"; this row is the
+    quantitative reason a single pooled count over the 25–34 range would be misleading, and it
+    argues for reporting the pilot and the panel per length band rather than as one number. No
+    value is computed here.
+
+44. **The panel's geometry is itself selected, so N3 is conditional on it and the pilot needs a
+    selector-matched variant.** `I2234-14`: "The eighteen windows' match counts are
+    winner's-curse-inflated" (proportional bias a function of power, reaching ~60% at low power);
+    `I2301-17`: after family withholding "the surviving count is too small to place an interval …
+    so the correct outcome is 'undecidable at this power'". N3 keeps the observed window geometry
+    and shuffles only the pairings, which is the right power control for a fixed geometry but not a
+    null for how the geometry was found. A selector-matched null (re-run the detector on shuffled
+    labels and keep whatever windows it finds) is the stronger negative control; the
+    specification should state that its verdict is conditional on the 18-window selection, and the
+    pilot should either add that variant or record the limitation. No test is run and no count is
+    computed here.
+
+45. **A published analogue says a pairing certificate of this kind is strong yet value-free.**
+    `F2301-31`: "15 pairs pass 20/20 only with direction known (free direction 13/20, a fail) …
+    passing sets recover 1–2.5 of 10 values ('certifies the pairing, not the values')". That is the
+    expectation to state beside a passing two-colouring: even a unique-up-to-swap split would
+    certify a pairing of classes, not letters, and the record's own nearest analogue recovered only
+    a fraction of values. `I2301-7` (kept) already proposes the value-stability test on the 246
+    pairs — "in how many *independent* pairs [each correspondence] recurs" — a second kept row that
+    uses the same edge list for a different question, so "no accepted support" is only ever about
+    the colouring predicate. Supports the pass text's "no values, no key and no reading"; adds no
+    measured claim.
+
+46. **Containment would change what an edge means, and a kept row already proposes the test.**
+    `I2301-14` (kept, rank 26): "The matched windows may be excerpts, not parallel passages", and
+    the containment test asks "whether the shorter text appears *in order* inside a longer attested
+    one". If a large share of the 246 pairs is contained rather than symmetrically aligned, the pair
+    set counts as "a much smaller number of once-written passages" (C12's reading), and a two-colouring
+    over all 246 edges would be pooling excerpt relations with parallel ones. The specification's
+    arm A is therefore conditional on the pair set being the recorded 246 as one object; the kept
+    containment test is the row that would decide whether that premise holds. No test is run here.
+
+47. **A third kept row uses the same cells for a map-level square test, which a colouring cannot
+    see.** `I2240-27` (kept, rank 15, 45–60 min, "stored windows only, no solver"): for each pair
+    of recorded alignments sharing a span, recover the induced bijections `f` and `g` from the
+    aligned cells and check `f∘g = g∘f`; "partly already covered: EYE_FACTS 34 settles
+    noncommutation for the maximal survivor sets by a different certificate, so this idea's residue
+    is only the overlapping-pair version, which no recorded step computes". That is a square
+    condition on label maps built from the same alignments — still not an odd cycle, but the nearest
+    cycle-shaped accepted test. It also marks a scope limit of the specification: S1a/S2 are
+    pair-local constraints and cannot detect a noncommuting composition; a map-level variant would be
+    a separate, stronger test, and the specification does not pretend to absorb it.
+
+48. **The lane's own state file already carries the question as open and unrun.** `RESEARCH_STATE.md`
+    (2026-12-08 12:28 UTC) lists "2309 (in flight) writes the panel two-class test's definition,
+    null, pilot design and cost — the one test the record wrongly marks closed", and in the
+    2307-docket line: "The two-class question is carried as **open and unrun**, not closed." So the
+    planner's live state agrees with stage 1; this note is the specification the state file points
+    at, not a revision of it. (The state file's docket mention is quoted as state, not as a read of
+    the docket, which is out of bounds for this step.)
+
+49. **The closest published two-colour device reads by *same* colour, not by swap.** `F2284-16`
+    (Flabémont–Beaupré 1174): "La devise est formée de lettres alternativement rouges et noires, et,
+    pour en lire les deux premiers mots, il faut les composer chacun de lettres de même couleur" —
+    a devise that "requires a colour rule to read", with words composed from letters of the same
+    colour. That is a **preserve** rule, not a cross rule. The consequence for I2228-3 is
+    substantive, not cosmetic: under preserve on the 246 edges, every connected component must be
+    monochromatic, so a **non-trivial** split exists iff `c(G) ≥ 2`, and the split is then never
+    unique (any grouping of components works). Uniqueness up to swap belongs only to the swap
+    reading. So the two readings are two different tests on the same graph — swap is an odd-cycle
+    test, preserve is a component-count-plus-nontriviality test (`I2309-2`'s prediction is exactly
+    its prerequisite) — and the record's nearest analogue supports the *preserve* one. Lane 1
+    should choose the predicate deliberately rather than silently "fixing" the wording.
+
+50. **A closed two-class occupancy expectation exists at N=83, but the record only used it at
+    m=1.** `F2237-55` gives `E[Y_n] = N − m(1−α)^n − (N−m)(1−β)^n` and the full inclusion–exclusion
+    law for a two-risk-class population; `GATHER_2237` applies it with N=83, m=1 to show occupancy
+    separates flat from one-skewed-label. A 41/42-class version (m=41 or 42) would be a cheap
+    arithmetic test of whether the observed distinct-label count is compatible with a strongly
+    separated class, but it would test *class size*, not a colouring, and the record's flat histogram
+    already disfavours strong separation. Recorded as a reference for a future occupancy test, not
+    as an idea row (the step's cap of two is used, and it predicts flatness rather than a
+    two-colouring property).
+
+51. **"Two-class" also names mute-versus-read, and that row was not audited by 2306.**
+    `I2264-1` (2–3 h, synthetic only): "Fit a two-class model in which a subset of labels is mute
+    (never emitted as a spoken segment) and the rest are read". That is a class of *emission
+    behaviour*, not a colouring of the 246 pairs; it is a further distinct object for item 12's
+    taxonomy. It is not in `acceptance.tsv`, which audited only the 184 ids cited by the synthesis,
+    so its status is not recorded here — it is not struck, not kept by this step, and it neither
+    supports nor closes the panel question.
+
+### Effect on the specification
+
+- **Stage 1:** verdict unchanged (C07 adjacency versus the 246-pair relabelling graph), and no odd
+  cycle on the aligned-pair graph is recorded. The "no accepted support left" sentence is now
+  qualified in the Answer: no accepted **label-colouring** row; the kept `I2298-4` is an accepted
+  **window-phase** row on the same pairs.
+- **Stage 2:** a new subsection states the phase dual, so the specification cannot be read as if
+  arm A were the only reading of the 246 edges.
+- **Stage 3:** a prior-art paragraph distinguishes `I2298-4`, S2's body phase and the label
+  colouring; none substitutes for another.
+- **Stage 4:** unchanged; the three redirect rows were verified at their own gather rows.
+- **Pilot reporting:** item 43 adds that the per-length bands (25–34) must be reported
+  separately, because the record's own relabelling null varies by orders of magnitude across that
+  range; no statistic changes. Item 44 adds that N3 is conditional on the observed geometry and a
+  selector-matched null variant should be added or its absence stated. Item 46 adds that arm A is
+  conditional on the 246 being parallel pairs; the kept containment test `I2301-14` is what would
+  decide whether excerpt relations are being pooled with parallel ones. Item 47 records that a
+  map-level commutativity variant (`I2240-27`, kept) is a stronger, separate test that S1a/S2 do
+  not cover. Item 49 makes the preserve reading a real test (`c(G) >= 2`) rather than a vacuous
+  one, so the spec's swap default is a choice, not a correction; item 50 records the two-class
+  occupancy law as a future class-size check.
+
+### Corrections
+
+- The Answer's sentence about 2306's headline now carries the `I2298-4` qualification; the note's
+  first four sessions did not mention that kept row.
+- Stage 5's "no stated cost" for `I2298-4` is recorded as a booking error (item 33); the synthesis
+  itself is not edited beyond the mandated stage-4 repair.
+
+### Close
+
+Whole-step counts stand: **0 sources, 0 counted information items, 2 ideas**. The 51 numbered
+record observations are local-record reading, not counted information items. Nothing readable
+appeared; nothing was fitted; no Eye input was opened or hashed.
+
+Close `date -u`: **2026-12-08 12:50 UTC** (108 minutes of the two-hour limit; the specification and
+the repair were complete, and the continuation's reading window was used on the kept-row check).

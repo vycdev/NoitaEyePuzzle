@@ -29,3 +29,10 @@ input_messages	data/derived/messages.json; SHA-256 b91075cf058a619c1278b83fce58e
 input_coordinates	results/fixsize_2041_20261128/STAGE0.json (fact 176)	-
 input_equalities	results/eyegeom_1279_20261110/EYE_GEOMETRY.json; S3 selected branch only, never combine with U (fact 46)	-
 input_traversal	results/readorder_2116_20261130/STAGE2.json (fact 187); pair list not printed	-
+prior_I2298_4	kept rank-66 phase system on the same 246 pairs; vertices are windows, constraints are same-label equalities; does not test a label colouring	own gather row states cost 2 (hours); synthesis Stage 5 prose calls it uncosted
+phase_dual_relation	I2298-4 (window phases), S2 (body phase phi_b plus label colours) and arm A (label colours) are three different unknowns on one edge list; no substitution	-
+null_selector	N3 keeps the observed 18-window geometry and shuffles pairings; the geometry was selected by a detector, so the verdict is conditional and a selector-matched null (re-run detector on shuffled labels) is the stronger negative control	K shuffles + K solves; selector rerun per draw
+premise_containment	arm A treats all 246 edges alike; I2301-14 (kept, rank 26) says the windows may be excerpts and proposes the containment test; the colouring verdict is conditional on the pair set being parallel rather than excerpt relations	2 h (own row)
+map_level_scope	S1a/S2 are pair-local and cannot detect noncommuting composition; I2240-27 (kept, rank 15) is the map-level square test on the same cells, separate and not absorbed	45-60 min (own row)
+preserve_reading	non-trivial preserve split on the 246 edges exists iff c(G) >= 2; then not unique; F2284-16 (1174 devise: words composed from same-colour letters) is the published analogue	O(|V|+|E|)
+occupancy_reference	F2237-55 two-class occupancy law at N=83 was only applied at m=1; a 41/42-class version would test class size, not a colouring	arithmetic only
