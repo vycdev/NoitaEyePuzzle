@@ -1,7 +1,9 @@
 <!-- Step 2296, lane 1, 2026-12-08, the makers' delta since 2026-12-07 20:50 UTC and the unread announcement and
 devlog comment threads (gathering): see notes/gather/GATHER_2296.md. Reading only: no test, score, fit or
 measurement was run and nothing was opened at 83, 1,027, the window lengths or the panel counts. This block is also
-the 2292 fold and the 2293 strike. -->
+the 2292 fold and the 2293 strike. Continuation 5 closed the clock at 03:31 UTC — 110 minutes by `date -u`, corrected
+down from an estimated 127 in the first version of the note — and left the 2294 fold for a later lane-1 step because
+this step's direction forbade it, although the 02:18 state note now records 2294 as reviewed and owed. -->
 
 **Daily summary, 2026-12-08 (step 2296, lane 1, the makers' delta and the comment threads).** I re-checked every
 maker and game surface the record already holds — the Steam news register and its feed, the studio's release-note

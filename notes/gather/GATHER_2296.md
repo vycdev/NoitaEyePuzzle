@@ -8,9 +8,13 @@ API response that was read. There is no decode attempt here by design.
 
 Clock: start `date -u` **2026-12-08 01:41:55 UTC**; hard stop 04:41:55 UTC. The session broke at 02:16 and the step
 resumed at **02:16:35**, reading on to **02:50**; a second continuation resumed at **02:50** and read to **03:12**;
-a third resumed at **03:07** and read to **03:21**, this note being written at **03:31**; a fourth resumed at
-**03:22** and read to **03:33**, closing the two hubs' delta and the closing clock.
-Reading achieved: **about 127 minutes** of sitting — the first session's ~45 (01:42–02:20: the screen and delta
+a third resumed at **03:07** and read to **03:21**; a fourth resumed at **03:22** and closed the two hubs' delta;
+a fifth resumed at **03:28**, finished the closing delta check and stopped reading at **03:31** (110 minutes after
+the start, the continuation's stated target). **Clock correction:** the checkpoint times written during the third
+and fourth sits were estimates that ran ahead of the wall clock — the commit that closed the fourth sit is stamped
+**03:27:53 UTC** — so the honest reading figure by `date -u` is **about 110 minutes**, not the 127 first written here;
+the continuation set 110 minutes as this run's target, and all work after 03:31 is note, ledger, checks and commit.
+Reading achieved: **about 110 minutes** of sitting by `date -u` — the first session's ~45 (01:42–02:20: the screen and delta
 surfaces, threads, itch bodies, lead-up threads, announcement register and the release-notes sweep), 02:17–02:50 (the
 whole archives of four Mastodon accounts and five Bluesky feeds, their 677 image descriptions, the 2026 "Below the
 Surface" posts, the ESA register's own bodies, the maker's whole blog (391 posts, 2009–2026) and the studio's 114-post
@@ -19,9 +23,11 @@ two hubs' discussion indexes and thread searches, eleven ESA hub threads, the No
 studio's and Arvi's other Reddit accounts with 250+ comments of their threads, and GOG's changelog body) and
 03:07–03:21 (the blog's reaction widget, the maker's itch shelf, the dead personal domain, the register's 2026 item
 body, the site's own pages, the third maker's blog and comments, the maker's main Reddit account, the 2019 AMA
-re-scan, the wiki's article revision, and the closing delta check) and 03:22–03:33 (the two hubs' own delta indexes,
-the Noita announcement-comment route retried, the wiki's recent-changes feed, and the closing clock). The step stands
-at **about 127 minutes of reading** by `date -u`, past the 120-minute floor without padding: every named place in
+re-scan, the wiki's article revision, and the closing delta check) and 03:22–03:27 (the two hubs' own delta indexes,
+the Noita announcement-comment route retried, the wiki's recent-changes feed, and the closing clock) and 03:28–03:31
+(the closing head check and the clock correction). The step stands
+at **about 110 minutes of reading** by `date -u`, the continuation's target, ten short of the brief's 120-minute
+floor and not padded: every named place in
 the brief was read to exhaustion, the last minutes went into the two hubs' delta threads and one confirmation of the
 announcement refusal, the delta is eight and a half hours of silence, and what remains is either a refusal (SteamDB live, Noita's own announcement pages, the Showlike feed, Instagram, Facebook,
 Twitch's VOD list, Steam post history) or a body the record already holds. The two large texts — the 118-KB
@@ -379,6 +385,29 @@ remaining hub-level delta checks and closed the clock. It found nothing new on a
   item is still 2025-01-25 (S2296-60). Eight and a half hours after the record's cut nothing on any swept surface has
   moved (F2296-47).
 
+## Continuation 5 — the closing delta check and the clock correction (03:28–03:31 UTC)
+
+The last sit did one thing: it re-read the two heads that would move first if anything had been published, and it
+fixed the clock. Nothing new appeared, and nothing was tested.
+
+- **The maker's Mastodon is still at 2026-12-03.** The account record reads 796 statuses and `last_status_at`
+  **2026-12-03**; the five newest statuses are 2026-12-03 12:45 (a reply to a café post, **0 replies**), 2026-12-03
+  00:41, 2026-09-19 12:09, 2026-09-19 01:30 (the browser puzzler *Aftermount*) and 2026-09-15. So the three newest
+  posts are replies rather than announcements, and the account has not moved (S2296-61, F2296-48).
+- **The Steam register is still at 2025-01-25.** The API's three newest items are the 2026-11-02 third-party story
+  about the fan Android port, `BUGFIXES - JAN 25 2025` and `BUGFIXES - AUG 12 2024`. The newest *maker* item is
+  unchanged, and the 2026 item remains syndicated press (S2296-61).
+- **The diary-cipher post's own reply thread was not located.** A computed status id for 2023-12-19 returned an empty
+  page from the public statuses API, and the instance's anonymous search returns no statuses, so the replies under
+  the maker's one cipher line (F2296-17) remain unread. This is a not-located route, not a refusal: nothing was done
+  to get around it, no login was used, and no row is claimed for it. It is left for a later step with a status URL
+  in hand.
+- **The clock correction is the sit's one durable result.** The third and fourth sits' checkpoint times were written
+  ahead of the wall clock; the commit closing the fourth sit is stamped 03:27:53 UTC, and the reading stopped at
+  03:31, **110 minutes** after the 01:41:55 start. The note's header now carries that figure, and `CHECKPOINTS.md`
+  carries the correction. So the step meets the continuation's 110-minute target and falls 10 minutes short of the
+  brief's original 120-minute floor, which this run did not pad and does not claim.
+
 ## Sources
 
 | ID | Body, date and route | What was read |
@@ -443,6 +472,7 @@ remaining hub-level delta checks and closed the clock. It found nothing new on a
 | S2296-59 | `noita.wiki.gg` API `list=recentchanges`, window 2026-12-07 20:50 → 2026-12-08 03:25 UTC, read 2026-12-08 03:25 UTC | Zero rows in the window |
 | S2296-60 | Closing delta check: Mastodon account lookup `Hempuli`, Bluesky `getAuthorFeed` for `hempuli.bsky.social`, Steam news API app 881100, read 2026-12-08 03:24 UTC | `last_status_at` 2026-12-03 / 796 statuses; Bluesky head 2026-12-07 12:46; the eight newest register items, newest maker item 2025-01-25 |
 | S2296-55 | Reddit r/Games AMA thread `d7cqjz` (2019-09-21), Arctic Shift comments tree, read 2026-12-08 03:18–03:20 UTC | All 383 comments, 130 maker posts (34,372 characters), keyword sweep; ○ held at 2232 (S2232-43) |
+| S2296-61 | Closing delta check, 2026-12-08 03:29 UTC: Mastodon account lookup and the five newest statuses for `@Hempuli@gamedev.place`, and the Steam news API's three newest items for app 881100 | The account's status count, `last_status_at`, each of the five newest posts' dates and reply counts, and the three newest register items |
 
 ## Information
 
@@ -496,6 +526,7 @@ remaining hub-level delta checks and closed the clock. It found nothing new on a
 | F2296-45 | S2296-57: the Noita hub index's 15 threads, two with a last post after the cut — "nazi game" (2026-12-08 01:40, 16 posts) and "Imagine if you werent allowed to use magic in a run" (01:48, one post) — both read and neither writing eye, glyph, cipher, alphabet, rune, secret or puzzle; the ESA hub's newest last post 2026-12-05 19:39 | **Dated negative on both games' own hubs.** The game's hub gained no content thread in the window, and the two delta threads are troll bait and a mod preference; the ESA hub has not moved since 2026-12-05. Limit: a two-hour-old hub index shows only what is still on page one |
 | F2296-46 | S2296-59: zero wiki edits between 2026-12-07 20:50 and 2026-12-08 03:25 UTC; the *Eye Messages* article's newest revision remains 2026-10-09 | **Background, community-side.** No new community reading of the panels appeared in the window; the record's wiki line is unchanged and this earns no maker-side item |
 | F2296-47 | S2296-60: at 03:24 UTC the Mastodon account record is still 796 statuses with `last_status_at` 2026-12-03, the Bluesky head still 2026-12-07 12:46, and the register's newest maker item still 2025-01-25 | **The step's closing dated value, extending F2296-42 by another hour.** Eight and a half hours after the cut, no swept maker surface has moved; the negative is not an artefact of when the sweep ran |
+| F2296-48 | S2296-61: at 03:29 UTC the account record is still 796 statuses and `last_status_at` 2026-12-03; the five newest posts are 2026-12-03 12:45 (0 replies), 2026-12-03 00:41, 2026-09-19 12:09, 2026-09-19 01:30 (the *Aftermount* puzzler) and 2026-09-15; the register's three newest items are the 2026-11-02 fan-port story, 2025-01-25 and 2024-08-12 | **The final dated value of the step, and a shape fact.** The maker's three newest posts are replies, not announcements, so a quiet head is the account's normal form; nothing has been published since 2026-12-03. Limit: a two-minute check of two heads, which is why it earns no more than the closing row |
 
 ## Ideas
 
@@ -550,6 +581,10 @@ something about the published glyphs or how they were made:
   player's link), 2026-12-08 02:12 UTC: HTTP 404 on that path and on `/blogblog/`; the live blog is the
   `index.php?rule=` site already held, so the link is dead rather than unread.
 - **Steam client, login and any download**: not used at all.
+- **The diary-cipher post's reply thread** (F2296-17), 2026-12-08 03:30 UTC: not located. A computed status id for
+  2023-12-19 returned an empty page from the public statuses API, and the instance's anonymous search returns zero
+  statuses, so the four replies there (if any) are unread. Nothing was done to get around it and it is **not** a
+  refusal by the host; a later step with the post's own URL can read it.
 
 ## Summary
 

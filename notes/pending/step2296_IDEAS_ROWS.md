@@ -67,9 +67,12 @@ move is to run this same short delta again when new material exists, not to open
 ## Lane note
 
 `notes/pending/step2292_IDEAS_ROWS.md` and `notes/pending/step2293_IDEAS_ROWS.md` were folded/struck and deleted by
-the earlier session of this step. `notes/pending/step2294_IDEAS_ROWS.md` is **not** folded (2294 has no journal
-entry). `notes/pending/step2295_IDEAS_ROWS.md` is **not** folded either: `~/eyeloop/RESEARCH_STATE.md` still lists
-2295's and 2296's pending files as staying "until their steps are reviewed", and lane 2 may still be appending to it.
+the earlier session of this step. `notes/pending/step2294_IDEAS_ROWS.md` is **not** folded: the step brief forbids
+folding it in this run, and it stays. Note for the next lane-1 step: `~/eyeloop/RESEARCH_STATE.md` at 02:18 UTC now
+records 2294 as reviewed and credited (22 sources, 19 items, 5 ideas) and "lane 1 owes: the 2294 fold (keep -1, -2,
+-3, -5, -6; strike -4 as a veto rule)", so that fold is due next time with the keep/strike list already fixed; this
+run did not do it because its own direction said not to. `notes/pending/step2295_IDEAS_ROWS.md` is **not** folded
+either: 2295 is lane 2's and its review entry is not recorded yet.
 
 ## Continuation 4 (03:22–03:33 UTC)
 
