@@ -1,6 +1,6 @@
 # Synthesis: the first glyph (label 66), the five splits, and the makers' hiding habits
 
-Lane 1, step 2305. **Synthesis of our own accepted record.** Eight sittings. The first began `date -u`
+Lane 1, step 2305. **Synthesis of our own accepted record.** Nine sittings. The first began `date -u`
 **2026-12-08 08:15:45 UTC** and committed pass 1 at 08:25 (72 rows, 12 claims, 11 contradictions, 29 tests); the
 second began 08:26 and ran a second pass, stopping once the widened terms stopped yielding new live rows (the
 runner's 110-minute reading floor was not padded, per the task's no-padding rule): pass 2 re-screened with a wider
@@ -31,7 +31,7 @@ handful of plain text substitutions and text-matching commands (one `perl -pi`, 
 to list and dedupe ids and row lines) were issued, none of which computed a statistic or read an input. `ORCHESTRATOR.md` is not in this clone, so the sixth-pass
 review is used only as the brief quotes it; the album-ring rows and the maker records are used as already quoted
 in `GATHER_2262`, `GATHER_2265`, `GATHER_2268`, `GATHER_2287`, `GATHER_2296`, `GATHER_2299` and `GATHER_2302`,
-not re-read at source. Receipts: `results/gather_2305_20261208/` (twenty-four files). No scratch was created.
+not re-read at source. Receipts: `results/gather_2305_20261208/` (twenty-five files). No scratch was created.
 
 **Eighth sitting (continuation, 09:44–09:55 UTC; the earlier draft of this paragraph printed 10:10, which the file clocks correct).** The earlier session ended early; this sitting did not re-read
 any source already in the table. It screened the one id range no earlier pass had compared row by row — every
@@ -44,7 +44,10 @@ pending rows (fourteen kept; 2303's SYN row withheld until 2306 marks it), delet
 refreshed the shortlist, which the earlier session had left because the task's stated premise was false.
 `~/eyeloop/RESEARCH_STATE.md` still says every territory is read out, so no network source was opened and none
 exists to open; the remainder of the continuation's reading time went to the id diff, not to held re-reads.
-Counts after this sitting: **223 live rows, 45 claims, 31 contradictions, 24 limits, 138 ranked tests.**
+Counts after this sitting: **223 live rows, 45 claims, 31 contradictions, 28 limits, 138 ranked tests.**
+(The earlier header and the pass-6 line below printed 24 limits; the file has held 28 distinct limit entries since
+the clashing L22/L23 pair was renumbered L25/L26 in pass 7 and L27/L28 were added in pass 8. The ninth sitting
+reconciled the prose to the file.)
 
 **Ninth sitting (continuation, 09:56–10:00 UTC).** This sitting read nothing new and screened nothing: the
 continuation again asked for "sources not yet in the note", and `~/eyeloop/RESEARCH_STATE.md` (last written
@@ -54,7 +57,9 @@ placed at 09:55 — re-checked the ledger state (no pending file remains for a s
 2301, 2302, 2303 and 2304 rows are folded or struck with pointers; the shortlist is refreshed; this step's own
 five rows wait in `notes/pending/step2305_IDEAS_ROWS.md` for lane 1 to fold after 2305's journal entry), and
 re-ran the two required checks, both of which pass (research map: 332 nodes, 11/11 tests; artifact budget: no
-staged results). No commit carried research content; the tree was already at `85c9219b0` on origin/main.
+staged results). It also reconciled the limit tally to its receipt: `limits.tsv` holds 28 distinct entries, not the
+24 the earlier header and pass-6 line printed, and the Stage 2 and Stage 4 introductions now carry the file's own
+counts (45 claims, 31 contradictions). No commit carried research content; the tree was already at `85c9219b0` on origin/main.
 Runner counts: **0 sources, 0 information items, 0 tests**; five ideas, each new reasoning from named rows
 (I2305-1…-5 in `notes/pending/step2305_IDEAS_ROWS.md`).
 
@@ -150,8 +155,8 @@ stands) and the diary sentence, not speech.
 
 ## Stage 2 — the merged claims (full table in `merged_claims.tsv`)
 
-Thirty-six claims, M1–M18 below, M19–M32 in the Pass 3 section, M33–M34 in the Pass 4 section and M35–M37 in
-the Pass 5 section.
+Forty-five claims, M1–M18 below, M19–M32 in the Pass 3 section, M33–M34 in the Pass 4 section, M35–M37 in
+the Pass 5 section, M38–M42 in the Pass 6 section, M43–M44 in the Pass 8 section and M45 at its close.
 
 | # | Claim (plain name) | Rows |
 |---|---|---|
@@ -187,7 +192,7 @@ decided by looking, the second by counting, and neither entails the other.
 
 ## Stage 3 — the contradictions (full table in `contradictions.tsv`)
 
-Twenty-five, none smoothed; the first fifteen are below, six from the third sitting are in the Pass 3
+Thirty-one, none smoothed; the first fifteen are below, six from the third sitting are in the Pass 3
 section, C22 in Pass 4 and C23–C24 in Pass 5. The four that change conclusions:
 
 - **C1, fixed entry versus pooled letters.** I2292-1 predicts that label 66 and the head-run labels never appear
@@ -287,7 +292,7 @@ The pass-2 top ten is superseded: it ranked four struck rows (`I2302-1`, `I2274-
 strike creates, and it is recorded rather than hidden.
 
 **The top twelve, with reasons.** Each rate is the row's plausibility over its stated cost; the ranking files hold
-the other 105. The first three are the only ones whose questions have an answer in published positions and whose
+the other 126. The first three are the only ones whose questions have an answer in published positions and whose
 cost is under half an hour; the fourth is the sharpest and the fifth is the cheapest split test.
 
 | rank | id | question | cost | rate/h | why here |
@@ -620,8 +625,8 @@ therefore enters it at 16/h, fourth overall and first among pass-6 rows.
 
 **What this pass changes.** The table is a ledger-derived sample too, not a census, and this sitting's yield
 (six rows in one id diff) again shows it: the honest count is 200 live rows, 42 claims, 28 contradictions,
-23 limits and 124 tests at the close of this pass; the journal and state-file screen (Pass 7) brings the final
-tally to 210 rows, 42 claims, 29 contradictions, 24 distinct limits and 128 tests, and Pass 8 to 223 rows, 45 claims, 31 contradictions, 24 limits and 138 tests. The top three are unchanged, because nothing here asks a cheaper question than four
+25 limits and 124 tests at the close of this pass; the journal and state-file screen (Pass 7) brings the final
+tally to 210 rows, 42 claims, 29 contradictions, 26 distinct limits and 128 tests, and Pass 8 to 223 rows, 45 claims, 31 contradictions, 28 limits and 138 tests. (The pass-6 close is stated as 25 limits and the pass-7 close as 26: the file already held 25 distinct limit entries before pass 7, counting the two clashing L22/L23 pairs, and pass 7's journal/state limit makes 26; the earlier "24" in this line was a label count, not a row count.) The top three are unchanged, because nothing here asks a cheaper question than four
 cells at positions 2–3.
 
 ## Pass 7 — the journal and the state file, the two named ledgers not yet screened (seventh sitting, 09:40–10:05 UTC)
