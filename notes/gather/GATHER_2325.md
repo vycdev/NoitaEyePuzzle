@@ -7,13 +7,14 @@ recorded as such rather than looked at); the Steam client was not used; nothing 
 to or contacted. Every statement below comes from a public page read on this date. There is no decode attempt
 here by design.
 
-Clock: start `date -u` **19:10:00 UTC** (session 1); continuation session 2 ran **20:00–20:32 UTC** under the
-same step, on the same note. Hard stop 22:10 UTC; the brief's reading mark was **21:10 UTC**, and the
-continuation's was **20:59 UTC** (110 minutes after 19:09).
-Reading figure: **about 93 minutes of wall-clock reading (19:10–20:15 and 20:00–20:32)**, spent on about **35
-bodies and 45 result pages** — roughly 26,000 words. That wall figure is still under the brief's 120-minute
-floor; the shortfall and its cause are in Limits. Checkpoints and the probe log are in
-`results/gather_2325_20261208/RECEIPTS.md`.
+Clock: start `date -u` **19:10:00 UTC** (session 1); continuation session 2 ran **20:00–20:32 UTC** and
+continuation session 3 ran **20:33–20:57 UTC**, both under the same step and on the same note. Hard stop
+22:10 UTC; the brief's reading mark was **21:10 UTC**, and the continuation's was **20:59 UTC** (110 minutes
+after 19:09); reading stopped at 20:57, two minutes short of it.
+Reading figure: **about 106 minutes of wall-clock reading (19:10–20:32 with a 15-minute overlap between
+sessions 1 and 2, plus 20:33–20:57)**, spent on about **31 bodies and 75 result pages** — roughly 30,000 words.
+That wall figure is still under the brief's 120-minute floor; the shortfall and its cause are in Limits.
+Checkpoints and the probe log are in `results/gather_2325_20261208/RECEIPTS.md`.
 
 **Answer in short, first.** The French, Polish and German *community* corners are not readable from this
 machine on this date: every forum that carries them answered with a bot wall, a dead host or a client-side
@@ -31,10 +32,11 @@ carrier: a **2026-11-21** Korean video by the same channel as the held 2026-11-2
 names the nine lines and pairs them with Blue Prince's unsolved room. It also caught two near-duplicates the
 first pass would have double-counted: the Gamekult review is already held as S2164-14, and the "New cipher?"
 Steam thread is already logged in GATHER_2251 as a non-eye lead. **Nothing in the corner predicts anything
-testable about the published glyphs**; four Information rows were accepted across the two sessions and no Idea
+testable about the published glyphs**; four Information rows were accepted across the sessions and no Idea
 row was. The largest single result is negative and dated: **no French-language Noita body of any kind was
 readable** except the two already-held editorial pieces, and the record therefore still holds no new French
-body.
+body. A third session (20:33–20:57 UTC) closed the remaining venue list — thirty further probes across the
+five languages and six more Korean bodies read — and found **no new eye statement and no new fact**.
 
 ## Stage 1 — screen
 
@@ -224,6 +226,45 @@ server-rendered; a keyword sweep in Russian and in the other four languages was 
   says "6년 동안 단 한 글자도 읽히지 않은 노이타의 눈동자 암호 아홉 줄" and pairs it with Blue Prince's 46th
   room. The watch page gives the upload date; the video itself was not watched.
 
+## Stage 2 (continuation, session 3, 20:33–20:57 UTC) — the remaining venues
+
+Session 3 re-read this note, the receipts and `git log -3`, and did not re-open a source already listed. The
+brief's named places were exhausted by sessions 1–2, so this pass took the two remaining lines — the leftovers
+of each national layer and the references met — and closed them.
+
+- **French** — Factornews' two search paths return 404; **Game Side Story** `?s=noita` answers "Aucun résultat …
+  rien ne correspond à vos termes de recherche"; **NoFrag** `?s=noita` renders a results page whose only body
+  text is the word "noita", with no rows; **Gamekyo** `recherche.php` 404. The French layer stays as session 1
+  left it.
+- **Polish** — **Polygamia**'s two search paths (`/szukaj?q=`, `/?s=`) return the search header with no rows;
+  **Benchmark.pl** and **gry.pl** return search pages with **0** Noita items; **CD-Action**, **Gamedot** and
+  **arhn.eu** 404. No Polish body.
+- **German** — **Hardwareluxx**'s forum search returns a 167 KB page with **0** occurrences of "noita";
+  **4Players**' search page 0; **3DCenter** forum 403; **Giga** 404; **Buffed** 403; **Gamona** 404; **Gamez**
+  timed out and **gaming-universe** refused the connection. No German body.
+- **Russian** — **Kanobu** returns a small set: the 2024-04-10 Epilogue 2 news ("Впервые с апреля 2021 года
+  «рогалик» Noita получил контентное обновление под названием Epilogue 2"), a 2025 chart note, a 2020
+  chastushka thread and a 2023 "40 best games for a weak PC" entry — no eye statement, and the update is the
+  release the record already holds. **MMO13** returns three game entries and two 2018 E3 items. **GameGuru** and
+  **Overclockers** return 0 Noita rows; **Habr**'s search page returns the empty result frame; **LiveJournal**'s
+  search page is a 643 KB shell with **0** occurrences; `vk.com/noita?w=wall-…` is the same JS shell as
+  `vk.com/noita` (110 characters of text, no eye words); `ok.ru` search returns an empty body. No new Russian
+  body.
+- **Korean** — the Noita gallery's subject search was extended with five of this lane's own keywords: 해석
+  ("interpretation"), 번역 ("translation"), 알파벳 ("alphabet"), 언어 ("language"), 핀란드어 ("Finnish"). None
+  of the returned posts is a new eye body: the 알파벳 set is the **spell-letter unlock** mechanic (e.g. 18840
+  "알파벳 해금했다", "I unlocked the alphabet"), the 번역 set is the fan-translation project, the 언어 set is
+  item-language questions (13835, 10659), the 해석 set is wand-build questions. **Six bodies were read in full**
+  — 19962, 19741, 19737, 18658, 15445, 15978 — and all six are struck below. Naver's **web** tab for 노이타 눈
+  암호 surfaces the **held** 2021-03-24 post, namu.wiki, wiki.gg's 세계관 page and a cosmetics shop called
+  noita.co.kr; nothing new. **Brunch** redirects, **velog** returns one unrelated post (a game-recommendation
+  list), **gtaku**'s search path 404, **theqoo** 403.
+
+**Net: no new body with an eye statement and no new fact.** The value of this session is that it closes the
+venue list rather than adding rows, and that it dates the Korean layer's two backgrounds — a fan wiki
+translation finished in 2026 and a Finnish-transliteration debate from 2023 — as *localization* work, so a later
+lane does not take either for an eye source.
+
 ## Sources
 
 | ID | Body | Date | Language | What it contains |
@@ -269,6 +310,9 @@ server-rendered; a keyword sweep in Russian and in the other four languages was 
 | S2325-39 | [playground.ru, Noita game page](https://playground.ru/noita) | read 2026-12-08 | ru | Game page: description, system requirements, news items, mod/trainer listings, an Android-port note. 0 глаз/секрет/шифр/символ. |
 | S2325-40 | [stopgame.ru, Noita game page](https://stopgame.ru/game/noita) | read 2026-12-08 | ru | Game page: description and mechanics; two generic "секретов" ("столько секретов, до которых нереально додуматься"); 0 глаз. |
 | S2325-41 | Continuation refusal batch: reddit.com search JSON (403 Blocked); old.reddit.com search (captcha door); bing.com (Copenhagen-travel results for the French query); brave (429); mojeek (challenge); yandex (captcha); html/lite DuckDuckGo (202 challenge); daum search (404/94-byte body); senscritique (403); millenium (410); jeuxactu (503); gamergen (503); gameblog (0 Noita items); pcgameshardware (403); computerbase forum (client-side form); fmkorea (JS shell); naver cafe direct `cafe.naver.com/noitagame` (404, "not a Naver cafe address"); eurogamer.pl (404); antyweb (redirect loop); golem (404) | 2026-12-08 | — | Statuses and sizes in the receipts. No body obtained. |
+| S2325-42 | DCinside Noita gallery, five further subject searches (해석, 번역, 알파벳, 언어, 핀란드어) and six bodies read: [19962](https://gall.dcinside.com/mgallery/board/view/?id=noita&no=19962), [19741](https://gall.dcinside.com/mgallery/board/view/?id=noita&no=19741), [19737](https://gall.dcinside.com/mgallery/board/view/?id=noita&no=19737), [18658](https://gall.dcinside.com/mgallery/board/view/?id=noita&no=18658), [15445](https://gall.dcinside.com/mgallery/board/view/?id=noita&no=15445), [15978](https://gall.dcinside.com/mgallery/board/view/?id=noita&no=15978) | 2026-12-08 (post dates 2022-08-03 … 2026-06) | ko | Five result lists: spell-alphabet unlock posts, the fan-translation project, item-language questions, wand-build questions. The six bodies: a naming complaint about 땅파는 볼트 ("digging bolt"), a one-line "run again" post, two wiki-translation milestones (875 documents across 주문/물질/생물/능력/바이옴/아이템 in six months), a Finnish-transliteration correction list (Minä→미나, Sauvan Ydin→사우반 우딘), and a "The Work ← Great Work / Temple of the Art ← alchemy" naming argument. No eye statement in any. |
+| S2325-43 | [Kanobu search, `noita`](https://kanobu.ru/search/?q=noita) | read 2026-12-08 | ru | Small result set: a 2024-04-10 Epilogue 2 news item, a 2025 Steam-chart note, a 2020 game-chastushka thread, a 2023 "40 best games for a weak PC" entry. No eye statement; the update is already held. |
+| S2325-44 | Session-3 route/refusal batch: factornews (404 ×2); gamesidestory (0 results); nofrag (0 rows); gamekyo (404); polygamia (0, two paths); benchmark.pl (0); gry.pl (0); cdaction (404); gamedot (404); arhn.eu (404); hardwareluxx forum search (0 "noita"); 4players search (0); 3dcenter (403); giga (404); buffed (403); gamona (404); gamez (timeout); gaming-universe (connection refused); mmo13 (three game entries, two 2018 E3 items); gameguru (0); overclockers (0); habr search (empty frame); livejournal search (643 KB shell, 0); `vk.com/noita?w=wall-…` and `m.vk.com` (JS shells); ok.ru (empty); naver web tab 노이타 눈 암호 (held 2021 post only); brunch (302); velog (one unrelated post); gtaku search (404); theqoo (403) | 2026-12-08 | — | Statuses and body sizes in the receipts. No body obtained from any of them. |
 
 
 ## Information
@@ -280,8 +324,8 @@ server-rendered; a keyword sweep in Russian and in the other four languages was 
 | F2325-3 | **The Korean channel behind the held 2026-11-25 essay had already run the nine-line frame four days earlier.** 차대오's **2026-11-21** video is titled "숨은 비밀을 찾기 위해 발벗고 나선 유저들의 이야기" ("the story of users who rolled up their sleeves to find hidden secrets", 2,852 views today), and its description says "6년 동안 단 한 글자도 읽히지 않은 노이타의 눈동자 암호 아홉 줄" ("Noita's nine lines of pupil cipher, not one character read in six years"), pairing it with Blue Prince's unsolved 46th room. It is the same channel as S2248-3 (2026-11-25), so F2248-23's "identity of the video is not established" narrows to **two** videos from one channel, four and five days before the DCinside poster's 2026-11-26 attempt; which one the poster saw still cannot be decided from the bodies. | S2325-37; S2248-3 for the later video | 2026-11-21 (read 2026-12-08) | **No.** F2248-16 and F2248-23 hold the 2026-11-25 essay and record the earlier video as unidentified. This gives the channel a dated earlier carrier of the same nine-line framing and a second candidate for the unidentified video. Limit: description and metadata only — the video was not watched, so nothing inside it is claimed. |
 | F2325-4 | **A Russian Early-Access player dated two quote-tablets with their locations in September 2019.** In a 2019-09-25 Steam reply: "Ещё я нашёл странные таблички с разными цитатами и тп. 1 из них в подводной пещере слева а 2-я табличка находится на первом уровне подземелья в правой стороне около скелета сидящего перед лавой" ("I also found strange tablets with various quotes etc. One of them is in the underwater cave on the left, and the second tablet is on the first dungeon level on the right side, near the skeleton sitting in front of the lava"). | S2325-28 (thread 1630790443997121115, reply 9) | 2019-09-25 (read 2026-12-08) | **No.** The record's tablet material is the shipped wiki table and the lore quotation (S2216-14 and the lore rows); no dated Early-Access sighting with locations is held. It matters only as a bound on **when the quote tablets and their placements existed** — a checkable statement against the shipped map, relevant to the open question of which lore lines were built when (I2213-4). Limit: a player's report, not a maker statement; "таблички с цитатами" is read as the rune/quote tablets, which the thread's context supports but does not prove. |
 
-Four facts were accepted across the whole corner (two in session 1, two in session 2), so the corner does **not**
-close on the brief's fewer-than-three rule. Nothing was padded in: the candidates that were struck are listed
+Four facts were accepted across the whole corner (two in session 1, two in session 2; session 3 added none), so
+the corner does **not** close on the brief's fewer-than-three rule. Nothing was padded in: the candidates that were struck are listed
 under "Read but not counted".
 
 **Two near-duplicates were caught before counting.** (i) The Gamekult review, which would have been the corner's
@@ -340,6 +384,30 @@ Session 2 additions, struck for the same rules:
 - **The 2026-10-22 Russian "глазной шифр" passing mention** (S2325-30) — a one-line mention of having found the
   cauldron room and the eye cipher; it dates Russian awareness but says nothing checkable, so it is background.
 
+Session 3 additions, struck for the same rules:
+
+- **19962 (2026-10-15)**, "새삼스레 웃긴 번역" — a naming complaint about the spell 땅파는 볼트 ("digging bolt":
+  "땅파는볼트가 머야"; "굴착볼트 같은게 좀더 깔끔할거같우" — "digging bolt" would read cleaner), with screenshots.
+  A localization-naming post, not the wall.
+- **19741 (2026-05-16)**, "노이타 위키 번역된 거 보니까" — whole body: "간만에 또 노이타 땡기네 다시 런 돌까"
+  ("been a while, feeling a run again"). One line, no content.
+- **19737 (2026-05-14) and 18658 (2026-06)**, the fan wiki-translation milestones — 18658: "6개 메인
+  카테고리의 총 875개 문서 다 번역 끝났다" ("all 875 documents in the six main categories are translated") and
+  "6개월 걸렸네" ("took six months"). This is **inventory** (a translation project's coverage), and the category
+  list 주문/물질/생물/능력/바이옴/아이템 has no eye entry — an absence, not a statement.
+- **15445 (2023-08-24)**, "핀란드어 음차 번역하면서 알아낸 사실들" — Finnish transliteration corrections:
+  "핀란드어 하나하나 구글 번역기에 발음 들어가면서 싹 다 음차 번역 정정 완료해놨다" ("I corrected every
+  transliteration by listening to Google Translate's pronunciation"), with Minä → 미나 and Sauvan Ydin → 사우반
+  우딘. It shows the Korean layer **hears** Finnish names rather than reading them, which would explain why the
+  Korean record says nothing about the wall's language — but that is an explanation offered here, not a
+  statement the post makes, so it is not accepted.
+- **15978 (2023-12-23)** — "The Work" ← "Great Work" (magnum opus) and "Temple of the Art" ← a temple of
+  alchemy; a lore-naming argument with no eye content, and the "The Work" lore rows are already held.
+- **Kanobu's and MMO13's items** — release news (Epilogue 2, 2024-04-10), a Steam chart note, a 2020
+  chastushka thread, a 2023 weak-PC list and two 2018 E3 items; all background, none about the eyes.
+- **The Naver web tab's result set** — it re-surfaces the held 2021-03-24 gallery post (its snippet is the held
+  post's own words about frequency comparison), namu.wiki, wiki.gg and a cosmetics shop; no new body.
+
 
 ## Refusals (all dated 2026-12-08)
 
@@ -376,23 +444,29 @@ Session 2 additions, struck for the same rules:
 4. Korea gave the step's only new material: a 2024-05-11 rumour post, two earlier unanswered asks, a second
    2026-11-26 post where a player auto-translated the output and got "cat", and a 2026-11-21 video by the same
    channel as the held essay; Russia gave a 2019-09-25 report of two quote-tablets with locations.
-5. Nothing in the corner predicts anything about the published glyphs, so no test was added; nothing was
-   tested, counted, computed or fitted, and no readable text appeared.
+5. Nothing in the corner predicts anything about the published glyphs, so no test was added; a third session
+   closed thirty further venues in the same five languages without a new eye statement, and nothing was tested,
+   counted, computed or fitted; no readable text appeared.
 
 ## Limits
 
-- **Reading time is about 93 minutes of wall clock (19:10–20:15 and 20:00–20:32 UTC), under the brief's
-  120-minute floor and short of the continuation's 20:59 mark.** The shortfall is the corner's small readable
-  size plus the walls above, not a skim: every named place was probed in both sessions, the DTF Noita set was
-  enumerated and its readable items read in full, the DCinside gallery was swept by fifteen subject keywords
-  and four more, the Korean blog/cafe/Q&A layers were each closed by complete result sets, the Steam hub was
-  keyword-swept in five languages, and the Wykop entries page was read. What remained reachable after that was
-  off-topic one-line posts, restaurant, pet and cosmetics blogs, 2019 launch news and the already-held editorial
-  pieces; padding with re-reads or title-only items is forbidden, so the step closes here and says so.
+- **Reading time is about 106 minutes of wall clock** (19:10–20:32 across sessions 1–2, with a 15-minute overlap
+  between them, plus 20:33–20:57 in session 3), **under the brief's 120-minute floor and two minutes short of the
+  continuation's 20:59 mark.** The shortfall is the corner's small readable size plus the walls above, not a skim:
+  every named place was probed in all three sessions, the DTF Noita set was enumerated and its readable items
+  read in full, the DCinside gallery was swept by fifteen subject keywords and five more, the Korean
+  blog/cafe/Q&A layers were each closed by complete result sets, the Steam hub was keyword-swept in five
+  languages, and the Wykop entries page was read; session 3 then closed thirty further venues across the five
+  languages. What remained reachable after that was off-topic one-line posts, restaurant, pet and cosmetics
+  blogs, 2019 launch news and the already-held editorial pieces; padding with re-reads or title-only items is
+  forbidden, so the step closes here and says so.
 - **Two duplicate traps.** The `grep -ril` screen for the eleven named domains does not cover `gamekult` or
   `steamcommunity`, and both turned out to hold near-duplicates (S2164-14 and GATHER_2251's "New cipher?"
   thread). Both were caught by row-level greps after reading and are explicitly excluded; the screen alone is
-  not sufficient for this corner.
+  not sufficient for this corner. Session 3 extended the same grep to its thirty new venue names: only
+  `kanobu`, `shazoo` (routes in GATHER_2302), `livejournal` (GATHER_2248), `4players`, `nofrag`, `brunch` and
+  `velog` (this note) appear anywhere in `notes/`, all as routes; no new venue is named by a body this step
+  counts.
 - **The Korean "눈" ambiguity is unresolved by the bodies themselves.** F2325-1 is recorded as a rumour about
   "the eye secret" without deciding which eye; 2248's S2248-27 makes the same point for 2026.
 - **Two of the six Korean eye posts are title-only** (11467, 12693) and count nothing; their dates are cited

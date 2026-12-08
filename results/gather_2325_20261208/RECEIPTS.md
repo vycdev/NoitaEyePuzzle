@@ -4,9 +4,10 @@ Reading-only step. No test, count, score, fit or formula at 83, 1,027, the windo
 no Eye input read, hashed or measured; no game file, image or audio read; no login, post or contact.
 
 - Clock start: `date -u` **2026-12-08 19:10:00 UTC** (session 1); session 2 (continuation) ran **20:00:43 →
-  20:32 UTC** on the same note under the same step. Reading span **19:10–20:15 and 20:00–20:32**, about **93
-  minutes** of wall clock (≈35 bodies and 45 result pages). Hard stop 22:10 UTC not reached; the continuation's
-  20:59 reading mark was not met because the reachable places were exhausted at 20:32 (see the note's Limits).
+  20:32 UTC**, session 3 (continuation) **20:33:40 → 20:57 UTC**, all on the same note under the same step.
+  Reading span **19:10–20:32 with a 15-minute overlap plus 20:33–20:57**, about **106 minutes** of wall clock
+  (≈31 bodies and 75 result pages). Hard stop 22:10 UTC not reached; the continuation's 20:59 reading mark was
+  missed by two minutes because the reachable places were exhausted (see the note's Limits).
 - Note: `notes/gather/GATHER_2325.md` (blob `1cd04271f90d4ad3ebe26444b6290a865ca5c066`).
 - Pending rows: `notes/pending/step2325_IDEAS_ROWS.md` (zero rows).
 - All fetched pages were written under ignored `generated/gather_2325/` and deleted after the commit; no bulk
@@ -102,13 +103,14 @@ Reading piped through `curl -sL -A "<desktop or iPhone UA>" --max-time 20..40`, 
 
 ## Counts accepted
 
-- Sources: **41** rows (S2325-1 … S2325-41), of which 33 are bodies or complete result sets and eight are
-  screens/routes/refusal logs (S2325-25, -28, -41 and the five screen rows).
-- Information: **4** (F2325-1 … F2325-4). Ideas: **0**. Two near-duplicates excluded after reading
-  (S2164-14 Gamekult review; GATHER_2251's "New cipher?" Steam thread).
+- Sources: **44** rows (S2325-1 … S2325-44), of which 34 are bodies or complete result sets and ten are
+  screens/routes/refusal logs. Information: **4**
+  (F2325-1 … F2325-4). Ideas: **0**. Two near-duplicates excluded after reading (S2164-14 Gamekult review;
+  GATHER_2251's "New cipher?" Steam thread).
 - Bodies read in full in this step: 13 DTF items + 2 Pikabu text posts (a third has no text) + 5 Tistory posts
-  + 3 Wikipedia articles + 2 new DCinside posts = **25 bodies**, plus the Wykop tag page and the
-  Ruliweb/Naver/DCinside result pages, and the held 2026-11-26 keypad post re-read for its west-panel sentence.
+  + 3 Wikipedia articles + 2 new DCinside posts (session 1–2) + **6 further DCinside posts (session 3)** =
+  **31 bodies**, plus the Wykop tag page, the Ruliweb/Naver/DCinside result pages, the Kanobu result set and
+  the held 2026-11-26 keypad post re-read for its west-panel sentence.
 
 ## Clock checkpoints
 
@@ -196,6 +198,55 @@ status-only probes.
 | 200 | 70,486 | discussions/0/523083613234794737 (held "New cipher?") |
 | 200 | — | discussions/0/3882724699536149008, 3883849331780463286, 501704624676510194, 3596716230228092007 (sizes not printed) |
 | 200 | — | youtube.com/watch?v=1dv9kRFC6pI (uploadDate 2026-11-21, 2,852 views; size not printed) |
+
+## Session 3 (continuation) — probe log
+
+Same fetch path (`urllib`, desktop UA, `sleep 2` between requests, one request at a time). Saved under ignored
+`generated/gather_2325/s3/`; deleted after the commit.
+
+| Status | Bytes | Request |
+| --- | --- | --- |
+| 404 | — | factornews.com/recherche/?q=noita; factornews.com/recherche.php?q=noita |
+| 200 | 187,005 | gamesidestory.com/?s=noita ("Aucun résultat") |
+| 200 | 115,187 | nofrag.com/?s=noita (results page, 0 rows) |
+| 404 | — | gamekyo.com/recherche.php?q=noita |
+| 200 | 111,364 / 244,195 | polygamia.pl/szukaj?q=noita and /?s=noita (header only) |
+| 200 | 86,383 | benchmark.pl/szukaj?q=noita (0 Noita rows) |
+| 200 | 372,413 | gry.pl/szukaj?q=noita (0 Noita rows) |
+| 404 | — | cdaction.pl/szukaj, gamedot.pl/szukaj, arhn.eu/szukaj, gry-online.pl/gry/Noita/z1b1f2, gtaku.net/bbs/search.php |
+| 200 | 166,887 | hardwareluxx.de/community/search/?q=noita (0 "noita") |
+| 200 | 182,466 | 4players.de/…/suchergebnis/index.html?searchtext=noita (0 rows) |
+| 403 | — | forum-3dcenter.org/vbulletin/search.php; buffed.de/suche; theqoo.net/search; noita.wiki.gg/ko/wiki/눈 |
+| 404 | — | giga.de/suche; gamona.de/suche; golem.de (session 2) |
+| 000 | — | gaming-universe.de (connection refused); gamez.de (timeout) |
+| 200 | 42,174 | kanobu.ru/search/?q=noita (4 Noita items) |
+| 200 | 39,109 | mmo13.ru/search?q=noita (3 game entries, 2 E3-2018 items) |
+| 200 | 104,386 | gameguru.ru/search/?q=noita (0) |
+| 200 | 93,558 | overclockers.ru/search?q=noita (0) |
+| 200 | 40,564 | habr.com/ru/search/?q=noita (empty frame) |
+| 200 | 643,637 | livejournal.com/rsearch/?q=noita (shell; 0 "noita") |
+| 200 | 963,222 | vk.com/noita?w=wall-186677655 (110 chars of text; shell) |
+| 200 | 0 | ok.ru/search?st.query=noita (empty body) |
+| 200 | 587,143 | search.naver.com?where=web&query=노이타 눈 암호 (held 2021 post + wikis + shop) |
+| 302 | — | brunch.co.kr/search?q=노이타 |
+| 200 | 46,797 | velog.io/search?q=noita (1 unrelated post) |
+| 200 | 226,250 / 240,188 | gall.dcinside.com …s_keyword=해석 / 번역 |
+| 200 | 233,050 / 228,227 / 224,975 | …s_keyword=알파벳 / 언어 / 핀란드어 |
+| 200 | 345,943 / 344,681 / 360,634 | …no=19962 / 19741 / 19737 (bodies) |
+| 200 | 348,576 / 350,059 / 356,557 | …no=18658 / 15445 / 15978 (bodies) |
+| 200 | 1,788,100 | youtube.com/results?search_query=noita+глаза+шифр&hl=ru (JS shell; no rows) |
+
+## Session 3 clock checkpoints
+
+| UTC | Stage |
+| --- | --- |
+| 20:33:40 | Continuation start; `date -u`, `git log -3`, this note, the receipts, GATHER_2302's close and RESEARCH_STATE's "Not yet visited" re-read |
+| 20:34–20:37 | French/Polish/German/Russian probes (factornews, gamesidestory, nofrag, gamekyo, polygamia, cdaction, benchmark, 4players, gaming-universe, livejournal, kanobu, shazoo, goha, riotpixels) |
+| 20:37–20:41 | Second probe batch (factornews2, nofrag2, gamekyo, giga, buffed, gamona, gamedot, gry-online, gameguru, mmo13, overclockers, habr, naver web, brunch, velog) |
+| 20:41–20:44 | Third probe batch (hardwareluxx, 3dcenter, polygamia2, arhn, gry.pl, youtube ru, wiki.gg ko); mmo13/kanobu/gamesidestory bodies checked |
+| 20:44–20:48 | DCinside keywords 해석/번역, then 알파벳/언어/핀란드어, then 18658, 19962, 19741, 19737 |
+| 20:48–20:52 | 15445 and 15978 read; vk/gaming-universe/gamez probes |
+| 20:52–20:57 | Quote audit (6/6 quoted strings grep in the fetched bodies); note, receipts and pending rows updated; delete of `generated/gather_2325/`; artifact check; commit |
 
 ## Session 2 clock checkpoints
 
