@@ -1,13 +1,15 @@
 # Step 2300 pending rows (lane 3) — community delta since 2026-12-07 22:10:12 UTC
 
 Two-sentence summary for the ledger. The community surface is current as of 2026-12-08: since the
-last sweep the wikis gained two unrelated edits, r/noita three screenshot posts, and every eye page,
-tool repository, video channel and the Discord export stayed put, so no new text bears on the five
-named eye properties. The one real delta is inside the Noita Research Lab's ledger and the committed
-Discord export: the lab's 14 absent contributions and eight of its headline-level reports are now
-read, with two new facts (a look-elsewhere calibration that demotes the locale and gap-11 leads, and
-a 22-letter minimum for the shared 30-symbol plaintext), and the export turns out to hold 49 text
-bodies and 47 empty threads.
+last sweep the wikis gained two unrelated edits, r/noita six screenshot or mechanics posts, and every
+eye page, tool repository, video channel and the Discord export stayed put, so no new text bears on
+the five named eye properties. The one real delta is inside the Noita Research Lab's ledger and the
+committed Discord export: the lab's 14 absent contributions, eight of its headline-level reports and
+the four adjacent-geometry pair reports are now read, adding four countable facts (a look-elsewhere
+calibration that demotes the locale and gap-11 leads, a 22-letter minimum for the shared 30-symbol
+plaintext, the 49-body/47-empty-thread export, and that the three unresolved window pairs are
+satisfiable without coordinate injection, so the obstruction is distinctness rather than chord
+algebra), with nothing readable in any of them.
 
 Tier 1 rows (SIGNAL / NOTHING / UNCLEAR plus one numerical line):
 
@@ -22,6 +24,7 @@ Tier 1 rows (SIGNAL / NOTHING / UNCLEAR plus one numerical line):
 | Release timing (Steam feed) | The eyes' arrival can be dated against the 1.0 announcement | read the public announcement feed for app 881100 and compare stamps | NOTHING readable; a making-side fact | manifest 16:59:04Z, `Noita 1.0 - Out Now` 17:20:53Z under `petri.purho`; wording generic |
 | WAK diff at the eye manifest (community thread) | The eye patch can be isolated in the manifest diff | read the lab's chronology audit quoting the thread | NOTHING readable; a making-side fact | 1,402 added / 145 removed / 980 changed, so the diff does not isolate the eyes |
 | Copied-opening bound (new idea, I2300-4) | The shared openings need a plaintext pair with a long common run | compare the quoted 24- and 20-glyph openings with the game's best related pair (17, and 18 across 36 pairs) | NOTHING tested; a gate for readings | quoted openings 24/20 glyphs against a quoted best in-game match of 18; no in-game pair can fill them |
+| Adjacent-window pair status (new bodies) | The three UNKNOWN window pairs are a chord contradiction or a solver limit | read the four pair reports (69th–72nd) | NOTHING readable; a status correction | injection-disabled exact solve SAT for all three pairs in under 3 s at 24/31, 33/54, 37/54 occupied coordinates; CNF witness for one pair at 5.458 s; finite-domain gate failed at 73,079 nodes |
 
 No idea was tested; no arithmetic was run at the eyes' parameters. Full report:
 `notes/gather/GATHER_2300.md`. Receipts: `results/gather_2300_20261208/`.

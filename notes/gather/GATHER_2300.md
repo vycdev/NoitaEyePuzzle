@@ -9,27 +9,33 @@ re-run. Nothing was posted, voted on, logged in to, contacted, cloned or downloa
 **Territory current as of 2026-12-08.** In the window since the last sweep closed
 (**2026-12-07 22:10:12 UTC**) the community record published no body that bears on the first glyph
 (label 66), the splits at 2, 5, 9, 20 and 24, the 83-label set, the no-adjacent-repeat property, the
-eighteen aligned windows or the East/West sets. What moved is two unrelated wiki edits and three
-r/noita screenshot posts. The real result of this step is a screen: the research lab's report layer
+eighteen aligned windows or the East/West sets. What moved is two unrelated wiki edits and six
+r/noita posts. The real result of this step is a screen: the research lab's report layer
 is now **read out** — 238 contributions, of which 14 were absent from every note except one title
 dump; all 14 were opened and three of them counted.
 
-This step ran in two sessions. The first (04:57–05:48 UTC) did Stages 0–4 on the live surfaces and
+This step ran in three sessions. The first (04:57–05:48 UTC) did Stages 0–4 on the live surfaces and
 the 14 absent ledger bodies. The second (05:42–06:50 UTC) re-checked every live surface, opened eight
 **headline-level** ledger bodies, screened the whole committed Discord export, read the mvelzel
-documents the record did not hold, and read 72 corpus report openings. Neither session found a property-bearing body: the second session's
-countable results are two record-coverage facts (the 145 headline rows already carry their
-numbers; the Discord export holds 49 text bodies and 47 empty threads), two making-side facts about
-the 15 October 2020 release, and one idea built on a quoted 17-glyph maximum.
+documents the record did not hold, and read 72 corpus report openings. The third (06:24–06:45 UTC)
+re-checked the live surfaces a fourth time and read the one corpus sub-series the record had not
+opened, the four adjacent-geometry pair reports (sixty-ninth to seventy-second). No session found a
+property-bearing body: the second session's countable results are two record-coverage facts (the 145
+headline rows already carry their numbers; the Discord export holds 49 text bodies and 47 empty
+threads), two making-side facts about the 15 October 2020 release, and one idea built on a quoted
+17-glyph maximum. The third session adds **one** report-level fact about the adjacent-window chord
+status and one provenance idea.
 
 Clock: start `date -u` **2026-12-08 04:57:04 UTC**; hard stop 07:57:04. Wikis 05:00–05:10,
 repositories 05:10–05:22, forums 05:22–05:30, video and other bodies 05:30–05:40, bodies in full
 05:10–05:48, close re-check 05:39–05:41, note and receipts from 05:42 to 06:05. Second session:
 re-checks 05:45–05:52, eight headline bodies and the subject greps 05:47–05:56, Discord export screen
 and two mvelzel documents 05:56–06:02, 72 corpus report openings 06:02–06:22, note and receipts
-06:14–06:50 (see `CLOCK2.md`). **Measured reading span about 88 minutes** (51 in session one, about 37
-in session two, by `date -u`), under the 120-minute floor; the shortfall is stated in §Clock. Receipts:
-`results/gather_2300_20261208/` (twelve files). Downloads: ignored `generated/gather_2300/`.
+06:14–06:50 (see `CLOCK2.md`). Third session: 06:24–06:45, live re-checks 06:26–06:34 and the four
+adjacent-geometry reports 06:34–06:44 (see `CLOCK3.md`). **Measured reading span about 103 minutes**
+(51 in session one, about 37 in session two, about 15 in session three, by `date -u`), under the
+120-minute floor; the shortfall is stated in §Clock. Receipts:
+`results/gather_2300_20261208/` (fifteen files). Downloads: ignored `generated/gather_2300/`.
 
 Every surface the stages below name stayed where the first session left it. The second session's live re-checks at
 05:45–06:25 found **zero** wiki.gg edits (05:00–05:50 window), the same GitHub heads (newest push
@@ -48,7 +54,8 @@ edits in the window are `Win Streak and Speedrun records` on wiki.gg (8 December
 `Summon Portal` on Fandom (7 December, 18:24, before the cut). No repository in any eye search has a
 push after 7 December; the research lab's ledger has no commit after 5 December 06:45; the Korean log's
 newest section is 7 December 00:09; the Discord export has not been re-cut since 14 October. r/noita
-produced three posts in the window (gold, veggies, Teleportatium) and the one eye thread gained no
+produced six posts in the window (gold, veggies, Teleportatium, a piercing-shot damage note, a daily
+practice note and a draw) and the one eye thread gained no
 comment. YouTube, Mastodon, Hacker News and arXiv returned nothing dated after the cut.
 
 What *is* new to the record is the deep end of one repository. The lab's 238 published contributions
@@ -104,6 +111,8 @@ route was Arctic-Shift, which is current.
 - **r/noita** posts after the cut: **three** — `1yfmfz1` 03:02 ("Teleportatium"), `1yfnqch` 04:06
   ("Eat Your Veggies + Iron Stomach"), `1yfoq6x` 04:59 ("250k gold in wset gold"). The newest before
   the cut is `1yff14w` 2026-12-07T21:22:02Z. No title names an eye, glyph, message, cipher or panel.
+  Three further posts appeared before the third session's re-check (`1yfp4wf` 05:21, `1yfp9bu` 05:28,
+  `1yfptk1` 06:00), also unrelated, bringing the window total to six.
 - **The one eye thread** (u/goxdiac, `1ycethj`, held at 2288) has exactly the same **two** comments
   (2026-12-04T05:09:56Z and 06:08:43Z). No new challenge, code link or retraction.
 - **r/codes** after the cut: one post, `1yfgyi2` 2026-12-07T22:45 ("I hid something in my GitHub
@@ -211,6 +220,39 @@ list, then the references met so far. No source already listed in this note was 
   **1,402 added / 145 removed / 980 changed**. The manifest id and stamp are held
   (`MECHANISM_SOURCES`), the diff counts are not.
 
+## Third session — continuation (06:24–06:45)
+
+The brief's order was followed again: live surfaces first, then the lane's not-yet-visited list (the
+record's own corpus), then the references met so far. Nothing already listed was re-read for credit.
+
+- **Live re-check, 06:26–06:34.** wiki.gg `recentchanges` 05:40–06:30 returns **0** rows; Fandom
+  2026-12-07T22:10–2026-12-08T06:30 returns **0** rows. Arctic-Shift r/noita returns **three** posts
+  after the cut that the earlier session did not have (06:00 `1yfptk1` "I guess we can call this a
+  draw", 05:28 `1yfp9bu` piercing-shot damage, 05:21 `1yfp4wf` daily practice); none names an eye,
+  glyph, message, cipher or panel. GitHub's five eye queries return the same heads as before
+  (newest `eyeyeye` 2026-11-30, `lumencrypt` 2026-12-07T00:09); two repositories that surfaced in the
+  searches but were not in this note — `EtienneMarec/NoitaEyeMessageResearch` (2026-11-08) and
+  `Robert-Crabtree/EyeCrypt` (2026-07-18) — are held (`GATHER_2245/2251/2133`, `GATHER_2229/2258`).
+  The tangled ledger's newest commit is still **Dec 5, 2026, 6:45 AM UTC**.
+- **The adjacent-geometry sub-series, 06:34–06:44** (S2300-25, F2300-9). The record held the pair
+  census (`18 SAT / 0 UNSAT / 3 UNKNOWN`, 2297) but not the later four passes that tried to decide the
+  three. Sixty-ninth adds a CNF witness for `last-west4 + last-east3` (53 constraints, 55 labels, 29
+  distance classes; CaDiCaL 5,754 variables / 892,378 clauses, 5.458 s) and leaves the other three
+  pairs at 120 s. Seventieth reports partial witness scores (`33/34`, `52/58`, `43/58`, `50/53`,
+  `46/53`) under two repair methods, then **discloses** that with coordinate injection disabled an
+  exact solve returned SAT for all three pairs in under three seconds with 24/31, 33/54 and 37/54
+  occupied coordinates. Seventy-first's lazy loop with collision cuts returns UNKNOWN for all three
+  (4/12/79 rounds, 38/237/856 cuts) and finds no cheap decomposition (primal widths 11, 13, 13, no
+  articulation once distance classes are added). Seventy-second's finite-domain solver fails its own
+  known-SAT 55-label gate (73,079 nodes, 180 s), so the three Eye pairs were never opened there. The
+  series closes without a witness or a contradiction.
+- **Screened and held, not counted:** the runic-font 83-window screen (held at 2294: 240 records, 318
+  decks, best `5/1/0/0`), the terminal-repeat row-2 record (held at 2294, 1/96), the Kantele header
+  audit (held at 2294, 85/120), the quotient-pointer orbit table (held at 2297, retracted arithmetic,
+  `.000896`), the Cessation row sampler (held at 2297, 17/85, `.955042`), the desert paired-record
+  quotient (held at 2297, 6/129, `.9635`), and the row-2 record-transfer rejection (held at 2297).
+  The practice-cipher-3 pair quotient is a calibrated negative on a practice cipher, not the Eyes.
+
 ## Sources
 
 | # | Source | Link | Date | Read |
@@ -238,6 +280,8 @@ list, then the references met so far. No source already listed in this note was 
 | S2300-21 | Second-session live re-checks: wiki.gg `recentchanges` 05:00–05:50 and `langlinks`; Fandom talk and `langlinks`; GitHub five eye queries; tangled commit log | https://noita.wiki.gg/api.php | 2026-12-08 | listings, 0 changes |
 | S2300-22 | Steam announcement feed, app 881100: `Noita 1.0 - Out Now` (2020-10-15T17:20:53Z, `petri.purho`) and the 16 October hotfix | https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/5422856308612440393 | 2020-10-15 | full body (12.2 KB) |
 | S2300-23 | Noita Research Lab, *Seventy-fourth pass — recent Silmä and chronology delta*, quoting the Discord thread `What changed when the eyes were added` | https://github.com/mvelzel/eye-vibe/blob/0ba8ca9ed4660d74f68abafa3e4743935222e885/docs/seventy-fourth-recent-silma-chronology-delta-2026-07-27.md | 2026-07-27 | full (2.8 KB) |
+| S2300-24 | Third-session live re-check: wiki.gg and Fandom `recentchanges` (2026-12-07T22:10–2026-12-08T06:30), Arctic-Shift r/noita, GitHub five eye queries, tangled commit log | https://noita.wiki.gg/api.php | 2026-12-08 | listings, 0/0 edits, 3 posts |
+| S2300-25 | mvelzel `eye-vibe` adjacent-geometry pair reports: `sixty-ninth-…-cnf-results`, `seventieth-…-pair-repair-results`, `seventy-first-…-lazy-injection-results`, `seventy-second-…-domain-results` | https://github.com/mvelzel/eye-vibe/tree/0ba8ca9ed4660d74f68abafa3e4743935222e885/docs | 2026-07-27 | full bodies (1.4–2.2 KB each) |
 
 ## Information
 
@@ -248,7 +292,7 @@ not count twice.
 
 | # | Statement | Source | Date | Bearing |
 |---|---|---|---|---|
-| F2300-1 | **The window is empty of property-bearing community text.** One wiki.gg edit and one Fandom edit (the latter before the cut), three r/noita posts, no new comment on the eye thread, no repository push anywhere in the eye searches, no YouTube, Mastodon, HN or arXiv item after 2026-12-07T22:10:12Z | S2300-1…-8, -14…-16 | 2026-12-08 | none of the five properties; a dated negative that is the step's answer |
+| F2300-1 | **The window is empty of property-bearing community text.** One wiki.gg edit and one Fandom edit (the latter before the cut), six r/noita posts in total (three found at 05:00, three more at 06:26), no new comment on the eye thread, no repository push anywhere in the eye searches, no YouTube, Mastodon, HN or arXiv item after 2026-12-07T22:10:12Z | S2300-1…-8, -14…-16, -24 | 2026-12-08 | none of the five properties; a dated negative that is the step's answer |
 | F2300-2 | **Seven promoted community leads, calibrated against their own search gardens:** only the mod-101 checksum plus trie closure survives (charitable p 6.4e-7, realistic 1.1e-4). The odd-East sums survive narrowly (3.3e-3 / 3.1e-2); the `+358`/`!Fi` locale pair is 0.028 realistic; the gap-11 `1/50,001` anchors 0.029–0.046; the 83 constants reach ~0.55 once N is free; the Veska sprite and the 683 salt are chance-level | S2300-9 | 2026-12-02 | corrects the strength the record counts for the locale pair and the gap-11 anchors |
 | F2300-3 | **Local plaintext alphabet minimum: 22** for the shared 30-symbol plaintext under the stated 83-rank key and word-length policy, with unrestricted word lengths inside the three panels; the earlier 25-symbol construction was not optimal. The report does not exclude a 26-symbol global alphabet | S2300-11 | 2026-12-02 | the label set and the 30-glyph windows |
 | F2300-4 | **The ledger's unread layer is now zero.** Of 238 contributions, 14 appeared in no note except `GATHER_2135`'s title dump; all 14 were opened this step, three read in full and counted. Ten of the 238 use a filename other than `REPORT.md` (`RESULT.md`, `README.md`, `research-notes.md`), which is why earlier REPORT-only screens missed them | S2300-8, -12 | 2026-12-08 | record coverage, not a property |
@@ -256,10 +300,11 @@ not count twice.
 | F2300-6 | **The committed Discord export is 49 text bodies and 47 empty threads.** Its 96 thread stubs split 47 files saying `messages: 0` (45 with no attachment, 2 with one attachment each) against 49 with bodies, all held. The two attachment-only files are practice and challenge ciphertext label lists, not claims | S2300-19 | 2026-12-08 | record coverage; closes the export |
 | F2300-7 | **The ciphertext predates its own announcement by twenty-two minutes.** Steam's 1.0 post `Noita 1.0 - Out Now` is stamped 2020-10-15T17:20:53Z under the account `petri.purho`; the eye-positive WAK manifest is stamped 16:59:04Z. The post's only reference to secrets is generic ("FEATURE: New secrets..") and it names no eye, glyph or message | S2300-22 | 2020-10-15 | the making: the eyes shipped inside the 1.0 patch and were announced as one of many "secrets" |
 | F2300-8 | **The eye-positive manifest arrives inside a large patch.** The community chronology thread reports the WAK diff at that manifest as **1,402 added / 145 removed / 980 changed** files, so a manifest-level diff cannot isolate the eye assets | S2300-23 | 2020-10-15 | the making; weakens any "the eyes were the only new content" argument |
+| F2300-9 | **The three unresolved adjacent-window pairs are an injection artifact, not a chord contradiction.** With coordinate injection disabled, an exact solve returned SAT for all three remaining pairs in under three seconds, occupying 24/31, 33/54 and 37/54 distinct coordinates; with injection the three stay UNKNOWN (CNF 120 s, lazy 4/12/79 rounds, finite-domain gate failed). The chord algebra is satisfiable in every pair; only the "distinct coordinate per label" step is unresolved | S2300-25 | 2026-07-27 | the eighteen aligned windows; turns the held 18/0/3 census into a statement about where the obstruction sits |
 
 ## Ideas
 
-Four rows. Each predicts something about the published glyphs or how they were made; a rule for
+Five rows. Each predicts something about the published glyphs or how they were made; a rule for
 judging an existing reading is not an idea and is not listed.
 
 | # | Idea | What it predicts about the glyphs | Overlap |
@@ -268,6 +313,7 @@ judging an existing reading is not an idea and is not listed.
 | I2300-2 | **The checksum lead is the only garden survivor, so it should also fix the panel order.** If the mod-101 trie+echo is an authored checksum, the order it implies must be the same order that reproduces the header digit chain `a(m) = b(next(m)) + 1` | Of the eight East/West-pair-preserving orders (all East-5 first), the four that reproduce the digit chain are the authoring order candidates; an order that satisfies the checksum but breaks the chain is not the author's. The check is on the nine headers' base-five digits | new; F2291-23 held the chain, the checksum survivor is new |
 | I2300-3 | **Five labels, not seven, are the spelling test.** If the two openings share one alphabet, only **48, 81** (first family) and **40, 47, 55** (second family) can stay out of the opposite family's tails in all six tails | In any new transcription of the four follower tails, these five stay on their own side; a label outside the five that stays exclusive, or one of the five that crosses, falsifies the shared-alphabet reading at 26 letters | new; I2291-1 proposed the seven shared labels as synonyms, which is the other half |
 | I2300-4 | **The copied opening outruns every related pair the game itself supplies.** E1/W1 agree on 24 body glyphs and E4/E5 on 20, while the two red inscriptions the game pairs with east and west share at most **17** glyphs, and across all 36 inscription pairs no arbitrary-start opening passes **18** | Any plaintext assigned to the two copied openings must be a pair of sentences whose longest common run reaches 24 (and 20) glyphs. A reading that fills them with the snow/sand inscriptions, or with any other in-game related pair, is excluded before it is scored, so a candidate source for those two openings must be new prose or the model is not a per-position substitution | new; extends S2291-64, which held the 17-glyph maximum as a source remark rather than a bound on readings |
+| I2300-5 | **The eye art is new in 1.0, not a re-export of older art.** If the panels were authored for the 15 October 2020 patch, their atlas and texture files enter the manifest at 16:59:04Z inside the **1,402 added** files rather than the **980 changed** ones | A WAK diff listing that places the eye atlas among the added files dates the authored art to the 1.0 patch; placing it among the changed files means the panel images existed before 15 October and were only re-exported, which would push the authoring date back and make the "added unannounced in 1.0" story wrong for the art itself | new; F2300-8 gives the diff counts, S2300-22 the stamp; the file-level listing is not in the record |
 
 ## Skimmed, not counted
 
@@ -307,10 +353,21 @@ and 2291/2294/2297; three carry status corrections that retract a Gate `+3` read
 the only part of this corpus not read whole — 171 filenames remain uncited — but every subject checked
 was already held.
 
+**Third session (06:24–06:45).** The three r/noita posts at 05:21, 05:28 and 06:00 (daily practice,
+piercing-shot damage, a draw; no eye title) and a fourth live re-check of both wikis with zero rows.
+Six corpus docs screened and found held: the terminal-repeat row-2 freeze (2294, 1/96), the runic-font
+83-window screen (2294, 240 records / 318 decks / `5/1/0/0`), the gap-anchor label freeze and the
+row-2 record-transfer rejection (2297), the Kantele header audit (2294, 85/120), the
+quotient-pointer orbit table (2297, retracted, `.000896`), the Cessation row sampler (2297, 17/85,
+`.955`) and the desert paired-record quotient (2297, 6/129, `.9635`). One screened negative is a
+practice cipher, not the Eyes (practice-cipher-3 pair quotient, 34,860 architectures). No public tool's
+code was run.
+
 ## Found, not read
 
 `docs/` of `mvelzel/eye-vibe`: 171 filenames still uncited in `notes/`; 72 of them were opened for
-their scope/outcome sections this session, so about 99 remain unopened. The corpus's `working-set`
+their scope/outcome sections in session two and 13 in session three (the four adjacent-geometry
+reports, six held receipts, three screened negatives), so about 86 remain unopened. The corpus's `working-set`
 was read (`current-state`, `evidence-map`). The r/noita FAQ wiki revision history (refused, 2026-12-08). The
 giscus board on the unsolved-puzzles page (JavaScript only). The remaining 51 Finnish-press and maker
 bodies are lane 1's territory and were not revisited. Attachments in the Discord export's
@@ -318,16 +375,18 @@ bodies are lane 1's territory and were not revisited. Attachments in the Discord
 
 ## Clock and limits
 
-**Counts: 23 source rows, 8 information rows, 4 ideas** (first session 17/4/3, second 6/4/1).
+**Counts: 25 source rows, 9 information rows, 5 ideas** (first session 17/4/3, second 6/4/1,
+third 2/1/1).
 
 The window is 6 h 47 m, so the sweep had to be exhaustive on a small surface rather than broad. The
-reading floor is still not met: **about 88 minutes** measured across the two sessions against the 120-minute floor, because the
-reading that remained was thin: seventy-two corpus report openings, every one a negative, a frozen
-protocol or a synthesis of facts already in `notes/`. The
-reason is not skipped surface — every named surface answered, the wiki and repository histories are
-one edit and zero commits, the 14 absent ledger bodies were opened in session one and eight headline
-bodies in session two, and the Discord export turned out to be 49 bodies (all held) plus 47 empty
-threads. Reaching 120 minutes would have meant re-reading held bodies (which earns nothing by the
+reading floor is still not met: **about 103 minutes** measured across the three sessions against the
+120-minute floor, because the reading that remained was thin: seventy-two corpus report openings in
+session two and four adjacent-geometry reports in session three, every one a negative, a frozen
+protocol or a synthesis of facts already in `notes/`, plus eight headline bodies that were held. The
+reason is not skipped surface — every named surface answered four times, the wiki and repository
+histories are one edit and zero commits, the 14 absent ledger bodies were opened in session one,
+eight headline bodies in session two, and the four unopened adjacent-geometry reports in session
+three. Reaching 120 minutes would have meant re-reading held bodies (which earns nothing by the
 brief's own rule) or reading the Eye inputs (which this step may not). No test, count or formula was
 run at the eyes' parameters; no code of any public tool was executed; no image or audio was read;
 nothing was posted, logged in to or contacted.
@@ -335,20 +394,22 @@ nothing was posted, logged in to or contacted.
 ## Five-line summary
 
 1. The community surface is **current as of 2026-12-08**: since 7 December 22:10 UTC the wikis gained
-   two unrelated edits, r/noita three screenshot posts, and every eye page, tool repository, video
-   channel, Mastodon tag and the Discord export stayed where the last sweep left them; a second live
-   re-check at 05:45–05:52 found zero further changes.
-2. The delta is inside the record, not on the web. The lab's 14 absent contributions were opened, and
-   then eight of its **145 headline-level reports**: eight for eight, their key numbers were already
-   in those headline rows, so the ledger is read out at fact level, not just at title level.
-3. Four facts are countable: the look-elsewhere audit demotes the locale and gap-11 leads to about
+   two unrelated edits, r/noita six screenshot or mechanics posts, and every eye page, tool
+   repository, video channel, Mastodon tag and the Discord export stayed where the last sweep left
+   them; three live re-checks (05:39, 05:45 and 06:26–06:34) found zero further changes.
+2. The delta is inside the record, not on the web. The lab's 14 absent contributions were opened, then
+   eight of its **145 headline-level reports**: eight for eight, their key numbers were already in
+   those headline rows, so the ledger is read out at fact level, not just at title level.
+3. Five facts are countable: the look-elsewhere audit demotes the locale and gap-11 leads to about
    1-in-30 while the mod-101 checksum survives; the shared 30-symbol plaintext needs at least 22
    distinct letters; the eyes' manifest is stamped **twenty-two minutes before** the 1.0 announcement
-   that mentions "new secrets" generically; and the Discord export closes at **49 text bodies and 47
-   empty threads**.
-4. **Nothing readable appeared** and no counted fact was contradicted. The four ideas are gates for
+   that mentions "new secrets" generically; the Discord export closes at **49 text bodies and 47
+   empty threads**; and the three unresolved adjacent-window pairs are **satisfiable without
+   coordinate injection**, so the obstruction is the injection step, not the chord algebra.
+4. **Nothing readable appeared** and no counted fact was contradicted. The five ideas are gates for
    future readings: five exclusive labels, the forced panel order from the checksum, the letter-rich
-   30-glyph windows, and a 24-glyph common run that no in-game related pair can supply.
-5. What is left for this lane is not another surface but a **reading of the East/West pairing
-   evidence** in the six tablet reports against the two panels' copied openings, checked against the
-   24- and 20-glyph bounds in I2300-4 rather than against a new source.
+   30-glyph windows, a 24-glyph common run that no in-game related pair can supply, and the eye art
+   entering the manifest as *added* rather than *changed*.
+5. What is left for this lane is not another surface but a **reading of the file-level WAK diff** at
+   the eye manifest, to place the eye atlas and textures among the added or the changed files
+   (I2300-5), and after that the East/West pairing evidence against the 24- and 20-glyph bounds.
