@@ -277,3 +277,35 @@ test was run.
 No status or count changed. **0 sources, 0 information items, 0 ideas**, no network request, no image
 read, no docketed test run. The 2.8 GB under `generated/` belongs to earlier steps and was left
 alone; this step kept no scratch.
+
+## Continuation 7 (12:45–12:52 UTC, closeout)
+
+A seventh session read the clock at 12:45 UTC (hard limit 13:54:47 UTC) and found the note and all
+four receipts committed and pushed with a clean tree at `d04e48f79` (= `origin/main`). It did not
+open a source, for the same reason as continuations 3–6: the task body fixes this step as a record
+audit with no reading floor and an explicit 0-source, 0-information count, so the continuation
+template's "keep reading new sources" clause has nothing to apply to here. It re-ran the whole
+mechanical check set from a script kept only under ignored `generated/gather_2311_20261208/`:
+
+- 40/40 docket ids once each in `inputs.tsv` and `readiness.tsv`; 40/40 `inputs` strings
+  byte-identical to the docket; 40/40 docket statuses carried in `inputs.tsv`; every row numbered
+  1–40 in docket order.
+- Statuses re-counted from `readiness.tsv`: **30 held, 7 held as a quote only, 3 needs the eyes or
+  an image** (`I2288-7` blocked; `I2274-20`, `I2270-4` image-blocked), so 30 + 7 + 1 = 38 runnable.
+- All 21 in-sitting ids carry the sitting `passes.tsv` assigns; the 19 non-sitting rows print `-`.
+  All 59 path tokens in `held_at`/`cheapest_way` resolve; all 17 distinct `F…/S…/I…` row ids grep
+  under `notes/`.
+- Both controls still `held`: `GATHER_2294.md` prints "`5, 49` at positions 2–3 of the six shared
+  openings" (twice), and `GAPS.csv` is the 401-line `body,gap,…` table with body 0 gap 2;
+  `EYE_FACTS.md` prints the first returns 14/82/182/320 and G2/G3/G4=5/9/24.
+- Sitting sums reconcile row by row: 6+5+6+1+2+1 = 21 in-sitting tests, 15 held + 4 short +
+  1 blocked + 1 image-blocked.
+
+One receipt correction, no status or count change: `audit.tsv` row 5 quoted M1 with a lowercase
+"the"; the file prints "The head is one glyph, label 66, shared by all nine; the 1,027-character
+framing begins after it". That row now quotes M1 and M6 verbatim, so all five spot-check quotes
+grep exactly. `notes/pending/step2307_IDEAS_ROWS.md` is still absent, so the lane duty stays
+satisfied; `notes/pending/step2311_IDEAS_ROWS.md` still declares zero rows and was left in place.
+
+**0 sources, 0 information items, 0 ideas**, no network request, no image read, no docketed test
+run. Nothing readable appeared, because nothing was run.
