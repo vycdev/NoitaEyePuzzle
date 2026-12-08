@@ -14,11 +14,12 @@ citations, a reading-floor claim and a sitting count in `SYNTHESIS_norepeat_labe
 1. **What was done:** merged the named tests of the no-repeat/label merge (32), the window/set merge
    (72) and the opening merge (138) into one deduplicated, strike-audited, costed docket, and repaired
    the three cross-note citations the 2304 review flagged.
-2. **The result:** 242 named entries reduce to 180 ids recoverable by name (135 in the ranking receipts,
-   45 named only in the notes) and 40 docketed live tests; six sittings cover the top twenty; nothing
-   was run.
-3. **The strikes:** 13 ids are struck and 3 merged in the window merge, 39 rows are non-live in the
-   opening's own status corrections, and 4 are struck or restated in the no-repeat merge; the docket
+2. **The result:** 242 named entries reduce to 255 distinct test ids (229 recoverable from the ranking
+   receipts, 26 printed only in the notes) and 40 docketed live tests; six sittings cover the top
+   twenty; nothing was run.
+3. **The strikes:** 14 ids are struck and 3 merged in the window merge's `acceptance.tsv` (the audit's
+   screened-row tally is 13 struck plus the stage-7 `I2280-6`), 37 correction rows covering 36 ids are
+   non-live in the opening's own status files, and 4 are struck or restated in the no-repeat merge; the docket
    contains none of them.
 4. **What cannot be settled:** fifteen accepted contradictions or limits have no live test, including
    the label count (C5), the orientation enum (C6), provenance (C9), the 0–84 order (C11), ban versus
@@ -28,13 +29,15 @@ citations, a reading-floor claim and a sitting count in `SYNTHESIS_norepeat_labe
 
 ## Answer
 
-The three merges name **242 test entries by their own tallies (32 + 72 + 138) but only 180 distinct
-ids are recoverable by name** — 135 from the three ranking receipts and 45 printed only in the notes
-(the opening merge's remaining 55 of its 138 are in an unprinted tail and cannot be docketed by
-name). After the strikes **40 tests are live and worth docketing**; the full map is 124 kept (40
-docketed, 84 live but below the cut), 9 merged and 47 dropped, one row per id in `dedupe_map.tsv`.
-The duplicates are of two kinds: five ids are literally shared by two
-notes (`I2256-15`, `I2267-12`, `I2281-10`, `I2291-6`, `I2301-20`), and one family is split across four
+The three merges name **242 test entries by their own tallies (32 + 72 + 138) but 255 distinct test ids
+are recoverable by name** — 229 from the three ranking receipts and 26 printed only in the notes (all
+138 of the opening's tests are named in its ranking receipts; only twelve are printed in its top
+table). After the strikes **40 tests are live and worth docketing**; the full map has 256 rows — 199
+kept (40 docketed, 159 live but below the cut), 9 merged and 48 dropped — covering the 255 named
+test ids plus the one struck `I2280-6`, which is named only in the stage-7 log.
+The duplicates are of two kinds: six ids are ranked in two of the three merges' lists
+(`I2256-15`, `I2267-12`, `I2281-10`, `I2294-5`, `I2291-6`, `I2301-20`), two more (`I2267-3`, `I2295-2`)
+are ranked on one side and cited on the other, and one family is split across four
 ids — the lag profile appears as `I2237-9`, `I2237-17`, `I2237-1` and `I2304-8`, where `I2237-1` is
 struck and the other three are one pass. The most consequential single status is `I2301-20`: the split
 equality count appears in all three merges, lane 1 ranks it fourth at 6.0/h, the 2301 fold struck it,
@@ -45,7 +48,7 @@ it into.
 Two cross-note conflicts survive the merge and are recorded rather than smoothed. `I2267-3` is ranked
 32nd in the window merge but is struck/merged into `I2270-4` by lane 1's status corrections. `I2278-3`
 is third in the opening note at 7/h and struck at the 2281 fold. Both are dropped. The docket's order
-is a round-robin by each note's own rank (one row from 2304, one from 2303, one from 2305, repeat),
+is a round-robin by each note's printed order (one row from 2304, one from 2303, one from 2305, repeat),
 skipping struck and merged ids, with merged ids listed in the `other_ids` column. No new rate is
 computed: each cost is the row's own figure or is labelled an estimate by the note that ranked it.
 
@@ -97,15 +100,19 @@ computed: each cost is the row's own figure or is labelled an estimate by the no
 The full field-by-field docket, including the statistic, its null and the exact inputs, is
 `docket.tsv`; the two blocked rows are kept because the owner may read images where this lane may not.
 Every cost in that table names its owner in the `cost_owner` column; rows 33, 36 and 39 are unpriced in
-their source and carry "estimate by 2305".
+their source and carry "estimate by 2305". The order follows the notes' printed orders, not a fresh
+rate sort: a reader sorting by the rows' own rates would put the opening's `F2288-26` (16/h, pass-6
+rank 13) and `I2277-13`/`I2279-1` (6/h each) above several rows here. They sit below the opening's
+curated twelve-row top table, so they are kept in the map and not promoted; promoting them would be a
+re-sort this step may not do.
 
 ## The sittings (top 20 only)
 
 | sitting | inputs | tests | total cost | stopping rule |
 |---|---|---|---|---|
-| 1 | the nine bodies' label stream, the observed histogram and two alternative line widths | 1, 4, 10, 13, 16, 31 | about 4.5 h | one pass; stop if the two line re-casts do not flip the sign |
-| 2 | the 246-pair table, the eighteen-window panel, the density figures and the shared-opening positions | 2, 5, 14, 17, 20 | about 2.8 h | stop when the pair unit and the panel density are both priced |
-| 3 | the published first, post-head and full-coverage cells of the nine bodies | 3, 6, 8, 9, 11, 12 | about 2.6 h | stop when each cell question has a yes/no and no image is needed |
+| 1 | the nine bodies' label stream, the observed histogram, the distance table already in the record, the published no-double and window counts and two line widths | 1, 4, 10, 13, 16, 31 | about 4.5 h | one pass; stop if the two line re-casts do not flip the sign |
+| 2 | the 246-pair table, the eighteen-window panel, the density figures, the shared-opening positions and the published binned table | 2, 5, 14, 17, 20 | about 2.8 h | stop when the pair unit and the panel density are both priced |
+| 3 | the published first, post-head and full-coverage cells, the raw 130 table and its candidate traversals | 3, 6, 8, 9, 11, 12 | about 2.6 h | stop when each cell question has a yes/no and no image is needed |
 | 4 | the 83-value trigram support and the 42 excluded shapes | 7 | 15 min | one membership pass |
 | 5 | published cells and images of the panels (test 18's base form needs only the cells) | 15, 18 | about 1.4 h | blocked in this clone by the image rule |
 | 6 | English and Finnish corpora plus simulated deck-cipher plants | 19 | 2–3 h | stop when the shortfall is inside or outside the retraction's bands |
@@ -137,10 +144,16 @@ The full table is `unsettled.tsv`. Fifteen entries:
 
 Nothing was run, fetched or evaluated; no Eye input was read or hashed, no network request was made,
 and no number here was taken on the eyes — every figure is a row's own. The opening merge is
-provisional (lane 1 may still be writing), so its ranks are read at commit `85c9219b0`. The opening
-note prints only twelve of its 138 ids; the rest are read from its `ranking_pass*.tsv` receipts, and
-ids that appear only in the unprinted tail cannot be docketed by name. The docket's order is a
-round-robin, not a re-ranking. Two tests (`I2274-20`, `I2270-4`) need images and cannot run in this
+provisional (lane 1 may still be writing), so its ranks are read at commit `85c9219b0`; the file has
+since advanced to `af6af2dfe`, whose ninth sitting changed only bookkeeping tallies (claims, limits,
+clock lines) and left `ranking.tsv` and the 138-test ranking unchanged. The opening
+note prints only twelve of its 138 ids in its top table; all 138 are named in its `ranking_pass*.tsv`
+receipts and are mapped, and the 75 live ids that appear in those receipts but outside the top table
+are kept below the cut. The docket's order is a round-robin by each note's printed order, not a
+re-ranking: the notes' own orders are by consequence in places and by rate in others (the opening's
+rank 26 `I2277-13` states 6/h, above its rank 11 `I2274-8` at 1.6/h), so this is a reading list, not a
+rate table. One rank-row label, `M42`, is a claim id rather than a test id and is left out of the map.
+Two tests (`I2274-20`, `I2270-4`) need images and cannot run in this
 clone. The strike lists are taken from the two audits and the opening's own status corrections; where
 a sibling note still ranks a struck id, the strike wins and the conflict is recorded above. Zero
 sources and zero information items were credited; no idea survived the two-row test.

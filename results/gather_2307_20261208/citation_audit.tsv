@@ -47,4 +47,8 @@ id-exists	I2244-5	row in the ranked tests	notes/gather/SYNTHESIS_norepeat_labels
 cost	all 40 docket rows	every cost cell names the row that states it or "estimate by 2304/2305"	results/gather_2307_20261208/docket.tsv	-	40 of 40	ok
 strike	all 40 docket rows	no docket row names a struck id as live	results/gather_2306_20261208/acceptance.tsv and results/gather_2305_20261208/status_corrections*.tsv	-	0 live-struck	ok
 reading-floor	the repaired note	110-minute	notes/gather/SYNTHESIS_norepeat_labels.md	-	0	claim removed
-dedupe-coverage	all 180 named ids	one row per id in dedupe_map.tsv	results/gather_2307_20261208/dedupe_map.tsv	-	180 of 180	only the opening unprinted tail is unnamed (55 of its 138)
+dedupe-coverage	all 255 named ids plus I2280-6	one row per id in dedupe_map.tsv	results/gather_2307_20261208/dedupe_map.tsv	-	256 of 256	229 receipt ids and 26 note-only ids; the opening receipts name all 138; M42 is a claim id, not a test
+tally	acceptance.tsv	17 of 184 cited ids struck or merged (14 struck, 3 merged); the audited screened-row tally is 13 struck because I2280-6 was added in the stage-7 log	notes/gather/AUDIT_2306_counts.md	1dbe935d4	17	ok
+tally	status_corrections*.tsv	37 correction rows covering 36 distinct ids (23 + 12 + 2)	results/gather_2305_20261208/	-	37 rows / 36 ids	ok
+tally	shared ids	8 ids appear in two notes material (6 ranked on both sides, 2 ranked on one and cited on the other)	results/gather_2307_20261208/dedupe_map.tsv	-	8	ok
+tally	cheapest three costed tests	I2294-2 10 min; I2274-8 15 min; I2258-1 ~15 min (I2237-11 also 15-20 min)	results/gather_2307_20261208/docket.tsv	-	3	ok

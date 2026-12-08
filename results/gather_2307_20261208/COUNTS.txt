@@ -1,23 +1,30 @@
 step 2307, lane 2, consolidated test docket for the three property merges
 clock: `date -u` start 2026-12-08 09:57:14 UTC; stage 1 committed 10:03 UTC; docket and receipts
-  committed 10:11 UTC; this continuation re-audited the receipts and repaired the dedupe map and the
-  id tally 10:12-10:30 UTC; hard limit 11:57 UTC. No reading floor applied; the step ends when the
-  docket is complete.
+  committed 10:11 UTC; a continuation re-audited the receipts and repaired the dedupe map and the
+  id tally 10:12-10:19 UTC; this second continuation re-ran the four mechanical checks and corrected
+  three receipt tallies, the dedupe coverage (75 omitted live ids added), a stale floor claim in
+  2304's COUNTS and two clock lines 10:17-10:34 UTC; hard limit 11:57 UTC. No reading floor
+  applied; the step ends when the docket is complete.
 sources: three merges only - SYNTHESIS_norepeat_labels (2304, lane 2), SYNTHESIS_windows_sets (2303,
   lane 3) with AUDIT_2306_counts (2306) and results/gather_2306_20261208/ranking_delta.tsv, and
   SYNTHESIS_opening (2305, lane 1, provisional). Read at commit 85c9219b0.
 named tests in the three merges: 32 (2304) + 72 (2303) + 138 (2305) = 242 entries by the notes' own
-  tallies; 180 distinct ids recoverable by name (135 in the three ranking receipts, 45 printed only
-  in the notes; the opening's other 55 of 138 are in its unprinted tail). Five ids are shared by two
-  notes and the opening's pass files repeat rows across passes.
-live after dedupe and strikes: 40 in the docket; 124 kept (84 live but below the 40-row cut),
-  9 merged (pointer given), 47 dropped with a reason - 180 of 180 ids mapped in dedupe_map.tsv.
-  Struck/merged ids named by the reviews: 16 in
-  results/gather_2306_20261208/acceptance.tsv (13 struck, 3 merged), 39 rows in the opening's
-  status_corrections*.tsv, and 4 in 2304 itself.
+  tallies; 255 distinct test ids recoverable by name (229 in the three ranking receipts, 26 printed
+  only in the notes; all 138 opening ids are in its ranking receipts, twelve of them also in its top
+  table). Eight ids appear in two notes' material
+  (six ranked on both sides, two ranked on one and cited on the other); the opening's pass files repeat rows
+  across passes.
+live after dedupe and strikes: 40 in the docket; 199 kept (159 live but below the 40-row cut),
+  9 merged (pointer given), 48 dropped with a reason - 256 rows in dedupe_map.tsv (the 255 named
+  test ids plus the struck I2280-6, named only in the stage-7 log). One further rank-row label,
+  M42, is a claim id and is not a test row.
+  Struck/merged ids named by the reviews: 17 rows in
+  results/gather_2306_20261208/acceptance.tsv (14 struck, 3 merged; the audit's own screened-row
+  tally is 13 struck, because I2280-6 was added in the stage-7 log), 37 correction rows covering
+  36 distinct ids in the opening's status_corrections*.tsv, and 4 in 2304 itself.
 docket: 40 rows; 6 sittings cover the top 20; 0 test run; 0 formula evaluated; 0 number taken on the eyes.
-cheapest three: I2294-2 10 min (estimate by 2305), I2258-1 ~15 min (row states), I2237-11 15-20 min
-  (estimate by 2304).
+cheapest three: I2294-2 10 min (estimate by 2305), I2274-8 15 min (estimate by 2305), and I2258-1
+  ~15 min (row states; I2237-11 is also 15-20 min, estimate by 2304).
 unsettled: 15 entries - 2304's C5, C6, C9, C11, C12, C16; the window merge's lost two-class test
   (L6/M15); 2303's L2, L3, L5, L9, L10, L18; 2305's L4, L6, L19, L21 (the last two share the tail
   and head-null limits).
@@ -25,8 +32,9 @@ ideas: 0 kept. Three candidates were checked against IDEAS by key noun and each 
   row (the 36-order tabulation is I2304-4, the flat null is I2304-7, the per-unit count is C14), so
   none is written to notes/pending/step2307_IDEAS_ROWS.md.
 sources credited: 0; information items credited: 0; tests run: 0.
-citation audit: 4 cross-note phrase citations resolved (1 vanished phrase recorded); 40 of 40 docket
+citation audit: 5 cross-note phrase checks (4 resolved, 1 vanished phrase recorded); 40 of 40 docket
   ids found in their own note; 40 of 40 costs name an owner; 0 docket rows cite a struck id as live;
-  0 occurrences of the 110-minute floor claim.
-scratch: generated/gather_2307_20261208/ holds three id lists (a few KB); nothing else, nothing over
-  1 GiB, no system temp used.
+  0 occurrences of the 110-minute floor claim in the repaired note or its COUNTS.
+scratch: no scratch of this step remains; the three short id lists were deleted after the receipts
+  were written. The repository's generated/ holds earlier steps' data, untouched. Nothing over 1 GiB,
+  no system temp used by this step.
