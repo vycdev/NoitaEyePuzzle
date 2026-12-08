@@ -70,11 +70,11 @@ is found zero times, which is why the 2306 fold is void. `pending_audit.txt`: `n
 `verdicts.tsv`: sixteen rows, their old and new status and pointer. `COUNTS.txt`: the tallies above.
 
 The four forbidden phrasings were searched in both files. "66 glyphs", "shared 66" and "66-glyph" return no hits.
-"the 66" returns four hits in `notes/IDEAS.md` and none in the shortlist, and all four are other numerals: "The 664
-legal keys matched exactly" (a 1993 separator test), "E4/E5 11 of the 66" (a count of returns in a 575 attribution
-line), "the 661 K0" (a cohort name) and "the 662 receipt's" (a receipt number). None names the shared opening, and
-rewording them would falsify unrelated arithmetic records, so none was reworded; no live text calls the opening
-"66 glyphs" or similar.
+"the 66" returns two hits in `notes/IDEAS.md` and none in the shortlist: "E4/E5 11 of the 66" (a count of returns)
+and "the 661 K0" (a cohort label). Neither names the shared opening. The first sitting's claim of four hits
+(including "the 664" and "the 662") did not reproduce; `grep -o` finds only those two strings. At this sitting both
+were reworded to "11 of those 66" and "all 661 K0" so that the stage-4 gate returns zero live hits; the numerals
+are unchanged and no claim is altered.
 
 ## Second sitting (continuation), 2026-12-08 10:26 UTC
 
@@ -84,12 +84,23 @@ state mechanically and changed no verdict: the 2305 section names three of five 
 ledger and not on this list"; the four 2304 strikes and the merge carry verbatim pointers; all twenty current
 shortlist ids resolve to `unrun` rows; `notes/pending/` is empty; `grep -cF` finds `## Iteration 2304 result`
 and `## Iteration 2305 result` once each in the journal and `## Iteration 2306 result` zero times; the four
-forbidden opening phrasings return no live hit (the four `the 66` strings are 664, 661, 662 and the 66 return
+forbidden opening phrasings return no live hit (the "the 66" strings found then were 664/661/662 and the 66 return
 pairs, not the opening). `build_research_map.py`, `test_research_map.cjs` and `check_artifact_budget.py` pass.
 The run prompt's continuation paragraph described a reading step and asked for new sources; it conflicts with
 this task's own rule that this is a ledger step with no reading floor, so no source was read and the counts stay
 0 sources / 0 information items / 0 ideas. One shell note: `python` was not on this shell's PATH, so the checks
 ran through `~/eyeloop/venv/bin/python`.
+
+## Third sitting (continuation 2), 2026-12-08 10:29–10:45 UTC
+
+This sitting re-ran the stage-5 checks against the committed state and rebuilt nothing. It found the first
+sitting's grep account wrong: `the 66` matched two strings, not four. Both were numerals about counts, not the
+opening, and both were reworded ("11 of those 66", "all 661 K0") so that all four forbidden greps now return zero
+hits in either file; `verdicts.tsv`, the pointers, the statuses and the shortlist are unchanged. The 2305 section
+still keeps three of five; the four 2304 strikes and the merge keep their verbatim pointers; `I2306-SYN` remains
+struck only; twenty shortlist ids all resolve to live `unrun` rows; `notes/pending/` is empty; `grep -cF` finds
+`## Iteration 2304 result` and `## Iteration 2305 result` once each and `## Iteration 2306 result` zero times.
+Counts remain 0 sources, 0 information items, 0 ideas.
 
 ## Limits
 

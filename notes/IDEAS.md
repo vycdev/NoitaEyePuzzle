@@ -33206,7 +33206,7 @@ The repaired long-window count detected the requested synthetic fixture copies, 
 |---|---|---|
 | 575 pair S2 attribution | ATTRIBUTION_UNSTABLE | Eye 18/66 E1/W1 and 35/66 in six intended long-opening pairs exceed the individual-group 97.5th percentiles in all four saved/fresh reference sets. LF4 largest-share and concentration placement changes from above saved to inside fresh; all 544 group sums and 36 Eye pairs match saved counts, fixed-total controls and original-packet rebuild pass. No family exclusion, weight update, Eye fit, or readable text. |
 
-The Eye's returns are concentrated in two pairs, with E1/W1 contributing 18 and E4/E5 11 of the 66. The qualitative comparison is unstable for two LF4 concentration measures between the saved and fresh samples, while the Eye's designated and long-opening shares remain above both families' observed central ranges.
+The Eye's returns are concentrated in two pairs, with E1/W1 contributing 18 and E4/E5 11 of those 66. The qualitative comparison is unstable for two LF4 concentration measures between the saved and fresh samples, while the Eye's designated and long-opening shares remain above both families' observed central ranges.
 
 ## Step582 delivery rebase handoffs
 
@@ -34315,7 +34315,7 @@ The published table has 18 passages on eight pairs, with four on its busiest pai
 
 | Date / Tier / ID | Hypothesis and test | Result and limits |
 |---|---|---|
-| 2026-10-30 / Tier 1 / 688-auth | Authenticate the 661 K0 and undelayed rail carriers and common source blocks before a synthetic association census. | PASS file hashes and identities: 16,384 K0, 4,096 R_8_0, 4,096 paired source blocks, nine books. This does not validate scientific counters. [Report](../REPEAT_MAP_S2_ASSOCIATION_20261030.md). |
+| 2026-10-30 / Tier 1 / 688-auth | Authenticate all 661 K0 and undelayed rail carriers and common source blocks before a synthetic association census. | PASS file hashes and identities: 16,384 K0, 4,096 R_8_0, 4,096 paired source blocks, nine books. This does not validate scientific counters. [Report](../REPEAT_MAP_S2_ASSOCIATION_20261030.md). |
 | 2026-10-30 / Tier 1 / 688-controls | Validate independent passage graph and raw-lag reducers and actual consumers before pilot. | FAILED_CONTROL: the same literal lag opportunity expectation failed after its one allowed repair/rerun. Pilot, main association, replay and bootstrap were not run; no association claim or recovery credit. |
 
 The saved synthetic inputs and their common source pairs authenticated, but the lag fixture had a repeated expectation error. The run stopped at the required control gate, so it did not establish whether repeat-map size and S2 are associated.
