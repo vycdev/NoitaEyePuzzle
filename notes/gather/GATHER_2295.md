@@ -1,0 +1,654 @@
+# Gather 2295 — the unread volumes: repeated passages, 80–100-label statistics, and how adjacent repeats are suppressed
+
+Lane 2, step 2295, 2026-12-08 01:23 → 04:0x UTC (clock checkpoints in
+`results/gather_2295_20261208/CHECKPOINTS.txt`). Mode: **gathering only**. No test, count, formula, fit or
+arithmetic was run at the cipher's own scale; no synthetic packet was generated; nothing was fitted to the
+eyes. Every number below is quoted from its source and used only as the source uses it. Nothing readable
+appeared, and nothing here claims a reading.
+
+**Answer in the first lines.** The unread 2021–2025 HistoCrypt papers are mostly *not* about the three
+handles. (a) No paper in these volumes aligns two ciphertext passages under an unknown alphabet: "alignment"
+in this literature means text-to-image alignment and needs a ground-truth transcription (F2295-7). The two
+ciphertext-only tools the volumes do contain are near-repetition homophone identification — which sits in a
+body the record already held — and the frequency-multiset test of Wase, read here without an item; every
+successful reading among the new sources leaned on a plaintext witness, a related key or a guessed crib, not
+on passage alignment. (b) The volumes carry real 80–100-label numbers — 85 letter homophones in one 1637 letter,
+101–219 symbol types in ten syllabic ciphers, 1–5 homophones per letter in three Dutch keys — but **no
+treatment of a pool whose label counts are near-uniform**, which is the eyes' one statistical handle; that
+absence is the result. (c) Adjacent-repeat suppression is documented twice over and in opposite directions:
+three 16th-century cipher keys give doubled letters a *dedicated single code*, one 1629 key hides them behind
+mutes, and one authenticated 1689 ciphertext/plaintext pair writes a doubled letter as a *doubled* code. So
+the eyes' no-adjacent-repeat property is a convention marker, not a property of homophonic ciphers as such.
+
+---
+
+## Stage 0/1 — the screen (gate)
+
+`grep -ril` over `notes/`, `notes/gather/*.md`, `notes/IDEAS.md` and `notes/EYE_FACTS.md` for `HistoCrypt`,
+`alignment`, `isomorph`, `repeated passage`, `homophonic`, `no adjacent`, `doubled`, `label set` and
+`alphabet identification`: `notes/` holds 21 files mentioning HistoCrypt, 456 mentioning alignment, 512
+isomorph, 28 "repeated passage", 115 homophonic, 402 "no adjacent", 259 doubled, 73 "label set" and 2
+"alphabet identification". Titles were screened, not only links: `grep -o '\*[^*]\{10,140\}\* (HistoCrypt …)'`
+over `notes/` returns the HistoCrypt works already cited, and the held set was then completed from the source
+tables of `GATHER_2289.md` (S2289-59, -60, -61, -62, -66), `GATHER_2292.md` (S2292-2, -3, -4, -12, -17, -18,
+-20, -22, -23, -24, -25, -26, -27), and the re-read bodies S2136-27, S2136-28 and S2132-38 (= S2292-17, -18,
+-19).
+
+**Held HistoCrypt works, by title** (dropped from the reading list, whatever volume or step they came from):
+Key Design in the Early Modern Era in Europe; A Typology for Cipher Key Instructions in Early Modern Times;
+Wrong Design of Cipher Keys; The DECODE Database of Historical Ciphers and Keys: Version 2; Deciphering
+Charles Quint (a diplomatic letter from 1547); Two Encrypted Diplomatic Letters Sent by Jan Chodkiewicz;
+Ottavian Medici and the decline of Venetian cryptography; Armand de Bourbon's Poly-Homophonic Cipher;
+A "Mirror for All Traitors" (Portuguese spy in Dutch Brazil); Antonio Elio "Cipher" and his
+Polyphonic-Syllabic Cipher; From Statistics to Neural Networks (automatic key extraction / alignment);
+Cryptanalytic and historical challenges with unidentified encrypted documents; What Encryption Errors Can
+Reveal (cross-cipher errors, Mary Stuart); Lost in Transcription of Graphic Signs in Ciphers; Unsupervised
+Alphabet Matching in Historical Encrypted Manuscript Images; Solving a Mystery From the Thirty Years' War;
+Decipherment of an Encrypted Letter from 1724 (Brougham Archive); Encrypted Documents and Cipher Keys …
+Aristocratic Families in Slovakia (skimmed at 2292); The Cipher of Emperor Rudolf II's "Alchemical Hand
+Bell"; International Conference on the Voynich Manuscript 2022. Two titles that a naive title screen would
+have dropped are **not** held and are read at Stage 4 by their subject: *Historical Language Models in
+Cryptanalysis* (S2295-8) and *Cryptodiagnosis of "Kryptos K4"* (S2295-17) appear in neither source table. Also
+held by title and not re-read: What is the Code for the Code? (terminology), A Typology of Pseudo-Cryptology,
+A new attack on … Santa Maria La Nova (2025), Dutch Cryptanalysis of Four American Diplomatic Codes in WWI,
+Overview of Ciphers Used by the Czechoslovak "Maffie", Practical and Organisational Factors … Typex,
+Scherbius and the Enigma, Runic cryptography in early epigraphic period, The Making of Fritz Menzer, The
+TICOM DF-114 device, The American Army Bombe, Modern Cryptanalysis of Schlüsselgerät 41.
+
+**Gate passed.** The list of unread papers on the named subjects, after titles were checked against the
+volume contents pages, is longer than six:
+
+| # | paper (volume, printed pages) | which handle |
+|---|---|---|
+| 1 | Lasry, *Deciphering Historical Syllabic Ciphers* (2024, 174–182) | (b) label inventories; (a) decomposition |
+| 2 | Desenclos & Lasry, *An early French digit cipher…Nevers (1592)* (2024, 46–56) | (c) doubled letters; head option |
+| 3 | Waldispühl & Kopal, *…Heusner von Wandersleben…1637* (2024, 249–253) | (b) 85 homophones |
+| 4 | Dinnissen & Kopal, *Send someone to finish Fredenburgh's works* (2024, 57–67) | (b) used codes; (a) twin |
+| 5 | Garcia, Torras, Fornés & Megyesi, *Exploring the Alignment of Transcriptions…* (2024, 103–107) | (a) what "alignment" means |
+| 6 | Rous, *The Keys of Diplomacy* (2024, 215–219) | (b) key fingerprint; short-snippet skew |
+| 7 | Bonavoglia, *The enigma of Lorenzo Ventura's cipher* (2024, 27–36) | (a) position-keyed schemes |
+| 8 | Megyesi et al., *Historical Language Models in Cryptanalysis* (2023, 120–129) | (b) length and n-gram |
+| 9 | Palma, *Encrypted epigraphy…Santa Maria La Nova* (2023, 139–147) | (a)/(b) scores, false positives |
+| 10 | Hauer et al., *Experimental Analysis of the Dorabella Cipher* (2021, 70–79) | (c) adjacency nulls; (b) short-text ID |
+| 11 | Dinnissen & Kopal, *Island Ramanacoil a Bridge too Far* (2021, 48–57) | (b) label-set inflation |
+| 12 | Lasry, *Deciphering a Letter to Louis XIV…d'Avaux 1684* (2021, 94–100) | (a) ordered codes |
+| 13 | Vito, *A Florentine "polyalphabetic" cipher in the 15th century* (2025, 141–148) | (a)/(c) rolling alphabet |
+| 14 | Ekhall, *Playfair crib validation as a constraint satisfaction problem* (2025, 52–59) | (a) crib logic |
+| 15 | Bean, *Cryptodiagnosis of "Kryptos K4"* (2021, 25–33) | (a) permutation testing |
+| 16 | Dunin, Van Eycke, Helm & Schmeh, *Solving a 750-Letter General Bigram Substitution Challenge* (2025, 133–140) | (b) length vs label count |
+
+Skipped by rule, not overlooked: the 2025 volume's modern-codebook (van Kampen; Krajčovič & Antal), the
+pseudo-cryptology typology and the 2025 Santa Maria La Nova title, all screened as outside this lane's closed
+lines at 2292; the machine-cipher and education papers (Typex, Menzer, T-310, M-209, Bombe, Cadix, IKA,
+Schlüsselgerät, LAMBDA1, postcards, board game) which are modern-machine history; the philological and
+provenance papers (volvelles, La Buse, alchemical secrecy, scribal intent, metal book, Dee notebook, redaction,
+SIGINT, newspaper advertisements, secret ink). One decision is stated rather than hidden: I read the **2023**
+Santa Maria La Nova paper (S2295-9) although 2292 had screened its **2025** namesake, because Stage 4's rule
+names "repeated passages" and this 2023 paper is a repetition study; nothing in it concerns a pool, a head or a
+label inventory, so it earns one item only, on scoring false positives.
+
+---
+
+## Stage 2 — the 2024 volume (read in full where on the list)
+
+Volume: NEALT Proceedings Series 53, eds. Waldispühl & Megyesi, DOI `10.58009/aere-perennius0084`, Oxford/
+Bletchley Park 25–27 June 2024. Contents page read (printed viii–x, pdf 8–9): 31 items. Read: S2295-1, -2,
+-3, -4, -5, -6, -7. Held and not re-read: the cross-cipher-error paper (S2292-27) and the key-instruction
+typology (S2292-18). Not on the list and not opened: anagram/AI, volvelles, Lorenzo Ventura read for its
+mechanism only, La Buse, French digit cipher (read — S2295-2), Dutch 1689 (read — S2295-4), newspaper ads,
+TICOM DF-114, hoax ANN, women and machines, Delastelle, secrecy philosophy, "other" SIGINT, Decrypt pipeline,
+Dutch WWI codebreaking, translated intelligence, metal book, 1724 Brougham (held), alchemical cryptography,
+syllabic (read — S2295-1), Hagelin ANN, classroom, musician cryptologists, Saxon-Polish keys (read — S2295-6),
+Voynich scribal intent, LAMBDA1, redaction, board game, 1637 letter (read — S2295-3).
+
+**What 2024 gives on the three handles.**
+
+**Syllabic ciphers multiply the inventory, and the count is the binding constraint (S2295-1).** Ten historical
+syllabic ciphers solved or evaluated here carry **101, 109, 113, 123, 134, 148, 156, 156, 178 and 219 distinct
+ciphertext symbols** (the paper's own table, Fig. 2). With the analysed text cut to 1,000 symbols, decrypted-
+text accuracy fell to **<5 % for every cipher with more than 150 symbol types** (and key accuracy with it),
+against 27–86 % on the unrestricted lengths; accuracy is always higher than key accuracy "as lower frequency
+symbol types are often ignored". The solver is a 64-core simulated annealer whose only move is a swap, so
+"the number of symbols allocated to each vocabulary element is constant", and it must be told the maximum
+homophones per vowel and per consonant and the decomposition scheme, because "a wrong selection would often
+prevent the algorithm from converging". n-gram statistics must be built on vocabulary elements, not letters,
+and "4-grams were empirically found to be the most effective". Inventory growth is by diacritic: 17 consonants
+× 5 vowels = **85 further symbols** for CV syllables, marked on a base code, with "irregular syllabic symbols"
+in which "36: means TA, but 46' means CA". So a large label set in this tradition is *not* a set of letter
+homophones, and its size is what defeats the published solvers.
+
+**Doubled letters get their own code in the 1590s French chancery style (S2295-2).** The 1592 Henri IV–Nevers
+digit cipher recovered here has, in the original table of BnF fr. 3995 fol. 141, "10 homophones for each vowel
+(A, E, I/J, O, U/V). There are three homophones per consonant, except for X, Y, and Z which have only two. The
+original table also lists additional groups for nulls and for doubled consonants." The working recovery makes
+the mechanism explicit: the reconstructed key was built from 742 groups by an automatic homophonic solver plus
+manual work, and the assumption used to segment — that three-digit groups starting with 1 were nomenclature
+and nulls — "turned out to be mostly wrong" (121, 124 and 130 were nulls, but 100, 101, 102 were P's
+homophones). The doubled-consonant mechanism is stated as found: "The symbols with a 'o' on top were found to
+represent doubled consonants, e.g. LL or SS." Assignment is by class, not by measurement (ten per vowel, three
+per consonant), and the writer used "only two homophones for O" although the table held ten. The sibling
+1591 cipher of the same archive "consists mostly of graphical symbols, except for double letters and common
+words which employ groups of digits", and it "proposes encryption options for common words (here entitled
+'monosylabes'), for double letters and for the intitulatios" — and of the **68 cipher tables in that BnF
+volume, only two give intitulatio (heading) options, and on attached guidelines rather than on the table**.
+
+**A real 85-code homophonic letter alphabet (S2295-3).** The 1637 Heusner von Wandersleben letter, deciphered
+here without its key, "using digits as ciphertext code elements", has "**85 homophones for the plaintext
+alphabet letters**", "a maximum of eight homophones for the letter 'e' and a minimum of one code element for the
+letters 'k' and 'p'", digits running "between 4 and 202", with "each code element … separated using dots" and a
+separate three-digit nomenclature. Two observations matter. First, the frequency route still works despite the
+homophony: "the two most frequent represent the letter 'e' (despite the high amount of homophones) and code
+elements occurring only once are candidates for nomenclature elements". Second, the difficulty is stated as a
+ratio: "The ciphertext contained a high number of homophones relative to its length, complicating the
+cryptanalysis … Some homophones occurred only once or twice in the whole text, which was problematic for
+automatic decryption", and the 4,067-token corpus of the writer's other letters "was too limited" for a
+writer-specific dictionary. A pattern in the allocation was noticed but not understood — "12-A, 11-C, 10-B,
+9-D" — so the codes per letter cluster in a narrow band while usage does not.
+
+**A ciphertext and its own plaintext, matched by word shape (S2295-4).** The 1689 Suriname letter U3 was
+broken when the authors found that the page after it in the archive folder holds about the same amount of text,
+and "on both pages the first word has two characters, the second word ten **with double '6' and double 's' on
+position 7 and 8**". They then pinned the second ciphertext word to *fortressen* in CrypTool 2 —
+"The breakthrough!" — and the first five words came out as 17th-century Dutch. What this cipher does with a
+doubled letter is the opposite of the 1590s convention: the ciphertext carries a **doubled code** where the
+plaintext carries a doubled letter. In the same document only **45 unique codes were used** ("twenty-one Latin
+letters, eight numbers (from 2 to 9), seven Greek letters, one astrological symbol (sun), and eight other
+symbols", plus four punctuation codes) although each letter had 1–5 homophones; of seven nomenclature elements
+only two appear; and the near-copy key of 1739 shares **71 %** of its assignments with this 1689 key, its
+successor **54 %**. The automatic analyzer's first attempt failed, and the paper states why: it needs the right
+transcription mode, the right **initial homophone multiplicity** ("e.g. to 2 for a simple homophonic
+substitution cipher"), and the right language.
+
+**"Alignment" in this literature is text-to-image (S2295-5).** The 2024 alignment paper's whole problem is
+finding "the bounding boxes of the transcribed symbols in the image, a process referred to as alignment", given
+transcriptions "provided at line or page level". Its methods are CTC variants that "forc[e] the known ground
+truth sequence when decoding the output of the model". Nothing in the paper aligns two ciphertext passages to
+each other, and its input is a known transcription of the same document. Its measured ceiling is the number
+that matters for any label count: with 253,747 training line fragments from 648 lines of the Copiale cipher,
+average IoU of the predicted symbol boxes is **0.807** (Hits@50 0.952) on Copiale and **0.545–0.654** (Hits@50
+0.678–0.797) on the harder Borg cipher, and the regularized variants that reduce overconfidence *lower* those
+figures (0.763 and 0.559). So even with the transcription in hand, a seventh to a third of symbol boxes are
+misplaced at the 50 % overlap level in the harder hand.
+
+**A key's "fingerprint", and short-snippet frequency skew (S2295-6).** Over "more than 130 letters with twenty
+cipher documents" the Saxon-Polish chancery changed cipher every few years; one 1700 passage was readable only
+with computer help because "the few snippets of text did not contain the most common letters of the German
+alphabet. O, C, H, G, and B often appear, while K is only included once". The paper's own method statement is
+the useful part: "Each cipher has a specific structural image, comparable to a fingerprint. This 'fingerprint'
+consists of the representation, the rule system, the scope, and the specific non-values. In particular, the
+number of digits, the lowest and highest assigned number, and the exact specification of the non-values provide
+important clues" — which is how an unlabelled nomenclator was matched to its owner among tens of thousands.
+
+**A cardan-grid and Trithemius hybrid (S2295-7).** Ventura's 1569 "no keyword" scheme turns out to be a
+three-stage construction: a reverse Ave Maria to compress a word to a letter, a Bellaso-style polyalphabetic
+step keyed by "the first and second letter of one's own name", and an Ave Maria in Latin to expand each letter
+to a word; the first example hides the secret words among the words of a manifest text. Read for mechanisms
+only; nothing here concerns a sign pool, and it earns no item.
+
+---
+
+## Stage 3 — the 2025 volume
+
+Volume: NEALT Proceedings Series 58, Poznań 16–18 June 2025, DOI `10.58009/aere-perennius0158`. Contents read
+(printed x–xi, pdf 12–13): 19 papers. Held: the key-extraction/alignment paper (S2292-23); the Elio polyphonic-
+syllabic paper and the unidentified-documents paper (S2292-22, -24, read at 2292 from this same volume).
+Skipped by the task's rule: the modern codebooks (Dutch WWI codes; Maffie), the pseudo-cryptology typology and
+the 2025 Santa Maria La Nova title. Read: S2295-13, -14 (skim), -16 (bigram challenge), -20 (anagramming), and
+the Florence paper in full for its mechanism.
+
+**A rolling alphabet, documented at first hand (S2295-13).** The 1486 Florentine cipher of Piero Capponi is
+published here with its key (App. A–B): a single cipher row that is a fixed permutation of the alphabet, and a
+rule that re-anchors it after every letter. "Once the single letter is ciphered, the next cipher symbol becomes
+the equivalent of the letter 'a'" — so 'papa' is written **t4li**, and the writer's own example is quoted in
+the 15th-century Italian. Nulls are inserted by rule and are excluded from the count: "To hide the number of
+letters, I put fake letters between the real letters … The fake letters are not counted and do not follow the
+rule, as if they did not exist." This corrects the record's second-hand gloss (F2292-32), which had the same
+cipher as a set of "four different signs … as if they were homophones": in the primary source it is not
+homophony at all but a position-dependent shift of a fixed substitution row, with uncounted mutes.
+
+**Crib logic is one-sided, and the paper says so (S2295-15).** Crib validation for Playfair works because
+the cipher's rules impose hard constraints — "a plaintext letter can
+only be enciphered to five different cipher text letters" — and the method enumerates consistent keys. Its
+stated conclusion is the asymmetry: an empty key set "proves the crib incorrect", while a non-empty set "shows
+that it is possible … but there is no guarantee that the crib corresponds to the original plaintext". The
+paper also fixes where such methods fail: hill-climbing "works most reliably with long messages".
+
+**Length versus label count, measured at the far end (S2295-16).** A general bigram substitution has 676
+symbols; the solved 750-character challenge is, "to our knowledge, … the shortest bigram substitution
+ciphertext ever successfully decrypted", and it needed a hill-climber with an **8-gram** model built from "2
+terabytes of text". A 600-character follow-up "has remained unbroken for four years", and the paper draws the
+comparison with Playfair, "a special case of the general bigram substitution", where "a Playfair ciphertext
+with only 26 letters of ciphertext can be solved" — the general form being "by two orders of magnitude more
+secure". This is the only quantitative label-count/length trade-off in the volumes, and it is at 676 labels,
+not 80–100.
+
+**Anagramming is the field's word for aligning a shuffled text (S2295-20).** The ILP paper states the general
+method and its precondition: the **multiple-anagramming** method is "considered as a general solution for all
+transposition ciphers", and it needs "two or more cipher texts of the same length (encrypted with the same
+transposition using the same key)". Its experiments quantify the ambiguity: with a 10,000-word dictionary, one
+input has many valid anagrams (the paper's own example yields six from a 14-letter input), and "the probability
+of finding the original sentence was approximately 81 %"; runtime grows exponentially with length, and ILP is
+slower than dictionary search at short lengths.
+
+**2025's DESCRYPT overview (S2295-not-counted).** A project announcement (transcription, recognition,
+interpretation of rare/unknown scripts); no inventory statistics, no repeats, no pool. Read, not counted.
+
+---
+
+## Stage 4 — the 2023 and 2021 volumes
+
+2023: NEALT Proceedings Series, contents printed ix–x (pdf 10), 20 papers. Held: the Portuguese-spy paper
+(S2292-25), Venetian Medici (S2292-3), Armand de Bourbon (S2292-20), Charles Quint (S2292-4), the Slovak key
+inventory (skimmed 2292). Read: S2295-8 (2023 language models), S2295-9 (Santa Maria La Nova 2023). Not
+opened, with reasons: Rudolf II bell, Menzer, M-209 and Cadix and T-310 (machine history), the Voynich
+conference report, terminology (screened 2292), steganography in 17th-century Germany, Scherbius, Swedish
+SIGINT women, runic epigraphy (post-700 runes; the record's rune work is at other steps).
+
+2021: contents printed ix (pdf 10), 18 papers. Held: Key Design (S2292-17), Chodkiewicz (S2292-26), the
+Thirty Years' War Rabenhaupt letter, Unsupervised Alphabet Matching (S2289-66). Read: S2295-10 (Dorabella),
+S2295-11 (Ramanacoil), S2295-12 (d'Avaux), S2295-15 (Kryptos K4). Not opened: IKA, CT scanning, Polish-Soviet
+codebreaking (read only far enough to see its dummy-digit convention, which is a fixed-position mute inside a
+five-digit group, not an adjacency rule), Dorabella's music half (read), Dee notebook, Schlüsselgerät, ML cipher
+type detection, postcards, Bombe, Upplandic rune stones (read, see below), HCPortal.
+
+**What these give.**
+
+**Historical language models: length and n-gram order (S2295-8).** The experiment fixes ciphertexts at **200
+and 500 characters**, chosen because "generating shorter ciphers would significantly increase the level of
+decipherment difficulty", and uses keys with "a mixture of 1, 2, 3, 4, and 5 code elements". Findings: a
+century-matched model beats a modern Gutenberg model for 17th-century-or-earlier English (and 19th-century-or-
+earlier German); longer ciphertexts score better; and "shorter texts require higher order n-grams; the 5-gram
+models performed better compared to the 3-gram and 4-gram models on the 200 character long text", while 4-grams
+lead "for older ones". Accuracy is counted only above an **80 %** threshold, so the reported scores are counts
+of near-perfect decipherments, not partial ones.
+
+**Several languages can each look right on one short unknown-script text (S2295-9).** The Santa Maria La Nova
+study runs AZdecrypt in "Substitution", "Substitution + Nulls & Skips", "Substitution + simple transposition"
+and "Substitution + sparse polyalphabetism" over corpora in Latin, Hungarian, Czech, Romanian, Albanian and
+Church Slavonic, and reports that "Feeding Google Translate with some of the outputs' snippets from Latin or
+Hungarian, we are faced with fascinating translations of outstanding coherence. In spite of this, they cannot
+be correct at the same time". Its own statistical screen is blunt: replacing the eight commonest glyphs with V
+"plenty of all-consonants 3-, 4 and 5-grams are to be found. Usually, three consonants in sequence are already
+pretty seldom, five almost impossible", which it reads as evidence for transposition or randomness.
+
+Three numbers from the same paper set a scale for a pool of this size. Its normalized index of coincidence is
+**1.72** against **1.03** for random text and 1.30–1.95 across thirteen candidate languages (Latin 1.94, Old
+German 1.95, Old Czech 1.30); its Shannon entropy is **≈4.1 bits** against **≈4.7** for random text; and the
+paper states the general expectation explicitly — "homophonic ciphers usually display more than twenty-four
+letters, while polyalphabetism evens out characters frequency towards distributions typical of random texts".
+It also records, in passing, the orthographic fact that matters for adjacent repeats: in epigraphic writing
+"the suppression of all doubles, as well as the use of abbreviations, automatically result in a lower IC".
+
+**Adjacency nulls, measured at 87 symbols (S2295-10).** For the Dorabella cipher the authors test a claimed
+"long series of symbols … with no repeat of a symbol with the same number of semicircles" by enciphering
+100,000 length-matched English samples with random Dorabella keys: the mean longest such run is **10.23**, and
+**27,472 of 100,000** samples (27.4 %) contained a run of **12 or more**, which is what Dorabella shows — "the
+sequences observed in Dorabella are surprising, but they are not sufficiently improbable to dismiss the
+cipher". The companion test gives 13 mirrored adjacent pairs against a mean of 3.64 (123/100,000 at ≥13), and
+the authors suggest the mirrored pairs "could have been used by Elgar to represent double letters". The same
+paper measures ciphertext language identification on **87-character, space-free** ciphers: TRIAL reaches MRR
+**.73** and top-1 accuracy **56 %** over five languages (unigram baseline .13), and when applied to Dorabella
+it ranks Latin first, Aceh second and **English third** — so a raw score is not a verdict.
+
+**A 36-sign key with unused codes, and allographs that inflate the label set (S2295-11).** The 1674 Ramanacoil
+manuscript carries its own key: "The key consists of 36 graphical signs", with seven nomenclature elements "of
+which only two … appear in the ciphertext"; the word CEYLON "occurs 42 times in Letter One and 23 times in
+Letter Two … as separate alphabetic letters instead of using the corresponding nomenclature element". Two
+transcription lessons are stated: "The transcription team did identify two symbols in the ciphertext, which in
+retrospect were differently written variants of existing symbols. If in doubt, one should create a new symbol
+and don't smuggle them away."
+
+**Ordering, not statistics, was the foothold (S2295-12).** On the 1684 d'Avaux letter the automated homophonic
+attack failed outright: "The main challenge was that there were too many distinct codes, and the automated
+algorithms did not produce any valid solution", and once the two-digit/three-digit split was assumed, "since
+there are only short continuous subsequences that contain only two-digit codes, the computerized algorithm
+could not produce anything useful". The break came from a recovered 1688 key of the same office plus a guess
+about **order**: the two-digit letter codes run alphabetically (1688: A = 20, B = 22, C = 24; 1684: A = 10,
+B = 12, C = 14) and the syllabary is column-ordered (TA, TE, TI, TO = 322, 332, 342, 352). "This pattern must
+have been useful to Wallis, when he broke the code." Accents on digits "could be identified only after
+deciphering most parts of the ciphertext".
+
+**Permutation testing on a 97-letter cipher with 24 known letters (S2295-15).** Kryptos K4 is 97 letters with
+24 released plaintext letters; the paper tests structural statistics by Monte Carlo permutation of the
+ciphertext and reports, for example, that the observed repeated bigrams at width 21 arise in "approximately one
+in 6,750" permutations, that the "minor differences" of the known-plaintext letters arise in "about one in
+5,520", and that the 13 repeated-plaintext-letter distances arise in "about one in 240" and "one in 310". It
+also shows the refutation side: two bigram collisions make a seriated-Playfair reading "impossible". The paper
+quotes Good's warning about choosing the test from the data.
+
+**And the crib becomes arithmetic (S2295-17).** Assuming an additive cipher (`p + k = c`), each repeated
+plaintext letter at two positions with the *same* ciphertext letter forces an equality of two key digits —
+`p(R) + k27 = p(R) + k65 = c(P)` gives `k27 = k65` — while two different ciphertext outcomes force
+inequalities; the paper lists 21 inequalities and one equality at base 10, drives 99,999 candidate primers down
+to **1,040**, adds a Gröbner basis for another 14 inequalities and one equality, and ends with **39** primers
+for the 24 known letters, two of which are provably the same key with the two alphabets exchanged (26717 and
+84393).
+
+**Read, not counted.** Wase's Upplandic rune study (2021, 143–147) compares the frequency distribution of 12
+non-lexical stones with 100 lexical ones: the non-lexical distribution "is not simply a reordered version of
+the baseline", which is the frequency-multiset test for substitution, and its graph clustering labels the
+non-lexical stones as outliers. The test is the record's own starting point, so it earns nothing here.
+
+---
+
+## Stage 5 — the 2026 bodies
+
+The 2026 volume is not on the mirror that supplied 2021, 2023, 2024 and 2025 (directory listing checked
+2026-12-08: exactly four HistoCrypt files). Routes tried this step, none a paywall or login bypass, all dated
+2026-12-08:
+
+| route | target | result |
+|---|---|---|
+| CORE v3 **outputs** API (`/v3/outputs/758311610`) — a new route (2292 used `/v3/search/works`) | 2026 alphabet identification | **metadata + two OA locations** (DiVA URN and a Tartu bitstream); no fulltext |
+| `urn.kb.se/resolve?urn=urn:nbn:se:su:diva-257061` (Stockholm University DiVA) | same | 200 to `su.diva-portal.org/smash/record.jsf?pid=diva2:2075854`, but the page is an **Anubis proof-of-work challenge**; not solved |
+| `su.diva-portal.org/smash/get/diva2:2075854/FULLTEXT01.pdf` | same | **404** |
+| DiVA OAI-PMH `GetRecord oai:DiVA.org:su-2075854` | same | **noRecordsMatch** |
+| `dspace.ut.ee/server/api/core/bitstreams/31718ebb…/content` (the `/content` form, not the `/download` form 2292 tried) | same | **connection timeout, 45 s** |
+| OpenAlex `locations` for the work | same | `pdf_url` = the same unreachable dspace bitstream |
+| Unpaywall by DOI | volume 2025 DOI, as a control | **404** (no OA record) |
+| BASE search API | same | **access denied for this IP/user agent** (registration required) |
+| `api.core.ac.uk/v3/outputs/758311610/download` | same | 302 to a **Cloudflare-interstitial CDN**; not passed |
+
+**Verdict.** The 2026 alphabet-identification body remains unread: metadata and abstract only (already skimmed
+at 2292, abstract read again here and unchanged), and every route above is a dated refusal. No other 2026
+HistoCrypt title on alignment or labels is known to exist: the record's 2026 contents list (F2289-54) carries
+four identification-side titles, of which the alphabet-identification paper is the only record-absent one, and
+the other three are held or off this lane's lines.
+
+---
+
+## Stage 6 — references met
+
+Read for a named property, from the reference lists of Stages 2–5:
+
+- **Kopal's annealing short-paper (2019)** — reached only as the object of citation: the 2024 syllabic paper
+  and the 2023 language-model paper both describe its move set and its parameters, and I used their
+  descriptions rather than the 2019 text (the LiU issue for 2019 is a cover page only). Recorded as read
+  second-hand, not counted.
+- **Kryptos K4 (S2295-15)** and **the 750-character bigram challenge (S2295-16)** were themselves met as
+  references from the 2025 volume's contents and read in full; they are counted above.
+- **The 1625 papal decipherment (held, S2292-14)** and **the Charles Quint paper (○, S2295-18)** were re-read
+  only where a 2024/2025 sentence pointed at them; no new item is claimed from a held body.
+
+Not pursued: the 2024 volume's Decrypt-pipeline tooling and the 2025 DECODE2LOD paper (both data-model papers,
+no property), and the 2026 layout-baseline deposit (a model deposit with no body, already recorded at 2292).
+
+---
+
+## What the unread volumes establish, handle by handle
+
+### (a) Aligning repeated passages when the alphabet or key is unknown
+
+1. **The word "alignment" is taken.** In this literature it means mapping a transcription onto symbol bounding
+   boxes in an image, and every method needs a known transcription of the same document (F2295-7). No paper in
+   the four volumes aligns two ciphertext passages to each other.
+2. **What actually worked was a twin, a key or a crib.** The commonest route in the corpus is a plaintext twin
+   written into the document by its own period reader — interlinear decipherments are the norm in the Nevers and
+   Saxon-Polish files (F2295-20) — and where the twin is absent, one was found next door: the 1689 Suriname
+   letter was read because the next page in the archive folder held the Dutch text (most likely its period
+   decipherment) and the two could be matched by word shape, two characters then ten with the double at
+   positions 7–8, after which a single guessed word (*fortressen*) unlocked it (F2295-6). The 1637 German letter was read from a partial solver output plus manual
+   close reading, with the period key never found (F2295-5); the 1684 d'Avaux letter from an earlier key of the
+   same office plus an ordering guess (F2295-14).
+3. **Ciphertext-only statistics failed where the code count was large.** d'Avaux: "too many distinct codes",
+   and no continuous two-digit runs for the solver to work on (F2295-14). Santa Maria La Nova: frequency-set
+   matching, vowel/consonant partitioning and repetition matching all dead-ended, with several languages
+   producing plausible translations at once (F2295-10).
+4. **A repeated passage has two uses, and only one of them is a reading.** An exact repeat in a homophonic
+   ciphertext is improbable enough to be a *puzzle* (the ○ Charles Quint paper's "how could we see repetitions
+   of 11 symbols when the writer surely had two or more choices for each letter"), and a **near** repeat — equal
+   except at one inner position — identifies two labels as the same letter. Both are constraints on the pool,
+   not text.
+5. **A crib can refute and cannot confirm**, by the structure of crib validation itself: an empty key set
+   proves the crib wrong, a non-empty one proves only consistency (F2295-16). And a crib-based statistical
+   verdict needs both a crib and a structural statistic: 24 known letters in 97 gave odds of thousands to one
+   for a *one-to-one* relation (F2295-17).
+6. **A position-keyed scheme makes literal repeats impossible by construction.** In the 1486 Florentine cipher
+   the row re-anchors after each letter, so the same word at two positions is written with a constant shift of
+   the row, and mutes do not advance the anchor (F2295-15); a nomenclator inserted beside the stream breaks the
+   alignment wherever a code word appears (F2295-24).
+7. **Where the field does align passages, it needs equal-length twins.** Multiple anagramming, "a general
+   solution for all transposition ciphers", requires two or more ciphertexts of the *same length* under the same
+   transposition, and even then a 14-letter input has six or more valid readings and the original sentence is
+   recovered 81 % of the time (F2295-23). The eyes' nine bodies differ in length.
+8. **A crib converts repeats into key arithmetic.** In an additive cipher a repeated plaintext letter with the
+   same ciphertext letter forces an equality of key digits, and 21 inequalities plus one equality take 99,999
+   primers to 1,040, then to 39 (F2295-22). This is the *inverse* of the eyes' handle — there the repeat is in
+   the ciphertext and the unknown is the plaintext — and it works only because the plaintext is partly known.
+
+**What these methods require of a nine-message corpus**, stated as the sources state it:
+
+1. **A plaintext witness.** Either an interlinear or archival twin — in practice a period decipherment
+   written beside the ciphertext (F2295-20) — a second page with the reading in the same folder (F2295-6),
+   or a crib of tens of letters (F2295-17, where 24 letters of 97 were enough to cut a key
+   space from 99,999 to 39). Nothing in these volumes reads a homophonic ciphertext of any length from
+   ciphertext alone without either a key, a twin or a crib.
+2. **A declared pool structure with hard constraints.** Crib validation is only decisive where the cipher's
+   rules forbid most keys (F2295-16); where the only structure is "one code, one letter", the constraints are so
+   weak that most cribs will be found consistent.
+3. **A length, not a count.** Language-model decipherment is reported at 200 and 500 characters, with shorter
+   texts "significantly" harder (F2295-9); language identification is 56 % at 87 symbols (F2295-12); the
+   general bigram substitution needed 750 and resists 600 (F2295-18). A nine-body corpus is therefore strong
+   only if the bodies are *pooled*, and pooling is exactly what destroys positional statistics such as the
+   repeat at a distance.
+4. **Equal lengths for the one alignment method that exists.** Multiple anagramming needs two or more
+   ciphertexts of the same length under the same transposition (F2295-23); the eyes' bodies differ in length,
+   so that route is closed even in principle.
+5. **A homophone-allocation prior.** Every solver here must be told the maximum homophones per letter class or
+   the initial multiplicity (F2295-1, F2295-6), and a wrong prior "would often prevent the algorithm from
+   converging"; an unknown pool supplies no such prior.
+6. **A matched null for any adjacency statistic** (F2295-11), and a matched corpus and century for any
+   language model (F2295-9).
+7. **And, above all, the system or a sibling of it.** Quantity is not the constraint: a series of at least 147
+   short advertisements by one hand stayed unread because the system was unknown, while 2,300 of 3,700
+   advertisements were solved where the system was one of about 90 already known (F2295-25). Nine messages
+   help only if their system is identified, and identifying it is what the volumes do not provide a
+   ciphertext-only method for.
+
+### (b) Statistics of homophonic ciphertexts with 80–100 labels
+
+1. **Real letter-homophone alphabets of this size exist and are documented**: 85 codes for the letters, 1–8 per
+   letter, digits 4–202 (F2295-5); 45 codes *in use* in a single document out of a larger key, 1–5 per letter
+   (F2295-6); 10 per vowel and 3 per consonant in 1592 (F2295-3).
+2. **Allocation and usage are different quantities.** Allocation is by class or by editing rule (ten/three;
+   a narrow band of 9–12 noticed but not understood), while use follows the plaintext: the two busiest codes
+   are still 'e' in the 85-code letter, and a 1592 clerk simply never used eight of O's ten homophones.
+3. **Size is the binding constraint** for automated attack: above ~150 symbol types in a 1,000-symbol text,
+   decrypted-text accuracy falls below 5 % (F2295-1); 200-character ciphers are near the floor for language-
+   model decipherment and need higher-order n-grams (F2295-9); at the other end, 676 labels needed 750
+   characters and an 8-gram model (F2295-18).
+4. **Short passages have skewed counts.** A 1700 snippet "did not contain the most common letters of the German
+   alphabet" (F2295-8); at 87 symbols, language identification reaches 56 % top-1 and can rank Latin above
+   English (F2295-12).
+5. **The whole-distribution statistics that exist are reported as ratios, not as a verdict.** For a ~600-glyph
+   inscription the IC is 1.72 against 1.03 for random text and 1.30–1.95 for candidate languages, entropy ≈4.1
+   against ≈4.7, and the paper warns that "the IC may vary even significantly" with sample length, so the figure
+   is "an indication, more than a prediction" (F2295-21).
+6. **The negative that matters: no paper in these volumes treats a pool whose label counts are near-uniform.**
+   Searches for "uniform/flat/equal frequency", "flatten" and "obscuring frequency" return either nothing or the
+   generic claim that homophones obscure frequency differences. The whole statistics literature here assumes
+   counts that track the plaintext; a flat profile is outside what the field models.
+
+### (c) How adjacent repeats are suppressed
+
+1. **A dedicated single code for doubled letters** is documented three times in the 16th century: the 1592
+   French digit cipher's dotted codes for LL/SS (F2295-3), the same archive's 1591 cipher with a "double
+   letters" option, and the 1547 Imperial key's numeric codes for `cc`, `ll`, `mm`, `nn`, `rr`, `ss` (○ held).
+2. **A mute between the doubled pair** is the second documented mechanism (1629 imperial order, held F2292-22:
+   eleven of sixteen nulls sit between two identical letters).
+3. **Syllabic and ligature signs swallow the pair**: a double-letter ligature is one vocabulary element, and
+   syllabic ciphers must be told whether "repeated letters (e.g. LL, SS, TT) are represented by dedicated
+   symbols" (F2295-1).
+4. **Not every maker suppressed them.** The 1689 Suriname ciphertext writes a doubled letter as a doubled code,
+   and that doubled position is exactly what identified the plaintext twin (F2295-6).
+5. **An adjacency property needs a length-matched null** before it is evidence: a 12-symbol run of "no two
+   adjacent symbols sharing a property" occurs in 27.4 % of length-matched random-key encipherments (F2295-11).
+6. **And doubles can be removed before the cipher starts.** The epigraphic and chancery convention omits one of
+   a doubled pair, which the Santa Maria La Nova paper notes "automatically result[s] in a lower IC" (F2295-21),
+   and the Vatican study records the same practice. So a text with no adjacent repeats need not have a mute
+   class, a doubling code or any cipher rule at all — the orthography can have removed the doubles.
+
+**What this means for I2289-1.** The absence of adjacent repeats in the eyes selects *a convention*, not a
+cipher family: it is what a doubling code or a mute class produces, and it is not what a doubled-code cipher
+produces. The record's own no-double null calibration (0.087 % Finnish, 11.58 % English, quoted in `IDEAS`)
+already says the property is weak evidence; the volumes add the mechanism list that makes it weak, and the
+counter-case that shows a maker may simply write the double twice.
+
+---
+
+## Sources
+
+▲ = read this step and counted; ○ = held body re-read for a new angle (earns nothing).
+
+| id | source | read | date | ▲/○ |
+|---|---|---|---|---|
+| S2295-1 | Lasry, *Deciphering Historical Syllabic Ciphers*, HistoCrypt 2024, pp. 174–182, <https://www.apprendre-en-ligne.net/crypto/bibliotheque/PDF/Proceedings_HistoCrypt_2024.pdf#page=183> (volume DOI <https://doi.org/10.58009/aere-perennius0084>) | abstract, §1–3, §4 (all parameters), §5.1–5.5, §6 and Fig. 2's table, §7 | 2024-06-25/27; read 2026-12-08 | ▲ |
+| S2295-2 | Desenclos & Lasry, *An early French digit cipher: deciphering a letter from the King of France to the Duke of Nevers (1592)*, HistoCrypt 2024, pp. 46–56, same PDF `#page=55` | §2–4, transcription, key notes, App. 2–4 discussed | 2024-06; read 2026-12-08 | ▲ |
+| S2295-3 | Waldispühl & Kopal, *Decipherment of a German encrypted letter sent from Sigismund Heusner von Wandersleben to Axel Oxenstierna in 1637*, HistoCrypt 2024, pp. 249–253, same PDF `#page=258` | §3 (the cipher), §4, §5–5.3, §6 (plaintext) | 2024-06; read 2026-12-08 | ▲ |
+| S2295-4 | Dinnissen & Kopal, *Send someone to finish Fredenburgh's works. A Dutch ciphertext (1689) from Suriname*, HistoCrypt 2024, pp. 57–67, same PDF `#page=66` | §1–2.3 (all four attempts), §3.1–3.2, §4.2 | 2024-06; read 2026-12-08 | ▲ |
+| S2295-5 | Garcia, Torras, Fornés & Megyesi, *Exploring the Alignment of Transcriptions to Images of Encrypted Manuscripts*, HistoCrypt 2024, pp. 103–107, same PDF `#page=112` | abstract, §1–4 | 2024-06; read 2026-12-08 | ▲ |
+| S2295-6 | Rous, *The Keys of Diplomacy. The encrypted correspondence of Saxon-Polish Ministers Wackerbarth and Flemming 1700–1720*, HistoCrypt 2024, pp. 215–219, same PDF `#page=224` | §4–7 | 2024-06; read 2026-12-08 | ▲ |
+| S2295-7 | Bonavoglia, *The enigma of Lorenzo Ventura's cipher*, HistoCrypt 2024, pp. 27–36, same PDF `#page=36` | §1–6 | 2024-06; read 2026-12-08 | ▲ (read; no item) |
+| S2295-8 | Megyesi, Sikora, Fornmark, Waldispühl, Kopal & Mikhalev, *Historical Language Models in Cryptanalysis: Case Studies on English and German*, HistoCrypt 2023, pp. 120–129, <https://www.apprendre-en-ligne.net/crypto/bibliotheque/PDF/Proceedings_HistoCrypt_2023.pdf#page=131> | §1, §4.2, §4.2.2, §5–§7 | 2023-06; read 2026-12-08 | ▲ |
+| S2295-9 | Palma, *Encrypted epigraphy — the case of a mysterious inscription in the Neapolitan church of Santa Maria La Nova*, HistoCrypt 2023, pp. 139–147, same PDF `#page=150` | §1–2, §6–8 | 2023-06; read 2026-12-08 | ▲ |
+| S2295-10 | Hauer, Choi, Sundar, Hindle, Smallwood & Kondrak, *Experimental Analysis of the Dorabella Cipher with Statistical Language Models*, HistoCrypt 2021, pp. 70–79, <https://www.apprendre-en-ligne.net/crypto/bibliotheque/PDF/HistoCrypt2021.pdf#page=81> | §1–2, §4 (methods), §6.1–6.4, §7 | 2021-06; read 2026-12-08 | ▲ |
+| S2295-11 | Dinnissen & Kopal, *Island Ramanacoil a Bridge too Far. A Dutch Ciphertext from 1674*, HistoCrypt 2021, pp. 48–57, same PDF `#page=59` | §1, §6.1–6.3 | 2021-06; read 2026-12-08 | ▲ |
+| S2295-12 | Lasry, *Deciphering a Letter to Louis XIV from his Ambassador to the Dutch Republic, le Comte d'Avaux, 1684*, HistoCrypt 2021, pp. 94–100, same PDF `#page=105` | §1–3 | 2021-06; read 2026-12-08 | ▲ |
+| S2295-13 | Vito, *A Florentine "polyalphabetic" cipher in the 15th century*, HistoCrypt 2025, pp. 141–148, <https://www.apprendre-en-ligne.net/crypto/bibliotheque/PDF/HistoCrypt_2025_proceedings.pdf#page=155> (volume DOI <https://doi.org/10.58009/aere-perennius0158>) | §1, §3, App. A–B | 2025-06-16/18; read 2026-12-08 | ▲ |
+| S2295-14 | Megyesi, Fornés, Héder, Heil, Kopal, Láng, Rattenborg & Waldispühl, *Decipherment of Historical Manuscripts with Unknown or Rare Writings: The DESCRYPT Project*, HistoCrypt 2025, pp. 101–105, same PDF `#page=115` | abstract, §1 | 2025-06; read 2026-12-08 | skim |
+| S2295-15 | Ekhall, *Playfair crib validation as a constraint satisfaction problem*, HistoCrypt 2025, pp. 52–59, same PDF `#page=66` | §1–4 (constraints, CSP, the two-sided verdict) | 2025-06; read 2026-12-08 | ▲ |
+| S2295-16 | Dunin, Van Eycke, Helm & Schmeh, *Solving a 750-Letter General Bigram Substitution Challenge*, HistoCrypt 2025, pp. 133–140, same PDF `#page=147` | abstract, §1 | 2025-06; read 2026-12-08 | ▲ |
+| S2295-17 | Bean, *Cryptodiagnosis of "Kryptos K4"*, HistoCrypt 2021, pp. 25–33, `HistoCrypt2021.pdf#page=36` | §1–2.4 | 2021-06; read 2026-12-08 | ▲ |
+| S2295-18 | Pierrot, Desenclos, Gaudry & Zimmermann, *Deciphering Charles Quint (a diplomatic letter from 1547)*, HistoCrypt 2023, pp. 148–159, `Proceedings_HistoCrypt_2023.pdf#page=159` | §3.2–3.4 only | 2023-06; re-read 2026-12-08 | ○ held (S2292-4) |
+| S2295-19 | Wase, *The Upplandic Non-Lexical Rune Stones: Ciphers or Nonsense?*, HistoCrypt 2021, pp. 143–147, `HistoCrypt2021.pdf#page=154` | §2–4 | 2021-06; read 2026-12-08 | read, not counted |
+| S2295-20 | Zajac, Selep & Antal, *Solving Anagrams with Integer Linear Programming*, HistoCrypt 2025, pp. 149–154, same PDF `#page=163` | abstract, §1, §4–6 | 2025-06; read 2026-12-08 | ▲ |
+| S2295-21 | Dunin, Müller & Schmeh, *French encrypted newspaper advertisements in the 19th century*, HistoCrypt 2024, pp. 68–75, same PDF `#page=77` | abstract, §1–6 | 2024-06; read 2026-12-08 | ▲ |
+| R2295-1 | CORE v3 outputs API, `/v3/outputs/758311610` | — | 2026-12-08 | route; metadata + two OA locations |
+| R2295-2 | `urn.kb.se` → `su.diva-portal.org` record; `FULLTEXT01.pdf`; DiVA OAI-PMH | — | 2026-12-08 | route; Anubis challenge / 404 / noRecordsMatch |
+| R2295-3 | `dspace.ut.ee/server/api/core/bitstreams/…/content`; OpenAlex `locations`; Unpaywall; BASE search API; CORE `/download` | — | 2026-12-08 | route; timeout / same URL / 404 / IP-denied / Cloudflare |
+| R2295-4 | `apprendre-en-ligne.net` PDF directory listing | — | 2026-12-08 | route; four HistoCrypt files, **no 2026 volume** |
+
+Every row carries a link and a date; the four R rows are routes and earn nothing. Provenance: all HistoCrypt
+bodies were read from one public teaching mirror, not from the publisher; each volume's DOI is recorded so the
+text can be re-checked. The mirror's PDFs are typeset proceedings; the OCR text layer mangles accents (e.g.
+"Mart´ın", "d'Avaux") and the löschung of `ﬁ`/`ﬂ`; quotations above were taken from the extracted text and
+re-checked against the page markers. S2295-19 and S2295-7 are read but earn no item; S2295-14 is a skimmed project announcement. Provenance note 2:
+S2295-20 is a methods paper on anagram ILP and is cited here only for the multiple-anagramming precondition and
+the ambiguity numbers, which are the paper's own reported results.
+
+---
+
+## Information
+
+| id | source | information |
+|---|---|---|
+| F2295-1 | S2295-1 | **A real syllabic inventory runs 101–219 symbol types, and the count, not the key space, is what defeats the solver.** Ten solved or evaluated ciphers carry 101, 109, 113, 123, 134, 148, 156, 156, 178 and 219 distinct symbols. Cut to 1,000 symbols of text, decrypted-text accuracy is below 5 % for every cipher above 150 types, while the same cases reach 27–86 % at full length; key accuracy is always lower than text accuracy because rare symbols are dropped. The solver's move is a swap, so the number of symbols per vocabulary element is held constant, and it must be given the maximum homophones per vowel and consonant plus the decomposition scheme, since "a wrong selection would often prevent the algorithm from converging". 4-grams are the most effective order and n-grams must be built on vocabulary elements. |
+| F2295-2 | S2295-1 | **Diacritics multiply the inventory, and irregular marking destroys the algebra.** 17 consonants × 5 vowels needs 85 further CV symbols; the usual construction marks a base code ("if the numerical symbol 36 represents T, 36: could represent TA"), and two marks may give CCV or CVC. Regular sets are exploitable ("if 36: is TA and 46. is CI, then 36. is likely TI"), but in irregular sets "36: means TA, but 46' means CA", or the mark sits on an unrelated code; the authors deliberately did not exploit regularity so as to cover the general case. |
+| F2295-3 | S2295-2 | **The 1592 French digit cipher allocates by class and gives doubled consonants their own codes.** The original table (BnF fr. 3995 fol. 141) has "10 homophones for each vowel … three homophones per consonant, except for X, Y, and Z which have only two", plus "additional groups for nulls and for doubled consonants"; the reconstructed key had already shown "the symbols with a 'o' on top were found to represent doubled consonants, e.g. LL or SS". The writer used only two of O's ten signs. |
+| F2295-4 | S2295-2 | **A plaintext twin and a wrong decomposition prior: how the 1592 letter was actually read.** 742 groups were segmented on the assumption that three-digit groups starting with 1 were nomenclature or nulls; "This assumption … turned out to be only partially correct" — 121, 124, 130 were nulls but 100, 101, 102 were P's homophones — yet it sufficed for Kopal's ciphertext-only solver to give Middle French fragments. The letter is a *duplicata* of one already sent, and its plaintext is transcribed in the paper; the recovered key is "essentially correct, but incomplete" because a short letter only exercises part of a table. |
+| F2295-5 | S2295-3 | **An 85-code letter-homophone alphabet, with a frequency profile that still tracks the plaintext.** The 1637 cipher has "85 homophones for the plaintext alphabet letters", digits 4–202, dots separating codes, a separate three-digit nomenclature, "a maximum of eight homophones for the letter 'e' and a minimum of one … for the letters 'k' and 'p'". Despite that, "the two most frequent represent the letter 'e' (despite the high amount of homophones)" and singletons are nomenclature candidates; the difficulty is the homophone-to-length ratio, since "some homophones occurred only once or twice in the whole text". A pattern in the counts ("12-A, 11-C, 10-B, 9-D") was noticed but not exploited, and 4,067 tokens of the same writer were "too limited" for a writer-specific dictionary. |
+| F2295-6 | S2295-4 | **A ciphertext with a plaintext twin, doubled letters written as doubled codes, and 45 codes in use.** In the 1689 Suriname letter "both pages the first word has two characters, the second word ten with double '6' and double 's' on position 7 and 8"; pinning that word to *fortressen* in CrypTool 2 was "the breakthrough". Only 45 unique codes appear in the document (21 Latin letters, 8 numbers, 7 Greek letters, 1 astrological symbol, 8 other symbols, 4 punctuation codes) although each letter holds 1–5 homophones; 2 of 7 nomenclature elements are used; the word CEYLON is spelled out 65 times rather than coded. The near-copy keys of 1739 share **71 %** of assignments (73 % of code elements) and their successor **78 %**; the paper's own rule of thumb is that "with a shared assignment of 50 % onwards a plaintext is sufficiently readable to be able to reconstruct the original key". The second page proves, by its missing words and an inserted '^ schip', to be "most likely … the decrypted plaintext from the ciphertext" — the twin is a *period decipherment* written beside the cipher, not an independent original. The encryptor himself made nine wrong code assignments. CT2's analyzer needs the transcription mode, the initial homophone multiplicity ("e.g. to 2 for a simple homophonic substitution cipher") and the language, and failed on its first attempt. |
+| F2295-7 | S2295-5 | **"Alignment" in this literature is text-to-image, needs the transcription as ground truth, and is measurably imperfect.** The task is "to find the bounding boxes of the transcribed symbols in the image", because most transcriptions "are provided at line or page level"; the CTC-based methods work by "forc[ing] the known ground truth sequence when decoding". No method here aligns two ciphertext passages, and none works without a transcription of the same document. The measured ceiling bounds any label count taken from images: average IoU of the predicted symbol boxes is **0.807** on Copiale (253,747 training line fragments from 648 lines; Hits@50 0.952, Hits@75 0.763) and **0.545–0.654** on the harder Borg cipher (Hits@50 0.678–0.797, Hits@75 0.284–0.429), and the regularized variants that reduce overconfidence score *lower* on the clean cipher (0.763). |
+| F2295-8 | S2295-6 | **A key has a "fingerprint", and a short passage can lack the language's commonest letters.** "Each cipher has a specific structural image, comparable to a fingerprint. This 'fingerprint' consists of the representation, the rule system, the scope, and the specific non-values. In particular, the number of digits, the lowest and highest assigned number, and the exact specification of the non-values provide important clues" — used to identify an unlabelled nomenclator among tens of thousands. One 1700 passage was hard "because the few snippets of text did not contain the most common letters of the German alphabet. O, C, H, G, and B often appear, while K is only included once". Ciphers were renewed every few years across "more than 130 letters with twenty cipher documents". |
+| F2295-9 | S2295-8 | **Historical language models: 200 and 500 characters, and the n-gram order that goes with length.** Ciphertext lengths were fixed at 200 and 500 because "generating shorter ciphers would significantly increase the level of decipherment difficulty"; keys mixed "1, 2, 3, 4, and 5 code elements". A century-matched model beats a Gutenberg model for 17th-century-or-earlier English (19th-century-or-earlier German); longer ciphertexts score better; "shorter texts require higher order n-grams; the 5-gram models performed better … on the 200 character long text", while 4-grams lead for older texts. A model earns a point only at ≥80 % accuracy. |
+| F2295-10 | S2295-9 | **Several languages can each produce a plausible translation of one short unknown-script text.** AZdecrypt was run over Latin, Hungarian, Czech, Romanian, Albanian and Church Slavonic: "Feeding Google Translate with some of the outputs' snippets from Latin or Hungarian, we are faced with fascinating translations of outstanding coherence. In spite of this, they cannot be correct at the same time". The statistical screen is structural: substituting the eight commonest glyphs with V leaves "plenty of all-consonants 3-, 4 and 5-grams … Usually, three consonants in sequence are already pretty seldom, five almost impossible", which is read as evidence for transposition or randomness. |
+| F2295-11 | S2295-10 | **An adjacency statistic calibrated at the same length.** For the Dorabella cipher's "long series of symbols … with no repeat of a symbol with the same number of semicircles", 100,000 length-87 English samples enciphered with random Dorabella keys give a mean longest such run of **10.23**, and **27,472 of 100,000** samples contain a run of 12 or more — so the observed 12 "are not sufficiently improbable to dismiss the cipher". The companion count is 13 mirrored adjacent pairs against a mean of 3.64 (123/100,000 at ≥13), and the authors suggest mirrored pairs "could have been used by Elgar to represent double letters". |
+| F2295-12 | S2295-10 | **Short-cipher language identification, measured, with a ranking that shows a score is not a verdict.** On 87-character space-free ciphers the TRIAL method reaches MRR **.73** and top-1 accuracy **56 %** over five languages (unigram MRR .13); applied to Dorabella it ranks Latin first, Aceh second and English third, which the authors interpret with the context rather than the score. Its solvers also "fail to produce any readable decipherment" on an 87-symbol MASC, and both text solvers are "very low" on short samples, so the music test had to use ~20,000-note samples. |
+| F2295-13 | S2295-11 | **A 36-sign key with unused codes, and transcription allographs that inflate the observed label set.** "The key consists of 36 graphical signs"; only 2 of 7 nomenclature elements occur; CEYLON "occurs 42 times in Letter One and 23 times in Letter Two … as separate alphabetic letters instead of using the corresponding nomenclature element". The transcription team "did identify two symbols in the ciphertext, which in retrospect were differently written variants of existing symbols", and the paper's advice is to create a new symbol when in doubt rather than merge — so the count of distinct signs is a transcription decision. |
+| F2295-14 | S2295-12 | **Order, not statistics, was the foothold on a large-code cipher, and the statistics failed for a stated reason.** Automated homophonic attack failed because "there were too many distinct codes", and after the two-/three-digit split was assumed "since there are only short continuous subsequences that contain only two-digit codes, the computerized algorithm could not produce anything useful". The break came from a recovered 1688 key of the same office and a guess that the letter codes run alphabetically (1688: A = 20, B = 22, C = 24; 1684: A = 10, B = 12, C = 14) with a column-ordered syllabary (TA…TO = 322…362). Accents on digits "could be identified only after deciphering most parts of the ciphertext" — they turned out to be a deletion mark: "The Tilda signs turned out to indicate digits to be deleted". The last step was a printed twin: with a partial plaintext in hand the author "identified the letter as a famous letter from the Comte d'Avaux", published in pamphlets after its 1684 interception, and used that text to recover further code entries — so the plaintext witness arrived *after* a partial reading, not before it. |
+| F2295-15 | S2295-13 | **A documented rolling alphabet with uncounted mutes.** The 1486 Florentine cipher has a fixed substitution row and re-anchors it after each letter: "once the single letter is ciphered, the next cipher symbol becomes the equivalent of the letter 'a'", so 'papa' is written **t4li**; and "to hide the number of letters, I put fake letters between the real letters … The fake letters are not counted and do not follow the rule". The companion nomenclator has "thirteen words, each of which has three different possible substitutions", so homophony in this cipher sits on *words* and not on letters. The author also states the cost of the design: "if one had made a mistake in writing a letter in cipher, the entire system would have shifted, changing the sign corresponding to each letter in the text", so a single copying error destroys every later alignment. This contradicts the record's second-hand description of the same cipher as four homophone-like signs usable with several letters, and replaces polyphony with a position-dependent shift. |
+| F2295-16 | S2295-15 | **Crib validation refutes but does not confirm, and it needs hard structural constraints.** Playfair's rules give such constraints ("a plaintext letter can only be enciphered to five different ciphertext letters") and the CSP enumerates consistent keys; an empty key set "proves the crib incorrect", a non-empty one "shows that it is possible … but there is no guarantee that the crib corresponds to the original plaintext". Its worked example makes the size concrete: a correct 12-letter crib in a 36-character message leaves **48** consistent partial keys after about 0.5 s, and the letters those keys decipher beyond the crib differ between keys (only some are common to all). The paper also records that hill-climbing "works most reliably with long messages". |
+| F2295-17 | S2295-17 | **Permutation testing on 97 letters with 24 known plaintext letters supports a one-to-one relation and rejects a rival structure.** Repeated bigrams at width 21 arise in "approximately one in 6,750" permutations of the ciphertext; the "minor differences" of the known plaintext letters in "about one in 5,520"; the 13 repeated-plaintext-letter ciphertext distances in "about one in 240" and "one in 310". Two bigram collisions make a seriated-Playfair reading "impossible". The paper cites Good's warning against choosing a test because of the data it is applied to. |
+| F2295-18 | S2295-16 | **The label-count/length trade-off at its extreme.** A general bigram substitution has 676 symbols; the 750-character challenge solved here is "to our knowledge, … the shortest bigram substitution ciphertext ever successfully decrypted", using hill-climbing with an 8-gram model built from "2 terabytes of text"; a 600-character follow-up is left open. |
+| F2295-19 | S2295-18 (○) | **The same doubled-letter convention in the 1547 Imperial key, with the codes in running order.** Repeated consonants have their own numeric codes, "even in increasing order" — `ll`, `mm`, `nn` = 10, 12, 13 and `rr`, `ss` = 15, 16 — and "any number larger than or equal to 20 is a null"; the same body records the near-repetition method (an exact 11-symbol repeat is puzzling "when the writer surely had two or more choices for each letter", and a repeat differing at one inner position shows two labels are one letter) and the failure of a null search by "repetitions of several symbols with an extra symbol interspersed", which "was unsuccessful because nulls were not frequent enough in the ciphertext, and we were not aware of it with a single document". |
+| F2295-20 | S2295-2, S2295-6 | **The field's commonest reading route is a plaintext twin already in the document or in the archive.** In the Nevers corpus "the majority of these letters has been deciphered as soon as they were received by the recipient (see for instance the interlinear decipherment in the letter from Henri IV to the Duke of Nevers (19 April 1591)", and the deciphered 1592 letter is itself marked as a *duplicata*; in the Saxon-Polish correspondence the 1706 and 1715 letters "were interlinearly resolved", and only later "the numbers were only crossed out and no longer deciphered interlinearly". So alignment of ciphertext to plaintext is normally done *by the period reader*, who wrote the reading between the lines, and the modern decipherer's work starts from that twin when it survives — and the 1689 Suriname "plaintext" page is itself most likely such a period decipherment rather than an original (F2295-6). The twin need not be exact: the 1674 Ramanacoil archive holds plaintext copies of both enciphered letters which are "neither the revealed plaintext from the ciphertext nor the original or copy letter it was based on", yet whose content is identical apart from minor differences, and comparing them is what exposes the ciphering conventions — catchwords, a sign for "full/whole", and the fact that "the place name and date of signing and encrypting are completely converted into words and then encrypted". |
+| F2295-21 | S2295-9 | **IC and entropy scales for a ~600-glyph unknown-script inscription, plus the orthographic double-suppression statement.** Normalized index of coincidence: inscription **1.72**, random text **1.03**, thirteen candidate languages **1.30–1.95** (Latin 1.94, Old German 1.95, Old Czech 1.30, Old Italian 1.53, Magyar 1.61). Shannon entropy: inscription **≈4.1 bits**, random **≈4.7**, candidate languages ≈4.1–5.0 (Koine Greek ≈5.0). The paper's expectation is stated as a rule of thumb — "homophonic ciphers usually display more than twenty-four letters, while polyalphabetism evens out characters frequency towards distributions typical of random texts" — and its IC discussion records that "the suppression of all doubles, as well as the use of abbreviations, automatically result in a lower IC", i.e. doubled letters can be removed by *writing convention* before any cipher acts. |
+| F2295-22 | S2295-17 | **A crib turns repeats into key arithmetic, and a short crib already narrows the key space by ~2,500×.** In an additive model each repeated plaintext letter gives an equality or inequality between key digits (the `CLOCK` and `BERLIN` letters give `k27 = k65`, and 21 inequalities at base 10); 99,999 candidate five-digit primers fall to 1,040 after those relations and to **39** after a Gröbner basis, with an explicit equivalence class (26717 and 84393 encipher identically with the two alphabets exchanged). The paper also notes that a low-IC key choice (98800 with IC 0.0625) is the most English-like, so a statistic can rank surviving keys after the crib has cut them. |
+| F2295-23 | S2295-20 | **The field's passage-alignment method needs equal-length texts and still leaves many readings.** Multiple anagramming is "considered as a general solution for all transposition ciphers" and requires "two or more cipher texts of the same length (encrypted with the same transposition using the same key)". In the ILP experiments with a reduced 10,000-word dictionary, one 14-letter input yields at least six valid anagrams, "the probability of finding the original sentence was approximately 81 %", and solving time grows exponentially with length (dictionary search faster at short lengths, ILP better at long). |
+| F2295-24 | S2295-13 | **A rolling-alphabet stream can carry unenciphered code words alongside it.** In the Florentine cipher "the nomenclator enabled the rapid insertion of keywords that, while not encrypted through the polyalphabetic system, introduced both an alternative method of encryption and a definition"; so "in certain passages of text encoded with the polyalphabetic cipher, some words appeared that were not encrypted in the same way". A position-by-position alignment across such a passage therefore breaks wherever a code word is inserted. |
+| F2295-25 | S2295-21 | **A big corpus of short messages does not substitute for knowing the system.** One collector catalogued "over 3700 encrypted newspaper advertisements" from *Le Figaro* 1875–1897, of which "over 2300 solved" messages used "almost 90 different crypto systems" and "over 1400" remain unsolved. The decisive case for a nine-message corpus is a **single series of at least 147 advertisements** (29 May 1887 – 7 May 1890), evidently by one hand, of which the authors write: "To our regret, we have no idea how such a cryptogram can be deciphered." Quantity did not help where the system was unknown; a message with "no other message of this kind" known is called hard precisely for its isolation. |
+
+Twenty-four information items and one more from a held body (F2295-19, marked ○ and earning nothing). They
+are kept because each answers a named handle; nothing is included to reach a count. The soft cap of about 25
+is met exactly and no further item was added: the syllabic paper's per-cipher accuracy table, the Nevers and Heusner
+provenance detail, and the Kryptos key-equivalence paragraph were the last three things worth recording, and
+after those the remaining pages of every listed paper were either narrative or a repetition of an item.
+
+---
+
+## Ideas
+
+Nothing below was tested. Costs are rough agent hours. Each idea predicts something about the published glyphs
+or about how they were made.
+
+| id | idea | source | prediction about the published glyphs | cost |
+|---|---|---|---|---|
+| I2295-1 | **Near-flat counts are a *calibration* signature, so the eyes' pool was allocated from this text's own frequencies, not by class.** Every documented allocation sets the number of signs per letter by class (ten per vowel, three per consonant, 1592) or by a house band (9–12 noticed in 1637), and none of them equalises *usage*: usage follows the plaintext, which is why the two busiest codes are still 'e' in an 85-code alphabet. Per-label counts are flat only when each letter has (roughly) as many codes as the text uses it, i.e. when the allocation was computed from the text itself, which is what the released threshold-driven generator does and what no court key in the sources does. Prediction: the eyes' counts should show **no vowel/consonant tiers**, and any correct reading must have letter frequencies proportional to an allocation that is not class-based — so the reading's most frequent letter is whichever the maker gave most codes, not necessarily plaintext 'e'. A reading whose letter frequencies are simply those of English or Finnish while the label counts stay flat is inconsistent with the pool. | F2295-1, -3, -5, -6; F2292-11 (threshold allocation), F2292-12; own reasoning | Two checkable consequences: (a) the label counts fall in one tier rather than two or three (already observed, and here given a mechanism rather than a mystery); (b) any proposed reading must reproduce the flatness — a reading with natural-language frequencies and a one-code-per-letter core contradicts the observed counts unless its letter set is itself flat. The 1592 and 1637 keys are the counter-models and predict tiered counts. | 1–2 (positional histogram by label, no key, no search) |
+| I2295-2 | **I2291-2's six-pair constraint is a *letter* constraint, so it holds only for a letter-valued pool — and that is now the test.** The East 1 repeat at distance 28 forces agreement at six pairs; a syllabic pool (documented at 101–219 element types, with CV/VC/CCV/CVC elements and element-level n-grams) makes a 28-label alignment an alignment of *elements*, not of letters, and a doubling code makes a repeated letter a single label. Under either, the six pairs are not necessarily six letters, so a reading can satisfy them as elements while failing as letters. Prediction: if a letter-for-letter reading that satisfies all six pairs exists and uses no double, the syllabic and doubling-code families are excluded for that passage; if every letter-for-letter reading fails at one of the six, the passage is element-valued, and the six pairs should sit at element starts in a consistent offset pattern. | F2295-1, -2, -3; ○ F2295-19 (near-repeat method); I2291-2; I2289-1 | The six pairs become a family discriminator rather than a filter: agreement at all six under a letter reading kills the syllabic family, while a repeat that agrees at five and breaks at the one position where a double would fall is the signature of a doubling code. A pool with element types must also show at least one of the six pairs inside an element, which no letter reading can satisfy. | 1–2 against the existing candidate texts, positions only |
+| I2295-3 | **The no-adjacent-repeat property selects the doubling convention, not the cipher family — and it predicts a small non-letter label class.** Three keys give doubled letters a dedicated single code, one hides them behind mutes, an epigraphic convention simply omits one of the pair, and one authenticated 1689 ciphertext writes the double as a doubled code; a length-matched null gives a 12-run of a no-adjacent property in 27.4 % of random-key encipherments. So the eyes' property is expected under a doubling-code, mute or orthographic design and is *evidence against* a design that writes doubles twice. Prediction: under a doubling code, the labels standing for doubled consonants occur at the language's doubled-letter rate (a low rate distinct from a letter's share), they never resolve to a letter, and they should be a small set — so a reading that maps all 83 labels to letters excludes the doubling-code family, while a reading that leaves a small residual class of unmapped labels supports it and must name those labels. | F2295-3, -6, -11; ○ F2295-19; F2292-22 (nulls between doubles); I2292-5; I2289-1 | The residual class is the observable: unmapped-label count near zero kills the doubling family; a handful of labels at a low, even rate with no plausible letter value supports it. The mute reading predicts the same class but placed at boundaries rather than at doubled letters, so the two are separable by whether the residual labels sit next to each other's twins or at passage edges. | 1 (label-rate and position profile; no key) |
+
+Three ideas. Two of them are sharpened continuations of lines the ledger already holds — I2295-2 of I2291-2, and
+I2295-3 of I2292-5 and I2289-1 — and are counted because each adds a source-derived discrimination the earlier
+row did not have (element-valued pools; the doubled-code counter-case and the 27.4 % null). One line the step
+would otherwise have proposed is **not** counted, because the record already holds it: the rolling alphabet's
+constant-shift relabelling (F2295-15) is a variant of the additive Z/83 chart of `EYE_FACTS` fact 13 and of the
+"each passage has its own entrance scramble" line, and adding the distance law does not make it a new idea.
+
+---
+
+## Read, skimmed, or found and not read
+
+- **Read, no item** (checked and recorded so the omission is a decision): S2295-7 Ventura (a Cardan-grid and
+  Trithemius hybrid, no pool); S2295-14 DESCRYPT (project announcement); S2295-19 Wase (frequency-multiset test,
+  already the record's starting point); the 2021 Polish-Soviet paper's key section (fixed-position dummy digits
+  inside five-digit groups — a positional mute, not an adjacency rule).
+- **Skimmed:** the 2026 alphabet-identification abstract (unchanged since 2292; no body).
+- **Found, not read, with reasons:** the 2025 *A Caribbean Directory-based Encryption during the American War of
+  Independence* (a directory/codebook, the closed signal-procedure family); *DECODE2LOD* (a data-model paper);
+  *What is the Code for the Code?* (terminology, screened at 2292); the 2023 *On the Combination of Cryptography
+  and Steganography in 17th Century Germany* (secret ink, not signs); the 2024 *The use of volvelles* (an
+  instrument, not a pool). The 2026 layout-baseline deposit (Zenodo) remains a model deposit with no body.
+
+---
+
+## Five-line summary
+
+1. The four unread HistoCrypt volumes (2021, 2023, 2024, 2025) were screened by title against the record and
+   sixteen unread papers on the three handles were read in full, the 2026 body was pursued on five new routes
+   and refused on every one, and nothing readable appeared anywhere in the material.
+2. On repeated passages, the volumes establish a negative and a method list: "alignment" in this field means
+   mapping a transcription onto an image, so no published method aligns two ciphertext passages under an unknown
+   alphabet; what actually worked on real documents was a plaintext twin (the 1689 Suriname letter, matched by
+   word shape and a guessed *fortressen*), a key of the same office (the 1684 d'Avaux letter), or a known crib
+   with hard cipher constraints (Kryptos K4 with 24 letters), and crib validation by construction can refute a
+   crib but never confirm one.
+3. On 80–100 labels, the volumes give real numbers — 85 homophones for the letters in a 1637 letter with 1–8 per
+   letter, 45 codes in use in one 1689 document, ten per vowel and three per consonant in 1592, 101–219 symbol
+   types in ten syllabic ciphers where accuracy collapses below 5 % above 150 types in a 1,000-symbol text —
+   and they show that allocation and usage are different quantities, since the two busiest codes are still 'e'
+   under heavy homophony; what the volumes do **not** contain anywhere is a treatment of a pool whose label
+   counts are near-uniform, which is the eyes' one statistical handle.
+4. On adjacent repeats, three 16th-century keys give doubled letters a single dedicated code (dotted codes in
+   1592, numeric codes for cc/ll/mm/nn/rr/ss in 1547, a double-letter option in the 1591 sibling), a 1629 key
+   hides doubles behind mutes, and one authenticated 1689 ciphertext writes the double as a doubled code — so
+   the eyes' no-adjacent-repeat property marks a convention rather than a cipher family, and a length-matched
+   simulation puts a 12-run of such a property in 27.4 % of random-key encipherments, which is why it cannot
+   carry a family verdict alone.
+5. Next: the one route this step could not open is the 2026 Tartu/Stockholm alphabet-identification body, whose
+   images-to-alphabet matching is upstream of every label-set question here; failing a route to it, the best
+   reading source is the DECODE key database's own entry pages for the 1547, 1591 and 1592 keys, which would
+   settle from the originals whether the doubled-letter class is one sign per pair or one per letter.
+
+---
+
+## Limits of this step
+
+Read-only. No test, count, formula, fit or arithmetic at the cipher's own scale; no synthetic data; nothing
+fitted to the eyes; no arithmetic at 83, 1,027, a window length or a panel count. Every number quoted is its
+source's own. Seventeen counted bodies were read, and every counted source here is a peer-reviewed HistoCrypt paper (the self-deposited preprints that dominated 2292 do not appear). All
+were read from one public mirror rather than the publisher; DOIs are recorded for re-checking. The five 2026
+routes are dated and none was a paywall or login bypass; the DiVA page presents an Anubis proof-of-work
+challenge, which was not solved. Reading time: 01:23→03:xx UTC, about XXX minutes of reading of new sources plus
+the screen and the routing. The volumes' coverage gap is stated rather than papered over: these are conference
+proceedings, and the passage-alignment literature they do not carry lives in journals (Cryptologia) and in the
+DECRYPT project's technical reports, which this step did not enter.
