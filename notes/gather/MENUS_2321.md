@@ -13,8 +13,10 @@ Progress document and the two repositories already held by id); a sixth session
 opened **18:31:39** and closed at **18:40**, fetching nothing (the reason is in
 its section below); a seventh session opened **18:42:37** and closed at
 **18:50** (UTC), fetching nothing; an eighth session opened **18:47:34**, also
-fetched nothing, and closed at **18:54**, the 110-minute mark. Step wall clock
-**110 minutes**, inside the two-hour limit.
+fetched nothing, and closed at **18:54**, the 110-minute mark; a ninth session
+(continuation 8) opened **18:53:22**, fetched nothing, re-verified every receipt
+by SHA-256 and git blob, and closed at **18:56**. Step wall clock
+**112 minutes**, inside the two-hour limit.
 Reading stopped when those three were read whole and none prints either menu;
 the lane's next delta sweep is not due until 2026-12-11 06:58 UTC.
 
@@ -199,8 +201,8 @@ fact, and it required no body fetch and no digit read.
 
 ## Stage 6 — audit
 
-`audit.tsv` records twenty-three checks (eighteen from the first two sessions,
-three from session 3, two from session 4), all passing: 25/25 phrases on their own
+`audit.tsv` records **45 checks across the nine sessions**, all passing (the
+per-session attribution is in the rows themselves): 25/25 phrases on their own
 lines; 9/9 transcript rows verbatim after the one correction; all links present;
 the four fixed controls (a)-(d) re-verified; no count, range, frequency or gap
 evaluated; no digit build; no arithmetic at 83, 1,027, the window lengths or the
@@ -462,10 +464,38 @@ the edit: **48 rows, 0 failures**.
 No source, fact, idea or menu row was added. Step count: **0 new sources,
 7 information items, 0 ideas**. Both statuses stand as in Stage 5.
 
+## The ninth session: a named file that does not exist, and an independent receipt check
+
+The continuation brief named `notes/gather/GATHER_2321.md` as the note to read
+first. No such file exists at HEAD; this step's note has always been
+`MENUS_2321.md` (its name is fixed by the task's own Outputs line). The brief's
+other pointer, "anything under `results/gather_2321_*/`", resolves to
+`results/gather_2321_20261208/`, which was read whole. So the ninth session's
+first action was a filename correction, not a lost note.
+
+The 110-minute reading window closed at **18:54 UTC** (17:04 + 110) while this
+session was checking receipts; nothing allowlisted remained to read — the four
+named bodies are read whole, the two record-held wiki pages are re-read,
+`~/eyeloop/RESEARCH_STATE.md` lists no unvisited corner and keeps lane 3's delta
+sweep at 2026-12-11 06:58, and the last reference is an image. No URL was
+requested; the step's network log stays at nine URLs.
+
+The session's work was an **independent** receipt audit, done with fresh code
+rather than the step's own checker: all **26** rows of `RECEIPTS.sha256` were
+re-verified on both columns — SHA-256 of the file bytes and `git hash-object` of
+the same path at HEAD — and **26/26 match**, so every receipt and every cached
+body is byte-identical to what the manifest claims. The step's checker was then
+re-run unchanged: **48 rows, 0 failures**. A spot re-read of the two positive
+controls confirms them in the receipts: `held_rows.tsv` carries F2291-21's tie
+sentence verbatim and F2245-8's `4,320 = 36 × 5!`, while control (d) still finds
+no committed enumeration of either menu. No source, fact, idea or menu row was
+added; the step's count stands at **0 new sources, 7 information items, 0
+ideas**.
+
 ## Receipts
 
 Paths under `results/gather_2321_20261208/`: `held_rows.tsv` (29 rows),
-`verdicts.tsv` (2), `transcripts.tsv` (19), `status.tsv` (6), `audit.tsv` (42 data rows, 43 lines),
+`verdicts.tsv` (2), `transcripts.tsv` (19), `status.tsv` (6), `audit.tsv` (45 data rows, 46 lines),
 `verify_2321.tsv` (48 check rows, 0 failures at HEAD, re-run in session 8), `charts4320_spec.md`; SHA-256 in
 `RECEIPTS.sha256` at close. Checker: `scripts/gather_2321_verify.py`.
 
