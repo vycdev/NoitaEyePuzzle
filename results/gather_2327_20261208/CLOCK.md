@@ -104,3 +104,26 @@ six newly named venues, all walls or shells.
 | Writing 5 | 21:20–21:22 | stage 3f, summary 4/5, clock, receipts, checks, one commit |
 | Reading total, whole step | 19:32–21:21 | **about 88 minutes** across six sittings; fifth and sixth read no body; 120-minute floor not reached, recorded not padded; sitting ended 21:20:58, one minute short of the mark |
 | Correction | 21:21 | stage 3f times corrected to the `date -u` samples (sitting ended 21:20:58, not at the mark) |
+
+## Seventh sitting — 2026-12-08 21:22:01 → 21:55 UTC (resumed after the continuation)
+
+| UTC | Sample |
+| --- | --- |
+| 21:22:01 | resume; `date -u`; `git log -3`; note and four receipts read back |
+| 21:23:40 | Steam guide browse (jp) `200`, 132,991 B, 403 on the ニコニコ board |
+| 21:23:55 | Wayback `/available` for the board: no snapshot |
+| 21:25:14 | Tieba mobile endpoints: `110001` / `403` |
+| 21:25:38 | seesaa `404`, goo unresolvable, lofter `302` |
+| 21:26:06 | denfami unresolvable, gamespark `404`, 4gamer `403` |
+| 21:26:40 | note.com hashtag page `200`, 82,462 B |
+| 21:27:05 | toutiao shell, sina shell, yahoo.co.jp `403` |
+| 21:28:27 | three note bodies fetched (`na1e…`, `n7c0…`, `na71…`) |
+| 21:29:09 | Bilibili series search `Noita探秘` `200`; `cv9373680` API `-509` |
+| 21:29:46 | vgtime `404`, gamelook refused |
+| 21:30:53 | `cv9373680` HTML path `200`, body read |
+| 21:34:00 | reading of the four new bodies finished |
+| 21:35–21:55 | writing: stage 3g, four source rows, summary points 3/4/5, limits, found-not-read, receipts, pending file, ledger block; checks and one commit |
+
+Reading time added by this sitting: about **12 minutes** of body reading (four bodies) plus list screening;
+the wall-clock of the sitting was mostly writing. Step total: **about 100 minutes of reading** across seven
+sittings, 0 facts, 0 ideas, 20 sources, corner closed.

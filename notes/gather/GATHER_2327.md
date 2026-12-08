@@ -41,7 +41,7 @@ routes our notes record as blocked.**
    Chinese column layer holds **exactly one** Noita eye column (the one we already have, `cv10245623`),
    and 5ch's whole indexable Noita presence is **two threads, "Noita Part55" (249 posts) and
    "Noita Part56" (45 posts)** on the PCゲーム board.
-3. **Nothing in this corner names the eyes.** Twenty-three bodies were read, in Chinese and Japanese, from
+3. **Nothing in this corner names the eyes.** Twenty-seven bodies were read, in Chinese and Japanese, from
    a 2022 Tieba front page to four 2026 note.com essays and three 2025–2026 Bilibili lore columns: not
    one of them mentions the nine panels, the first glyph, the splits, the 83 labels, the no-repeat
    rule, the aligned windows or the East/West sets. That includes the last unread Bilibili column, a
@@ -49,13 +49,21 @@ routes our notes record as blocked.**
    *three-eye motif of the final boss* instead ("竖直排列的三只眼睛" — "three eyes stacked vertically"),
    and the two Chinese words that would collide in a keyword search, 密文 and 三眼, mean respectively
    the Emerald Tablet's ten lines and the boss — a reading a 2024 long essay confirms by defining 密文
-   as 「芬兰密文」, the game's Finnish prose.
+   as 「芬兰密文」, the game's Finnish prose. The seventh sitting added the four silent bodies the title
+   screens could not name: a long Japanese guide to the thirty-three orbs that never mentions the
+   panels, a note on using the Emerald Tablet as a thrown object that never reads its inscription, a
+   save-flag memo, and the orb column by the *same Chinese author* who wrote the held eye column.
 4. **The corner's most useful product is a size, not a claim.** The Japanese long-form scene is real
    and complete-indexed (27 Noita-titled notes on note.com; 6 entries in the whole Hatena `Noita` tag;
    0 Togetter compilations; 16 AUTOMATON posts) and every one of those bodies is about wands, streaks,
-   physics death or multiplayer. The Japanese *discussion* venue is two small threads, and the two largest
-   Japanese blog platforms (Ameblo, livedoor) answer `404` or a redirect to a dead search, and Hatena
-   Bookmark's own query layer holds **zero** entries for either `Noita 目` or ノイタ (stage 3f), so Hatena and
+   physics death or multiplayer. The seventh sitting closed the two remaining Japanese and Steam index
+   shapes: note.com's own **hashtag** page (49 notes on page one, the first page not the last) shows the
+   same authors as the title search and no new eye body, and Steam's guide browse returns exactly one
+   on-topic guide, `Symbols, Glyphs, Cryptography`, which the record already holds. The Japanese
+   *discussion* venue is two small threads, and the two largest
+   Japanese blog platforms (Ameblo, livedoor) answer `404` or a redirect to a dead search, Hatena
+   Bookmark's own query layer holds **zero** entries for `Noita 目` or ノイタ (stage 3f), and
+   ニコニコ大百科's own article board is CloudFront-blocked with no archived copy (stage 3g), so Hatena and
    note.com were not merely the two we happened to try. So the honest
    statement is a bound: **the Japanese and Chinese long-form record is, body for body, silent on the
    eyes**, and the only place a Japanese or Chinese reader discusses them at length is the Chinese
@@ -66,9 +74,11 @@ routes our notes record as blocked.**
    line below rather than padded: nothing here decides a named eye property, and nothing here forces a
    prediction about the published glyphs. No readable text appeared; nothing was decoded, fitted or
    counted at an eye parameter; the ledger repair the record has parked (613 versus 598) was not made.
-   The six sittings between them put **about 88 minutes into reading** against the step's 120-minute
+   The seven sittings between them put **about 100 minutes into reading** against the step's 120-minute
    floor; the shortfall is recorded here rather than padded with screening time, and each sitting stopped
-   when every remaining place had answered with a wall, a 404 or an empty index.
+   when every remaining place had answered with a wall, a 404 or an empty index. The seventh was run past
+   the continuation's mark only to raise reading time, and it read four new bodies — the last body this
+   corner gave up was an orb guide, which is the shape of the whole corner.
 
 ## Stage 1 — screen: domains, thread ids, `cv` ids, titles
 
@@ -81,6 +91,13 @@ notes/` names `GATHER_2162.md`, `GATHER_2220.md`, `GATHER_2248.md`, `LEDGER_2323
 2026-12-08, two posted since); the only Hatena body held
 is the bookmark query page; `notes/pending/` held exactly `step2321_IDEAS_ROWS.md` and
 `step2324_IDEAS_ROWS.md`, both declaring zero rows.
+
+**Re-run at close (audit, 21:56 UTC), as expected:** the greps now also match this note and the files the
+step itself wrote — `GATHER_2327.md` and `notes/pending/step2327_IDEAS_ROWS.md` mention 5ch and Zhihu, and `IDEAS.md` and
+`GATHER_2326.md` mention Zhihu — so control (a) names four files and control (b) names
+eight. None of them holds a 5ch or Zhihu *body*: the additions are this step's own route records. The
+control's substance (no 5ch body, no Chinese answer body held) still holds, and the exact membership it
+froze was true at 19:32 before this note existed.
 
 **Already held and therefore not re-read** (screened by domain, thread id, `cv` id and title):
 the four wiki.gg editions and their revisions, `cv10245623` and its 2021 comment thread, the Korean
@@ -462,8 +479,91 @@ six-entry `d.hatena.ne.jp/keyword/Noita` tag (S2327-5) and tightens point 4's bo
 Japanese Noita page under either the kanji-plus-eye query or the katakana name.
 
 **Nothing here is a source row**: a zero-result counter is route evidence, and it is recorded as such in
-`results/gather_2327_20261208/ROUTES.tsv`. The corner is closed at **16 sources, 0 facts, 0 ideas**, and the
-note is finalised one minute before the mark, with every place in the brief answered.
+`results/gather_2327_20261208/ROUTES.tsv`. That sitting ended one minute before the mark with every place in
+the brief answered and the counts at 16 sources, 0 facts, 0 ideas.
+
+## Stage 3g — the seventh sitting (21:22–21:48): the bodies the title screens could not name, and four more walls
+
+Resumed at **21:22:01 UTC** with `date -u`, `git log -3`, this note and the four receipt files read back. Every
+URL, `cv` id and title in the Sources table was skipped by name before any request, and the `cv`-id and
+note-key screens below were run before each body was opened. The continuation's reading mark (21:22) had
+passed when the sitting began, so this sitting exists only because the step's own floor is 120 minutes of
+reading and the six earlier sittings recorded about 88: the purpose was to *read*, not to re-try walls, and
+the walls below were met while looking for bodies.
+
+**A site-local index nobody had queried: note.com's own hashtag page.** F2248-33 and every earlier pass
+screened note.com by *title* (the search API with `Noita`, 27 titled notes) and then by full text. The hashtag
+layer — the notes that carry `Noita` as a tag whatever their title — is a third list:
+`api/v3/hashtags/Noita/notes?page=1` answers `200` with **49** notes dated 2025-12-07 to 2026-11-24, and page
+one is not the last page. It is read as a *list*: the new faces it shows are one multiplayer-rule note, one
+recommendation essay and a six-part long-run diary series (`無限にやるNoita` 序章 → 第3章), all by authors the
+title search already returned. It yields **three** bodies that no earlier screen had opened whole, because
+their titles do not promise the puzzle:
+
+- **The thirty-three-orb guide** (S2327-17, 2026-01-04) is the most substantial Japanese body this step reads
+  after the four counted in stage 3, and it is the closest any Japanese long-form author comes to the
+  puzzle's furniture without touching it. It opens 「数百時間くらいはNoitaをやってる人向けです。過去の私が
+  知りたかったであろう情報をまとめました。」 ("this is for people who have put a few hundred hours into Noita; I
+  gathered the information my past self would have wanted") and then does the orb arithmetic players care
+  about — which orb count opens the pure and peace endings, why the New Game+ orb positions are randomised,
+  and the rule that a parallel world's orb is spent for every same-side world beyond it. The nine panels are
+  not there. One term matters for later screens: the author writes 東西 for the *east and west parallel
+  worlds*, so 東西 in a Japanese body is not automatically this record's East/West eye sets.
+- **The tablet-technique note** (S2327-18, 2026-03-28) is twelve ways to use the Emerald Tablet as a thrown
+  object — 「石版はアイテム欄に収納できるオブジェクトなので、投げてぶつけると物理ダメージを与えられる」 ("the tablet
+  is an object that fits in the inventory, so thrown at something it does physical damage") — including a
+  tablet-flight trick and damming liquids with it. The one thing it calls mysterious is the tablet's
+  「謎の25放射物ダメージ判定」 ("mysterious 25-projectile damage check"). A Japanese author who has thought about the
+  tablet for twelve techniques never reads a character of what is written on it.
+- **The save-flag memo** (S2327-19, 2026-05-15) is 369 characters of `save00/persistent/flags` housekeeping
+  (「orbs_new 9は必ず消去する」 — "the 9-orb flag must be deleted", for an all-boss run). Engine flags only.
+
+**The held eye column's own series has a next part, and it is about orbs.** Bilibili's article search,
+queried with the series name 「Noita探秘」 (a keyword none of the thirteen earlier queries used), returns the
+series: talent rankings in six parts, the Chinese map, the codex updates, and **彩蛋3** (the eye column the
+record holds) beside **彩蛋4** (S2327-20, `cv9373680`, 2021-06-26). 彩蛋4 is fetched and read: orbs 「通常和翡翠石板
+成对出现在“魔球之室”」 ("usually appear paired with the Emerald Tablet in the orb room"), the orb count raises the
+boss's strength, and 「获取魔球数量同时也会改变boss守护的“蓝色齿轮”的名称」 ("the orb count also changes the name of
+the blue gear the boss guards"). Its page header says the author's collection holds 31 columns. **0** 眼睛,
+**0** 眼球, **0** 密文. So the one Chinese author who wrote about the wall in 2021 wrote thirty other pieces
+around it, one of them the orb room, and returned to the panels in none of the pieces this screen can see.
+
+**The Steam guide layer closes the same way.** Steam's guide browse for the game (`?browsefilter=trend` and
+`?browsefilter=toprated`, with `language=japanese` and `language=schinese`) returns the same 30 titles in both
+language settings — the filter is not applied server-side — and exactly one of them is on this topic:
+**`Symbols, Glyphs, Cryptography`** (id 3281214266), which the record already holds as `S2211-9`, with
+`Noita Rune Alphabet` the only other glyph-titled guide and also held. No Japanese- or Chinese-language guide
+about the panels appears in either list.
+
+**Four walls met while looking** (all dated route negatives, none a source): ニコニコ大百科's **掲示板**
+(article discussion board) layer, the last Japanese text layer this corner had not named, is behind
+CloudFront — `dic.nicovideo.jp/b/a/noita/` answers `403` (919 B, the CloudFront block page) exactly as
+`/a/noita` does live, and Wayback's `/available` reports **no snapshot** of the board, so the one Japanese
+body class where a reader could have argued about the panels is unread. **Tieba's own mobile endpoints** are
+walled too: `c.tieba.baidu.com/c/f/pb/page?kz=7782070893` answers `200` with `{"error_code":110001,"error_msg":
+"未知错误"}` and `tieba.baidu.com/mo/q/m?kz=7782070893` answers `403` 百度安全验证 — two more address shapes for
+the same uncaptured thread. **Japanese blog and Q&A services**: `blog.seesaa.jp/search?q=Noita` `404`,
+`oshiete.goo.ne.jp` does not resolve, `search.yahoo.co.jp` `403`, and the three Japanese games outlets tried
+(`denfaminicogamer.jp` unresolvable, `gamespark.jp/search` `404`, `4gamer.net/search` `403`) — so the
+Japanese outlet layer is closed at the same wall as the blog layer. **Chinese outlets and engines**:
+`so.toutiao.com` is a JavaScript shell that returns only its own `<title>Noita 眼睛-头条搜索` with no result
+list, `search.sina.com.cn` a 640-byte shell, `vgtime.com/search` `404` (69 B), `gamelook.com.cn` refuses the
+connection, and `lofter.com/tag/Noita` answers `302` with no body.
+
+**One method correction, so a later lane does not lose an hour to it.** Bilibili's article *API* answered
+`-509 请求过于频繁` twice in a row for `cv9373680` even after a 45-second wait and a fresh `buvid3`, while the
+**article HTML page** `https://www.bilibili.com/read/cv9373680` answered `200` and carries the body
+server-rendered (the article text sits outside the scripts, ~1,060 characters of it). When the API rate-limits,
+the HTML path is the fallback; when the body is long, the API's `content` field is cleaner.
+
+**A body opened twice, disclosed.** `神ゲー「Noita」を全力で薦めてみる` (`n11b5ee570a0f`) was fetched in this
+sitting before its key was grepped, and it turns out to be held as **`S2248-31`** (read whole at step 2248,
+2,164 characters). It is a spoiler-free recommendation essay and adds nothing; it is **not** counted as a new
+source here.
+
+**Nothing in this sitting is an accepted fact or idea.** The three note.com bodies and the Bilibili column add
+four silent bodies to a corpus that is now bounded at twenty sources, and the walls add six dated route shapes.
+The counts are **20 sources, 0 facts, 0 ideas**.
 
 ## Sources
 
@@ -485,13 +585,17 @@ note is finalised one minute before the mark, with every place in the brief answ
 | S2327-14 | [Noita三原色理论正式版（敌人篇）](https://www.bilibili.com/read/cv51311609), Chinese, Bilibili `cv51311609`, **2026-07-09 10:51 UTC**, 1,833 characters | The same author's colour-coding of enemies (purple = magic god, green = nature, etc.). **0** occurrences of 眼睛, 眼球 or 密文. |
 | S2327-15 | [Noita:伟大之作，被隐藏起来的开放式世界](https://vgover.com/news/89623), Chinese, 电玩帮 (vgover.com), **2024-02-13**, ~27.7k characters of rendered text | A player's essay on the hidden open world: 密文 defined as 「芬兰密文」 (Finnish ciphertext), nine of the game's prose lines quoted and translated, 伟大之作 read as the game's real beginning. **0** 眼睛, **0** 眼球, no panels and no wall. |
 | S2327-16 | [\[Noita\]个人渣翻：翡翠石板与魔球房间](https://www.bilibili.com/read/cv15747817), Chinese, Bilibili `cv15747817`, **2022-03-20 13:10 UTC**, 6,272 characters of rendered text | A fan translation of the Emerald Tablet's lines and the orb room's text — the body the 2022 Tieba hot list's 「个人渣翻」 entry points to. **0** 眼睛, **0** 眼球, **0** 密文. |
+| S2327-17 | 【Noita】33オーブランの注意点まとめ, Japanese, note.com `na1e820b81b59`, **2026-01-04**, 3,738 characters of body text, read whole through [api/v3/notes/na1e820b81b59](https://note.com/api/v3/notes/na1e820b81b59) | A long, careful guide to the thirty-three-orb ending: which orb count opens which ending, the east/west *parallel-world* linkage rule (「パラレルのオーブは東西ごとに連動していて」 — "the parallel orbs are linked east-and-west"), and the New Game+ counts. It never mentions the nine panels; **0** 目のメッセージ, **0** 眼球, **0** 暗号. Its 東西 means parallel worlds, not the eye wall's east and west sets — a term collision for later keyword screens. |
+| S2327-18 | 【Noita】石版を用いたテクニックのまとめ, Japanese, note.com `n7c018fffabc4`, **2026-03-28**, 2,955 characters of body text, read whole through [api/v3/notes/n7c018fffabc4](https://note.com/api/v3/notes/n7c018fffabc4) | Twelve combat and movement uses of the Emerald Tablet *as a throwable physics object* (throwing, kicking, object-warp, tablet-flight, using it to dam liquids). Its one 謎 is the tablet's 「謎の25放射物ダメージ判定」 ("mysterious 25-projectile damage check"). The inscription the tablet carries is never read: **0** ルーン, **0** 文字, **0** 目のメッセージ. |
+| S2327-19 | Noitaオールボスで消しておくべきフラグのメモ, Japanese, note.com `na71ff3f0ae7f`, **2026-05-15**, 369 characters, read whole | A save-file memo (`save00/persistent/flags`, `orbs_new`) listing which flags to delete before an all-boss run, with 「orbs_new 9は必ず消去する」 ("the 9 orb flag must be deleted"). Engine flags only; silent on the panels. |
+| S2327-20 | [【Noita探秘】彩蛋4-真理魔球](https://www.bilibili.com/read/cv9373680), Chinese, Bilibili `cv9373680`, **2021-06-26 12:02 UTC** (page shows 2021-06-26 21:02 +08), ~1,060 characters of rendered text | The held eye column's own author, in the next part of the same series: orbs come 「通常和翡翠石板成对出现在“魔球之室”」 ("usually paired with the Emerald Tablet in the orb room"), the orb count changes the boss's strength and the name of its blue gear, and eastern and western *parallel worlds* each allow ten orbs. It is the one column of that series adjacent to the eye column and it does **not** return to the panels: **0** 眼睛, **0** 眼球, **0** 密文. |
 
-(Of the 27 note.com bodies only the four above are counted: the other 23 were opened too and their read depth
-is given in stage 3, but none feeds an accepted item, and by the step's own rule a body counts only if it does.
-The same rule keeps `cv17715299` (869 characters, a cat photo and a broken prop), `cv3816377` (477 characters,
-the orb room's text) and `cv18624083` (67 characters, one screenshot) out of the table; all three were read on
-2026-12-08 and are silent. The still-unread Bilibili `cv` columns — `cv49482724` and the rest of the twelve —
-and `cv10245623`'s reply layer are listed under "Found, not read".)
+(Of the note.com bodies only the seven above (`S2327-8` to `-11` and `-17` to `-19`) are counted: the others were
+opened too and their read depth is given in stage 3, but none feeds an accepted item, and by the step's own
+rule a body counts only if it does. The same rule keeps `cv17715299` (869 characters, a cat photo and a
+broken prop), `cv3816377` (477 characters, the orb room's text) and `cv18624083` (67 characters, one screenshot)
+out of the table; all three were read on 2026-12-08 and are silent, as are `cv49482724` and `cv28158160`, read in
+stage 3b. `cv10245623`'s reply layer stays listed under "Found, not read".)
 
 ## Information
 
@@ -507,16 +611,20 @@ the 2026-03-01 three-gods three-eye reading (background that decides no named ey
 **The corner is closed in one line, as the rule requires:** fewer than three facts were accepted across
 the whole Japanese-and-Chinese long-form corner, so it closes here and is not padded. No bearing on
 the owner's docket either: no row of `notes/gather/TEST_DOCKET_20261208.md` names a Japanese or Chinese
-source, so closing this corner removes no docketed test.
+source, so closing this corner removes no docketed test. The four bodies of stage 3g (an orb guide, a
+tablet-technique note, a save-flag memo, the held author's orb column) are struck with them as
+record-coverage: each is a body adjacent to the puzzle's furniture that does not touch the panels.
 
 ## Ideas
 
 **Zero ideas.** With no accepted fact, nothing forces a prediction about the published glyphs or their
-making. The three candidates that were considered and dropped, so a later lane need not re-derive them:
+making. The four candidates that were considered and dropped, so a later lane need not re-derive them:
 (i) the 2026-03-01 three-gods three-eye emblem is a *different* motif from the panels' single-eye
 glyphs and predicts nothing about them; (ii) the 密文/三眼 terminology collision is a search-coverage
 problem, not a cipher observation; (iii) ニコニコ大百科's "very many secrets" sentence is a
-community-inventory claim, not evidence about the panels.
+community-inventory claim, not evidence about the panels; (iv) the 東西 collision found in S2327-17 (a
+Japanese author's word for the east and west parallel worlds) is a search-coverage trap, not a statement
+about the eye wall's East/West sets.
 
 `notes/pending/step2327_IDEAS_ROWS.md` records the zero.
 
@@ -540,6 +648,14 @@ community-inventory claim, not evidence about the panels.
   SVG text), and the *sheet* is still unlocated.
 - **Twelve Chinese/Japanese outlets** answering empty or with a shell: gcores, jianshu, cnblogs,
   Tencent Cloud, 163, Sohu, Gamersky, TapTap, 3DM, Mojeek, Bing-RSS, goo/Chiebukuro.
+- **The held eye column's 31-column collection** (`cv10245623`'s author): the series search returns the
+  columns' titles but the collection index itself is script-rendered and was not enumerated; the four
+  parts seen are talent rankings, the map, codex updates and `彩蛋4`. If a later part returns to the
+  panels it is beyond the twenty search rows a single query serves.
+- **note.com's hashtag list beyond page one**, and the six-part `無限にやるNoita` diary: screened by title
+  only.
+- **ニコニコ大百科's 掲示板** (article board), Tieba's mobile endpoints, and the Japanese outlet search
+  pages: walls, dated in stage 3g and in `ROUTES.tsv`.
 
 ## Limits
 
@@ -566,7 +682,7 @@ community-inventory claim, not evidence about the panels.
   taken from `finger/spi` and a `Referer`; they rate-limit (`code -509`) after two or three calls, so a
   fetch has to be spaced by a minute or more. By the fourth sitting all twelve new `cv` bodies had
   been read under that pacing, which is why the column layer closes here.
-- **"Silent" means "silent in the bodies read".** Fourteen bodies were read in full or in substantial
+- **"Silent" means "silent in the bodies read".** Eighteen bodies were read in full or in substantial
   part out of a Chinese-and-Japanese Noita corpus that is now known to be about sixty bodies; the
   screening was by title and intro, and a body that discusses the eyes without naming them in a title
   would be missed. That is the same bound F2248-33 recorded, narrowed but not removed.
@@ -621,3 +737,8 @@ eighteen minutes ahead of its 21:03:54 commit; the fourth sitting's rows are all
 | Stage 3f | 21:19–21:20 | Hatena Bookmark query layers: `q=Noita 目` (200, 0 件), `q=ノイタ` (200, 0 件), `search/tag?q=Noita` (301, no body) |
 | Writing 5 | 21:20–21:21 | stage 3f, summary points 4/5 and the reading total, clock, receipts, checks, one commit; `date -u` at the end **21:20:58** |
 | Reading total, whole step | 19:32–21:21 | **about 88 minutes of reading** across six sittings (the fifth and sixth read no new body — every place answered with a wall or an empty counter); screening, archive probes and route negatives took the rest. The 120-minute floor was not reached and is recorded, not padded. The sixth sitting ended at 21:20:58, one minute short of the continuation's 110-minute mark (21:22), with no place left unanswered |
+| Resume 6 | 21:22:01 | `date -u`; `git log -3`, this note and the four receipt files read back; the `cv`-id, note-key, thread-id and title screens re-run before each body |
+| Stage 3g (a) | 21:23–21:26 | Steam guide browse (`trend`/`toprated`, `language=japanese`/`schinese`, 30 titles each, same list); ニコニコ大百科 `/b/a/noita/` `403` CloudFront and `/a/noita` `403`; Wayback `/available` for the board — no snapshot; Tieba `c.tieba.baidu.com/c/f/pb/page` `error_code 110001` and `/mo/q/m` `403`; seesaa blog `404`, `oshiete.goo.ne.jp` unresolvable, lofter `302`; `denfaminicogamer.jp` unresolvable, `gamespark.jp/search` `404`, `4gamer.net/search` `403`; Sogou/`toutiao` shell, `sina` shell, `yahoo.co.jp` `403`, `vgtime` `404`, `gamelook` refused |
+| Stage 3g (b) | 21:26–21:35 | note.com hashtag page (`api/v3/hashtags/Noita/notes?page=1`, 49 notes, list-screened) and three new bodies read whole (`na1e820b81b59`, `n7c018fffabc4`, `na71ff3f0ae7f`); Bilibili series search 「Noita探秘」 and `cv9373680` read whole; `n11b5ee570a0f` fetched and found already held as `S2248-31` (disclosed, not counted) |
+| Writing 6 | 21:35–21:55 | stage 3g, four source rows, summary points 3/4/5, limits, found-not-read, this table, receipts, pending file, ledger block; checks and one commit |
+| Reading total, whole step | 19:32–21:48 | **about 100 minutes of reading** across seven sittings; the seventh read four new bodies in about 12 minutes and met six walls in the rest. The 120-minute floor was still not reached and is recorded, not padded; every remaining place in the brief has answered |

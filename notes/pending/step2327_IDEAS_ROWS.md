@@ -2,7 +2,7 @@
 
 Tier 1 rows: **none.** This was a reading step over the Japanese and Chinese long-form community
 record and the archived copies of the routes our notes mark blocked. **0 information items and 0 ideas**
-are accepted, against 16 bodies listed as sources: none of them names a named eye property, so there is no screen result to fold
+are accepted, against 20 bodies listed as sources: none of them names a named eye property, so there is no screen result to fold
 and nothing to test.
 
 The corner is **closed** under the step's own rule (fewer than three facts accepted across the whole
@@ -63,3 +63,25 @@ client-side JavaScript shell), NGA on three further hosts (`301`; a GBK 「请�
 `ngabbs.com`; an expired certificate on `bbs.ngacn.cc`), Ameblo search (`301`→`404`), livedoor Blog
 search (`404`) and indienova's article search (`405`). **Still 0 information items and 0 ideas**, and the
 corner stays closed.
+
+## Sixth sitting (21:18–21:21 UTC)
+
+No new body and no row: Hatena Bookmark's query layer, the last untouched shape in the brief, is empty
+at both spellings (`q=Noita 目` and `q=ノイタ` each `200` with a `0 件` counter; the tag-search form a
+`301`). **Still 0 information items and 0 ideas.**
+
+## Seventh sitting (21:22–21:55 UTC)
+
+Run past the continuation's reading mark only because the step's floor is 120 minutes of reading and the
+six earlier sittings recorded about 88. Four new bodies were read, all silent on every named eye
+property: note.com's thirty-three-orb guide (`na1e820b81b59`, 2026-01-04, whose 東西 means the parallel
+worlds), its Emerald-Tablet-as-a-thrown-object note (`n7c018fffabc4`, 2026-03-28, which never reads the
+tablet's inscription), its save-flag memo (`na71ff3f0ae7f`, 2026-05-15), and Bilibili `cv9373680`
+「彩蛋4-真理魔球」 (2021-06-26) — the same author as the held eye column, in the next part of the same
+series, writing about orbs. note.com's own hashtag page (49 notes on page one) and the Steam guide
+browse lists (30 titles at two language settings) were screened as lists and add no eye body. Six walls
+were met while looking: ニコニコ大百科's 掲示板 (CloudFront `403`, no archived copy), Tieba's mobile
+endpoints (`error_code 110001`; `403` 安全验证), seesaa/goo/lofter, three Japanese games outlets
+(`denfaminicogamer` unresolvable, `gamespark` `404`, `4gamer` `403`), and four Chinese engines/outlets
+(`toutiao` and `sina` shells, `vgtime` `404`, `gamelook` refused). **Still 0 information items and 0
+ideas**, and the corner stays closed at 20 sources.
