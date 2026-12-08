@@ -99,3 +99,7 @@ six newly named venues, all walls or shells.
 | Stage 3e (b) | 21:14–21:16 | WeChat/Sogou (0 B), Douban (JS shell), NGA ×3 hosts (301 / login wall / expired TLS), Ameblo (404), livedoor (404), indienova (405) |
 | Writing 4 | 21:16–21:24 | stage 3e, summary 1/4/5, clock, receipts, pending file, ledger summary, checks, one commit |
 | Reading total, whole step | 19:32–21:16 | **about 85 minutes of reading** across five sittings; the fifth read no body. 120-minute floor not reached, recorded not padded |
+| Resume 5 | 21:18:43 | `date -u`; note and receipts read back; held URLs skipped by name |
+| Stage 3f | 21:19–21:22 | Hatena Bookmark query layers: `Noita 目` 200/0 件, `ノイタ` 200/0 件, `search/tag` 301 |
+| Writing 5 | 21:22–21:30 | stage 3f, summary 4/5, clock, receipts, checks, one commit |
+| Reading total, whole step | 19:32–21:22 | **about 89 minutes** across six sittings; fifth and sixth read no body; 120-minute floor not reached, recorded not padded |

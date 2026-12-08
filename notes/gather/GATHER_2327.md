@@ -54,7 +54,8 @@ routes our notes record as blocked.**
    and complete-indexed (27 Noita-titled notes on note.com; 6 entries in the whole Hatena `Noita` tag;
    0 Togetter compilations; 16 AUTOMATON posts) and every one of those bodies is about wands, streaks,
    physics death or multiplayer. The Japanese *discussion* venue is two small threads, and the two largest
-   Japanese blog platforms (Ameblo, livedoor) answer `404` or a redirect to a dead search, so Hatena and
+   Japanese blog platforms (Ameblo, livedoor) answer `404` or a redirect to a dead search, and Hatena
+   Bookmark's own query layer holds **zero** entries for either `Noita 目` or ノイタ (stage 3f), so Hatena and
    note.com were not merely the two we happened to try. So the honest
    statement is a bound: **the Japanese and Chinese long-form record is, body for body, silent on the
    eyes**, and the only place a Japanese or Chinese reader discusses them at length is the Chinese
@@ -65,7 +66,7 @@ routes our notes record as blocked.**
    line below rather than padded: nothing here decides a named eye property, and nothing here forces a
    prediction about the published glyphs. No readable text appeared; nothing was decoded, fitted or
    counted at an eye parameter; the ledger repair the record has parked (613 versus 598) was not made.
-   The five sittings between them put **about 85 minutes into reading** against the step's 120-minute
+   The six sittings between them put **about 89 minutes into reading** against the step's 120-minute
    floor; the shortfall is recorded here rather than padded with screening time, and each sitting stopped
    when every remaining place had answered with a wall, a 404 or an empty index.
 
@@ -432,6 +433,37 @@ Chinese or Japanese *long-form* platform rather than a forum the record already 
 Zhihu search-page 404, the 5ch re-confirmation, and the six venues above) and the statement that the corner's
 remaining places answer the same way they did in the first four sittings.
 
+## Stage 3f — the sixth session (21:18–21:24): the Hatena Bookmark query layer, and the mark reached
+
+Resumed at **21:18:43 UTC** with `date -u`, `git log -3`, this note and the four receipt files read back;
+the whole Sources table was skipped by name before any request. The 110-minute reading mark of the
+continuation falls at **21:22**, so this sitting is four minutes of one untouched shape, then closeout.
+
+**The one place in the starting list still unread was the Hatena Bookmark *entry* layer.** The record holds
+only the query page `b.hatena.ne.jp/q/Noita`, so the two other query shapes named in the brief (Noita 目, and
+the katakana form ノイタ) were not held:
+
+- `b.hatena.ne.jp/q/Noita%20%E7%9B%AE` → **`200`, 34,597 bytes**, page title
+  「Noita 目の人気記事 0件 - はてなブックマーク」, result counter **`0 - 0 件 / 0件`**, and the page's own
+  fallback notice 「タグ検索の該当結果が少ないため、タイトル検索結果を表示しています」 ("too few tag hits —
+  showing title hits"), whose fallback list holds unrelated recent articles (a Porsche item, a fitness video,
+  a Ruby contest write-up). **Zero** bookmarks for `Noita 目`, zero occurrences of 眼球, 暗号, 謎, 秘密 or
+  メッセージ in the body.
+- `b.hatena.ne.jp/q/%E3%83%8E%E3%82%A4%E3%82%BF` (ノイタ) → **`200`, 34,837 bytes**, title 「ノイタの
+  人気記事 0件」, counter **`0 - 0 件 / 0件`**, same unrelated fallback list. **Zero** bookmarks for the
+  katakana spelling.
+- `b.hatena.ne.jp/search/tag?q=Noita` → **`301`**, 21 bytes, no body (the tag-search form redirects; not
+  followed, to stay polite).
+
+So the Japanese aggregation layer is empty at two of its three spellings and the third is a redirect: the
+Hatena Bookmark population for this game's Japanese name is **zero entries**, which is consistent with the
+six-entry `d.hatena.ne.jp/keyword/Noita` tag (S2327-5) and tightens point 4's bound — no one has bookmarked a
+Japanese Noita page under either the kanji-plus-eye query or the katakana name.
+
+**Nothing here is a source row**: a zero-result counter is route evidence, and it is recorded as such in
+`results/gather_2327_20261208/ROUTES.tsv`. With the mark reached, the corner is closed at **16 sources,
+0 facts, 0 ideas** and the note is finalised.
+
 ## Sources
 
 | ID | Body, language, date | What it actually contains |
@@ -584,3 +616,7 @@ eighteen minutes ahead of its 21:03:54 commit; the fourth sitting's rows are all
 | Stage 3e (b) | 21:14–21:16 | six new venues: Sogou WeChat article search (`200`, 0 bytes), Douban search (JS shell), NGA `nga.178.com` `301` / `ngabbs.com` login wall / `bbs.ngacn.cc` expired TLS, Ameblo search (`301`→`404`), livedoor Blog search (`404`), indienova search (`405`) |
 | Writing 4 | 21:16–21:24 | stage 3e, summary points 1/4/5, this table, receipts, pending file and ledger summary; checks and one commit |
 | Reading total, whole step | 19:32–21:16 | **about 85 minutes of reading** across five sittings (the fifth read no new body — every place answered with a wall); screening, archive probes and route negatives took the rest. The 120-minute floor was not reached and is recorded, not padded |
+| Resume 5 | 21:18:43 | `date -u`; note, `git log -3`, the four receipt files; every held URL skipped by name |
+| Stage 3f | 21:19–21:22 | Hatena Bookmark query layers: `q=Noita 目` (200, 0 件), `q=ノイタ` (200, 0 件), `search/tag?q=Noita` (301, no body) |
+| Writing 5 | 21:22–21:30 | stage 3f, summary points 4/5 and the reading total, clock, receipts, checks, one commit |
+| Reading total, whole step | 19:32–21:22 | **about 89 minutes of reading** across six sittings (the fifth and sixth read no new body — every place answered with a wall or an empty counter); screening, archive probes and route negatives took the rest. The 120-minute floor was not reached and is recorded, not padded. The sixth sitting stopped at the continuation's own 110-minute mark (21:22) |
