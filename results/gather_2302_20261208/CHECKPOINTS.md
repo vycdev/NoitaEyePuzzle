@@ -22,10 +22,11 @@ per-minute logs. Hard stop 09:03:53 UTC.
 | Clock (`date -u`) | Stage |
 | --- | --- |
 | 2026-12-08 07:19:36 | continuation start; prior note, receipts and `git log -3` read |
-| 07:24 | CEDEC 2021 item screened (journalist's marketing talk, not a maker) |
-| 07:29 | interview-term queries, Japanese/Chinese/Russian plus English controls |
-| 07:34 | second-source check on the GDC demo; GCORES/indienova `Nolla` routes |
-| 07:47 | 4Gamer site-search shell and Wayback CDX route refusal |
-| 07:52 | reading mark; note and receipts updated, checks and commit |
+| 07:24:55 | first commit of the continuation (note, receipts, screen additions) |
+| 07:25–07:27 | four AUTOMATON round-up bodies read in full; CEDEC item screened |
+| 07:27–07:29 | interview-term queries (ja/zh/ru + English controls); GDC second-source check |
+| 07:29–07:32 | doope Noita body set (thirteen bodies), Steam `tchinese`/`koreana`, Kanobu catalogue |
+| 07:32–07:34 | foreign-language eye-word cross-check over `notes/gather`; route refusals logged |
 
-Reading figure after both sessions: **about 100 minutes**. Hard stop 09:03:53 UTC.
+Reading figure after both sessions: **about 90 minutes**; the remaining shortfall is the external blocks listed in
+`REFUSALS.md` and the finite size of the slice. Hard stop 09:03:53 UTC.

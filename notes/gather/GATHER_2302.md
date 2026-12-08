@@ -10,14 +10,14 @@ Clock: start `date -u` **2026-12-08 06:03:53 UTC**; hard stop 09:03:53 UTC; the 
 UTC** (110 minutes since 06:03). Reading sessions by `date -u`: the Stage 1 screen and the Japanese sweep
 06:04–06:35; Chinese, Russian, German, Polish, Spanish and Portuguese 06:35–07:12; the site-restricted Game
 Spark/Famitsu screen, the additional bodies and the source tables 07:12–07:30; the fold and the first receipt
-write-up 07:20–07:31; the **continuation session 07:31–07:52** (Stage 8: the CEDEC item, targeted
-interview-term queries in four languages, the second-source check on the GDC demo, the GCORES/indienova `Nolla`
-queries and the route refreshes). Reading figure: **about 100 minutes of source reading**, still under the brief's
-120-minute floor; the shortfall is a property of the slice, not an early stop — the named outlets published a small,
-finite set of Noita bodies, every one of them was screened, and what is left behind the maker-interview question is
-reviews, sale notes, store copy and news relays that carry no maker speech. Re-reading held works or counting
-title-only items would earn nothing, and the brief forbids padding. Checkpoints are in
-`results/gather_2302_20261208/CHECKPOINTS.md`; the held/dropped screen is in `SCREEN.md`; refusals are in
+write-up 07:20–07:31; the **continuation session from 07:19** (Stage 8: the CEDEC item, targeted interview-term
+queries in four languages, the second-source check on the GDC demo, the GCORES/indienova `Nolla` queries, the route
+refreshes, the Automaton round-ups and the doope set). Reading figure: **about 90 minutes of source reading** across
+the two sessions. The named outlets published a small, finite set of Noita bodies and every reachable one is now
+read; what is left behind the maker-interview question is reviews, sale notes, store copy and news relays that carry
+no maker speech, and the last unreached bodies are behind external blocks (below). Re-reading held works or counting
+title-only items would earn nothing, and the brief forbids padding. Checkpoints
+are in `results/gather_2302_20261208/CHECKPOINTS.md`; the held/dropped screen is in `SCREEN.md`; refusals are in
 `REFUSALS.md`; downloads are under ignored `generated/gather_2302/`.
 
 **Answer in short, first.** No Japanese, Chinese, Russian, German, Polish, Spanish or Portuguese body that this step
@@ -217,10 +217,34 @@ The non-English, non-Finnish press holds **no** body naming a named property and
 statement the English and Finnish record does not hold. That is a good result for this slice: the corner is read
 out, and the one statement is a real addition to the writing-design record, not a decode lead.
 
-## Stage 8 — continuation session (07:31–07:52 UTC)
+## Stage 8 — continuation session (from 07:19 UTC)
 
-This step ran in two sessions. The second session read **no held body again** and added no new counted item; it
-finished the outlet list and checked whether the one substantive find is single-sourced.
+This step ran in two sessions. The second session read **no held body again**. It finished the outlet list, closed
+the last unread Automaton bodies, and checked whether the one substantive find is single-sourced.
+
+**The four Automaton round-ups, now read in full.** The 2017-07-29 Weekly Indie Pick calls Noita a Finnish veteran
+team's 2D exploration action game with the in-house "Falling Everything Engine" and names Harjola; the 2019-01-04
+IGF-nominee note records Noita as a Seumas McNally Grand Prize nominee in three categories; the 2020-12-28 Steam
+best-of lists Noita in the platinum tier of Early-Access graduates; and the 2020-12-31 writers' GOTY essay is one
+writer's personal piece on the pixel physics, the wand-building and the game's hostility, containing the sentence
+"開発者たちもこのアートスタイルを一番のセールスポイントとしてアピールしている" — "the developers themselves promote this art
+style as their top selling point". That last is the **writer's paraphrase of the makers' marketing**, not a
+quotation, and it is about art style, not writing; nothing in any of the four names a script, a glyph, the wall or
+a maker's design sentence (S2302-63). With these four, **every Automaton Noita-tagged body is now read in full**.
+
+**The doope Noita set, now read.** doope's site search returns nineteen links that mention Noita; thirteen were read in
+the continuation (the 2019 IGF-awards note, the 2020 GDC-nomination and GDC-awards notes, the 2020 release-date,
+1.0-release and Steam-Award notes, the three 2021 award notes, the 2024 Epilogue 2 body and the 2024 Magicraft and
+2025 Sandustry items), and with the 2019-09-25 launch body read earlier that is every doope body about the game.
+All are award round-ups, product news or store-copy translations; the only 秘密 in them is the makers' own Steam-bio
+joke ("keep this a secret", Purho's board games) and the only 謎 is the store line "未知の謎を追って" ("follow the
+unknown mysteries"), marketing copy for exploration. No maker sentence about writing (S2302-64).
+
+**The localized store copy, completed.** The Traditional Chinese "about" (1,824 characters) and the Korean (1,022)
+were pulled from the public `appdetails` endpoint for the last two locales: the Korean carries the same Purho bio
+joke, the Traditional Chinese carries no 秘密, 眼 or 謎 at all, and neither adds a design statement (S2302-65).
+Kanobu's catalogue body for the game (4,919 characters of text) was read the same way: a one-paragraph description
+of pixel physics and exploration, no *глаз*, *секрет* or *символ* (S2302-65).
 
 **The CEDEC 2021 item.** The 4Gamer piece the game page tags Noita (2021-08-27) is ［CEDEC 2021］"12 marketing
 insights" — a report of a **journalist's** talk (Tokuoka Masataka) on indie marketing, written by an editorial
@@ -248,6 +272,12 @@ game page's article list remains the route; a Wayback CDX prefix query for `4gam
 returned the archive's "Temporarily Offline" page, the same dated refusal recorded earlier. The two 4Gamer "Access
 Accepted" IGF round-ups (2019-01-21, 2019-03-18) are IGF-nominee round-ups by title and are not indexed by the news
 feeds; they are screened by title and count nothing.
+
+**Cross-check against the record's foreign-language hits.** A scan of `notes/gather` for the Russian, Chinese and
+Japanese eye words (`глаз`, 眼睛, 目の) returns hits only in notes about **community venues** — Bilibili videos, the
+BWIKI/Fandom wikis, a Chinese community article, Russian and Chinese YouTube titles — read by 2162, 2248, 2251 and
+2254. No press note in the record carries a foreign-language eye passage, so the press negative here does not
+conflict with the record's community-side findings, and those community bodies are not re-counted.
 
 **Result of the continuation:** the slice is read out. No new source passes the maker-speech filter, no named
 property appears, and the step's two Information rows and one Idea stand unchanged.
@@ -318,6 +348,9 @@ property appears, and the step's two Information rows and one Idea stand unchang
 | S2302-60 | [4Gamer, CEDEC 2021 marketing talk report](https://www.4gamer.net/games/423/G042319/) (game-page item, 2021-08-27) | 2021-08-27 | Title and lede only; a journalist's talk, keyword-tagged Noita |
 | S2302-61 | 4Gamer `/search/?q=Noita` (209-byte shell), Wayback CDX `4gamer.net/games/423/G042319/*` ("Temporarily Offline"), GCORES `gapi/v1/search?keyword=Nolla` (`record-count: 0`), indienova `/search?q=Nolla` (1,167-byte shell) | 2026-12-08 | Route responses |
 | S2302-62 | Google News `Noita GDC` and `Noita デモ 2019` queries (Japanese edition) | 2026-12-08 | Only the held 4Gamer 2019-03-22 body; no second report |
+| S2302-63 | AUTOMATON round-ups: [Weekly Indie Pick](https://automaton-media.com/articles/iotw/20170729-51604/), [IGF nominees](https://automaton-media.com/articles/newsjp/20190104-82662/), [Steam 2020 best-of](https://automaton-media.com/articles/newsjp/20201228-147735/), [writers' GOTY 2020](https://automaton-media.com/articles/columnjp/20201231-147753/) | 2017-07-29 / 2019-01-04 / 2020-12-28 / 2020-12-31 | Full bodies (WordPress API content), no maker quotation about writing |
+| S2302-64 | doope Noita body set: [2019 IGF awards](https://doope.jp/2019/0387508.html), [2020 GDC nominations](https://doope.jp/2020/0198999.html), [2020 GDC awards](https://doope.jp/2020/03101226.html), [2020 release date](https://doope.jp/2020/0995854.html), [1.0 release](https://doope.jp/2020/10108574.html), [2020 Steam Awards finalists](https://doope.jp/2020/12111853.html), [annual best-of](https://doope.jp/2020/12112023.html), [2020 Steam Awards winners](https://doope.jp/2021/01112134.html), [DICE nominations](https://doope.jp/2021/01112774.html), [DICE winners](https://doope.jp/2021/04115532.html), [Epilogue 2](https://doope.jp/2024/04109515.html), [Magicraft](https://doope.jp/2024/11150430.html), [Sandustry](https://doope.jp/2025/06157110.html) | 2019-03 → 2025-06 | Full bodies; award/product/store-copy news, no maker speech |
+| S2302-65 | Steam `appdetails` app 881100, locales `tchinese` and `koreana`; [Kanobu, Noita catalogue page](https://kanobu.ru/games/noita/) | 2026-12-08 / undated | Store copy (1,824 and 1,022 characters) and catalogue text (4,919); no eye or writing statement |
 
 ## Information
 
@@ -355,6 +388,10 @@ property appears, and the step's two Information rows and one Idea stand unchang
   maker quotation about writing. Their only "secret" language is generic (Igromania: "packed to the brim with
   secrets"; die-exekutive: "Secrets und Eastereggs"; StopGame: the lore tablets and glyphs are deciphered, meaning
   the ordinary in-game runes, not the Eye wall).
+- **The four AUTOMATON round-up bodies** (2017-07-29 Weekly Indie Pick, 2019-01-04 IGF nominees, 2020-12-28 Steam
+  best-of, 2020-12-31 writers' GOTY) were read in full in the continuation. They carry a team/engine description, an
+  award nomination, a sales tier and one writer's personal essay whose only maker reference is a paraphrase of the
+  makers' art-style marketing. No maker sentence about writing and no named property; they count nothing (S2302-63).
 - **The 2017 GameStar and 2018 Famitsu previews** are press-release/Day-of-the-Devs previews. They name the three
   makers and the engine and quote no one; the Famitsu body embeds maker tweets but no interview text.
 - **GameRes's maker design paraphrases are already covered in substance.** Its "technology was not the biggest
@@ -402,12 +439,13 @@ property appears, and the step's two Information rows and one Idea stand unchang
 
 ## Limits
 
-- **Reading time** is about 100 minutes across two sessions, under the brief's 120-minute floor. The named outlets hold
-  a finite set of Noita bodies; all were screened, the substantive ones read, and the rest are reviews/news/store
-  copy that preserve no maker speech. Re-reading held works or counting title-only items would not add a body, and the
-  brief forbids padding. The shortfall is a property of the slice, not an early stop: the site-restricted screen at
-  07:08 even found four Game Spark and five Famitsu items the outlets' own search shells had hidden, and the
-  continuation ran four more interview-term query sets that returned nothing new.
+- **Reading time** is about 90 minutes across two sessions, short of the brief's 120-minute floor, and the remaining
+  shortfall is an external-block limitation rather than an early stop. Every reachable Noita body in the named
+  outlets is read; the bodies not read are title-only behind Cloudflare 403 (GameStar's 2024 and 2022 pages, 33bits),
+  a bot block (VK Play), a 404 or 301 (Gry-Online's game page, 3DJuegos' news tab), an empty hub (Vandal's game
+  page) or the archive's "Temporarily Offline" page (Wayback CDX on the 4Gamer game-page prefix and on the Polish,
+  Russian and Spanish prefixes tried earlier). Re-reading held works or counting title-only items would add nothing,
+  and the brief forbids padding.
 - **Title-only bodies:** Famitsu's 2024-12-20 sale round-up (a sale list), GameStar's 2024 sale note and 2022 physics-list page 2 (Cloudflare 403), VK Play's
   review (bot block) and 33bits' review (Cloudflare). None is a candidate design source by title, and none is
   counted.

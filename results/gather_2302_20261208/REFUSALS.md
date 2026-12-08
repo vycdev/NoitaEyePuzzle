@@ -27,3 +27,6 @@
   interview; English controls return only bodies the register already holds.
 - The two 4Gamer "Access Accepted" IGF round-ups (2019-01-21, 2019-03-18) are not indexed by the news feeds and are
   screened by title only.
+- **Gry-Online's game URL** returns a 404 page (1,245 bytes); **3DJuegos' news tab** returns a 301 shell (293 bytes);
+  **Vandal's game page** serves a hub with no preview or article list; **Kanobu's catalogue page** was reachable and
+  read (no eye term).
