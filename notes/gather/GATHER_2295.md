@@ -1,6 +1,6 @@
 # Gather 2295 — the unread volumes: repeated passages, 80–100-label statistics, and how adjacent repeats are suppressed
 
-Lane 2, step 2295, 2026-12-08 01:23 → 02:5x UTC, resumed 02:28 → 03:1x UTC
+Lane 2, step 2295, 2026-12-08 01:23 → 02:5x UTC, resumed 02:28 → 02:5x UTC
 (clock checkpoints in `results/gather_2295_20261208/CHECKPOINTS.txt`). Mode: **gathering only**. No test, count, formula, fit or
 arithmetic was run at the cipher's own scale; no synthetic packet was generated; nothing was fitted to the
 eyes. Every number below is quoted from its source and used only as the source uses it. Nothing readable
