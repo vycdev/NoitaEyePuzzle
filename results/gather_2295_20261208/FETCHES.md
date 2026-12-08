@@ -58,3 +58,43 @@ The four proceedings PDFs (287 MB total) are kept under the ignored `generated/`
 anchors point into them and a later step may need to re-check a quotation; they are reproducible from the URLs
 above and are not needed for the argument. Nothing was deleted: the whole footprint is 287 MB, well under the
 1 GiB cleanup threshold in the task.
+
+## Second session (2026-12-08 02:29–02:50 UTC)
+
+| file | URL | bytes | date | result |
+|---|---|---|---|---|
+| `kopal2019.pdf` / `.txt` | `https://ep.liu.se/ecp/158/012/ecp19158012.pdf` | 7,900,122 | 2019-06-12 | 200, PDF, text extracted (40,192 chars) |
+| — | `https://ep.liu.se/en/conference-issue.aspx?series=ecp&issue=158` | 22,983 | 2019 issue | 200; article 12 found by title |
+| — | `https://dspace.ut.ee/server/api/core/bitstreams/31718ebb-…/content` (retry) | — | — | connection timeout again (02:36) |
+| — | `http://export.arxiv.org/api/query?search_query=all:"alphabet identification" AND all:cipher` | — | 2026-12-08 | 200, `totalResults` 0 |
+| — | `https://api.semanticscholar.org/graph/v1/paper/search?query=…` | — | 2026-12-08 | **429** rate-limited |
+| — | `https://ecp.ep.liu.se/index.php/histocrypt/issue/archive` | 15,710 | 2026-12-08 | six issues, stops at 2023 → no 2026 volume |
+| — | `https://decrypt-project.eu/results/` and `/deliverables/` | — | 2026-12-08 | 200 / 404; no deliverable PDFs listed |
+
+No paywall or login was bypassed. The Poor Clares paper (S2295-27) and the four volumes were read from the
+already-cached mirror text; nothing was re-fetched for them.
+
+Kept: `kopal2019.pdf`/`.txt` (7.9 MB) because F2295-26/-27 quote it and a later step may re-check; the four
+proceedings PDFs as before. Total footprint under `generated/gather_2295/` is about 295 MB, below the 1 GiB
+cleanup threshold, so nothing was deleted.
+
+| `prey1649.pdf` / `.txt` | `https://ecp.ep.liu.se/index.php/histocrypt/article/download/392/350` | 1.4 MB | 2022-06 | 200, PDF (22 pp. incl. appendices), text extracted (61,101 chars) |
+| — | `https://ecp.ep.liu.se/index.php/histocrypt/issue/view/49` (2022) and `/view/77` (2023) | — | 2026-12-08 | 200; 2022 titles listed and screened against the record; 2023 issue confirms the volume already read |
+| — | `https://api.openalex.org/works?search=Efficient Cryptanalysis of Homophonic Substitution Ciphers` | — | 2026-12-08 | 200; Dhavare et al. 2013 has **no OA location** (`oa_url` null) → not read, dated refusal |
+| — | two SJSU master's projects surfaced by the same query (`scholarworks.sjsu.edu/cgi/viewcontent.cgi?article=1505`, `article=1359`) | — | 2026-12-08 | HTTP 200 but an **HTML interstitial** to this client, not the PDF; one attempt each, not retried |
+
+The Dhavare et al. 2013 numbers in F2295-26 are quoted as Kopal 2019 quotes them (2nd-hand inside a 1st-hand body),
+which the row says; the Cryptologia original stays unread.
+
+| `dnn2022.pdf` / `.txt` | `https://ecp.ep.liu.se/index.php/histocrypt/article/download/394/352` | 0.4 MB | 2022-06 | 200, PDF (9 pp.), text extracted |
+| `zodiac340.pdf` / `.txt` | `https://arxiv.org/pdf/2403.17350v1` | 4.5 MB | 2024-03-26 | 200, PDF (62 pp.), text extracted (155,738 chars) |
+| — | `https://decode.es/` and `/lander` | — | 2026-12-08 | 200 → redirect; **parked domain for sale, 403** — the DECODE database is not at that address this step; no key entry could be read |
+| — | `https://ecp.ep.liu.se/index.php/histocrypt/issue/view/18` (2020) | 10,195 | 2026-12-08 | 200 but **no article list** (cover/preface only); no 2020 bodies reachable there |
+
+Quotation audit (2026-12-08): every quoted fragment of S2295-26, -27, -28, -29 and -30 was tested against the
+extracted text with a normalised-whitespace search; the only mismatches were the two flattened superscripts
+(2^285/2^232) and one percent sign, all corrected in the note. The Z340 correction (408 vs the 340-letter
+65-homophone *test* cipher) was made after the first draft mis-merged the two.
+
+Kept: the five PDFs of this session (Kopal 2019, 1649 pair, DNN study, Z340, plus the earlier volumes) under
+`generated/gather_2295/`, total about 305 MB, below the 1 GiB cleanup threshold; nothing deleted.
