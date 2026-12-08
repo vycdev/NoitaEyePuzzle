@@ -88,6 +88,7 @@ which the row says; the Cryptologia original stays unread.
 
 | `dnn2022.pdf` / `.txt` | `https://ecp.ep.liu.se/index.php/histocrypt/article/download/394/352` | 0.4 MB | 2022-06 | 200, PDF (9 pp.), text extracted |
 | `zodiac340.pdf` / `.txt` | `https://arxiv.org/pdf/2403.17350v1` | 4.5 MB | 2024-03-26 | 200, PDF (62 pp.), text extracted (155,738 chars) |
+| `viette2022.pdf` / `.txt` | `https://ecp.ep.liu.se/index.php/histocrypt/article/download/402/360` | 0.2 MB | 2022-06 | 200, PDF (6 pp.), text extracted (10,348 chars) |
 | — | `https://decode.es/` and `/lander` | — | 2026-12-08 | 200 → redirect; **parked domain for sale, 403** — the DECODE database is not at that address this step; no key entry could be read |
 | — | `https://ecp.ep.liu.se/index.php/histocrypt/issue/view/18` (2020) | 10,195 | 2026-12-08 | 200 but **no article list** (cover/preface only); no 2020 bodies reachable there |
 
