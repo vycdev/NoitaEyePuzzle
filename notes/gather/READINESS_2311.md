@@ -39,10 +39,12 @@ tests are `I2274-20` and `I2270-4`.
    `notes/EYE_FACTS.md` 28 (bands 14/70/119/191, first returns 14/82/182/320) and 38
    (G2/G3/G4=5/9/24), the accepted lag-count rows. Five resolved rows were then re-read against the
    files and agree (`audit.tsv`).
-4. **Readiness.** `readiness.tsv` gives, per test, id, sitting, input, path, row id, status and — for
-   the non-held rows — the cheapest named way to obtain the input. `sittings_ready.tsv` gives the six
-   sittings. Reconciliation: **30 held + 7 one input short + 1 blocked = 38**, and the 40-row table
-   carries 40 distinct ids once each, with `I2274-20` and `I2270-4` listed separately as image-blocked.
+4. **Readiness.** `readiness.tsv` gives, per test, id, sitting, input, path, row id, status, the
+   ranking row's own printed rate where it states one, and — for the non-held rows — the cheapest
+   named way to obtain the input. `sittings_ready.tsv` gives the six sittings and keeps the
+   image-blocked count in its own column. Reconciliation: **30 held + 7 one input short + 1 blocked
+   = 38**, and the 40-row table carries 40 distinct ids once each, with `I2274-20` and `I2270-4`
+   listed separately as image-blocked.
 5. **Audit.** Every path in `readiness.tsv` exists at commit `590cb5d84` (the first session's HEAD)
    and in the resumed session's working tree; every quoted row id greps verbatim; 40/40 ids
    covered; the five spot checks in `audit.tsv` match.
@@ -93,9 +95,9 @@ same numbers, so **no status or count changed**:
   `unique_pairs=246`; `windowimply_2013` STAGE0.json has `unique_aligned_pairs=246` and 30
   `extra_removals`. `data/derived/trigrams.csv` has 1,036 rows over 9 messages (99, 103, 118, 102,
   137, 124, 119, 120, 114), which drop one leading symbol each to 1,027.
-- Sitting sums re-add: 6+5+6+1+2+1 = 21 tests, 15 held + 4 short + 2 blocked (one of the two blocked
-  is the image-blocked `I2274-20` in S5, the other `I2288-7` in S3); every row's three counts equal
-  its `tests_total`.
+- Sitting sums re-add: 6+5+6+1+2+1 = 21 tests, 15 held + 4 short + 1 blocked (I2288-7 in S3)
+  + 1 image-blocked (I2274-20 in S5); every row's three counts equal its `tests_total` once the
+  image-blocked column is added.
 - `notes/pending/step2307_IDEAS_ROWS.md` is absent from the tree, so the lane duty is already
   satisfied; nothing was deleted and no other pending file was touched.
 
@@ -163,3 +165,32 @@ instead of opening anything new. No network request was made.
    ready (one corpus recount, 2–3 h); the other sittings each wait on at least one quoted figure.
 5. **What comes next:** the owner's choice of sitting; sitting 1 is the only multi-test sitting that
    needs no fetch, image or owner decision, and the cheapest single entry remains `I2294-2` at 10 min.
+
+## Continuation 3 (record closeout)
+
+This session read the clock at 12:25 UTC and closed before 13:00 UTC. It did not re-open a source:
+the continuation brief's `notes/gather/GATHER_2311.md` does not exist (the committed note is this
+file, `READINESS_2311.md`), and the task body defines a record audit with no reading floor and an
+explicit 0-source count. It re-ran the mechanical check set instead:
+
+- 40/40 docket ids once each in `readiness.tsv`; 40/40 `inputs.tsv` strings byte-identical to the
+  docket; all 40 statuses and all 21 sitting assignments unchanged.
+- 20/20 distinct paths named in `held_at` exist at `12acf3263`; 29/29 row-id tokens (`F…`, `S…`,
+  `I…`, `M…`, `EYE_FACTS n`) grep verbatim; the five audit spot checks still match (counts 3, 2, 1,
+  18, and the GAPS header plus "3/8/20/40 are").
+- Both controls re-read: `I2294-2` held at `GATHER_2294.md` F2294-8 and the raw cells; `I2237-9`
+  held at `GAPS.csv` and `EYE_FACTS.md` 28/38.
+
+Two receipt additions, neither changing a status or count:
+
+1. `readiness.tsv` now carries `printed_rate`, copied from each test's own ranking row where that row
+   prints one (26 tests, e.g. I2294-2 24.0/h, F2288-26 16.0/h, I2274-20 3.3/h). The 14 rows sourced
+   from the 2304 ranking print only a qualitative band and are marked "not printed". No rate was
+   computed.
+2. `sittings_ready.tsv` now carries `image_blocked` as its own column. S5 therefore reads 1 held,
+   0 short, 0 blocked, 1 image-blocked; S3 keeps the one blocked row (`I2288-7`). The in-sitting sum
+   is 15 held + 4 short + 1 blocked + 1 image-blocked = 21, and the whole-table sum remains
+   30 held + 7 short + 1 blocked = 38 runnable, plus 2 image-blocked = 40.
+
+No readable text appeared: no docketed test was run, nothing was read off the eyes, and nothing was
+fetched. **0 sources, 0 information items, 0 ideas.**
