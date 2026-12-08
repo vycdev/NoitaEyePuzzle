@@ -76,6 +76,21 @@ line), "the 661 K0" (a cohort name) and "the 662 receipt's" (a receipt number). 
 rewording them would falsify unrelated arithmetic records, so none was reworded; no live text calls the opening
 "66 glyphs" or similar.
 
+## Second sitting (continuation), 2026-12-08 10:26 UTC
+
+The first sitting committed all five stages as `ba256cc2d` at 10:25 UTC. This sitting re-verified the committed
+state mechanically and changed no verdict: the 2305 section names three of five kept with both strikes pointed;
+`I2306-SYN` appears only inside its struck section and a superseded shortlist paragraph that says it is "on the
+ledger and not on this list"; the four 2304 strikes and the merge carry verbatim pointers; all twenty current
+shortlist ids resolve to `unrun` rows; `notes/pending/` is empty; `grep -cF` finds `## Iteration 2304 result`
+and `## Iteration 2305 result` once each in the journal and `## Iteration 2306 result` zero times; the four
+forbidden opening phrasings return no live hit (the four `the 66` strings are 664, 661, 662 and the 66 return
+pairs, not the opening). `build_research_map.py`, `test_research_map.cjs` and `check_artifact_budget.py` pass.
+The run prompt's continuation paragraph described a reading step and asked for new sources; it conflicts with
+this task's own rule that this is a ledger step with no reading floor, so no source was read and the counts stay
+0 sources / 0 information items / 0 ideas. One shell note: `python` was not on this shell's PATH, so the checks
+ran through `~/eyeloop/venv/bin/python`.
+
 ## Limits
 
 Nothing was read, fetched, downloaded, run or evaluated. No source was opened, no note of another lane was edited,
