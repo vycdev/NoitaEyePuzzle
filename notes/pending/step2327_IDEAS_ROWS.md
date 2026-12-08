@@ -23,3 +23,14 @@ translation `S2327-16`, `cv17715299`, and Hatena's bookmark query page) and re-t
 one shape the first sitting had not used, a domain-wide Wayback query. **Still zero rows:** none of the
 new bodies names a named eye property, the domain-wide query answered that the archive was offline, and
 the tieba thread stays uncaptured in three legacy URL shapes. No fact and no idea is proposed.
+
+## Third sitting (20:53–21:24 UTC)
+
+No new body and no row. This sitting closed the corner's remaining route shapes and recorded them as
+dated negatives only: three more 5ch host names (`itest`, `mao`, `zinc`) answer `308` Cloudflare; the
+Baidu Tieba front page has no capture after 2024-12-27; the Japanese wiki layer reduces to wiki.gg's
+Japanese eye page, which the record already holds (`S2211-47`), with `seesaawiki`, `atwiki`, `game8`,
+`gamewith` and `altema` absent or walled and no archived copy of any; `ja.wikipedia` has no Noita
+article; CSDN's search API (three queries) and Gcores' API (two) return nothing about the panels; and
+the Wayback domain query for `zhihu.com` filtered to Noita answered `504` for the third time. **0
+information items, 0 ideas.**

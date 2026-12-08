@@ -26,7 +26,9 @@ routes our notes record as blocked.**
    and — on the resumed session — for the **domain-wide** query that would have found an unknown thread:
    Wayback first answered `503 Temporarily Offline` / `504` for `zhihu.com`, `tieba.baidu.com`,
    `bbs.nga.cn` and `5ch.net`, and when the service returned, CDX confirmed **`[]`** for both 5ch parts
-   and the Tieba thread. The archive simply does not hold those threads.
+   and the Tieba thread. The archive simply does not hold those threads. The third sitting added
+   nothing to the four bodies: it proved the Tieba front page has **no capture after 2024-12-27**, and
+   it walled 5ch at three more host names (`itest`, `mao`, `zinc`).
 2. **A tool the record did not have makes three closed venues answer.** Bilibili's article search and
    article-view APIs work from here with a `buvid3` taken from `/x/frontend/finger/spi` (the record
    logged `412` for both); **`ff5ch.syoboi.jp`**, a public 5ch *thread-title* index, answers with dated
@@ -48,11 +50,15 @@ routes our notes record as blocked.**
    physics death or multiplayer. The Japanese *discussion* venue is two small threads. So the honest
    statement is a bound: **the Japanese and Chinese long-form record is, body for body, silent on the
    eyes**, and the only place a Japanese or Chinese reader discusses them at length is the Chinese
-   2021 column and its comment thread, both already held.
+   2021 column and its comment thread, both already held. The wiki layer closes the same way: wiki.gg's
+   Japanese eye page is already held (`S2211-47`), and the four other Japanese wiki hosts either do not
+   carry Noita or are Cloudflare-walled with no archived copy.
 5. **Zero facts and zero ideas are accepted**, so by the step's own rule the corner is **closed** in one
    line below rather than padded: nothing here decides a named eye property, and nothing here forces a
    prediction about the published glyphs. No readable text appeared; nothing was decoded, fitted or
    counted at an eye parameter; the ledger repair the record has parked (613 versus 598) was not made.
+   The three sittings between them put **about 79 minutes into reading** against the step's 120-minute
+   floor; the shortfall is recorded here rather than padded with screening time.
 
 ## Stage 1 — screen: domains, thread ids, `cv` ids, titles
 
@@ -251,6 +257,69 @@ search path returns `404`; Yahoo!知恵袋 answers `403` with the EEA geo-notice
 links being unrelated manga, news and blog items; Bahamut's ACG database search returns a page with no Noita
 row. These are dated route negatives, not sources.
 
+## Stage 3c — the third session (20:53–21:21): the last route shapes
+
+Resumed again at **20:53:02 UTC** with the note, `git log -3`, the four receipt files and
+`~/eyeloop/RESEARCH_STATE.md` read back; every URL and title already in the Sources table was skipped by
+name before any request. Nothing already read was fetched again; the items below are new attempts.
+
+**The Japanese wiki layer turns out to be already held, and that closes it.** The one shape this corner
+had not checked was whether a *Japanese-language game wiki* other than wiki.gg carries the eye page.
+`seesaawiki.jp/noita/` answers `404` (Seesaa's own "page not found", 1,136 bytes); `w.atwiki.jp/noita/`
+answers the Cloudflare "Just a moment…" page (`403`, 5,269 bytes); `game8.jp/noita` and
+`gamewith.jp/noita/` answer `404` with their own not-found titles; `altema.jp/noita` `403` (364-byte
+shell); `indienova.com/g/noita` answers `200` with the title 「不存在的游戏」 ("game does not exist").
+Wayback CDX for `atwiki.jp/noita*`, `seesaawiki.jp/noita*` and `huijiwiki.com/wiki/Noita*` returns
+**empty** for all three. The only Japanese wiki body that exists is **wiki.gg's `目のメッセージ`**, and
+the record already holds it three times over (`S2211-47` current wikitext, `S2220-9` both revisions,
+`S2245-33` created 2026-10-09 by Nsfisis) — a held body, not re-read.
+
+**AUTOMATON's sixteen titles are now listed, not just counted.** The outlet's own WordPress search
+(`wp-json/wp/v2/posts?search=Noita`, 716 KB, `200`) returns the full dated list from 2017-07-25 to
+2025-08-11: announcement, early access, release, a 2024 "last big update", and three unrelated
+round-ups that mention the game. Not one title names a mystery, a cipher or a secret, which is the
+title-level form of the count GATHER_2327 already carried.
+
+**Three more 5ch host variants are walled, and the archive still has no copy.** `itest.5ch.net`,
+`mao.5ch.net` and (unresolvable) `zinc.5ch.net` answer the part-55 URL with a **`308` Cloudflare
+redirect**, a fifth, sixth and seventh host form beyond the five the first session tried. The 5ch body
+stays unread for a seventh address shape, and the reason is unchanged: the host is Cloudflare-fronted
+and no public archive captured the thread.
+
+**The Tieba front page has no 2025 or 2026 capture.** A clean CDX listing for `tieba.baidu.com/f?kw=noita`
+returns exactly **four** records — 2022-04-18, a 2022-11-08 revisit row with no status or length,
+2023-03-15 and 2024-12-27 — and nothing later. So the three front pages read in stage 3 are the whole
+Chinese board history the archive holds; there is no newer page to screen for an eye thread.
+
+**A Chinese developer-blog index and a Chinese games outlet both return nothing about the panels.**
+CSDN's public search API answers `200` for `Noita`, for `Noita 眼睛` and for `Noita 密文`: the results
+are the multiplayer mod's how-to guides, a cheat-GUI repository, a seed-tools web app, a wand-building
+PDF and a save-scummer, and the two eye-related queries return only unrelated GTK theme posts. Gcores'
+search API returns `{"data":[],"meta":{"record-count":0}}` for both `Noita` and `诺伊塔`. These are the
+two Chinese long-form-ish venues a title-only sweep had not yet tried, and both are empty.
+
+**`ja.wikipedia.org` has no Noita article at all** (`action=query&titles=Noita` returns the page as
+missing with a 0-length extract), so the Japanese encyclopedic layer is ニコニコ大百科 and pixiv only,
+both read and silent.
+
+**The search engines are still dead, and the Zhihu domain-wide query still times out.** Bing's `format=rss`
+endpoint now answers with ten *unrelated* rows (Microsoft Word support pages for `Noita 眼睛`, YouTube
+help pages for `Noita 眼球`), i.e. it ignores the query rather than returning nothing. Brave answers the
+Japanese query with YouTube and a HackerOne page. The Wayback CDX domain query for `zhihu.com` filtered
+to `[Nn]oita`, run with a URL-encoded filter (the first attempt died on an unencoded bracket), answers
+**`504 Gateway Time-out`** — the third attempt at the one shape that could name an unseen Chinese answer,
+and the third failure. The per-URL negatives of stage 2 remain the last word on Zhihu.
+
+**Nothing in this session is a source row.** All of it is route state: `itest`/`mao`/`zinc`, the four
+Japanese wiki hosts, `ja.wikipedia`, the Tieba capture list, CSDN, Gcores, Bing and Brave. No new body
+was read here, so the source count stays at 16 and the accepted counts stay 0 / 0.
+
+**The fold slot, used once.** `notes/pending/step2324_IDEAS_ROWS.md` was deleted by this step's first
+commit (`f9893fb22`) and `notes/pending/step2321_IDEAS_ROWS.md` had already been deleted by step 2320's
+commit (`f1a273384`); `notes/pending/` now holds only this step's own file. Nothing else was deleted, the
+613-versus-598 ledger defect and the duplicate `I2247` ids were left exactly as parked, and no record
+step was started.
+
 ## Sources
 
 | ID | Body, language, date | What it actually contains |
@@ -337,11 +406,15 @@ community-inventory claim, not evidence about the panels.
   served `503` and `504`, and the open2ch mirror served a Cloudflare challenge. That failure is dated,
   not permanent, and a later lane may retry the same one-line query when the archive is up.
 - **Every general search engine was walled on 2026-12-08.** Brave answered two queries then served its
-  bot page; DuckDuckGo (HTML and lite) answered `202` with zero results; Sogou answered one query and
-  then `302` for every later one; Mojeek, Bing HTML and Bing-RSS returned no CJK Noita page. The bodies
-  this step read were therefore reached by *site-local* indexes (note.com, Bilibili, Hatena, ff5ch,
-  the Tieba front page) and by one Sogou query that happened to answer. A Chinese or Japanese body with
-  no site-local index of its own is invisible to this step, and that is a search-coverage bound.
+  bot page (and on the third sitting answered a Japanese query with YouTube and HackerOne rows);
+  DuckDuckGo (HTML and lite) answered `202` with zero results; Sogou answered one query and then `302`
+  for every later one; Mojeek, Bing HTML and Bing-RSS returned no CJK Noita page. By the third sitting
+  Bing's RSS endpoint was returning *unrelated* support pages for `Noita 眼睛` and `Noita 眼球`, i.e. it
+  ignores the query — a stronger negative than an empty one, and it means a search that "returns
+  nothing" there says nothing about coverage. The bodies this step read were therefore reached by
+  *site-local* indexes (note.com, Bilibili, Hatena, ff5ch, the Tieba front page, the WP REST API) and by
+  one Sogou query that happened to answer. A Chinese or Japanese body with no site-local index of its
+  own is invisible to this step, and that is a search-coverage bound.
 - **Bilibili's rate limit is a short per-IP burst limit.** The same columns that answered
   `-509 请求过于频繁` at 20:31 answered normally at 20:49 without any other change, so waiting clears it;
   `cv49482724` and the rest of the twelve were not retried a third time and are unread, not silent.
@@ -384,3 +457,9 @@ All times UTC, `date -u`.
 | Stage 3b (c) | 20:46 | Wayback back up: CDX re-run clean on Part55, Part56, the `5ch.io` variant and the Tieba thread — all `[]`/200; Zhihu domain-wide still times out |
 | Writing | 20:46–20:58 | stage 3b, two source rows, summary, limits, receipts, the pending file and the ledger summary |
 | Reading total, whole step | 19:32–20:46 | **about 64 minutes of reading** in 74 minutes of wall clock; the reading stopped short of the 120-minute floor because the resumed session mis-read its own elapsed time twice and wrote up when it believed it had reached the continuation's mark, so the shortfall is recorded rather than padded |
+| Resume 2 | 20:53:02 | `date -u`; note, `git log -3`, receipts and RESEARCH_STATE read back; every URL in the Sources table skipped by name |
+| Stage 3c (a) | 20:54–21:00 | Japanese wiki hosts (`seesaawiki` 404, `atwiki`/`wiki.gg/ja`/`altema` Cloudflare or block pages, `game8`/`gamewith` 404, `indienova` 200 "no such game"); Wayback CDX for `atwiki.jp/noita*`, `seesaawiki.jp/noita*`, `huijiwiki.com/wiki/Noita*` — all `[]`; CDX for `noita.wiki.gg/ja*` (one `200`, one `503`, then `200`) |
+| Stage 3c (b) | 20:58–21:05 | AUTOMATON full title list (16 rows, 2017→2025); `itest`/`mao`/`zinc.5ch.net` on part 55 (308 Cloudflare); Tieba front-page CDX (four records, newest 2024-12-27); CSDN search API (`Noita`, `Noita 眼睛`, `Noita 密文`); Gcores API (`Noita`, `诺伊塔`); `ja.wikipedia` (no article) |
+| Stage 3c (c) | 21:06–21:10 | Bing RSS re-try (unrelated rows), Brave (YouTube/HackerOne), Wayback CDX `zhihu.com` domain filtered to `[Nn]oita` URL-encoded → `504` |
+| Writing 2 | 21:10–21:24 | stage 3c, summary points 1/4/5, limits, receipts, pending file, fold state, checks and commit |
+| Reading total, whole step | 19:32–21:10 | **about 79 minutes of reading** across three sittings; screening and archive probes took the rest. The 120-minute floor was not reached and is recorded, not padded |

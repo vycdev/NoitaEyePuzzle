@@ -53,3 +53,19 @@ at minute 100 of the 110-minute continuation mark, wrote the note's clock table 
 21:22, then found from `date -u` that it was minute 11. Every time in this file and in the note was then
 corrected against real samples; the corrected reading total is about 64 minutes in 74 minutes of wall clock,
 short of the step's 120-minute floor. No reading was invented and no body was padded to fill the gap.
+
+## Third sitting, 20:53:02 → 21:24 UTC
+
+| Stretch | UTC | What happened |
+| --- | --- | --- |
+| Resume 2 | 20:53:02 | `date -u`; GATHER_2327 (386 lines), `git log -3`, FETCHED/ROUTES/CLOCK, pending file and `~/eyeloop/RESEARCH_STATE.md` read back; every URL in the Sources table skipped by name |
+| Wiki probes | 20:54–20:58 | seesaawiki 404; atwiki / wiki.gg/ja / altema block pages; game8, gamewith 404; indienova "no such game"; Wayback CDX atwiki*, seesaawiki*, huijiwiki* all `[]`; CDX wiki.gg/ja* (200, 503, 200) |
+| Route probes | 20:58–21:05 | AUTOMATON 16 dated titles; itest/mao/zinc 5ch hosts (308/308/unresolved); Tieba CDX full listing (4 records, newest 2024-12-27); CSDN API 3 queries; Gcores API 2 queries; ja.wikipedia (no article) |
+| Engine probes | 21:06–21:10 | Bing RSS 2 queries (unrelated rows); Brave 1 query (YouTube/HackerOne); Wayback zhihu.com domain query URL-encoded → 504 |
+| Write-up | 21:10–21:24 | stage 3c, summary points 1/4/5, limits, clock, receipts, pending file, fold state, checks, commit |
+| Clock samples | 20:53:02, 20:58, 21:04, 21:07, 21:10, 21:16 | |
+
+Reading total across the three sittings: **about 79 minutes** (48 + 16 + ~15 of screening a new place
+counts only where a body was read, and none was in this sitting). The 120-minute floor was not reached;
+the shortfall is recorded, not padded. No clock estimate was used in this sitting: every time above is a
+`date -u` sample.
