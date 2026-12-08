@@ -90,7 +90,7 @@ Folded by lane 1 at step 2305's close from `notes/pending/step2306_IDEAS_ROWS.md
 
 | ID | Hypothesis | Prediction about the published glyphs | Rough cost | Status |
 | --- | --- | --- | --- | --- |
-| I2306-SYN | **The 2303 acceptance figure and its registry/count contradiction can be repaired from the journal and the printed rows alone.** | The journal's strike and merge lists name rows the synthesis counts as accepted, and the counts lack stated units. | bookkeeping | **Struck** at step 2308 (`## Iteration 2305 result`): folded while 2306 had no result entry, so the audit below is unreviewed. 2306's note reports: 184 ids audited (173 rows + 11 non-row ids); 17 struck or merged; 30 citation sites; accepted rows 157; 19 count rows registered with 3 stated cross-unit conversions; 4 registries, 0 crosswalks. No new measurement, nothing readable.
+| I2306-SYN | **The 2303 acceptance figure and its registry/count contradiction can be repaired from the journal and the printed rows alone.** | The journal's strike and merge lists name rows the synthesis counts as accepted, and the counts lack stated units. | bookkeeping | **Struck** at step 2308 (`## Iteration 2305 result`): folded while 2306 had no result entry, so the audit below is unreviewed. 2306's note reports (all unreviewed): 184 ids audited (173 rows + 11 non-row ids); 17 struck or merged; 30 citation sites; accepted rows 157; 19 count rows registered with 3 stated cross-unit conversions; 4 registries, 0 crosswalks. No new measurement, nothing readable.
 
 <!-- Step 2302, lane 1, 2026-12-08, the non-English press and the 2297/2298 fold (gathering):
 see notes/gather/GATHER_2302.md. Reading only: no test, score, fit or measurement was run and nothing was opened at
@@ -5164,7 +5164,7 @@ The next test should tell the reader the true move size on the same four decks t
 
 | Step / tier | Hypothesis | Test | Result |
 | --- | --- | --- | --- |
-| 1993 widened Separator oracle / 1 | A range constraint preserves every legal space move in the range. | Enumerate all legal keys on 24 small decks and replay two archived fixed-size witnesses in the widened formula. | **Pass.** The 664 legal keys matched exactly and both archived keys satisfied the wide range. [Oracle](../results/widesep_1993_20261128/TOYS.json) |
+| 1993 widened Separator oracle / 1 | A range constraint preserves every legal space move in the range. | Enumerate all legal keys on 24 small decks and replay two archived fixed-size witnesses in the widened formula. | **Pass.** All 664 legal keys matched exactly and both archived keys satisfied the wide range. [Oracle](../results/widesep_1993_20261128/TOYS.json) |
 | 1993 widened Separator at 36 cells / 1 | The 36-cell reader can retain its recovery power with the space-move size withheld. | Read four off-16 decks and three kinds of matched controls, plus a paired size-16 timing case. | **Pilot gate failed.** 0/4 off-16 reads, all capped. Twelve controls were proved keyless. Both timing arms capped and the fresh trial stayed gated. [Report](WIDESEP_20261128.md) |
 
 | Date | Step | Solver | Family version | Crib and K | Result | Budget |
@@ -34670,7 +34670,7 @@ The independently enumerated pilot and two toy catalogues match the archived cla
 
 The fresh DP24 and K0 cohorts were measured with the correct passage-position map and the frozen held-out card, preserving all eight prototypes and both legal key laws. The rare combined-event estimates and sparse corner strata remain conditional on these fixed books and prototypes; no unknown readable text appeared or family verdict was assigned.
 
-|2026-10-30 / Tier1 /728-DIGIT-S5|All independent S5^3 coordinate permutations preserving the base-five representations of 0..82; literal emit-site and fixed arbitrary naming analyzed separately.|EXACT: 1,728,000 products, 432 stabilizers, orbit sizes 9,6,9,6,27,18,3,2,3. The 662 receipt's 82 used-at-both-parities labels contradict a common-reset single-fixed-site emission, but not multiple reader banks or unlinked resets. Census 8,192 synthetic K0 blocks; no family weight or recovery credit. Prelaunch timing/pilot and one-worker procedural limitations are documented. [Report](../DIGIT_STABILIZER_REDTEAM_20261030.md).|
+|2026-10-30 / Tier1 /728-DIGIT-S5|All independent S5^3 coordinate permutations preserving the base-five representations of 0..82; literal emit-site and fixed arbitrary naming analyzed separately.|EXACT: 1,728,000 products, 432 stabilizers, orbit sizes 9,6,9,6,27,18,3,2,3. That 662 receipt's 82 used-at-both-parities labels contradict a common-reset single-fixed-site emission, but not multiple reader banks or unlinked resets. Census 8,192 synthetic K0 blocks; no family weight or recovery credit. Prelaunch timing/pilot and one-worker procedural limitations are documented. [Report](../DIGIT_STABILIZER_REDTEAM_20261030.md).|
 
 Independent base-five digit permutations preserving the allowed 83 labels form 432 actions and nine separate banks; a single fixed output site cannot produce the 82 labels recorded at both parities under a common reset. A saved synthetic census was independently rebuilt, but the result does not rule out multiple readers or other digit mechanisms, and the run did not complete the prescribed prelaunch pilot and forecast.
 

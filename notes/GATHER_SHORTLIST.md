@@ -123,7 +123,7 @@ or spacing, 40 min, images deferred). **I2305-5** (c0 as the only remaining per-
 the tail, because the per-panel-selector reading it revises was already falsified once by the one-glyph result
 and the row is a salvage of that family rather than a fresh test of the panels.
 
-**I2306-SYN** is a record repair (the 2303 accepted count is 157, not 173), not a test of the panels; it is on the
+**I2306-SYN** is a record repair (the 2303 accepted count is reported as 157, not 173, and remains unreviewed until 2306 has a journal entry), not a test of the panels; it is on the
 ledger and not on this list.
 
 ## Step 2302 refresh — the 2297 and 2298 folds (December 8, 2026) — superseded at 2305

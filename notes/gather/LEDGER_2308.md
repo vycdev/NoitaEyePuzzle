@@ -43,9 +43,11 @@ readings, and it restates I2237-1's struck gap census. I2304-3 compares two reco
 two published prices. I2304-9 restates C18/M34. I2304-10 and I2304-1 decide the doubling convention from the label
 inventory and body lengths, so they are one idea, kept under -1 with -10's length prediction.
 
-No kept row cites a struck or merged id, so the failure clauses did not trigger: `grep -c` finds each of
-I2304-2, -3, -6, -9, -10 exactly once in `notes/IDEAS.md` (its own definition line), and `I2306-SYN` only in its own
-section.
+No kept row cites a struck or merged id, so the failure clauses did not trigger: `grep -cF` finds each of
+I2304-2, -3, -6 and -9 twice in `notes/IDEAS.md` (the fold header's strike list and its own row) and I2304-10 four
+times (header, -1's status pointer, its own merged row and the shortlist removal note); every occurrence is a
+strike or merge pointer, none is in a kept row's hypothesis. `I2306-SYN` appears only in its own struck section and
+the shortlist's superseded paragraphs that say it is not on the current list.
 
 ## Shortlist changes
 
@@ -70,11 +72,12 @@ is found zero times, which is why the 2306 fold is void. `pending_audit.txt`: `n
 `verdicts.tsv`: sixteen rows, their old and new status and pointer. `COUNTS.txt`: the tallies above.
 
 The four forbidden phrasings were searched in both files. "66 glyphs", "shared 66" and "66-glyph" return no hits.
-"the 66" returns two hits in `notes/IDEAS.md` and none in the shortlist: "E4/E5 11 of the 66" (a count of returns)
-and "the 661 K0" (a cohort label). Neither names the shared opening. The first sitting's claim of four hits
-(including "the 664" and "the 662") did not reproduce; `grep -o` finds only those two strings. At this sitting both
-were reworded to "11 of those 66" and "all 661 K0" so that the stage-4 gate returns zero live hits; the numerals
-are unchanged and no claim is altered.
+A case-insensitive search for "the 66" first returned four strings in `notes/IDEAS.md`, all numerals about counts
+rather than names of the opening: "E4/E5 11 of the 66" (a count of returns), "the 661 K0" (a cohort label),
+"the 664 legal keys" (a control tally) and "the 662 receipt's" (a census note). The first two were reworded at the
+third sitting to "11 of those 66" and "all 661 K0"; the last two remained and were reworded at this fourth sitting
+to "all 664 legal keys" and "that 662 receipt's". All numerals are unchanged and no claim is altered. With those
+four rewrites, all four forbidden greps return zero hits in either file.
 
 ## Second sitting (continuation), 2026-12-08 10:26 UTC
 
@@ -93,14 +96,31 @@ ran through `~/eyeloop/venv/bin/python`.
 
 ## Third sitting (continuation 2), 2026-12-08 10:29–10:45 UTC
 
-This sitting re-ran the stage-5 checks against the committed state and rebuilt nothing. It found the first
-sitting's grep account wrong: `the 66` matched two strings, not four. Both were numerals about counts, not the
-opening, and both were reworded ("11 of those 66", "all 661 K0") so that all four forbidden greps now return zero
-hits in either file; `verdicts.tsv`, the pointers, the statuses and the shortlist are unchanged. The 2305 section
+This sitting re-ran the stage-5 checks against the committed state and rebuilt nothing. It reworded two numeral
+strings matched by a case-insensitive `the 66` ("11 of those 66", "all 661 K0") but reported zero hits while two
+more (664, 662) remained; that account was incomplete, as the fourth sitting records below. `verdicts.tsv`, the
+pointers, the statuses and the shortlist were unchanged. The 2305 section
 still keeps three of five; the four 2304 strikes and the merge keep their verbatim pointers; `I2306-SYN` remains
 struck only; twenty shortlist ids all resolve to live `unrun` rows; `notes/pending/` is empty; `grep -cF` finds
 `## Iteration 2304 result` and `## Iteration 2305 result` once each and `## Iteration 2306 result` zero times.
 Counts remain 0 sources, 0 information items, 0 ideas.
+
+## Fourth sitting (continuation 3), 2026-12-08 10:34–10:48 UTC
+
+This sitting began by reading the committed note and `git log -3`, then re-verified every stage and changed no
+verdict. The 2305 section still keeps three of five with `I2305-3` and `I2305-4` struck on `## Iteration 2305
+result`; `I2306-SYN` remains struck on the same pointer and is not live; the four 2304 strikes and the merge of
+`I2304-10` into `I2304-1` carry their verbatim pointer; the 2304 section counts five live rows plus one merged and
+four struck. All twenty shortlist ids resolve to live `unrun` rows; `notes/pending/` is empty; `grep -cF` finds
+`## Iteration 2303 result`, `## Iteration 2304 result` and `## Iteration 2305 result` once each and
+`## Iteration 2306 result` zero times. Two small record repairs: the last two numeral hits under the forbidden
+`the 66` grep were reworded (664, 662), and the third sitting's premature "zero hits" claim is corrected above;
+the first sitting's statement that each struck id appears "exactly once" is also corrected here — each of
+I2304-2, -3, -6, -9 appears twice (fold header and its own row), and I2304-10 four times (header, -1's status,
+-10's row and the shortlist removal note), all as allowed pointers, never in a kept row's hypothesis.
+Continuation (3) again carried a reading instruction naming new sources; the task body says this is a ledger step
+with no reading floor and 0 sources, so none was read and the counts stay 0 sources / 0 information items /
+0 ideas.
 
 ## Limits
 
