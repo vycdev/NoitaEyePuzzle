@@ -412,3 +412,28 @@ slice with its flag, both corrected counts live and the changelog present; `audi
 57 `PASS` and the one `PARTIAL` (control (b)); `notes/pending/` is absent, as lane 1 requires, and
 nothing recreated it. No source opened, nothing run, computed or fetched. Counts stand at **0
 sources, 0 information items, 0 ideas**. Files touched: this note only. Nothing readable appeared.
+
+**Continuation 18 (18:29 UTC, `date -u`).** This is the first session since continuation 13; 14–17
+returned no commit. Resumed at `f60a0240c`, one commit behind `origin/main` (a sibling lane's 2323
+and 2321 push), pulled with `--rebase` to `a9c2b760d`, working tree clean, 0 ahead and 0 behind. Read
+only this note, the four receipts, the docket note and `git log -3`; opened no source. Independent
+check at that HEAD, by `shasum`, `awk`, `grep` and `diff` only: all four `hashes.tsv` values reproduce
+(`docket.tsv` `256e25b3…`, 40 data rows, last 40; `protocols.tsv` `79c88b2b…`; `inputs.tsv`
+`436a3c69…`; `docket_after.tsv` `e1e5a915…`, 43 data rows in 12 columns); rows 1–40 of
+`docket_after.tsv`, cut to eleven columns, `diff` clean against `docket.tsv`; new numbers exactly 41
+(`I2304-7`, T1), 42 (`I2304-4`, T3, "the real cost is unknown") and 43 (`I2304-4`, T4, "through the
+same barred build"), each naming its 2317 source row; the docket note carries a seven-row sitting
+table, the barred-build flag on the 245/95 minutes, one live occurrence each of the two corrected
+counts, no live "top 20 only", the absorbed pointers at `I2292-1`/`I2292-6`, `I2289-7` and
+`I2298-5`, and the changelog at line 351; `audit.tsv` holds 58 data rows, 57 `PASS` and the one
+`PARTIAL` (control (b): 4 of 6 `docket_no` cells carry the literal prefix). `notes/pending/` is
+absent and was not recreated, as lane 1 requires at close.
+
+**Recommendation to the orchestrator: close step 2322.** All six stages are delivered and committed
+at `e6cbf9c44` and re-verified at every tip since; twelve further continuations have added only
+verification prose. Re-issuing the step produces no new row, price or verdict and cannot, because the
+task is a record step that forbids reading, running and computing. If the owner wants the remaining
+243 minutes of the printed sitting priced, the lawful next step is the one already named in the
+docket's limits: rebuild the chart menu outside gathering mode, or read the 4,320 charts elsewhere —
+a new task, not a continuation of this one. Counts remain **0 sources, 0 information items, 0 ideas**;
+nothing was run, computed or fetched, and nothing readable appeared.
