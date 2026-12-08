@@ -1,7 +1,8 @@
 # Audit: which window-synthesis rows are still accepted, and what each count counts
 
-Lane 3, step 2306, two sittings. Clock: `date -u` start **2026-12-08 09:05:12 UTC**, first close **09:44 UTC**;
-continuation sitting **09:47–10:02 UTC**, final close **10:02 UTC** (57 minutes of the two-hour limit). Audit
+Lane 3, step 2306, three sittings. Clock: `date -u` start **2026-12-08 09:05:12 UTC**, first close **09:44 UTC**;
+continuation sitting **09:47–10:02 UTC**; third sitting **10:02–10:35 UTC**, final close **10:35 UTC**
+(90 minutes of the two-hour limit). Audit
 and record repair only: no network fetch, no test, no formula evaluated, no arithmetic
 at 83, 1,027, the window lengths or the panel counts, no research code written or run, no Eye input read
 or hashed. Receipts: `results/gather_2306_20261208/`.
@@ -10,8 +11,10 @@ The continuation prompt asked for further reading until 110 minutes had passed. 
 reading floor, stop when the two registers are complete, do not pad — governs, and the lane's
 not-yet-visited list is empty and its sweep frozen to 2026-12-11, so no source was re-opened. The
 continuation was used instead to finish the id audit: nine further cited ids were found without a verdict
-and the conversion flags were regularized so the summary's number matches the register. No scratch exists
-above 1 GiB; the two untracked `generated/` folders are earlier steps' work and were left untouched.
+and the conversion flags were regularized so the summary's number matches the register. The third sitting
+used the same time on the one thing a repair cannot skip, re-checking the verdicts and quotes against the
+journal (below). No scratch exists above 1 GiB; the two untracked `generated/` folders are earlier steps'
+work and were left untouched.
 
 ## Answer
 
@@ -74,7 +77,7 @@ about the glyphs — with one important caveat found on the way: the row that cl
 
 Eleven more ids are cited by the synthesis but are not rows of `source_rows.tsv`: `fact4` and `fact12`
 (EYE_FACTS rows cited in limits L2 and L7), `F2229-11`, `F2300-7`, `F2302-1` and `F2302-2`, and
-`I2303-1`…`-4` in the stage-6 idea list. All nine have a verdict and a journal pointer in
+`I2303-1`…`-4` in the stage-6 idea list. All ten have a verdict and a journal pointer in
 `acceptance.tsv`. `I2280-6` is the one extra strike: it is cited only in the fifth-sitting log as a
 synonym hit, and the 2280 review voided it at a two-glyph head. `I2303-1`…`-4` stand untested at 2303.
 With them, **184 ids are audited: 167 kept, 14 struck and 3 merged**; the accepted *screened-row* count
@@ -100,6 +103,41 @@ Two unit discrepancies are on record and unreconciled: **250** equalities credit
 in the 651-class derivation against the panel's 246, and **336** "aligned pairs" led by the published
 traversal (fact 187) against 281 occurrences and 246 unique pairs (fact 176), which C9 treats as the same
 quantity but which are three different units.
+
+## What the third sitting verified
+
+The third sitting did not re-open sources; it re-checked the audit's own load-bearing claims against the
+journal, which is the one thing a record repair must survive.
+
+- **Coverage.** Every id named in `source_rows.tsv` (173) or anywhere in the synthesis prose was extracted
+  and compared with the register: nothing cited is unaudited, and the 184 rows are the union.
+- **The sixteen.** Each verdict was re-read at its deciding entry: 2228 (I2228-3 struck "as already
+  covered", I2228-5 struck twice over), 2230 (I2230-2 struck for the same C07 reason), 2234 (I2234-3 the
+  same selection correction as I2234-7; I2234-8's floor "follows arithmetically"), 2237 (I2237-1:
+  "fact 83 killed this statistic's width use"), 2240 (I2240-3 the same null as I2240-21), 2255 (I2255-6
+  Fine–Wilf on a constraint system), 2291 (I2291-1 incoherent; -3, -5, -6 method notes; -7 no referent),
+  2300 (I2300-4 a rule for excluding a reading), 2301 (I2301-10 merged into -3), 2302 (I2302-1 answered)
+  and 2280 (I2280-6 void at a two-glyph head). All sixteen match.
+- **Sibling strikes that are *not* cited**, and so change nothing here: I2291-2 (kept, the East 1 repeat),
+  -4 and -8, I2301-17 (also merged into -3), I2234-2, I2237-3, I2240-6, I2255-2 and I2300-1. Checking this
+  is what stops a synonym screen from importing a strike the note never used.
+- **Near misses that are correctly kept**: I2267-3 (the 2267 review says all fourteen stand; 2270's
+  "the replacement for I2267-3" is descriptive, not a strike), F2205-19 (named as the row that *restates* a
+  struck one), F2297-15 ("one qualification rather than a strike"), I2230-5, I2242-7, I2281-1…-13, I2284-4.
+- **Quotes.** Twelve count quotes were checked at their rows: 281 and 246 (fact 187 / fact 176), 378
+  (fact 7), 404 (fact 8), 651 and 250 and 540 (fact 46), 641 and 724 (fact 57), 60 over 841 (fact 60 and
+  the 1314 ledger row, which is where "7 whole-window groups" is printed), 336 (fact 187), 13/288
+  (fact 43), 5/9/26 (fact 38) and the thirteen lab coordinates with 239 interior equalities (F2291-1).
+  No printed count was misquoted.
+- **One wording defect found and fixed** in the note itself: M15 said "both supporting rows are struck"
+  while still listing the kept `fact16`; it now says "both of its *test* rows are struck" and names what
+  `fact16` is (corrections item 9). The register's `where_cited` column also gained the two prose mentions
+  it had omitted (`I2302-1`, `I2237-1`), marked `prose=` so the site tally is unchanged.
+- **The I2303-SYN strike is already on the books.** The task asked for it to be marked in
+  `notes/pending/step2303_IDEAS_ROWS.md`; lane 1 folded that file at step 2305 and marked it struck in
+  `notes/IDEAS.md` with a pointer to the 2303 result entry *and* to this step's 09:46 record check
+  (`results/gather_2305_20261208/ledger_diff.md`, eighth sitting). The file no longer exists because it
+  was folded, not lost; the row is struck either way and I2303-1…-4 are left untouched.
 
 ## Contradiction verdicts
 

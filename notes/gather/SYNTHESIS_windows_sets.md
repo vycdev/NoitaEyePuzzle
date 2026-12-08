@@ -125,7 +125,7 @@ struck at 2302 and is listed here only as the excluded row it was screened to be
 | M12 | At cell level the sides barely differ: two disjoint cells, and a ladder from 0.069 to 0.478 to 0.544/0.567 | F2251-19, F2251-20, I2251-2, I2251-4 |
 | M13 | The community closed East/West parity by argument, not by count; our reflection, overlay and half-text screens all returned NOTHING | F2251-38, F2208-116, A82, A28, A49, G08 |
 | M14 | Side-specific structure exists: East 3's partner change, the East/West-only offset excluded, the 19/18-glyph stretches, openings longer than any in-game pair (**unsupported**: its only row, I2300-4, was struck at 2300 as a method note; a fact row stating the same comparison would restore it), plus six named side-specific rows (band order, Waite third wall, Korean East 1, odd-East first-glyph counts, the East 4/5 stereo pair, space-side parity) | F2288-25, F2288-30, fact108, I2300-4 (struck at 2300), F2291-6, I2288-6, I2288-7, I2288-9, I2248-1, I2294-5, I2140-1, I2135-1 |
-| M15 | A two-class split is a finite algebraic test over the 246 pairs — **but both supporting rows are struck**: I2228-3 was struck at 2228 as already covered by the C07 two-colouring (which ran on the c1/body16 transition graph, not on the 246 pairs), and I2230-2 was struck at 2230 for the same reason. The question therefore has no accepted test row; it is neither run nor answered for the 246 pairs | I2228-3 (struck at 2228), I2230-2 (struck at 2230), fact16 |
+| M15 | A two-class split is a finite algebraic test over the 246 pairs — **but both of its test rows are struck**: I2228-3 was struck at 2228 as already covered by the C07 two-colouring (which ran on the c1/body16 transition graph, not on the 246 pairs), and I2230-2 was struck at 2230 for the same reason. fact16 stays and does not rescue the claim: it records that the eighteen literal S3 copy assertions conflict with the right-action family, a rejection of one attempt rather than a test of a two-class split. The question therefore has no accepted test row; it is neither run nor answered for the 246 pairs | I2228-3 (struck at 2228), I2230-2 (struck at 2230), fact16 |
 | M16 | The property cannot supply values: the bank demands consequences and beyond-panel predictions; the lab's reading leaves 570 ambiguities | F2301-2, F2301-4, F2301-20, F2291-25 |
 | M17 | The counting unit is undecided: occurrences or families, pairs or windows, windows or once-written excerpts | I2301-3, I2301-5, I2301-10 (struck at 2301, merged into I2301-3), I2301-14, I2237-4, I2132-5, I2158-1 |
 | M18 | The pair set licenses a pairing, not values — every structural certificate here is value-free by construction (the partial-word/hole-budget form is **unsupported**: I2255-6 was struck at 2255 as a Fine–Wilf application to a constraint system) | I2301-7, F2301-31, I2231-3, I2240-26, I2240-27, I2255-6 (struck at 2255) |
@@ -427,3 +427,14 @@ here. Receipts: `results/gather_2306_20261208/` (`acceptance.tsv`, `counts_units
    the fifth-sitting log names it as a synonym hit, and the log's point — that no property row was added —
    is unaffected. The audit therefore covers 184 ids: 167 kept, 14 struck, 3 merged; the accepted
    screened-row count is still 157.
+9. **M15's wording, corrected in the third sitting.** The row said "both supporting rows are struck" while
+   still listing the kept `fact16`. `fact16` records that the eighteen literal S3 copy assertions conflict
+   with the right-action family — a rejection of one attempt, not a test of a two-class split — so the row
+   now says "both of its *test* rows are struck" and names what `fact16` does. No count changes.
+10. **How "citation site" is counted, and two receipt gaps.** A site is one place in a claim row, a
+   contradiction, a limit or a rank that cites the id *as support*; a re-narration in the stage prose or a
+   second mention on the same line is not a second site. The tally of 29 inside the four sections plus the
+   one stage-7 log mention is reproducible from `acceptance.tsv`'s `where_cited` column, once two prose
+   mentions that column had omitted are recorded there: `I2302-1` in the stage-1 exclusion sentence and
+   `I2237-1` in the stage-2 gap-census sentence. They are not support sites, so they are marked `prose=`
+   and the tally stays 29 + 1.
