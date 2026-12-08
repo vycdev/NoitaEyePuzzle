@@ -1,6 +1,52 @@
 # Gathering shortlist · December 8, 2026
 
-## Step 2305 refresh — the 2301 fold and the opening synthesis (December 8, 2026) — **current**
+## Step 2308 refresh — the ranked twenty after the 2304 and 2305 verdicts (December 8, 2026) — **current**
+
+Rebuilt by lane 1 at step 2308 from live rows only, after `notes/IDEAS.md` was corrected to the 2304 and 2305
+reviews. Ordered by plausibility times cheapness; each row states the cost its own ledger row states, with one line
+on why it stands there. Nothing here is run and none is a plan; gathering mode forbids running any of them.
+
+**Removed by this step.** `I2305-3` and `I2305-4` — struck at `## Iteration 2305 result` (a restatement whose only
+addition is I2294-2's stated cost; a choice of control whose strong form needs barred image reads).
+`I2306-SYN` — struck at `## Iteration 2305 result`; folded while 2306 had no journal entry, so its count is
+unreviewed. `I2304-2`, `I2304-3`, `I2304-6`, `I2304-9` — struck at `## Iteration 2304 result` (contested trigram
+grouping and a struck gap census; a comparison of two recorded lists; bookkeeping on two published prices; a
+restatement of C18/M34). `I2304-10` — merged into `I2304-1` at `## Iteration 2304 result`.
+**Two listing errors corrected:** `I2301-20` was named as entering at the 2305 refresh but the 2301 fold struck it,
+so it leaves; and `I2256-10`, `I2256-11` and `I2256-16` were named as entering but no such rows exist in
+`notes/IDEAS.md`, so they cannot be listed and are recorded as a defect rather than invented as rows.
+
+The twenty below are the current list and every id resolves to a live row in `notes/IDEAS.md`. The older refresh
+sections further down are kept verbatim as the record; they name rows later struck and are not the current list.
+
+1. **I2294-2** — 10 min, four cells. Decides whether positions 2–3 are a header field, which moves where text can start.
+2. **I2294-3** — 15 min, four cells against four repeat sets. The cell before each 28-window is not one of its repeated labels: a designed edge or a coincidence, cheap either way.
+3. **I2305-1** — 20 min, published positions only. Label 5 as a field label or a body letter; a four-cell census that prices I2292-1 directly.
+4. **I2284-4** — 20 min, published positions and counts only. A shared opening as an alphabet run under one declared order, using the run already transcribed.
+5. **I2283-1** — 20 min, published positions only. A constant head can be a check only if nothing in it must differ between bodies; tests the check reading with no key.
+6. **I2278-5** — 25 min, positions only. The cheapest form of the head reading: is the slot after the greeting the most variable one, as a relation slot is.
+7. **I2246-1** — 25 min, naming-free. One shared value between two letter-moves kills every Latin-square description at once.
+8. **I2246-15** — 25–30 min, naming-free. Exactly one fixed label and one shared cycle type, or the whole diagonally-cyclic family dies.
+9. **I2295-4** — 30 min, shuffled pool. The gap histogram separates an adjacency-only rule from a window rule, and needs no key.
+10. **I2278-3** — 30 min, positions and types only. Type diversity should jump at the first split if that split is a document edge.
+11. **I2305-2** — 30 min once a candidate list is frozen. If the wall is a carried inscription, a crib starts at position 2 with no leading gap.
+12. **I2259-8** — 30 min, bookkeeping. These makers avoid inventing languages, so a crib would be a sentence rather than a table.
+13. **I2305-5** — 40 min, with a c0-label shuffle control. Label 66 identical in all nine leaves c0 as the only per-panel selector, and this tests it with a control.
+14. **I2256-1** — 45 min, descriptive. A mark pool skews and a script stays flat, so the shape-frequency profile is a system fingerprint.
+15. **I2280-7** — 45 min, positions only. A check covers a declared subset: an exact relation on a named subset that fails after relabelling.
+16. **I2292-2** — under 1 h, one positional pass. The labels flanking the head should be ones occurring nowhere else if the head is a boundary.
+17. **I2298-8** — unpriced; about 1 h by this step's estimate. Edge-pair mutual information at the splits against a null keeping both marginals, the sharpest split test.
+18. **I2301-9** — 1 h, positions only. Successor dependence of the first label against a within-body shuffle, the sharpest form of the head question.
+19. **I2292-6** — 1 h, one label-frequency count plus a partner-pair check. Rotation versus lazy habit, read off the head label's rate.
+20. **I2292-1** — 1 h for the positional pass, images deferred. The head as a fixed table entry with a reserved class; it waits on I2305-1's census.
+
+**Tail (live, not ranked in the twenty):** I2301-2, I2277-10, I2278-1, I2274-20, I2259-3, I2259-19, I2259-1,
+I2259-2, I2259-15, I2298-4, I2298-6, I2297-4, I2294-6, I2301-3, I2301-4, I2301-5, I2301-6, I2301-7, I2301-8,
+I2301-12, I2301-13, I2301-14, I2301-16, I2301-18, I2301-19, I2303-1, I2303-3, I2303-4, I2304-4, I2304-5,
+I2304-7, I2304-8, I2247-6, I2295-3, I2281-2, I2285-1, I2292-9, I2285-2, I2281-5, I2281-1.
+Each waits on a cost, a dependency or a missing handle; none is struck.
+
+## Step 2305 refresh — the 2301 fold and the opening synthesis (December 8, 2026) — superseded at 2308
 
 Refreshed by lane 1 at the 2305 synthesis. Fourteen 2301 rows enter the ledger and are eligible; six 2301 rows and
 **I2302-1** are struck (**I2302-1 dropped below**). Nothing here is run and none is a plan.
@@ -39,7 +85,7 @@ Waiting in the tail from the 2301 fold, one line each on why:
 
 **Tail:** unchanged from 2302 apart from the struck rows above.
 
-## Step 2305 refresh, part 2 — the 2303 and 2304 folds, and the eighth sitting (December 8, 2026) — **current**
+## Step 2305 refresh, part 2 — the 2303 and 2304 folds, and the eighth sitting (December 8, 2026) — superseded at 2308
 
 Refreshed by lane 1 in the same step, after the 2305 session's first refresh. Fourteen more rows enter the
 ledger and are eligible: **I2303-1…-4** (the window and East/West synthesis; I2303-SYN is struck on 2306's
@@ -62,7 +108,7 @@ crib would be a sentence, 30 min, 2/h), **I2259-3** (placement-hiding and substi
 bounded punctuation-bearing inventory matching a natural alphabet, 1–2 h, 0.7/h) and **I2259-15** (the key
 lives in the environment, not in text, 1–2 h, 0.7/h). None displaces the top three. The test count is now 138.
 
-## Step 2305 refresh, part 3 — this step's own five rows and 2306's record row (December 8, 2026) — **current**
+## Step 2305 refresh, part 3 — this step's own five rows and 2306's record row (December 8, 2026) — superseded at 2308
 
 Refreshed by lane 1 at 2305's close, on the folds of `step2305_IDEAS_ROWS.md` (five rows, all kept) and
 `step2306_IDEAS_ROWS.md` (one record row, kept). Six rows enter the ledger and are eligible; **I2303-SYN** is

@@ -1,0 +1,36 @@
+Step 2308 counts, 2026-12-08
+sources: 0
+information items: 0
+ideas: 0
+
+Rows whose status changed (7 struck, 1 merged):
+  struck I2305-3, I2305-4     (pointer: ## Iteration 2305 result)
+  struck I2306-SYN            (pointer: ## Iteration 2305 result; fold void)
+  struck I2304-2, -3, -6, -9  (pointer: ## Iteration 2304 result)
+  merged I2304-10 into I2304-1 (pointer: ## Iteration 2304 result)
+Rows amended without a status change: I2304-1 (carries -10's length prediction).
+
+Section status tallies as now written in notes/IDEAS.md
+  Step 2305 fold: 5 rows = 3 live (I2305-1, -2, -5) + 2 struck (I2305-3, -4)
+  Step 2306 fold: 1 row  = 1 struck (I2306-SYN)
+  Step 2304 fold: 10 rows = 5 live (I2304-1 as merged, -4, -5, -7, -8) + 1 merged (I2304-10) + 4 struck (-2, -3, -6, -9)
+
+Journal headings used as pointers, grep -cF in /Users/vycdev/eyeloop/journal.md
+  ## Iteration 2303 result  1
+  ## Iteration 2304 result  1
+  ## Iteration 2305 result  1
+
+Shortlist
+  before: 20 ranked entries at the 2299/2302 refresh plus 2305 addenda (state in shortlist_before.tsv)
+  after: 20 ranked entries, all live in notes/IDEAS.md (shortlist_after.tsv)
+  removed: I2305-3, I2305-4, I2306-SYN, I2304-2, I2304-3, I2304-6, I2304-9 (struck), I2304-10 (merged)
+  de-listed as listing errors: I2301-20 (struck at 2301), I2256-10 / I2256-11 / I2256-16 (no such rows)
+
+Forbidden-opening phrase greps (case-insensitive) over notes/IDEAS.md and notes/GATHER_SHORTLIST.md
+  "66 glyphs"   0 hits
+  "shared 66"   0 hits
+  "66-glyph"    0 hits
+  "the 66"      4 hits in notes/IDEAS.md, 0 in the shortlist; all four are other numerals, quoted in the note,
+                none names the shared opening, so none was reworded.
+
+notes/pending/: empty (0 entries).

@@ -1,0 +1,86 @@
+# Ledger repair, step 2308 (lane 1), 2026-12-08
+
+Five-line summary.
+
+1. Applied both outstanding verdicts to `notes/IDEAS.md`: the 2305 review struck `I2305-3` and `I2305-4` and kept
+   `I2305-1`, `-2` and `-5`; the 2304 review struck `I2304-2`, `-3`, `-6` and `-9` and merged `I2304-10` into `I2304-1`.
+2. Voided 2305's premature fold of `I2306-SYN`, a record row taken from a step that has no journal entry, so the
+   "157 of 173 accepted" figure it carried is now marked provisional rather than a verdict.
+3. Eight rows changed status — seven struck, one merged — plus one row amended to carry the merged prediction;
+   nothing else in the ledger was touched and no row's claim was re-litigated.
+4. Rebuilt `notes/GATHER_SHORTLIST.md` to twenty live rows ordered by plausibility times cheapness, and de-listed
+   three ids that were struck (`I2301-20`) or never existed as rows (`I2256-10`, `-11`, `-16`).
+5. Counted 0 sources, 0 information items and 0 ideas; nothing was read, fetched, run or evaluated, and no test was
+   proposed.
+
+## Verdict table
+
+| ID | Old status | New status | Pointer |
+| --- | --- | --- | --- |
+| I2305-1 | unrun | unrun, kept | `## Iteration 2305 result` |
+| I2305-2 | unrun | unrun, kept | `## Iteration 2305 result` |
+| I2305-3 | unrun | **struck** | `## Iteration 2305 result` |
+| I2305-4 | unrun | **struck** | `## Iteration 2305 result` |
+| I2305-5 | unrun | unrun, kept | `## Iteration 2305 result` |
+| I2306-SYN | kept (record defect) | **struck** (fold void) | `## Iteration 2305 result` |
+| I2304-1 | unrun | unrun, merged with I2304-10 | `## Iteration 2304 result` |
+| I2304-2 | unrun | **struck** | `## Iteration 2304 result` |
+| I2304-3 | unrun | **struck** | `## Iteration 2304 result` |
+| I2304-4 | unrun | unrun, kept | `## Iteration 2304 result` |
+| I2304-5 | unrun | unrun, kept | `## Iteration 2304 result` |
+| I2304-6 | unrun | **struck** | `## Iteration 2304 result` |
+| I2304-7 | unrun | unrun, kept | `## Iteration 2304 result` |
+| I2304-8 | unrun | unrun, kept | `## Iteration 2304 result` |
+| I2304-9 | unrun | **struck** | `## Iteration 2304 result` |
+| I2304-10 | unrun | **merged** into I2304-1 | `## Iteration 2304 result` |
+
+Reasons, in the reviewers' own terms. I2305-3 restates the two competing rows at cells 2–3 and adds only that the
+test is cheap, which is I2294-2's own stated cost. I2305-4 names a choice of control, which is a method note, and its
+strongest form needs image reads, which are barred. I2306-SYN was folded while its step had no result entry; the
+standing rule forbids that, and a record-repair row of the same shape was struck at 2303 (`I2303-SYN`); 2306's own
+review may restore it. I2304-2 depends on the contested trigram grouping and reverses its prediction between the two
+readings, and it restates I2237-1's struck gap census. I2304-3 compares two recorded lists. I2304-6 is bookkeeping on
+two published prices. I2304-9 restates C18/M34. I2304-10 and I2304-1 decide the doubling convention from the label
+inventory and body lengths, so they are one idea, kept under -1 with -10's length prediction.
+
+No kept row cites a struck or merged id, so the failure clauses did not trigger: `grep -c` finds each of
+I2304-2, -3, -6, -9, -10 exactly once in `notes/IDEAS.md` (its own definition line), and `I2306-SYN` only in its own
+section.
+
+## Shortlist changes
+
+Removed from the ranking: `I2305-3` and `I2305-4` (struck at `## Iteration 2305 result`); `I2306-SYN` (struck, same
+pointer); `I2304-2`, `I2304-3`, `I2304-6`, `I2304-9` (struck at `## Iteration 2304 result`); `I2304-10` (merged into
+`I2304-1`). De-listed as listing errors: `I2301-20`, named as entering at the 2305 refresh but struck by the 2301
+fold; and `I2256-10`, `I2256-11`, `I2256-16`, named as entering at the 2305 refresh but absent from
+`notes/IDEAS.md` as rows — neither step invented them here.
+
+The new twenty, cheapest first within plausibility: I2294-2 (10 min), I2294-3 (15 min), I2305-1 (20 min), I2284-4
+(20 min), I2283-1 (20 min), I2278-5 (25 min), I2246-1 (25 min), I2246-15 (25–30 min), I2295-4 (30 min), I2278-3
+(30 min), I2305-2 (30 min once a crib list exists), I2259-8 (30 min), I2305-5 (40 min), I2256-1 (45 min), I2280-7
+(45 min), I2292-2 (under 1 h), I2298-8 (unpriced, about 1 h by estimate), I2301-9 (1 h), I2292-6 (1 h), I2292-1
+(1 h, images deferred). Every id resolves to a live `unrun` row; the check is in `shortlist_after.tsv` and the
+pre-change state in `shortlist_before.tsv`. Forty live rows wait in the tail named at the end of the new section.
+
+## Audit
+
+Receipts under `results/gather_2308_20261208/`. `pointer_audit.tsv`: each of `## Iteration 2304 result` and
+`## Iteration 2305 result` is found exactly once by `grep -cF` in `~/eyeloop/journal.md`; `## Iteration 2306 result`
+is found zero times, which is why the 2306 fold is void. `pending_audit.txt`: `notes/pending/` is empty (0 entries).
+`verdicts.tsv`: sixteen rows, their old and new status and pointer. `COUNTS.txt`: the tallies above.
+
+The four forbidden phrasings were searched in both files. "66 glyphs", "shared 66" and "66-glyph" return no hits.
+"the 66" returns four hits in `notes/IDEAS.md` and none in the shortlist, and all four are other numerals: "The 664
+legal keys matched exactly" (a 1993 separator test), "E4/E5 11 of the 66" (a count of returns in a 575 attribution
+line), "the 661 K0" (a cohort name) and "the 662 receipt's" (a receipt number). None names the shared opening, and
+rewording them would falsify unrelated arithmetic records, so none was reworded; no live text calls the opening
+"66 glyphs" or similar.
+
+## Limits
+
+Nothing was read, fetched, downloaded, run or evaluated. No source was opened, no note of another lane was edited,
+no test was proposed or started, and no count on the eyes was taken. No arithmetic was done at 83, 1,027, the window
+lengths or the panel counts. The only tools used were grep, sort and wc over files already in this clone and the
+journal, plus `ls` for the pending folder. The verdicts are the reviewers' own; this step formed no opinion on any
+row and reviewed neither 2306 nor any other step. The ledger still carries the struck rows and their text as
+history, and the older shortlist refreshes are preserved verbatim below the new section.
