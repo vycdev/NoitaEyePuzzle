@@ -1,6 +1,6 @@
 # Gather 2295 — the unread volumes: repeated passages, 80–100-label statistics, and how adjacent repeats are suppressed
 
-Lane 2, step 2295, 2026-12-08 01:23 → 02:5x UTC, resumed 02:28 → 02:5x UTC
+Lane 2, step 2295, 2026-12-08 01:23 → 02:5x UTC, resumed 02:28 → 02:47 UTC, resumed again 02:47 → 03:13 UTC
 (clock checkpoints in `results/gather_2295_20261208/CHECKPOINTS.txt`). Mode: **gathering only**. No test, count, formula, fit or
 arithmetic was run at the cipher's own scale; no synthetic packet was generated; nothing was fitted to the
 eyes. Every number below is quoted from its source and used only as the source uses it. Nothing readable
@@ -16,11 +16,18 @@ on passage alignment. (b) The volumes carry real 80–100-label numbers — 85 l
 101–219 symbol types in ten syllabic ciphers, 1–5 homophones per letter in three Dutch keys — but **no
 treatment of a pool whose label counts are near-uniform**, which is the eyes' one statistical handle; the
 reference those volumes cite for it, read in the second session, shows why — a flat pool is the *definition* of
-a perfect homophonic cipher, so the field works entirely on n-grams of order two and above (F2295-26). (c) Adjacent-repeat suppression is documented twice over and in opposite directions:
+a perfect homophonic cipher, so the field works entirely on n-grams of order two and above (F2295-26); and the
+field's own attack, read first-hand in the third session, states its ceiling as a *count* rather than a length —
+at 100 or more symbols "our results are likely to be poor, regardless of … length" — while at 65 symbols it
+succeeds only when the model is the maker's own prose (F2295-30, -31). The one real 81–100-label family is
+described from the maker's side as uniform 3–4 codes per letter "regardless of the letters frequency"
+(F2295-32), so its counts are compressed tiers, not a flat pool. (c) Adjacent-repeat suppression is documented several times over, and in opposite directions:
 three 16th-century cipher keys give doubled letters a *dedicated single code*, one 1629 key hides them behind
 mutes, and one authenticated 1689 ciphertext/plaintext pair writes a doubled letter as a *doubled* code. So
 the eyes' no-adjacent-repeat property is a convention marker, not a property of homophonic ciphers as such, and
-a 1969 ciphertext shows the same kind of maker suppressing repeats across a whole window rather than at the pair.
+a 1969 ciphertext shows the same kind of maker suppressing repeats across a whole window rather than at the pair,
+and a 2014 challenge sheet for the one real 81–100-label family records the simplest cause of all: codes can be
+chosen *sequentially* within a letter's column, which suppresses every adjacent repeat without any device.
 
 ---
 
@@ -447,6 +454,73 @@ volumes still carries no 2026 file. Every one of these is a refusal, not a body.
 
 ---
 
+### Stage 6, continued again in the third session (02:47 → 03:13 UTC)
+
+The continuation order was: the places named but not opened, then this lane's not-yet-visited list, then the
+references. `RESEARCH_STATE.md` says lane 2's territory is read out after this step, so the only named place left
+was the one the note's own last line proposed — the field's homophonic-cryptanalysis literature at 80–100 labels,
+and the DECODE key entries. The DECODE route first: `decode.mozgan.me` now serves an expired certificate and
+redirects to a parked domain (02:49); the public search at `de-crypt.org/decrypt-web/RecordsSearch` returns 200
+but is a form that posts to `/decrypt-web/RecordsList`, and no record-detail URL pattern is discoverable from
+it (`/decrypt-web/Record?id=1120` → 404, 02:53; `decode.ut.ee`, `decode.histocrypt.eu` and
+`decode.histocrypt.org` do not resolve). So the key entries stay unread and are a dated refusal, not a
+body: the 1547/1591/1592 doubling-code question is still open on the originals.
+
+**S2295-32 — Dhavare, Low & Stamp, *Efficient Cryptanalysis of Homophonic Substitution Ciphers*, Cryptologia
+37(3):250–281 (2013), author copy in full.** This is the paper whose 1,000-letter success curve Kopal 2019
+quoted second-hand; read first-hand it says three things the four HistoCrypt volumes do not, and all three bear
+on handle (b). First, the attacker's *worst-case prior* is an explicit flattener: "We begin by, in a sense,
+assuming the worst case. Specifically, we assume that the mapping of letters to ciphertext symbols was chosen to
+flatten the ciphertext statistics as much as possible. That is, we assume that about 12 % of the symbols
+correspond to E, while the letter T corresponds to about 9 % of the symbols, and so on. In addition, we assume
+that at least one symbol corresponds to each letter of the alphabet." Table 7 prints that starting allocation for
+n = 26 … 95 — at 85 symbols E 11, T 8, A 7, O 7, I 6, N 6, S 5, H 5, R 5, D 3, L 3, then 2s, then 1s for the
+rare letters; at 95, E 12, T 9, A 8, O 7, I 7, N 7. Second, the outer hill climb recovers that allocation well
+enough that giving it the true one changes little ("Including the outer hill climb layer gives similar results to
+Case 2 … in effect, Case 2 assumes the optimal output from the outer hill climb layer"), so for this attack the
+allocation is not the binding ingredient — the label count is. Third, the count statement is blunt and is the
+sentence this reading was looking for: "for homophonic substitutions with 100 or more cipher symbols, our results
+are likely to be poor, regardless of the size of the length of the ciphertext message."
+
+Its measured envelope: "more than 1000 homophonic substitution test cases", ciphertext lengths "from 300 to 10,000 characters", "cipher alphabet sizes … from 27 to 100", 1–100 initial starts, with 80 % recovery called the point where "it is easy to manually recover the correct plaintext and key". The solved Zodiac-408 and the failed Z340 are both re-run here, and the failure at 63 symbols / 340 characters is explicit (the putative plaintexts printed are word salad with a few real fragments). The keyspace arithmetic in §2.2 is the label-set count: the key space is bounded by 26^n, so n = 100 symbols needs some 9.2×10^127 years exhaustive at a million keys a second, while a 62-symbol cipher needs 1.59×10^74.
+
+**S2295-33, from the same body, is the one case in this whole reading where a salad became a solution by changing the corpus and nothing else.** §6.3 applies the attack to the MysteryTwister Zodiac challenge, "340 character[s], with 65 distinct symbols … designed to mimic the Zodiac 340 cipher". With English digrams in the target matrix the output is salad ("orevcochinnoasabe xdeteoghetrytieje …"); with the E matrix replaced by "the digram statistics of the Zodiac 408 plaintext … since the Zodiac 408 is known to be the Zodiac's writing, this might better model the underlying plaintext", the very same search prints text that is nearly readable and "we can complete the solution manually". So at the eyes' scale of label count the attack is not hopeless — it is corpus-bound, and the corpus that works is the maker's own prose, not the language at large.
+
+**S2295-33 — Sanguino, *Spanish Strip Cipher – Part 2* (MysteryTwister C3 challenge statement,
+MTC3-SSC-02, March 2014), read in full (10 pp.); Part 1 is the same explanatory text with a different
+ciphertext.** This is the challenge sheet written by the author of the Spanish Strip solver line, and it
+documents the one real cipher family in the eyes' label band from the *maker's* side rather than the attacker's.
+Three facts, none of them in the HistoCrypt volumes. (i) **Its allocation is deliberately uniform, not
+proportional**: the sheet first states the textbook expectation — "Normally, the number of homophones in a column
+is related with the frequency of a plaintext letter … the column assigned to the letter E should contain more
+homophones than the column assigned to the letter N" — and then the fact that matters: "Contradictorily, in the
+original variant of SSC a column contains 3 or 4 homophones, regardless of the letters frequency." (ii) **The
+codes are a scrambled pool**: "The homophones table contains 99 numbers in the range of 01-99 that have been
+randomly entered in the table", so the numeric order of the labels carries no letter order at all — the opposite
+of the d'Avaux alphabetical codes (F2295-14) and of the 1637 house band (F2295-5). (iii) **Choice within a column
+is free**: "The selection of one of these homophones can be performed either sequentially or randomly", and in the
+challenge itself "the homophones were selected randomly during the encryption". The family also carries a random
+alphabet, a keyword and an "initial position that is used to shift the random alphabet", so the same plaintext
+letter can sit in different columns as the stream advances.
+
+The consequence for the record is a qualification of I2295-1, not a new idea. A 3–4-per-column uniform allocation
+is a *third* documented route beside proportional allocation (1637, and Dhavare's assumed worst case) and even
+allocation with a usage tally (1649): under it the per-label expected count is the letter's frequency divided by
+3 or 4, so the label histogram is *tiered by letter frequency but compressed*, not flat and not proportional to
+the text. So the eyes' near-flat counts are not explained by the Spanish Strip style, and the two mechanisms that
+do produce flatness remain the proportional allocation (I2295-1's first route) and the 1649 even-allocation plus
+tally (its second).
+
+**And the same sheet documents the third mechanism for handle (c).** "The selection of one of these homophones can
+be performed either sequentially or randomly" — and the sequential option is a complete explanation of an absent
+adjacent repeat needing no mute, no repetition sign and no orthographic double-dropping: a writer who cycles
+through a column's 3–4 codes never writes the same code twice in a row, so a doubled plaintext letter is written
+as two *different* labels, and a ciphertext with every column holding two or more codes can have no adjacent
+equal labels anywhere. Recorded as F2295-33, because it is a different claim from the allocation fact and it is
+the only mechanism in this whole reading that produces the eyes' property from *selection order* alone.
+
+---
+
 ## What the unread volumes establish, handle by handle
 
 ### (a) Aligning repeated passages when the alphabet or key is unknown
@@ -577,6 +651,29 @@ volumes still carries no 2026 file. Every one of these is a refusal, not a body.
    the published success rate falls from ~100 % at 28 homophones to ~40–45 % at 55–65. That is the closest
    published measurement to the eyes' label count, and its precondition — a known multiplicity per letter — is
    exactly what an unknown pool does not supply.
+9. **The ceiling that matters is the label count, and above about a hundred labels the field's best algorithm is
+   expected to fail at any length (F2295-30).** The published attack's measured envelope is 300–10,000 characters
+   at 27–100 symbols over more than a thousand synthetic cases, and its own verdict is that at 100 or more symbols
+   "our results are likely to be poor, regardless of the size of the length". Its worst-case prior is a flattener
+   (about 12 % of the symbols to E), and its outer hill climb recovers that allocation well enough that being given
+   the true one changes little — so at a fixed label count, neither length nor allocation is the blocker. For a
+   pool of the eyes' size this is the one number in the whole reading that is neither a length rule nor a corpus
+   rule: the attack is inside its operable band, and the band's failure edge is only ~17 labels away.
+10. **At the eyes' label count the published attack is not hopeless but *corpus-bound* (F2295-31).** The same
+    search on a 340-character, 65-symbol challenge prints salad under English digrams and near-readable text under
+    the digrams of the maker's own 408-character message, enough to "complete the solution manually"; the Z340
+    attempt beside it fails and prints salad. So the published envelope at 83 labels is: unsolvable on a general
+    corpus, solvable when the model is the writer's own prose. That is a requirement a nine-message corpus cannot
+    meet from inside itself — it needs the makers' other writing, which is document-side and was not part of this
+    step's reading.
+11. **The eyes' 81–100-label band has a real member described from the maker's side, and its allocation is uniform
+    by design, not proportional (F2295-32).** The Spanish Strip's original variant gives "3 or 4 homophones,
+    regardless of the letters frequency", with 99 codes "randomly entered in the table", free choice inside a
+    column, and a full key of keyword + random alphabet + initial shift. That is a third allocation style beside
+    proportional (1637, Dhavare's worst case) and even-plus-tally (1649). Its counts are compressed-frequency
+    tiers, not flat, so this family does not produce a pool like the eyes'; and because its codes are a scrambled
+    pool, nothing about the label's numeric order carries letter information — which is the exact opposite of the
+    ordered-code footholds that read the Nevers, d'Avaux and 1637 documents.
 
 ### (c) How adjacent repeats are suppressed
 
@@ -600,7 +697,13 @@ volumes still carries no 2026 file. Every one of these is a refusal, not a body.
    and the Vatican study records the same practice. So a text with no adjacent repeats need not have a mute
    class, a doubling code or any cipher rule at all — the orthography can have removed the doubles.
 
-7. **Suppression can be *windowed*, not only adjacent (second session).** Z340 shows "an unusual absence of
+7. **And it can be a matter of *selection order* with no device at all (third session).** A writer with 3–4
+   codes per letter who takes them "sequentially" (F2295-33), cycling through the column, never writes the same
+   code twice in a row; with every column holding two or more codes, no adjacent equal labels can appear
+   anywhere. So the property can be produced by choosing among codes the maker already had, which is why it
+   carries no information about pool size, allocation or orthography.
+
+8. **Suppression can be *windowed*, not only adjacent (second session).** Z340 shows "an unusual absence of
    repetitions of symbols appearing within the same horizontal window of length 17", with nine rows holding no
    repeated symbol at all, a departure the solvers found "statistically significant compared to random
    scrambles" and read as a "purposeful process" implying normal horizontal assignment order (F2295-28). So the
@@ -653,6 +756,10 @@ counter-case that shows a maker may simply write the double twice.
 | S2295-29 | Leierzopf, *Evaluating Deep Learning Techniques for Known-Plaintext Attacks on the Complete Columnar Transposition Cipher*, HistoCrypt 2022, <https://ecp.ep.liu.se/index.php/histocrypt/article/view/394> (9 pp.) | abstract, §4 (the five length settings), Tables 1–2 | 2022-06; read 2026-12-08 | read; no item (one sentence added to the (a) requirements) |
 | S2295-30 | Oranchak, Blake & Van Eycke, *The Solution of the Zodiac Killer's 340-Character Cipher*, arXiv:2403.17350v1, <https://arxiv.org/abs/2403.17350> | abstract, §1.4, §5.2–5.5 (multiplicity, the period-19 statistic, the crib) | 2024-03-26; read 2026-12-08 | ▲ (feeds F2295-28, I2295-4) |
 | S2295-31 | Lasry, *Deciphering a Letter from the French Wars of Religion*, HistoCrypt 2022, <https://ecp.ep.liu.se/index.php/histocrypt/article/view/402> (6 pp.) | §1–2 in full | 2022-06; read 2026-12-08 | ▲ (feeds F2295-29) |
+| S2295-32 | Dhavare, Low & Stamp, *Efficient Cryptanalysis of Homophonic Substitution Ciphers*, Cryptologia 37(3):250–281, author copy <https://www.cs.sjsu.edu/faculty/stamp/RUA/homophonic.pdf> (DOI of record <https://doi.org/10.1080/01611194.2013.797041>) | §2.2–2.4, §4.2–4.3, §5.1–5.4, §6.1–6.3, §7 | 2013-07-08 (preprint 2012-01-24); read 2026-12-08 | ▲ (feeds F2295-30, -31) |
+| S2295-33 | Sanguino, *Spanish Strip Cipher – Part 2* (MysteryTwister C3 challenge statement, MTC3-SSC-02), <https://mysterytwister.org/media/challenges/pdf/mtc3-sanguino-02-SSC-02-en.pdf> (Part 1: `mtc3-sanguino-01-SSC-01-en.pdf`, same text) | all 10 pp. (encryption, the six hints) | 2014-03-10; read 2026-12-08 | ▲ (feeds F2295-32) |
+| R2295-7 | `decode.mozgan.me` (and `www.mozgan.me/decode/`), the DECODE database's former address | — | 2026-12-08 02:49 | route; **expired certificate**, 302 to a parked domain |
+| R2295-8 | `de-crypt.org/decrypt-web/RecordsSearch`; `de-crypt.org/decrypt-web/Record?id=1120`; `decode.ut.ee`, `decode.histocrypt.eu`, `decode.histocrypt.org` | — | 2026-12-08 02:49–02:53 | route; 200 search form that posts to `/decrypt-web/RecordsList`, no discoverable record-detail path (404 on the id form); the other hosts do not resolve |
 | R2295-1 | CORE v3 outputs API, `/v3/outputs/758311610` | — | 2026-12-08 | route; metadata + two OA locations |
 | R2295-2 | `urn.kb.se` → `su.diva-portal.org` record; `FULLTEXT01.pdf`; DiVA OAI-PMH | — | 2026-12-08 | route; Anubis challenge / 404 / noRecordsMatch |
 | R2295-3 | `dspace.ut.ee/server/api/core/bitstreams/…/content`; OpenAlex `locations`; Unpaywall; BASE search API; CORE `/download` | — | 2026-12-08 | route; timeout / same URL / 404 / IP-denied / Cloudflare |
@@ -703,19 +810,27 @@ the ambiguity numbers, which are the paper's own reported results.
 | F2295-24 | S2295-13 | **A rolling-alphabet stream can carry unenciphered code words alongside it.** In the Florentine cipher "the nomenclator enabled the rapid insertion of keywords that, while not encrypted through the polyalphabetic system, introduced both an alternative method of encryption and a definition"; so "in certain passages of text encoded with the polyalphabetic cipher, some words appeared that were not encrypted in the same way". A position-by-position alignment across such a passage therefore breaks wherever a code word is inserted. |
 | F2295-25 | S2295-21 | **A big corpus of short messages does not substitute for knowing the system.** One collector catalogued "over 3700 encrypted newspaper advertisements" from *Le Figaro* 1875–1897, of which "over 2300 solved" messages used "almost 90 different crypto systems" and "over 1400" remain unsolved. The decisive case for a nine-message corpus is a **single series of at least 147 advertisements** (29 May 1887 – 7 May 1890), evidently by one hand, of which the authors write: "To our regret, we have no idea how such a cryptogram can be deciphered." Quantity did not help where the system was unknown; a message with "no other message of this kind" known is called hard precisely for its isolation. |
 | F2295-26 | S2295-26, S2295-27 | **A flat label histogram is the *definition* of a perfect homophonic cipher; the field reads such texts only with n > 1 statistics and only where a per-letter multiplicity is supplied.** "A homophonic substitution cipher tries to eliminate … the possibility to analyze the ciphertext using simple language statistics. To do so, it flattens the frequencies of single letters, thus, in the perfect case, the ciphertext letters are uniformly distributed"; and "All mentioned papers make use of n-gram statistics wit[h] n > 1 as the homophonic substitution only flattens the 1-grams." Consequences for the eyes: no unigram statistic (frequency test, single-label IC, a "vowel/consonant" tier split) can be evidence for or against a reading of a perfect pool, and the information sits in n > 1 structure plus the allocation. The same paper supplies the nearest real 80–100-label cipher and its measured limits: the **Spanish Strip Cipher** has "27 · 3 = 81 … and 100" homophones (27 letters × 3–5, digit pairs 00–99); Sanguino et al. read 201-letter strips at "a success rate of ~ 90 %" but open with "homophones-table analysis"; Dhavare et al. at 1,000 letters fall from "about 100 %" at 28 homophones to "about 78 %" at 35 and 45, "about 40 %" at 55 and "about 45 %" at 65; Kopal's analyzer takes Zodiac-408 fully automatically, yet a 340-letter 65-homophone test cipher defeated ZKDecrypto and "even difficult (e.g. 81 homophones, 500 letters ciphertext)" texts needed hand-locked plaintext. Bookkeeping that makes the field's silence about flat pools explicable: DECODE holds "about 600 encrypted documents of which 22 also have an uploaded solution", and "about 480" are assumed homophonic only because they carry more than 26 symbol types. The cautionary counter-case is the Poor Clares plate: 81 symbols in a 9×9 arrangement whose order *is* significant admits "≈2232" sequences (the PDF's superscripts flatten to 2^232 in the text layer; likewise 2^285 above), and its beam search returns ordered anagrams "within a few minutes" whose "textual quality … is not good" — Latin-looking salad ending in Agy/Bagy/Frigy — so a structured pool of this size can be "solved" into several corpora and still mean nothing. |
-| F2295-29 | S2295-31 | **The nearest solved ciphertext to the eyes' label count: 86 distinct symbols over 858 characters, read only with 5-grams, a century-matched corpus and a homophone-per-letter ceiling.** The 1580s League letter carries "a total of 858 symbols, with 86 unique distinct symbols", and the author's own account of the attack is a ladder of failures and prior requirements: the standard tool "did not yield any success" on trigrams because the text is "relatively short" and the symbol count "relatively high"; adapting it to 5-grams gave "some partial results … but this was not enough"; only with a corpus of historical French books from Gutenberg, "and some manual processing", did "the majority of the enciphered text" become "mostly readable". The solver is also *given* a ceiling — "To ensure that the key is well balanced in terms of distribution of homophone assignments, a certain maximum number of homophones per regular element is specified when running the algorithm" — which is the third independent statement in this reading that a homophone-count prior is an input, not an output (with F2295-1's maximum per vowel/consonant and F2295-6's initial multiplicity). For a nine-message corpus this is the closest published scale match on both axes at once: an 86-symbol pool of the eyes' size, at a body length under a thousand characters, needing matched-corpus 5-grams and manual work to become readable. |
-| F2295-28 | S2295-30 | **A 63-symbol pool at 340 characters was solved only after a transposition was found and 43 % of the key was cribbed — and the same ciphertext showed a *windowed* absence of repeats.** Z340 "contains 63 distinct symbols", so its "multiplicity" — "the ratio of the key length to the cipher length" — is "63 /153 or about 0.41" on the section that was attacked, against "0.13" for Z408, and the authors state the general rule: "Automatic solvers can find solutions for low multiplicity ciphers more easily … due to the smaller solution space of the former". AZdecrypt returned "a negative result … likely due to the high multiplicity"; the break came from *two* structural discoveries plus a crib — a repeating-bigram excess "at period 19" that "became one of the most important guiding factors", and then phrases placed by hand ("HOPE YOU ARE, TRYING TO CATCH ME, and THE GAS CHAMBER") which yielded "substitutions for 27 of the 63 unique symbols … (or about 43 % of its key)" and "83 out of 153 characters (or 54 %)", with the solver recovering only the remaining 46 %. The repeat property is stated plainly: Z340 "exhibits an unusual absence of repetitions of symbols appearing within the same horizontal window of length 17", nine rows "have zero repeating symbols", the effect is "statistically significant compared to random scrambles", and the authors read it as a "purposeful process" that "suggests the symbols were assigned in a normal horizontal reading order". So a maker *can* suppress repeats over a window rather than only at adjacency, and the published case shows such a property being used, correctly or not, as an enciphering-process clue. |
 | F2295-27 | S2295-28 | **A 1649 Portuguese homophonic cipher whose codes are *deliberately dealt out evenly across the letters*, with a tally sheet kept by the encrypter.** Cipher 168 (Teles da Silva's letters, captured by a Dutch privateer) replaces "every plaintext letter … with the same two to ten symbols", uses 21 of 26 letters, and, in the authors' reading of the key and ciphertext, "The number-codes (in different colors) of cipher 168 are evenly distributed over the letters to make cryptanalysis harder", the encrypter "probably us[ing] a separate piece of paper on which he kept track of how often he used codes". That is a third documented allocation style beside class allocation (10 per vowel, 3 per consonant, 1592) and the house band (12-A, 11-C, 10-B, 9-D, 1637): *even* allocation across letters, whose flat label counts then depend on a *usage* tally rather than on proportionality to the text. The same paper lists practices "not in key" — deliberately omitting spaces, dropping accents, variant spelling and abbreviations, and writing capitals as bigger numbers — which is the documented counterpart of the volumes' point that a maker's conventions sit outside the table. |
+| F2295-28 | S2295-30 | **A 63-symbol pool at 340 characters was solved only after a transposition was found and 43 % of the key was cribbed — and the same ciphertext showed a *windowed* absence of repeats.** Z340 "contains 63 distinct symbols", so its "multiplicity" — "the ratio of the key length to the cipher length" — is "63 /153 or about 0.41" on the section that was attacked, against "0.13" for Z408, and the authors state the general rule: "Automatic solvers can find solutions for low multiplicity ciphers more easily … due to the smaller solution space of the former". AZdecrypt returned "a negative result … likely due to the high multiplicity"; the break came from *two* structural discoveries plus a crib — a repeating-bigram excess "at period 19" that "became one of the most important guiding factors", and then phrases placed by hand ("HOPE YOU ARE, TRYING TO CATCH ME, and THE GAS CHAMBER") which yielded "substitutions for 27 of the 63 unique symbols … (or about 43 % of its key)" and "83 out of 153 characters (or 54 %)", with the solver recovering only the remaining 46 %. The repeat property is stated plainly: Z340 "exhibits an unusual absence of repetitions of symbols appearing within the same horizontal window of length 17", nine rows "have zero repeating symbols", the effect is "statistically significant compared to random scrambles", and the authors read it as a "purposeful process" that "suggests the symbols were assigned in a normal horizontal reading order". So a maker *can* suppress repeats over a window rather than only at adjacency, and the published case shows such a property being used, correctly or not, as an enciphering-process clue. |
+| F2295-29 | S2295-31 | **The nearest solved ciphertext to the eyes' label count: 86 distinct symbols over 858 characters, read only with 5-grams, a century-matched corpus and a homophone-per-letter ceiling.** The 1580s League letter carries "a total of 858 symbols, with 86 unique distinct symbols", and the author's own account of the attack is a ladder of failures and prior requirements: the standard tool "did not yield any success" on trigrams because the text is "relatively short" and the symbol count "relatively high"; adapting it to 5-grams gave "some partial results … but this was not enough"; only with a corpus of historical French books from Gutenberg, "and some manual processing", did "the majority of the enciphered text" become "mostly readable". The solver is also *given* a ceiling — "To ensure that the key is well balanced in terms of distribution of homophone assignments, a certain maximum number of homophones per regular element is specified when running the algorithm" — which is the third independent statement in this reading that a homophone-count prior is an input, not an output (with F2295-1's maximum per vowel/consonant and F2295-6's initial multiplicity). For a nine-message corpus this is the closest published scale match on both axes at once: an 86-symbol pool of the eyes' size, at a body length under a thousand characters, needing matched-corpus 5-grams and manual work to become readable. |
+| F2295-30 | S2295-32 | **The field's worst-case prior *is* a flattener, and at 100 or more labels the attack is expected to fail whatever the length.** The attacker assumes "the mapping of letters to ciphertext symbols was chosen to flatten the ciphertext statistics as much as possible … about 12 % of the symbols correspond to E … about 9 % … to T … at least one symbol corresponds to each letter", and Table 7 prints that allocation for every n from 26 to 95 (n = 85: E 11, T 8, A 7, O 7, I 6, N 6, S 5, H 5, R 5, D 3, L 3, then 2s, then 1s; n = 95: E 12, T 9, A 8, O 7, I 7, N 7 …). Over "more than 1000" synthetic cases spanning 300–10,000 characters and 27–100 symbols, the outer hill climb that estimates this allocation performs about as well as being given the true one, so the allocation is not the binding input; the count is: "for homophonic substitutions with 100 or more cipher symbols, our results are likely to be poor, regardless of the size of the length of the ciphertext message". 80 % symbol recovery is the stated usability line, and the keyspace bound is 26^n (n = 100 → 9.2×10^127 years at a million keys a second; 62 symbols → 1.59×10^74). This is the first-hand source of the 1,000-letter curve Kopal (F2295-26) quotes, and it is the only place in this reading that puts a *ceiling on label count* rather than on text length. |
+| F2295-31 | S2295-32 | **At 65 symbols over 340 characters the attack printed salad under a language model and the right text under the maker's own digrams — same search, same ciphertext, one input changed.** The MysteryTwister challenge ("340 character, with 65 distinct symbols … designed to mimic the Zodiac 340 cipher") yields "orevcochinnoasabe xdeteoghetrytieje …" with English digrams, and with "the digram statistics of the Zodiac 408 plaintext … since the Zodiac 408 is known to be the Zodiac's writing, this might better model the underlying plaintext" yields text close enough that "we can complete the solution manually". The Z340 attempt in the same paper fails outright at 63 symbols and is printed as salad. So the published envelope at the eyes' label count is: not solvable by the general algorithm on a general corpus, solvable when the model is the writer's own prose — which is a *corpus* requirement, not a length or label requirement, and it is the one requirement a nine-message corpus cannot supply for itself. |
+| F2295-32 | S2295-33 | **A real 81–100-label cipher whose allocation is uniform 3–4 per letter *regardless of frequency*, with a scrambled code pool and free choice inside a column.** The Spanish Strip challenge sheet states the textbook rule and then the exception: "Normally, the number of homophones in a column is related with the frequency of a plaintext letter", but "Contradictorily, in the original variant of SSC a column contains 3 or 4 homophones, regardless of the letters frequency"; the table "contains 99 numbers in the range of 01-99 that have been randomly entered", the within-column choice "can be performed either sequentially or randomly", and the challenge's own hint is that "the homophones were selected randomly during the encryption". The family also has a random alphabet, a keyword and an "initial position that is used to shift the random alphabet". So this is a *third* allocation style beside class allocation (1592: ten per vowel, three per consonant), proportional allocation (1637's 1–8 per letter; Dhavare's assumed worst case) and even allocation with a usage tally (1649) — and it is the only one whose stated design ignores letter frequency deliberately. Its label counts are therefore tiered by letter frequency but compressed (a letter's codes share its frequency), not flat; and its code order carries no letter order, unlike the d'Avaux alphabetical codes or the 1637 house band. |
+| F2295-33 | S2295-33 | **Sequential (cyclic) choice within a letter's code column suppresses adjacent repeats with no mute, sign or orthography.** The Spanish Strip sheet offers "the selection of one of these homophones … either sequentially or randomly", and a column holds 3 or 4 codes; under the sequential option two consecutive uses of the same plaintext letter take different codes, so a doubled letter is written as two distinct labels and — where every column holds at least two codes — no adjacent equal labels can occur anywhere in the ciphertext. This is a third mechanism for handle (c), beside a repetition sign (1592/1547), a mute between the doubles (1629) and an orthographic drop (epigraphic practice), and it needs no doubling class at all. It also means the presence of the property says nothing about the pool's size or its allocation; it can be a property of *how* the encrypter chose among codes he already had. |
 
-Twenty-eight information items and one more from a held body (F2295-19, marked ○ and earning nothing). They
+Thirty-two information items and one more from a held body (F2295-19, marked ○ and earning nothing). They
 are kept because each answers a named handle; nothing is included to reach a count. The soft cap of about 25 is
-exceeded by three, and the reason is stated rather than hidden: F2295-26 comes from the Stage 6 reference the
+exceeded by seven, and the reason is stated rather than hidden: F2295-26 comes from the Stage 6 reference the
 volumes cite twice and supplies the one thing the four volumes never state — that a flat histogram is the
 *definition* of a perfect homophonic cipher, plus the field's nearest 81–100-label numbers; F2295-27 is a
 documented *even-allocation* cipher which corrects the mechanism assumed in I2295-1; F2295-28 is the only documented case of a maker
-suppressing repeats *across a window*, and F2295-29 is the only solved ciphertext found in this whole reading whose
-label count is in the eyes' band (86 symbols on 858 characters). Everything else read in the second session (Poor Clares, three feeder
-bodies, the 2026 routes) earned nothing.
+suppressing repeats *across a window*, F2295-29 is the only solved ciphertext found in this whole reading whose
+label count is in the eyes' band (86 symbols on 858 characters), F2295-30/-31 are the first-hand form of the
+label-count ceiling and of the corpus-bound solve that the volumes only quote, and F2295-32 is the maker's-side
+description of the one real 81–100-label family, whose allocation is uniform 3–4 per letter by design, and
+F2295-33 adds its selection-order mechanism, which explains an absent adjacent repeat without any doubling device. Everything
+else read in the second and third sessions (Poor Clares, three feeder bodies, the Dhavare test suites, the
+Spanish Strip challenge's Part 1 duplicate, the 2026 routes, the DECODE routes) earned nothing.
 
 ---
 
@@ -782,20 +897,23 @@ constant-shift relabelling (F2295-15) is a variant of the additive Z/83 chart of
    2022 volume shows the other way to reach flat counts — codes dealt out evenly across the letters and a usage
    tally kept by the encrypter. The closest *solved* case at this label count is an 86-symbol, 858-character
    1580s league letter, which fell to 5-grams on a century-matched corpus plus manual work and to no simpler
-   setting.
+   setting; read first-hand, the field's own attack states its ceiling as a count rather than a length — at 100 or
+   more symbols results are "likely to be poor, regardless of … length" — and at 65 symbols over 340 characters it
+   printed salad under English and near-text under the maker's own digrams, so at the eyes' label count the
+   published route is inside its operable band but corpus-bound.
 4. On adjacent repeats, three 16th-century keys give doubled letters a single dedicated code (dotted codes in
    1592, numeric codes for cc/ll/mm/nn/rr/ss in 1547, a double-letter option in the 1591 sibling), a 1629 key
    hides doubles behind mutes, and one authenticated 1689 ciphertext writes the double as a doubled code — so
    the eyes' no-adjacent-repeat property marks a convention rather than a cipher family, a length-matched
    simulation puts a 12-run of such a property in 27.4 % of random-key encipherments, and a 1969 ciphertext
    (Z340) shows the *windowed* form of the same habit — no symbol repeating inside a 17-wide horizontal window —
-   read by its solvers as a clue to how the signs were laid out.
-5. Next: the one route this step could not open is the 2026 Tartu/Stockholm alphabet-identification body, whose
-   images-to-alphabet matching is upstream of every label-set question here; failing a route to it, the best
-   reading source is the DECRYPT project's technical reports on automatic transcription and decipherment, which
-   are where this literature keeps its passage-level work, followed by the DECODE key-database entry pages for
-   the 1547, 1591 and 1592 keys, which would settle from the originals whether the doubled-letter class is one
-   sign per pair or one per letter.
+   read by its solvers as a clue to how the signs were laid out; and the simplest cause of the property is
+   selection order, since cycling through a letter's 3–4 codes never writes the same code twice in a row.
+5. Next: the two routes this step could not open are the 2026 Tartu/Stockholm alphabet-identification body and the
+   DECODE key transcriptions (expired certificate on the old host, a form-only search on the new one); the best
+   reading source for a later step is the set of primary key transcriptions behind the DECODE records for the 1547
+   Imperial, 1591 Nevers and 1592 Nevers keys, which would settle from the originals whether the doubled-letter
+   class is one sign per pair or one per letter — the one question handle (c) still leaves open.
 
 ---
 
@@ -803,19 +921,27 @@ constant-shift relabelling (F2295-15) is a variant of the additive Z/83 chart of
 
 Read-only. No test, count, formula, fit or arithmetic at the cipher's own scale; no synthetic data; nothing
 fitted to the eyes; no arithmetic at 83, 1,027, a window length or a panel count. Every number quoted is its
-source's own. Thirty-one source rows were opened — twenty-eight carrying an item, one of them from a held body re-read (F2295-19, ○); four read as feeders (S2295-21 to -24), two read with no item (S2295-7, -19), two read with no item of their own (S2295-27, -29), and one skimmed (S2295-14); the counted sources are peer-reviewed HistoCrypt papers and one TACL article, with the HistoCrypt 2019 and 2022 papers fetched from the publisher's own archive (`ep.liu.se`, `ecp.ep.liu.se`) and the Poor Clares paper read from the mirror's 2024 volume. The mirror's DOIs are recorded for re-checking; the second session's three bodies came from the publisher's own
-archive (`ep.liu.se`, `ecp.ep.liu.se`) and from the mirror copy of the 2024 volume. The 2026 routes are dated —
+source's own. Thirty-three source rows were opened — thirty-two carrying an item, one of them from a held body re-read (F2295-19, ○); four read as feeders (S2295-21 to -24), two read with no item (S2295-7, -19), two read with no item of their own (S2295-27, -29), and one skimmed (S2295-14); the counted sources are peer-reviewed HistoCrypt papers, one TACL article, one Cryptologia article read from the authors' own copy and one dated challenge statement by the author of the Spanish Strip solver line, with the HistoCrypt 2019 and 2022 papers fetched from the publisher's own archive (`ep.liu.se`, `ecp.ep.liu.se`) and the Poor Clares paper read from the mirror's 2024 volume. The mirror's DOIs are recorded for re-checking; the second and third sessions' bodies came from the publisher's own
+archive (`ep.liu.se`, `ecp.ep.liu.se`), from the mirror copy of the 2024 volume, and from author copies on a
+university server. The 2026 routes are dated —
 ten in the first session, three more in the second — and none was a paywall or login bypass; the DiVA page
-presents an Anubis proof-of-work challenge, which was not solved. Reading time: 01:23→02:27 and 02:28→02:5x UTC by the wall clock, of which about 75 minutes were spent reading sources
+presents an Anubis proof-of-work challenge, which was not solved. The DECODE routes are dated too (`R2295-7`,
+`-8`, 2026-12-08 02:49–02:53): the old address serves an expired certificate and redirects to a parked domain,
+and the new portal's search is a form posting to an endpoint whose record-detail path could not be discovered,
+so the key transcriptions behind handle (c) were not opened. Reading time: 01:23→02:27, 02:28→02:46 and
+02:47→03:13 UTC by the wall clock, of which about 93 minutes were spent reading sources
 (the balance went to the screen, the routing, the quotation audit and the writing); by volume that is roughly
-170,000 characters — some 27,500 words — of extracted proceedings text, the equivalent of about two and a
-quarter hours at a normal reading rate, because the text was extracted per volume and read in page-marked
-slices rather than re-read. The 120-minute floor was **not** reached and is not claimed: the second session was
-told to stop at 110 minutes from the original start, which falls short of it. The reason is stated rather than
+185,000 characters — some 30,000 words — of extracted proceedings, article and challenge text, the equivalent of
+about two and a half hours at a normal reading rate, because the text was extracted per volume and read in page-marked
+slices rather than re-read. The 120-minute floor was **not** fully reached and is not claimed: the second and third
+sessions were told to stop at 110 minutes from the original start, which falls short
+of it. The reason is stated rather than
 padded — the named places (Stages 2–5) were read out, the references worth a Stage 6 read were read
-(S2295-25, -26, -27, -28), and everything left unread in the four volumes is off the three handles: machine
+(S2295-25, -26, -27, -28, -32, -33), and everything left unread in the four volumes is off the three handles: machine
 history, philology, modern codebooks and steganography, so filling the remaining time would have meant reading
 material the task forbids counting. Every stage's success criterion is met. The volumes' coverage gap is stated
 rather than papered over: these are conference proceedings, and the passage-alignment literature they do not
 carry lives in journals (Cryptologia) and in the DECRYPT project's technical reports, which this step tried to
-enter (the project's public results page carries no deliverable PDFs, 2026-12-08) and did not.
+enter (the project's public results page carries no deliverable PDFs, 2026-12-08) and did not; the one journal
+body it did reach, read from an author copy, is the Cryptologia paper behind the label-count numbers the volumes
+quote.

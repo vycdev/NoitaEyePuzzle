@@ -99,3 +99,27 @@ extracted text with a normalised-whitespace search; the only mismatches were the
 
 Kept: the five PDFs of this session (Kopal 2019, 1649 pair, DNN study, Z340, plus the earlier volumes) under
 `generated/gather_2295/`, total about 305 MB, below the 1 GiB cleanup threshold; nothing deleted.
+
+## Third session (02:47–03:13 UTC)
+
+| target | URL | result |
+|---|---|---|
+| Dhavare, Low & Stamp 2013, author copy | https://www.cs.sjsu.edu/faculty/stamp/RUA/homophonic.pdf | 200, 1,971,703 B, 45 pp., text extracted with pypdf (80,530 chars) |
+| DECODE (old address) | http://decode.mozgan.me/ , https://decode.mozgan.me/index.php | expired/self-signed certificate; 302 to ww17.mozgan.me (parked) |
+| DECODE portal | https://de-crypt.org/decrypt-web/RecordsSearch | 200 (173,565 B), form posting to /decrypt-web/RecordsList |
+| DECODE record detail | https://de-crypt.org/decrypt-web/Record?id=1120 | 404 |
+| other DECODE hosts | decode.ut.ee, decode.histocrypt.eu, decode.histocrypt.org | do not resolve |
+
+## Third session (02:47–03:00 UTC)
+
+| target | URL | result |
+|---|---|---|
+| Dhavare, Low & Stamp 2013 (authors' copy) | https://www.cs.sjsu.edu/faculty/stamp/RUA/homophonic.pdf | 200, 1,971,703 B, 45 pp.; text via pypdf, 80,530 chars |
+| Sanguino, SSC Part 2 (challenge statement) | https://mysterytwister.org/media/challenges/pdf/mtc3-sanguino-02-SSC-02-en.pdf | 200, 315,889 B, 10 pp. (text 4,421 chars) |
+| Sanguino, SSC Part 1 | https://mysterytwister.org/media/challenges/pdf/mtc3-sanguino-01-SSC-01-en.pdf | 200, 315,604 B, 10 pp.; same explanatory text, different ciphertext — checked, not counted |
+| DECODE (old address) | http://decode.mozgan.me/ , https://decode.mozgan.me/index.php | expired/self-signed certificate; 302 to ww17.mozgan.me (parked) |
+| DECODE portal | https://de-crypt.org/decrypt-web/RecordsSearch | 200 (173,565 B); form posting to /decrypt-web/RecordsList |
+| DECODE record detail | https://de-crypt.org/decrypt-web/Record?id=1120 | 404 |
+| other DECODE hosts | decode.ut.ee, decode.histocrypt.eu, decode.histocrypt.org | do not resolve |
+
+No paywall or login was approached; the two 404/expired results are recorded as routes, not sources.
