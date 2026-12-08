@@ -305,6 +305,25 @@ fetched and no source was re-read that the first session had already listed.
    differing positions as the signal, which is a different and cheaper test surface than the panel's
    count (M19, L17).
 
+## Fourth session (continuation, 08:47–08:58 UTC)
+
+The continuation prompt names `notes/gather/GATHER_2303.md`; no file of that name exists — the step's
+note is this file, already committed at `3b4fe9525` (08:45:33 UTC), with the six receipts under
+`results/gather_2303_20261208/`. Nothing was re-read. The prompt's own reading order was then followed:
+the named places not yet in the note (none — `EYE_FACTS`, `IDEAS`, `DEV_STATEMENTS` and the gather
+tables 2161–2302 are all listed in Sources), the lane's not-yet-visited list in
+`~/eyeloop/RESEARCH_STATE.md` (empty for this property: "every territory is read out and no outside
+corner remains"; lane 3's only due step is this synthesis, and its sweep is frozen until 2026-12-11
+06:58 UTC), and the most promising references met so far (all already screened). One further synonym
+family was run over `EYE_FACTS.md` — twin, staircase, ladder, parallel passage, two sets, bipart — and
+returned only unrelated rows (the ENDFIELD closing-length ladder, an exact-track pilot), so no row was
+added and no count moved. Synthesis rules forbid new sources for this step, so nothing else was opened.
+
+Receipt consistency re-checked with text-join utilities: all 72 ranked ids, all contradiction sides,
+all 18 limit pointers and all 75 spot-check ids resolve to a row in `source_rows.tsv` (the lone apparent
+gap, `F2297-stage4`, is itself a row id carrying a stage suffix). Final counts stand: 173 rows, 20
+merged claims, 13 contradictions, 18 limits, 72 tests ranked, 75 spot-checks, 4 new ideas.
+
 ## Post-script
 
 Nothing readable appeared and nothing was run. The one sentence worth carrying: the property's
