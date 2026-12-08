@@ -69,6 +69,7 @@ for path in sorted(paths):
         "present_pack": present_pack,
         "present_start": present_start,
         "drift": drift,
+        "scope": "sitting",
     })
 
 # the pseudo-file the materials index marks "not in clone"
@@ -79,7 +80,28 @@ manifest_rows.append({
     "used_by": "I2274-20,I2290-10,I2288-7",
     "sha_pack": "-", "sha_start": "-", "size_start": "-",
     "present_pack": "no", "present_start": "no", "drift": "not in clone",
+    "scope": "sitting",
 })
+
+# gap-table rows quote three further files, none of them in a sitting; pin them too
+gap_paths = ["notes/gather/GATHER_2247.md", "notes/gather/GATHER_2248.md",
+             "results/gather_2307_20261208/docket.tsv"]
+for path in gap_paths:
+    sha_pack = blob(PACK, path)
+    sha_start = blob(start, path)
+    manifest_rows.append({
+        "path": path,
+        "key": "-",
+        "cell_or_key_opened": "quoted in gaps.tsv; no sitting uses it",
+        "used_by": "-",
+        "sha_pack": sha_pack or "-",
+        "sha_start": sha_start or "-",
+        "size_start": str(blob_size(sha_start) if sha_start else "-"),
+        "present_pack": "yes" if sha_pack else "no",
+        "present_start": "yes" if sha_start else "no",
+        "drift": ("none" if sha_pack == sha_start else "CHANGED") if (sha_pack and sha_start) else "missing",
+        "scope": "gap-only",
+    })
 
 with open(os.path.join(OUT, "manifest.tsv"), "w", newline="", encoding="utf-8") as f:
     w = csv.DictWriter(f, fieldnames=list(manifest_rows[0].keys()), delimiter="\t", lineterminator="\n")
@@ -209,6 +231,7 @@ for sit, rows in by_sitting.items():
         "blocked_or_image_rows": ",".join(blocked) if blocked else "-",
         "printed_cost_rows": " / ".join(costs),
         "materialised_build": "the 1,027 stream is materialised (results/gather_2316_20261208/canonical_stream_1027.tsv); the 246-pair table is not built, so the printed cost still omits the pair build" if sit in ("1", "2", "3", "4") else "-",
+        "notes": "I2290-10 base form is held on cells; its strong form needs the panel photographs" if sit == "5" else "-",
     })
 with open(os.path.join(OUT, "sittings_materials.tsv"), "w", newline="", encoding="utf-8") as f:
     w = csv.DictWriter(f, fieldnames=list(sit_rows[0].keys()), delimiter="\t", lineterminator="\n")
@@ -219,6 +242,8 @@ print("sittings", [(s["sitting"], s["n_tests"]) for s in sit_rows])
 # audit rows
 audit = []
 audit.append(("manifest rows", len(manifest_rows)))
+audit.append(("sitting files pinned", sum(1 for m in manifest_rows if m["scope"] == "sitting" and m["present_pack"] == "yes")))
+audit.append(("gap-only files pinned", sum(1 for m in manifest_rows if m["scope"] == "gap-only")))
 audit.append(("files hashed present at pack commit", sum(1 for m in manifest_rows if m["present_pack"] == "yes")))
 audit.append(("files with drift", sum(1 for m in manifest_rows if m["drift"] == "CHANGED")))
 audit.append(("files missing at pack commit", sum(1 for m in manifest_rows if m["present_pack"] == "no" and m["path"] != "published panel images")))

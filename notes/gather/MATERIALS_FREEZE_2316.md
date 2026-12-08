@@ -1,0 +1,185 @@
+# Materials freeze, step 2316: hashes, the 1,027 stream, and the unbuilt pairs
+
+Lane 2, step 2316, 2026-12-08. Start read with `date -u` at 14:58 and work begun
+15:00:42 UTC; the two-hour limit gives a deadline of 17:00:42 UTC, and every stage
+below finished well inside it (note written by 15:10 UTC). Record only: nothing
+fitted, nothing tested, no count taken on the eyes, no statistic recomputed, no
+formula evaluated, no arithmetic at 83, the window lengths or the panel counts,
+no image read, no network request. Read exactly: the three step-2314 pack files
+(`materials.tsv`, `protocols.tsv`, `gaps.tsv`), `data/derived/trigrams.csv`,
+`results/gather_2311_20261208/readiness.tsv`, the two `STAGE0.json` receipts, and
+the one docket paragraph edited in stage 4. Receipts: `results/gather_2316_20261208/`.
+
+This step adds no source, no fact and no idea. It freezes the materials a sitting
+reads, transcribes the stream sitting 1 would otherwise build, and writes (but does
+not run) the recipe for the one sitting input that may not be built in this mode:
+the 246 pair table.
+
+## The three pre-declared controls
+
+| control | expected | observed | verdict |
+|---|---|---|---|
+| (a) `data/derived/trigrams.csv` | 1,036 data rows over nine messages at 99/103/118/102/137/124/119/120/114 | 1,036 rows; `east1` 99, `west1` 103, `east2` 118, `west2` 102, `east3` 137, `west3` 124, `east4` 119, `west4` 120, `east5` 114 | PASS |
+| (b) `results/fixsize_2041_20261128/STAGE0.json` | `windows` of length 18, `unique_pairs` 246 | `windows` length 18; `unique_pairs` 246; `status` `STOP_NO_EQUAL_CLOCK_WINDOWS`, `gate_p` `NOT_RUN` | PASS |
+| (c) `held_at_verbatim` vs `readiness.tsv` `held_at` | 0 mismatches over 21 ids | 21 protocol ids, 0 mismatches | PASS |
+
+No control failed, so the manifest was built on the stated base.
+
+## Stage 1 — Manifest and drift
+
+`manifest.tsv`: one row per distinct file the pack names, 23 rows. Nineteen are the
+sitting materials the pack's index certifies (`kind=file`), one is the pseudo-file
+"published panel images" (no committed bytes), and three are files quoted only in
+`gaps.tsv` and used by no sitting (`GATHER_2247.md`, `GATHER_2248.md`, the 2307
+`docket.tsv`), pinned as a precaution. Each row records the key a sitter opens
+(`key`), the exact cell or column (`cell_or_key_opened`), the rows that need it
+(`used_by`), the blob hash at the pack commit `00eb5d9f9`, the blob hash at this
+step's start commit `4d8b1e07204a843bd7908603b4a7feda04bf2377`, the size at the
+start commit, presence at both commits, and the drift flag.
+
+| path | blob at `00eb5d9f9` = at start | size (B) |
+|---|---|---|
+| `data/derived/messages.json` | `f3f0b29eea5d4b306ac47277de5cbb07b4607813` | 834,847 |
+| `data/derived/trigrams.csv` | `1692167dbf64cd33fdd2ecff856624df33f04e6e` | 22,756 |
+| `data/raw/ngraham_trigrams.csv` | `be416cbdbbb67979930a78492bac25fbe2903cab` | 3,714 |
+| `data/reference_texts/kalevala_english_pg5186.txt` | `001d1c32fd59c92ee95fdfb7d474a4dff804638c` | 870,311 |
+| `data/reference_texts/kalevala_finnish_pg7000.txt` | `67f14d93fb0540efd5dd0b67d6f94c978066ed54` | 658,382 |
+| `notes/EYE_FACTS.md` | `30dafa5a18d304dae6a3d768d799661b14c447d8` | 225,349 |
+| `notes/gather/GATHER_2229.md` | `fa6f02bd285178c7de22b336e04ef6221d07fe2e` | 75,633 |
+| `notes/gather/GATHER_2240.md` | `8794b54d5afd4147a0576773c2a58c148a43cabc` | 192,054 |
+| `notes/gather/GATHER_2242.md` | `484c5a42808f9fcc32a85213be2458e39a5601e3` | 153,080 |
+| `notes/gather/GATHER_2251.md` | `21d0d6f8526ece84389f0612665339ece3f05f4d` | 154,442 |
+| `notes/gather/GATHER_2258.md` | `6789e1aba0817e2c35d564eb27a6f566d86d2f38` | 40,647 |
+| `notes/gather/GATHER_2288.md` | `18b91882e9a5ca5bb04e18913a1f5fb20872d64b` | 89,520 |
+| `notes/gather/GATHER_2294.md` | `c092085f5e32d618b120c6487f4e03ebfabb4e01` | 75,920 |
+| `notes/gather/GATHER_2298.md` | `9d6080b67fbc9bb430c2ef85f2d8725761891bf0` | 135,660 |
+| `notes/gather/SYNTHESIS_opening.md` | `2705d9827d809c4a251fbb3b352f4eb5689afe76` | 76,506 |
+| `results/fixsize_2041_20261128/STAGE0.json` | `1597835cf11a871529c051a2a0312296f3e5f140` | 5,472 |
+| `results/retspec_1248_20261110/GAPS.csv` | `3ca24b37e6db0e8f39c06910d09f829e43927267` | 7,231 |
+| `results/windowimply_2013_20261128/STAGE0.json` | `a522dcd9e9dcb27edc3b27e5998dc03c4b69a235` | 108,961 |
+| `scripts/lag83_and_progressive_form_20261027.py` | `f5444aa1dbbc09ae68f80334c2682800d3a18917` | 43,609 |
+
+`drift.tsv`: **0 of 22 present files drifted** between `00eb5d9f9` and
+`4d8b1e072`; every blob is identical at both commits. No path is missing at
+either commit. No protocol cell and no receipt cell was edited: this step records
+drift, and would have recorded it, never repaired it. The 21 `held_at_verbatim`
+cells remain byte-equal to `readiness.tsv`.
+
+Quoted rows: `quoted_rows.tsv` indexes the 8 rows the materials table quotes
+(`F2258-9`, `F2240-29`, `F2242-14`, `F2294-8`, `F2251-19`, `F2251-20`, `F2298-34`,
+`F2288-25`) plus the 10 rows `gaps.tsv` quotes; the three gap-only files above are
+their only distinct extra paths.
+
+## Stage 2 — The canonical 1,027-glyph stream
+
+`canonical_stream_1027.tsv`, columns `message`, `position`, `label`: built from
+`data/derived/trigrams.csv` by dropping the first symbol of each body, the
+normalisation `GATHER_2258.md` row F2258-9 records. Each body is re-numbered from
+position 1 after the drop. No value was changed and nothing was repaired.
+
+| body | source rows | canonical length |
+|---|---|---|
+| east1 | 99 | 98 |
+| west1 | 103 | 102 |
+| east2 | 118 | 117 |
+| west2 | 102 | 101 |
+| east3 | 137 | 136 |
+| west3 | 124 | 123 |
+| east4 | 119 | 118 |
+| west4 | 120 | 119 |
+| east5 | 114 | 113 |
+| **total** | **1,036** | **1,027** |
+
+The nine lengths are exactly the printed 98/102/117/101/136/123/118/119/113 and
+the total is exactly 1,027, so the build was accepted. `stream_manifest.json` pins
+the file's sha256 (`3699d498c38469f597fe7c413b5bc9e7e3a1a36286ef3e1b7fa3892a1891dc58`),
+the source blob's sha256, the per-body counts, the rule, and the statement that
+nothing was counted from it. Nothing was done with the stream: no repeat,
+adjacency, trigram, distance, frequency, panel or comparison count, and no
+cross-read with any other file. It is a transcription for a later authorised
+sitting.
+
+## Stage 3 — The 246 pairs: specification only, nothing built
+
+`pairs_build_spec.md` states the bar and the recipe. Why not built: the pair
+table is the window-implied pairs that survive injectivity, and rebuilding it
+means re-running the 18-window alignment on the nine eye bodies — a measurement,
+which gathering mode bars. The spec names the frozen inputs (the 18 `windows`
+entries of `results/fixsize_2041_20261128/STAGE0.json`, the 30 `extra_removals`
+entries of `results/windowimply_2013_20261128/STAGE0.json` with their two kinds
+`same-alignment injectivity` and `composed chart injectivity`, and the Pos rows of
+`data/raw/ngraham_trigrams.csv`) and what an authorised later step must do: replay
+the alignment and removals in the recorded order, then check the surviving count
+against the record's printed 246 twice, at `unique_pairs` and at
+`unique_aligned_pairs`. No match, no relabelling, no pair count was computed here.
+**Pairs built: 0.**
+
+## Stage 4 — One docket sentence
+
+`notes/gather/TEST_DOCKET_20261208.md`, whose sitting section is headed "top 20
+only" and whose paragraph says tests 1–20, in fact lists 21 tests and puts
+`I2234-1` (docket test 31) in sitting 1. One sentence was appended after that
+paragraph — the sitting section lists 21 tests, names `I2234-1`, and points at
+`notes/gather/SITTING_PACK_2314.md`. No table cell, id or cost was touched. The
+edit is in commit `f13b16c6d`.
+
+## Stage 5 — Per-sitting materials sheet
+
+`sittings_materials.tsv`, one row per sitting: ordered tests, hash-pinned files
+(12-hex prefixes of the stage-1 blobs), quote-only rows, blocked or image rows,
+the rows' own printed costs, and a materialised-build note.
+
+| sitting | tests | quote-only | blocked/image | printed cost |
+|---|---|---|---|---|
+| 1 | 6 (`I2237-9`, `I2237-11`, `I2295-4`, `I2237-10`, `I2298-6`, `I2234-1`) | — | — | about 4.5 h |
+| 2 | 5 (`I2240-12`, `I2242-7`, `I2237-4`, `I2281-1`, `I2251-2`) | `I2240-12`, `I2251-2` | — | about 2.8 h |
+| 3 | 6 (`I2294-2`, `I2278-5`, `I2251-4`, `I2278-1`, `I2288-7`, `I2277-10`) | `I2251-4` | `I2288-7` | about 2.6 h |
+| 4 | 1 (`I2258-1`) | `I2258-1` | — | 15 min |
+| 5 | 2 (`I2274-20`, `I2290-10`) | — | `I2274-20`; `I2290-10` base held, strong form image-blocked | about 1.4 h |
+| 6 | 1 (`F2229-17`) | — | — | 2–3 h |
+
+The 1,027 stream is now materialised, so sittings 1–4 no longer hide that build.
+The printed costs still omit the 246-pair build, which remains unbuilt; sitting 2
+reads the pair table and cannot start until it exists. Quote-only rows run on the
+quote, labelled as a quote. No cost was added beyond the rows' printed ones.
+
+## Stage 6 — Audit
+
+`audit.tsv`: 23 manifest rows (19 sitting files, 3 gap-only files, 1 photo
+pseudo-file); 22 files present and hashed at the pack commit; **0 drift**; 21
+protocol ids each appearing once and unchanged; sitting test counts 6/5/6/1/2/1;
+stream 1,027 rows over the nine printed body lengths; every pinned hash recomputed
+from the working tree with `git hash-object`, 22/22 match and 0 differ; **0
+statistics computed, 0 tests run, 0 network requests, 0 image reads, 0 pairs
+built**. Nothing was edited outside this step's outputs except the one docket
+sentence disclosed above. The note, receipts and that sentence are committed and
+pushed; the run then stops.
+
+## Five-line summary
+
+1. **What was done:** pinned the blob hash of every one of the 19 sitting files
+   the step-2314 pack names (plus three gap-only files and the photograph
+   pseudo-file), compared each against the pack commit, and found no drift.
+2. **The stream:** transcribed the canonical 1,027-glyph stream from the committed
+   trigrams by dropping one leading symbol per body; the nine lengths came out at
+   exactly 98/102/117/101/136/123/118/119/113 and the total at exactly 1,027.
+3. **The pairs:** wrote — and deliberately did not run — the specification for
+   rebuilding the 246 pair table, because rebuilding it measures the eyes and this
+   step is record-only; a later authorised step must reproduce 246 in both receipts.
+4. **The docket:** appended one sentence noting the sitting section lists 21 tests
+   with `I2234-1` in sitting 1, and pointing at the 2314 pack; no table was changed.
+5. **Nothing readable appeared, and nothing was looked for:** zero tests, zero
+   statistics, zero network requests, zero images; the work is a manifest, a
+   transcription and a check, costing 0 sources, 0 information items and 0 ideas.
+
+## What the owner's sitting decision now rests on
+
+It rests on frozen bytes rather than a promise: any sitting 1–4 run now begins
+from a stream whose sha256 and per-body shape are pinned, against 19 files that are
+byte-identical to the pack commit. It also rests on one visible gap: sitting 2's
+246-pair table does not exist yet, and building it needs an authorised measurement
+step; sittings 1, 3, 4, 5 and 6 have their inputs on the record, with sitting 3's
+`I2288-7`, sitting 5's `I2274-20` and `I2290-10` strong form still blocked by the
+image rule and four rows running on quotes labelled as such. No test was run, so
+the owner's choice of sitting remains exactly where step 2314 left it, now safer
+to execute.
