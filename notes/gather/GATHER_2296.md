@@ -7,12 +7,12 @@ was logged in to, posted, voted on, purchased or contacted. Every statement belo
 API response that was read. There is no decode attempt here by design.
 
 Clock: start `date -u` **2026-12-08 01:41:55 UTC**; hard stop 04:41:55 UTC. The session broke at 02:16 and the step
-resumed at **02:16:35**, reading on to **02:47**. Reading achieved: **about 75 minutes** of sitting — the first
+resumed at **02:16:35**, reading on to **02:50**. Reading achieved: **about 78 minutes** of sitting — the first
 session's ~45 (01:42–02:20: the screen and delta surfaces, threads, itch bodies, lead-up threads, announcement register
-and the release-notes sweep) and 02:17–02:47 here (the whole archives of four Mastodon accounts and five Bluesky
+and the release-notes sweep) and 02:17–02:50 here (the whole archives of four Mastodon accounts and five Bluesky
 feeds, their 677 image descriptions, the 2026 "Below the Surface" posts, the ESA register's own bodies, the maker's
 whole blog (391 posts, 2009–2026) and the studio's 114-post dev log, the video descriptions and the Twitch refusal);
-fetch waits and note-writing excluded. That is **about 45 minutes short of the 120-minute floor**, recorded rather
+fetch waits and note-writing excluded. That is **about 42 minutes short of the 120-minute floor**, recorded rather
 than padded: every named place in the brief was read, the delta itself is five hours of silence, and what remains is
 either a refusal (SteamDB live, Noita's own announcement pages, the Showlike feed, Instagram, Twitch's VOD list) or a
 body the record already holds. The two large texts — the 118-KB release-notes page and the two 12–16-KB blog posts —
@@ -171,7 +171,7 @@ patch notes already held in the release-notes index ○.
 
 The clock reached the stop with no reference left that bears on a named property and lies outside a closed field.
 
-## Second pass — the archives whole, and the bodies the first pass only skimmed (02:17–02:47 UTC)
+## Second pass — the archives whole, and the bodies the first pass only skimmed (02:17–02:50 UTC)
 
 The first pass compared each account's **head** with its held cut. That answers the delta but not the question's second
 half, because "a body the record does not hold" includes the older half of an account the record holds only at its
@@ -226,6 +226,10 @@ inscription, symbol, letter, font, cipher and secret. The result is the sharpest
 - **The years Noita was in early access have no development post at all.** The 48 posts of 2019–2020 are Baba, jam
   games, paintings and ESA 2 weeklies; the fourth Noita-tagged post is a 2024 year-in-review, so the period in which
   the panels entered the game has no maker prose anywhere on the blog (F2296-24).
+- **The ESA 2 weekly diary (2016) was read as a sample, not counted.** Its 39 short posts are room, enemy and bug logs
+  — "3 new rooms", "a new feature I've been working on" — and none discusses text, lore or writing, which is what the
+  keyword sweep already said of the whole range.
+
 - **The blog was then swept whole, and the studio's own dev log with it.** All 391 posts from 2009 to 2026 (about 315
   thousand characters) hold no *glyph*, *alphabet*, *cipher*, *panel*, *rune*, *inscription* or *hieroglyph* at all,
   and the studio's 114-post Dev Log holds no such word either (F2296-25/-26). What the ESA posts do say about authoring

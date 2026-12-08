@@ -21,8 +21,9 @@ Compact receipts for `notes/gather/GATHER_2296.md`. Bulk downloads stay in the i
 | Second pass, Nolla YouTube descriptions; Twitch refused | 02:34–02:35 |
 | Second pass, the maker's whole blog (391 bodies) and the studio dev log (114 bodies) | 02:40–02:45 |
 | Final delta re-check (Mastodon, Bluesky, Steam heads) | 02:47 |
-| Reading stop (`date -u` 02:47; about 75 minutes total, ~45 short of the floor) | 2026-12-08 02:47 |
-| Note, ledger, checks, commit | 2026-12-08 02:47– |
+| Second pass, ESA 2 weekly diary (2016) read as a sample | 02:48–02:49 |
+| Reading stop (`date -u` 02:50; about 78 minutes total, ~42 short of the floor) | 2026-12-08 02:50 |
+| Note, ledger, checks, commit | 2026-12-08 02:50– |
 
 Reading sits are in the note's header; the note-writing sits are excluded from the reading figure.
 
