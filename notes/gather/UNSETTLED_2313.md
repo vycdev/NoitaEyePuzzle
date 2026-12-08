@@ -8,7 +8,8 @@ the window lengths or the panel counts. Read: `results/gather_2307_20261208/unse
 `docket.tsv` and `dedupe_map.tsv`, the three syntheses and their receipts, `AUDIT_2306_counts.md`,
 `SPEC_2309_twoclass.md` (pointer only), `notes/EYE_FACTS.md`, the named rows at their own gather
 notes and ranking receipts, and the journal's 2302, 2303, 2304, 2305, 2306 and 2309 result
-entries (2303–2305 added in the fourth session; see the continuation reading log). Did not read or
+entries (2303–2305 added in the fourth session, the 2312 result entry in the seventh, the 2315 plan
+entry in the eighth; see the continuation reading log). Did not read or
 cite `READINESS_2311.md`, lane 1's 2312 note or receipts, or `LEDGER_2312.md`; those steps have no
 result entry. No network, no new body, no image, no Eye input. Receipts:
 `results/gather_2313_20261208/` (`unsettled_audit.tsv`, `proposed_tests.tsv`, `docket_overlap.tsv`).
@@ -404,6 +405,44 @@ Re-ran the sheet's own checks after the edit: `unsettled_audit.tsv` 17 data rows
 `results/gather_2307_20261208/unsettled.tsv`; the category tally 6 (a), 2 (b), 5 (c), 4 (d); the
 seventeen one-hit phrases still one hit each. Closed early under the step's own rule, having added the
 one source that was new.
+
+### Continuation log (same step, eighth session)
+
+Clock at resumption: 2026-12-08 14:36 UTC. The seventh session's commit (`9a2202060`, 14:33 local time
+in its log) had already read the newest result entry in the record, and nothing newer exists: the
+journal's last result entry is still `## Iteration 2312 result`, and the only entries after it are the
+`## Iteration 2315 plan` paragraph and its task pointer, which carry no result. So the continuation's
+order-2 list is empty again (`~/eyeloop/RESEARCH_STATE.md`, 14:12 UTC: this lane's "Not yet visited"
+section blank, no sweep due before 11 December, 2313 in flight with no result entry) and order 3 has
+nothing unread.
+
+- **The one source this session added.** The journal's `## Iteration 2315 plan` entry (lane 1, 14:12
+  UTC). It is a plan, not a result, and says nothing about the glyphs. Two of its named repairs sit
+  next to entries here: it opens the ledger row for the panel test that the M15/L6 pointer cites
+  (`I2309-TC`, the 2309 specification's own test) and it repairs `I2298-4`'s cost cell. Neither is a
+  source row of any of the seventeen — L10's row is `I2298-5`, which the plan does not touch — so no
+  category moves. What it does mean is that once 2315 has a journal result entry, the M15/L6 pointer
+  will have a second address in the ledger alongside `notes/gather/SPEC_2309_twoclass.md`; that is
+  recorded here as a forward pointer, not applied, because a plan is not a result and step 2315 has
+  no result entry yet.
+- **Not read, named by number.** Step 2314's sitting pack (lane 2) and the two files this step
+  excludes; none has a journal result entry. The pack schedules docket rows, which this sheet has
+  already screened by id, and the six proposed tests are for entries outside the docket, so no
+  duplicate can arise from it.
+- **Checks re-run on the committed receipts.** `unsettled_audit.tsv`: 17 data rows, 17 distinct `key`
+  values, both `L6` spellings present and distinct (`2303-L6-M15`, `2305-L6`); entry, kind, source-row
+  and why cells compared cell-for-cell against `results/gather_2307_20261208/unsettled.tsv` with zero
+  differences in all four columns; category tally 6 (a), 2 (b), 5 (c), 4 (d); six of the seventeen
+  one-hit phrases re-grepped, one hit each. `proposed_tests.tsv` 6 data rows, `docket_overlap.tsv` 27
+  data rows. `notes/pending/step2313_IDEAS_ROWS.md` still declares zero rows and records its two
+  refused candidate pairs with their greps.
+- **Information.** None about the glyphs: the one new source is a work plan, and a plan about ledger
+  bookkeeping predicts nothing about the published cells. **Ideas.** None admitted; the counts stay
+  **0 sources, 0 information items, 0 idea rows**.
+
+Closed early under the step's own rule ("stop when the sheet and its receipts are committed"), since
+no unread source remains in any of the three orders. No category, test, cost or count changed in this
+session.
 
 ## Limits
 
