@@ -11,9 +11,9 @@ network request, no image read. Receipts: `results/gather_2311_20261208/`.
 blocked; the two image-blocked tests are separate.** Four sittings can start today: **S1** (6/6,
 about 4.5 h), **S2** (3 held plus two complete quotations, about 2.8 h), **S4** (one complete
 quotation, 15 min) and **S6** (1/1, 2–3 h). **S3** waits on one fresh cell read and **S5** on the
-no-image rule. Of the seven inputs that exist only as quotations of outside pages, four print the
-whole figure the test names, which is why S2 and S4 are marked "yes (on the recorded quote)"; the
-other three quotes are partial.
+no-image rule. Of the seven inputs that exist only as quotations of outside pages, five print the
+whole figure the test names (four of them are in sittings; `I2248-1` is not), which is why S2 and S4
+are marked "yes (on the recorded quote)"; the other two quotes are partial.
 
 The seven quote-only inputs are the published duplicated-code densities (row 2), the "missing 42"
 trigrams (7), the two full-coverage cells (8), the binned East/West ladder (20), the Waite sentence's
@@ -385,7 +385,7 @@ only` rows, does the quoting row print the whole figure the test names, or only 
 a record judgement, not a test, and it decides which sittings really could start today. Receipt:
 `quote_sufficiency.tsv`.
 
-**Four of the seven quotes are complete on the record.** `I2240-12` needs 0.28 and 0.0034 pairs per
+**Five of the seven quotes are complete on the record.** `I2240-12` needs 0.28 and 0.0034 pairs per
 symbol, and F2240-29 prints both beside the 246-over-1,027 comparison; its own row calls it
 "arithmetic on recorded numbers only". `I2251-2` needs the binned ladder, and F2251-20 prints all
 eight of its numbers (0.069; 0.533/0.456/0.511; 0.478; 0.478; 0.544/0.567; 0.555; 4/15).
@@ -399,7 +399,7 @@ anywhere in `GATHER_2247.md`, and the row calls itself "bookkeeping only". `I228
 sentence's text; the record holds only its two formatting anchors (81 characters from raw 37,
 67 from raw 32) and the repeated 14-character run 28 apart, never the sentence.
 
-**One execution dependency checked, and it holds.** Three of the four complete quotes still hand the
+**One execution dependency checked, and it holds.** Most of the complete quotes still hand the
 sitting a *computation* rather than a finished answer, so the data for that computation had to be in
 the checkout: `data/derived/messages.json` carries a five-entry `orientation_labels` list
 (center/up/right/down/left) and a per-glyph `orientation` integer and `row`/`col`/`x2` for all nine

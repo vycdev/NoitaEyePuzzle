@@ -9,6 +9,6 @@ only records where each docketed input sits (or fails to) in the committed recor
 Summary (two sentences, plain English): I checked, for all forty tests in the December test docket,
 whether the record in this clone actually holds the inputs each one names, and wrote a readiness
 table plus a six-sitting sheet. Thirty of the thirty-eight runnable tests are ready and four sittings
-(S1, S2, S4, S6) could start today; seven inputs exist only as quotations of outside pages, four of
+(S1, S2, S4, S6) could start today; seven inputs exist only as quotations of outside pages, five of
 those quotations print the whole figure, one test needs a fresh glyph read from a photograph or a
 second transcript, and two are blocked by the no-image rule.
