@@ -578,7 +578,7 @@ four-sitting result instead of leaving it to a later refinement.
 no formula evaluated, no count taken on the eyes. Nothing readable appeared, because nothing was run.
 No scratch was written or kept.
 
-## Continuation 13 (independent mechanical re-check, 13:28–13:40 UTC)
+## Continuation 13 (independent mechanical re-check, 13:28–13:33 UTC)
 
 Thirteenth session, clock read at 13:28 UTC (limit 13:54:47 UTC), clean tree at `f83cd294b`
 (= `origin/main`). It opened no source and ran no docketed test: the task body fixes this step as a
