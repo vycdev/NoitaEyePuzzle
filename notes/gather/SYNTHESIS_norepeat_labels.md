@@ -11,7 +11,7 @@ test), and added eight merged claims, three contradictions, three limits and two
 record does not merely leave the rule's price unsaid, it prices it three times in three currencies. No network fetch, no test, no formula, no arithmetic at 83, 1,027,
 the window lengths or the panel counts, no code run, no Eye input read or hashed. `ORCHESTRATOR.md`
 is not in this clone, so the sixth-pass review is used only as the task quotes it; the lab's reports
-only as already quoted in `GATHER_2291`, `GATHER_2295`, `GATHER_2297` and `GATHER_2298`. Receipts: `results/gather_2304_20261208/` (ten files). No
+only as already quoted in `GATHER_2291`, `GATHER_2295`, `GATHER_2297` and `GATHER_2298`. Receipts: `results/gather_2304_20261208/` (twelve files). No
 scratch was created.
 
 A fourth sitting (`date -u` 08:50 UTC, closed 09:10) did no new screening and opened no new
