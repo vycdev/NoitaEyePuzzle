@@ -308,3 +308,17 @@ twenty, seventeen unsettled entries, zero sources, zero information items, zero 
 or formula was run — including none at 83, 1,027, the window lengths or the panel counts — and nothing
 readable appeared because nothing was run. The task forbids inventing work to fill the remaining
 minutes, so none was invented.
+
+A nineteenth continuation (`date -u` 11:46–11:47 UTC, the wall-clock close of the 110 minutes begun
+09:57) opened no new source. It re-checked the three Stage-1 repairs in place: the `M31`, `M32` and
+`C17` cells in `SYNTHESIS_norepeat_labels.md` and in `results/gather_2304_20261208/merged_claims.tsv`
+and `contradictions.tsv` each cite a sibling row id plus a verbatim phrase read at commit `85c9219b0`,
+and a single `grep` for "line 179", "second of 61" or "SYNTHESIS_opening.md 48" over those three files
+returns no hit; the note's only statement about the screen's end is the honest one (no minimum reading
+time applies to a synthesis, the screen stood exhausted); and the header's "Seven sittings" now agrees
+with `COUNTS.txt`'s `sessions: seven` and with the closing section. `git status` was clean, so the
+docket and its receipts are closed as committed: 255 named test ids, 40 docketed (38 runnable, 2
+image-blocked), six sittings for the top twenty, seventeen unsettled entries, zero sources, zero
+information items, zero ideas. Nothing was run, fetched or evaluated, including no arithmetic at 83,
+1,027, the window lengths or the panel counts, so nothing readable appeared. `notes/gather/GATHER_2307.md`
+does not exist in this clone; this note is the step's state file, as the twelfth continuation recorded.
