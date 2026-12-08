@@ -14,16 +14,18 @@ the developers' association 04:43. Session two (continuation **04:49–05:07 UTC
 index probe and the two Yle topic pages 04:50–04:52, the museum pages 04:51–04:52, the extra Finnish outlets
 04:52–04:53, the Bluesky account search 04:53, Harjola's Bluesky feed 04:54, the Harjola/Purho Mastodon
 re-pagination with replies and boosts 04:55, the Nifflas Bluesky archive 04:56–04:57, and the Gamereactor
-sitemap route 05:02–05:06. Session three (continuation **05:09–05:45 UTC**) opened only routes the first two had not
-tried: the Finnish regional dailies' search shells (Aamulehti, Turun Sanomat, Kaleva, Iltalehti) 05:12–05:13, the
-Pelimuseo/Vapriikki search 05:14–05:15, the industry body's own award feature 05:18, three index engines 05:17–05:20,
-the three video feeds and the Steam register re-read 05:22–05:29, the WordPress archives queried for Noita joined with
-*silmä* and *salaisuus* 05:31, the Finnish Wikipedia's citation list 05:33, and the studio press kit 05:36. Reading figure by
-`date -u`: **about 85 minutes of source reading across the three sessions** (about 40 in the first, about 15 of body and
-archive reading in the second, about 30 in the third including the closes of the remaining routes), under the brief's
+sitemap route 05:02–05:06. Session three (continuation **05:09–05:20 UTC** by `date -u`, eleven minutes) opened only
+routes the first two had not tried: the Finnish regional dailies' search shells (Aamulehti, Turun Sanomat, Kaleva,
+Iltalehti), the Pelimuseo/Vapriikki search, the industry body's own award feature, three index engines, the WordPress
+archives queried for Noita joined with *silmä* and *salaisuus*, the Finnish Wikipedia's citation list, the studio press
+kit, and the two removed museum event pages recovered from the archive. Because the shell's clock gave the session's
+whole span as eleven minutes, this note gives one range for the session rather than per-minute times it cannot
+support. Reading figure by
+`date -u`: **about 66 minutes of source reading across the three sessions** (about 40 in the first, about 15 of body and
+archive reading in the second, eleven in the third), under the brief's
 120-minute floor, and the shortfall is a finding rather than an
-omission — the continuation's 110-minute checkpoint (05:49) was not reached because the last unread text closed at
-05:36 (and that body turned out to be held), every unread text body in the named outlets was read out by 04:38, Yle refused six routes and its
+omission — the continuation's 110-minute checkpoint (05:49) was not reached because no unread text body remained:
+every one in the named outlets was read out by 04:38, Yle refused six routes and its
 indexed corpus holds no game article, Dome.fi is a dead host, the thread's other half is deleted and its author's
 Bluesky begins after the date, so reaching 120 minutes would have meant re-reading held works (which earns nothing
 by the brief's own rule) or reading audio (which this step may not). The rest of the window goes to this note, the
@@ -233,7 +235,7 @@ its page carries the title and related-video links, no transcript or blurb, and 
 Harjola, Purho and Tiihonen) and the Twitch stream; the event and the interview's first 23 minutes are already held
 (F2232-46), so it is ○.
 
-**The three routes left after that, and what they showed (05:09–05:36).** (a) The **regional dailies** were tried as
+**The three routes left after that, and what they showed (within 05:09–05:20).** (a) The **regional dailies** were tried as
 the brief's "Finnish-language press" read outwards from the named outlets: Aamulehti and Turun Sanomat serve a search
 page whose results are loaded by script (two 500-plus-KB shells, no result markup), Kaleva returns a 89-KB shell whose
 only *noita* string is the query echo, Iltalehti a 346-KB shell with none at all. None of the four can be read
@@ -243,7 +245,12 @@ recent unrelated posts each and no Noita URL, because those APIs match either te
 recorded as unusable rather than as a negative. (c) The **studio press kit** (`noitagame.com/press/index.html`), which
 the Finnish Wikipedia article cites as one of its only three references, is already held at S2144-14 and was re-read
 only to check whether the other two citations held anything — they are the held Pelit Early-Access note and the
-Gamereactor review (S2299-16), so the article's whole reference list is inside the record and the press-kit read is ○.
+Gamereactor review (S2299-16), so the article's whole reference list is inside the record and the press-kit read is ○. (d) The **museum's two Noita Day pages** were found by a Wayback domain listing of `vapriikki.fi` (three hundred
+rows filtered to *noita*), because the museum's own search is script-loaded: `noita-pelipaiva-vapriikissa` (captured
+2021-12-05) and `tapahtumat/noita-paiva-pelimuseossa` (captured 2021-11-02) both now return the site's 404, and their
+archived text is the event programme only — the 13–15 interview that Kultima moderates with Teikari, Harjola and
+Purho, a 15–16 speedrun demonstration, and a badge-making workshop — with no sentence about the panels, the writing
+or the exhibition's content. Same event as the held Noita Day programme (S2299-32), so it is ○ and not counted.
 
 ## Stage 4 — Finnish-language maker posts (gate: Stage 3 done)
 
@@ -293,7 +300,7 @@ is the expected value for a studio that has not shipped since January 2025. The 
 re-hit these surfaces (○): the cut is the step's start and the 04:42 read already covers it, and no new surface
 appeared in the course of the second session's reading.
 
-**The third session re-read six of the nine surfaces, 05:20–05:29 (○, no new row), and they are still silent.**
+**The third session re-read six of the nine surfaces (○, no new row) and they are still silent.**
 Per surface: Hempuli's Mastodon account object again reports `statuses_count 796` and `last_status_at 2026-12-03`;
 his Bluesky feed's newest item is still `2026-12-07T12:46:05Z` ("Haha, this is a sweet method!"); the blog's newest
 headline is still "Monthly update: November 2026"; the Steam register's newest **maker** item is still
@@ -301,7 +308,7 @@ headline is still "Monthly update: November 2026"; the Steam register's newest *
 Russian fan-port item of 2026-11-02 and its neighbours; the itch devlog feed's newest entry is still 2025-01-25
 14:45:52Z; and Nolla's own YouTube feed (channel id `UCOW-sQkfqvRU0Yn0aB9pS7g`) still holds fifteen entries with
 2022-03-31 as the newest. Harjola's and Purho's Mastodon accounts were last read at 04:54 and are marked ○ here. So the
-silence now runs from 2296's 03:29 cut to 05:29, about six hours, with no item on any surface (F2299-23).
+silence now runs from 2296's 03:29 cut to the third session's re-read, about six hours, with no item on any surface (F2299-23).
 
 **One caution for later steps: the studio's YouTube *handle* is not its channel.** `youtube.com/@NollaGames` resolves
 to a channel whose feed is titled "SnoopSniper" and carries zero entries; the studio's fifteen videos are only
@@ -330,8 +337,9 @@ held values are all by id (F2299-24).
 | S2299-30 | Mastodon accounts/statuses API re-pagination with `exclude_replies=false&exclude_reblogs=false` for `@olli_harjola` (98, oldest 2024-11-21) and `@PetriPurho` (315, oldest 2022-11-04), and `@olli_harjola`'s Bluesky feed (35) | 2026-12-08, 04:54–04:56 UTC |
 | S2299-31 | Gamereactor Suomi, "Noita" Early-Access review, `noita-early-access-689133` (2019-11-14) | 2026-12-08, 05:05–05:06 UTC |
 | S2299-32 | Gamereactor Suomi sitemap index and 2017–2021 post/video sitemaps (39 post files, 36 maker-name hits), used as an index; the 2017 studio note `447313`, the 2017 reveal `450423`, the 2021 Noita Day programme `901693` and the 2019 video page `439393` opened | 2026-12-08, 05:03–05:06 UTC |
-| S2299-33 | The third session's route set: Aamulehti, Turun Sanomat, Kaleva and Iltalehti search pages; `vapriikki.fi/search/noita/` and the Pelimuseo front page; Neogames `?s=nolla+games` and its FGA 2021 feature; Bing (three queries), Mojeek and searx.be; the Pelaaja/Muropaketti WordPress search API with `noita silmä` and `noita salaisuus`; the Finnish Wikipedia article's own reference list | 2026-12-08, 05:12–05:36 UTC |
-| S2299-34 | Steam `ISteamNews` app 881100, newest twenty-five items; the itch devlog RSS; Nolla's YouTube feed by channel id; Hempuli's account object — re-read as the Stage 5 second pass | 2026-12-08, 05:20–05:29 UTC |
+| S2299-33 | The third session's route set: Aamulehti, Turun Sanomat, Kaleva and Iltalehti search pages; `vapriikki.fi/search/noita/` and the Pelimuseo front page; Neogames `?s=nolla+games` and its FGA 2021 feature; Bing (three queries), Mojeek and searx.be; the Pelaaja/Muropaketti WordPress search API with `noita silmä` and `noita salaisuus`; the Finnish Wikipedia article's own reference list | 2026-12-08, within 05:09–05:20 UTC |
+| S2299-35 | Wayback CDX domain listing for `vapriikki.fi` (300 rows, *noita* filter) and the two museum Noita Day captures of 2021-11-02 and 2021-12-05, both 404 live | 2026-12-08, within 05:09–05:20 UTC |
+| S2299-34 | Steam `ISteamNews` app 881100, newest twenty-five items; the itch devlog RSS; Nolla's YouTube feed by channel id; Hempuli's account object — re-read as the Stage 5 second pass | 2026-12-08, within 05:09–05:20 UTC |
 
 ## Information
 
@@ -359,7 +367,7 @@ held values are all by id (F2299-24).
 | F2299-20 | **Purho's public Mastodon record is complete at 315, not 315 of 358.** Re-paginating with replies and boosts included and to exhaustion returns 315 statuses (95 replies, oldest 2022-11-04, the same four Finnish ones); the 43-status difference from the account's `statuses_count` is deleted or non-public material, not an unread remainder, and Harjola's 98 likewise include all 54 of his replies. | S2299-30 |
 | F2299-21 | **Gamereactor Suomi reviewed Noita in Early Access in 2019 and already called it plotless.** The 2019-11-14 review opens "Early Accessissa julkaistu Noita ei juonella juuri rehvastele" and says the game "ei itseään juuri selittele"; its body is physics, wands, flight and difficulty. So the outlet's 2020 wording was a consistent line, not a late judgement, and the Finnish review set is six across four outlets, 2019–2021. | S2299-31 |
 | F2299-22 | **The only Finnish-language maker interview about Noita the step's routes surfaced is video, not text.** Gamereactor's "Noita – Arvi Teikari haastattelussa" (2019-06-12) carries only a title and related-video links on its page — no transcript, blurb or article text — and the 2021 Noita Day interview is a stream already held in part as English subtitles (F2232-46); video is out of scope by rule, so no Finnish interview text was left unread. | S2299-32 |
-| F2299-23 | **The makers' nine surfaces hold nothing new from 2296's 03:29 cut to 05:29 UTC** — six hours with no item: Hempuli's account object still reads 796 statuses and `last_status_at 2026-12-03`, his Bluesky newest item is 2026-12-07 12:46, the blog's newest headline is "Monthly update: November 2026", the Steam register's newest maker item is 2025-01-25 across twenty-five items (the only 2026 stories are the Russian fan port), the itch devlog's newest entry is 2025-01-25, and Nolla's fifteen videos end 2022-03-31. | S2299-34 |
+| F2299-23 | **The makers' nine surfaces hold nothing new from 2296's 03:29 cut to the third session's re-read (05:09–05:20 UTC)** — six hours with no item: Hempuli's account object still reads 796 statuses and `last_status_at 2026-12-03`, his Bluesky newest item is 2026-12-07 12:46, the blog's newest headline is "Monthly update: November 2026", the Steam register's newest maker item is 2025-01-25 across twenty-five items (the only 2026 stories are the Russian fan port), the itch devlog's newest entry is 2025-01-25, and Nolla's fifteen videos end 2022-03-31. | S2299-34 |
 | F2299-24 | **The studio's YouTube handle does not resolve to its channel.** `@NollaGames` serves a feed titled "SnoopSniper" with zero entries; the fifteen Noita-era videos are reachable only by the channel id `UCOW-sQkfqvRU0Yn0aB9pS7g`, so later steps should look the video surfaces up by id and not by handle. | S2299-34 |
 | F2299-25 | **The Finnish encyclopedia article's entire reference list is already inside the record.** Its three citations are the held Pelit Early-Access note, the Gamereactor review (S2299-16) and the studio press kit, which is held at S2144-14 — so the stub cannot lead a later step to an unread Finnish body, and the press-kit re-read adds nothing (○). | S2299-33 |
 
@@ -419,22 +427,22 @@ the eyes' own label behaviour is what distinguishes those families, and nothing 
   closure (F2299-18), not a refusal by a rights-holder.
 - **Paywalls and logins not bypassed:** Helsingin Sanomat (held), Instagram, Facebook, Steam post history (all held);
   Nifflas's `nifflas.lp1.nl` serves a login form and was not entered, and `nifflas.com` does not resolve.
-- **The Finnish regional dailies, 2026-12-08 05:12–05:13:** Aamulehti and Turun Sanomat return the pages after
+- **The Finnish regional dailies, 2026-12-08, within 05:09–05:20 UTC:** Aamulehti and Turun Sanomat return the pages after
   one redirect each (308 then 301, then 200, 513 KB and 542 KB) but their results are client-rendered and no result
   markup is in the served HTML; Kaleva's `?q=noita` returns 89 KB whose only *noita* string is the title echo;
   Iltalehti's `?q=noita` returns 346 KB with no *noita* string at all. Four routes, four shells — not negatives about
   coverage, and no body was claimed from them.
-- **The museum's search, 2026-12-08 05:14:** `vapriikki.fi/?s=noita` redirects to `/search/noita/` (325 KB) whose
+- **The museum's search, 2026-12-08, within 05:09–05:20 UTC:** `vapriikki.fi/?s=noita` redirects to `/search/noita/` (325 KB) whose
   result list is loaded by script and empty in the served HTML; `pelimuseo.fi` is the same Vapriikki site. The held
   exhibition page remains the only museum text.
-- **Index engines, 2026-12-08 05:17–05:20:** Bing answered three Finnish maker-interview queries
+- **Index engines, 2026-12-08, within 05:09–05:20 UTC:** Bing answered three Finnish maker-interview queries
   (`Nolla Games haastattelu`, `Noita haastattelu Purho`, `Arvi Teikari haastattelu`) with its "no results" page for all
   three, which is the endpoint declining to serve this client rather than a negative; Mojeek returned 403; searx.be
   returned an anti-bot interstitial. None is counted as a dated negative, and none contradicts F2299-10.
-- **The WordPress archives as a join, 2026-12-08 05:31:** `noita silmä` and `noita salaisuus` on Pelaaja.fi and
+- **The WordPress archives as a join, 2026-12-08, within 05:09–05:20 UTC:** `noita silmä` and `noita salaisuus` on Pelaaja.fi and
   Muropaketti return twenty recent unrelated posts each and no Noita URL, because the API matches either term and
   sorts by date; the query cannot answer whether a Noita body uses those words, so it is recorded as unusable.
-- **The YouTube handle, 2026-12-08 05:27:** `@NollaGames` serves a feed titled "SnoopSniper" with zero entries; this
+- **The YouTube handle, 2026-12-08, within 05:09–05:20 UTC:** `@NollaGames` serves a feed titled "SnoopSniper" with zero entries; this
   is not a route refusal but a wrong target, and the studio's feed is read by channel id (F2299-24).
 
 ## Summary

@@ -15,7 +15,7 @@ diary reply, whose thread measures empty (0 replies) and whose parent post is de
 read out and the step therefore contributes **no idea**: every candidate failed the brief's test that an idea predict
 something about the published glyphs or how they were made, and the four rejections are recorded in the note.
 
-## Continuation three (2026-12-08 05:09–05:45 UTC) — no change to the rows
+## Continuation three (2026-12-08 05:09–05:20 UTC, measured) — no change to the rows
 
 The third session read no new text body. Every route it opened was either a client-rendered search shell (Aamulehti,
 Turun Sanomat, Kaleva, Iltalehti, the museum's own search), an engine refusal (Bing, Mojeek, searx.be), an unusable
