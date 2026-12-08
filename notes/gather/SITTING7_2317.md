@@ -218,6 +218,19 @@ of the six; it confirms the convention Stage 2 used and changes no verdict. `gap
 `pins.tsv` (30 paths) with its start-commit blob. No count, formula or null was evaluated in this
 session.
 
+**Continuation reading, fifth session (2026-12-08 16:48-16:57 UTC).** No named place was left unopened
+as a source; three files this sheet uses but had not quoted were read once here, and nothing else was
+opened. `results/gather_2307_20261208/docket.tsv` (40 data rows) carries none of the six as a row: no
+`canonical_id` is C16, C5, C11, L4, L6 or L10. Three of those codes do appear, each once, in another
+row's `settles` cell — docket row 3 (`I2294-2`) says "opening C6 and C11", row 9 (`I2278-1`) says "the
+geometry of the splits (2305 M6, L4)" and row 38 (`I2288-8`) says "reading direction (2303 L10)" — so
+the sitting touches the docket's questions at three points without repeating a docket row; that is a
+sharper statement than Stage 4's "none of its six is a docket row" and does not change it.
+`results/gather_2311_20261208/readiness.tsv` and `inputs.tsv` (40 rows each) name none of the six codes
+at all: 2311 prices docket rows, so sitting 7's prices stand on its own estimates (T1, T3, T4, T5, T6)
+plus kept row I2292-6 (T2), exactly as Stage 2 records, and no quoted rate was inherited from 2311.
+No figure was evaluated and nothing was re-derived in this session.
+
 ## Limits
 
 Nothing here was run. The six protocols are designs, not results, and a sitting that stops early owes a
