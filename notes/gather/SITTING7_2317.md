@@ -161,12 +161,14 @@ argument inherits the selection artefact.
 
 ## Stage 5 — pins
 
-`pins.tsv` records all 28 committed paths this sheet relies on, each with its blob at the start commit
+`pins.tsv` records all 29 committed paths this sheet relies on, each with its blob at the start commit
 taken by `git rev-parse <start>:<path>`: the two data files, `PERCENTILES.csv`, the three rowlayout
 receipts, `notes/EYE_FACTS.md`, the eight gather files (`GATHER_2291`, `GATHER_2205`, `GATHER_2245`,
-`GATHER_2226`, `SYNTHESIS_opening`, `GATHER_2292`, `GATHER_2298`, `GATHER_2289`), and the thirteen
+`GATHER_2226`, `SYNTHESIS_opening`, `GATHER_2292`, `GATHER_2298`, `GATHER_2289`), and the fourteen
 process files (2313's three receipts and its note, `docket.tsv`, `SITTING_PACK_2314.md`, 2314's three
-receipts, 2311's three receipts, and 2304's `source_rows.tsv` for the census quote row). No pin
+receipts, 2311's note and three receipts, and 2304's `source_rows.tsv` for the census quote row). The
+2311 note is pinned because Stage 2 takes its three-way convention from it, not only from the receipts.
+No pin
 failed; every path resolved, so no Stage 2 held row is wrong on that ground. On a second pass the
 `BOUNDARIES.json` element names were taken from the file's own `copy_columns` and `message_cutoffs`'
 east1 0 was marked no-fork; both corrections are in the receipts. `MATERIALS_FREEZE_2316` and
