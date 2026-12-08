@@ -32,7 +32,7 @@ minima (`F2291-24`) rather than evidence about the glyphs.
 ## Five-line summary
 
 1. **What was done:** screened the Information and Ideas tables of `GATHER_2161`–`GATHER_2302` plus
-   `EYE_FACTS`, `IDEAS` and `DEV_STATEMENTS`; 108 accepted rows name the property and merge into
+   `EYE_FACTS`, `IDEAS` and `DEV_STATEMENTS`; 110 accepted rows name the property and merge into
    twenty-one claims.
 2. **The rule:** it is observed once (`fact 2`) and read four ways (adjacent, distance-two, window,
    per-line); its null is calibrated in three incompatible currencies (11.58% English, 0.087%
@@ -56,10 +56,10 @@ orientation / flat / histogram / alphabet and returned about 230 candidate ids; 
 to "0–82", "no gaps", "five orientations", "83 symbols", "second lag" and the label-inventory terms.
 The inclusion rule was: the row's **claim** must quantify over the rule's scope or calibration, or
 over the trigram set's size, definition, inventory or decomposition. Rows that merely *use* a
-no-double control or an 83-way relabelling were excluded. That leaves **108 rows** (48 no-repeat, 44
-labels, 8 both, 4 neither-adjacent-but-cited for the label set's lineage or read order), listed with
+no-double control or an 83-way relabelling were excluded. That leaves **110 rows** (48 no-repeat, 49
+labels, 8 both, 5 neither-adjacent-but-cited for the label set's lineage or read order), listed with
 verdicts in `source_rows.tsv`. This is not thin, but it is thin *in evidence*: only about a dozen of
-the 108 report a measurement of the eyes; the rest are definitions, nulls, provenance or ideas.
+the 110 report a measurement of the eyes; the rest are definitions, nulls, provenance or ideas.
 
 One finding worth recording separately: `DEV_STATEMENTS.md` has **nothing** on either half — no
 developer statement mentions repeats, doubles, trigrams, orientations or an 83-label inventory.
@@ -184,7 +184,7 @@ not the date of the source it quotes (for example `F2291-29` quotes a 2026-11-23
 
 ## Counts and limits of this note
 
-108 rows screened and merged into 21 claims; 9 contradictions; 12 limits; 26 tests ranked; 3 new
+110 rows screened and merged into 21 claims; 9 contradictions; 12 limits; 26 tests ranked; 3 new
 ideas; 0 sources and 0 information items credited (synthesis step). The screen covers the Information
 and Ideas tables of the gather notes, not their stage prose, so a claim stated only in a Stage
 section and not promoted to a row would be missed; the sibling 2303 synthesis made the same choice.
