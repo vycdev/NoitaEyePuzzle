@@ -173,6 +173,27 @@ a ledger step with no reading floor, 0 sources, 0 information items and 0 ideas 
 no source was read and the counts stay 0 / 0 / 0. `check_artifact_budget.py`, `build_research_map.py` and
 `test_research_map.cjs` pass; nothing was committed because nothing changed.
 
+## Eighth sitting (continuation 7), 2026-12-08 10:49–11:00 UTC
+
+This sitting read the committed note, `results/gather_2308_20261208/`, `notes/GATHER_SHORTLIST.md` and
+`git log -3`, then re-verified every stage. No verdict changed and no row's claim was touched; three record
+defects were corrected. (1) `COUNTS.txt` said nine rows changed status but listed eight ids; the note's own
+count is right — eight changed (seven struck, one merged) plus one amended status on `I2304-1` — and the
+receipt now says that and marks the old line as corrected. (2) The dated daily summary at the top of
+`notes/IDEAS.md` still said "the pending folder is empty"; it now names step 2307's file and says why the
+stage-5 rule permits it. (3) The same summary said no rewording was needed and gave the wrong count of
+removed listing ids; it now records the four numeral rewrites (a count of returns, 661, 662, 664; all four
+forbidden greps return zero) and the four de-listed ids (`I2301-20` struck at the 2301 fold; `I2256-10`,
+`-11`, `-16` never rows). Re-verified: `notes/pending/` holds only `step2307_IDEAS_ROWS.md`, which says
+"Tier 1 rows: none" and whose step has a plan entry but no result entry, so nothing is foldable and folding
+would repeat the `I2306-SYN` defect; `grep -cF` finds `## Iteration 2303 result`, `## Iteration 2304 result`
+and `## Iteration 2305 result` once each in `~/eyeloop/journal.md` and `## Iteration 2306 result` zero times;
+all twenty current shortlist ids appear exactly once as `unrun` rows in `notes/IDEAS.md`; the 2305 section
+keeps three of five with two strikes pointed; the 2304 section has five kept plus one merged and four struck.
+Continuation (7) again asked for new sources until 110 minutes past 10:14 UTC; the task body sets this as a
+ledger step with no reading floor, 0 sources, 0 information items and 0 ideas and says not to sit out a clock,
+so no source was read.
+
 ## Limits
 
 Nothing was read, fetched, downloaded, run or evaluated. No source was opened, no note of another lane was edited,
