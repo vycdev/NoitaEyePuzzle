@@ -268,6 +268,38 @@ panel counts; the 43/39/35 decomposition remains row counting. The two-row idea 
 struck pooling audit and a struck no-double filter, read together, predict nothing new about the
 published glyphs.
 
+## Continuation check 6, 19:11–19:20 UTC
+
+`date -u` 19:11:42; `HEAD` = `origin/main` = `ab6f7ecff` (lane 1's ledger 2323 continuation 16), working
+tree clean apart from this entry. Re-checked the four controls the task fixes without re-reading either
+receipt back into itself: `docket_align.tsv` (sha256 `7ccfd278…`) splits **11 update / 23 keep /
+2 unresolved / 2 not a ledger idea / 2 strike** over 40 data rows; `docket_final.tsv` is 43 rows in 12
+columns; the applied docket is byte-identical to the edit (`dd387a3b…`); `41 runnable` greps zero times
+and `applied at 2324` twelve times.
+
+One **new** check was added, independent of the committed verifier and of the receipts: the docket table
+was parsed out of the markdown at both `c146d0b7e^` and the working tree and compared cell by cell across
+all 43 rows and five editable columns. Exactly **17 cells differ**, at exactly the rows the stage rules
+name — cost at `1, 3, 8, 12, 14, 17, 18, 20, 26, 33, 34, 36, 39`, status at `13, 19, 25, 27` — and no
+id, question or settle cell moved in either direction. `verify_after_commit.py` re-run at this tip:
+30 checks, **30/30 PASS**.
+
+The same parse surfaced a **pre-existing** wording residue worth recording rather than fixing: 2322's
+TSV paraphrases three cells that the markdown spells longer — row 41's cost (`15 min` in the TSV versus
+`15 min (2317's estimate; the idea row gives no time)` in the note), row 31's status (`live (calibration
+half struck)` versus `… struck by 2304)`), and the id column, where the markdown appends sitting tags
+such as `(sitting 7, T1)` that `docket_final.tsv` keeps in `other_ids`/`source`. None of these is a 2324
+change (the cell diff above shows those cells untouched), and stage 2 names the cost cell only, so they
+are named here and left alone.
+
+No source was read and nothing was run, computed or fetched. The two places the continuation names as
+"not yet in the note" are `notes/gather/MENUS_2321.md` and `notes/IDEAS.md`, which this task forbids
+reading; `~/eyeloop/RESEARCH_STATE.md` (19:06 UTC line) records that record steps are over, that the
+docket is frozen as 2324 leaves it, and that lane 2's next delta sweep is not before 2026-12-11 05:30
+UTC, so the lane's not-yet-visited backlog is not due here. Counts stay **0 sources / 0 information
+items / 0 ideas**; the two-row idea test still fails. `python scripts/check_artifact_budget.py` passes on
+this commit's staged files.
+
 ## Files
 
 - `notes/gather/TEST_DOCKET_20261208.md` — 17 table cells, 4 count sentences, 2 clauses, 1 sitting
