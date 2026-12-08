@@ -230,6 +230,17 @@ contradict both the step's own scope and that review, so no Source, Information 
 was added and the counts stay **0 / 0 / 0**. Nothing was re-run, re-edited or fetched; this
 entry and the artifact-budget pass are the continuation's only changes, committed once.
 
+## Continuation check 4, 19:06 UTC
+
+`date -u` 19:05:41, still an hour and a half inside the 20:40 hard stop. `HEAD` = `origin/main` =
+`7b741a94c`, working tree clean; the applied docket is byte-identical to the edit (sha256 `dd387a3b…`)
+and the three primary receipts carry the same hashes the note records (`0b401f45…`, `adbdf205…`,
+`2616b311…`). `verify_after_commit.py` re-run at this tip: 30 checks, 30 PASS, none failing, so the
+row numbers, questions and settle cells are still untouched and the 13 cost / 4 status cells are still
+the only table changes. No source was read and nothing was run, computed or fetched: the record step's
+fixed output stays **0 sources / 0 information items / 0 ideas**, and lane 2's next sweep is not before
+2026-12-11 05:30 UTC. This entry and the artifact-budget pass are the continuation's only changes.
+
 ## Files
 
 - `notes/gather/TEST_DOCKET_20261208.md` — 17 table cells, 4 count sentences, 2 clauses, 1 sitting
