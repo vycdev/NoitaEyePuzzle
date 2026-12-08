@@ -6,15 +6,19 @@ file, binary, asset or save was opened or downloaded; no image or audio was read
 nothing was posted, voted on, purchased, logged in to or contacted. Every statement below comes from a public page,
 a public API response or a public archive capture that was read. There is no decode attempt here by design.
 
-Clock: start `date -u` **2026-12-08 06:03:53 UTC**; hard stop 09:03:53 UTC. Reading sessions by `date -u`: the
-Stage 1 screen and the Japanese sweep 06:04–06:35; Chinese, Russian, German, Polish, Spanish and Portuguese
-06:35–07:12; the site-restricted Game Spark/Famitsu screen, the additional bodies and the source tables 07:12–07:30;
-the fold, the shortlist, the receipts and this note from 07:20. Reading figure: **about 85 minutes of source
-reading**, under the brief's 120-minute floor, with the shortfall explained under Limits: the named non-English
-outlets published a small, finite set of Noita bodies, every one of them was screened, and the bodies left after the
-maker-interview question were reviews and news notes that carry no maker speech (re-reading them would earn
-nothing). Checkpoints are in `results/gather_2302_20261208/CHECKPOINTS.md`; the held/dropped screen is in
-`SCREEN.md`; refusals are in `REFUSALS.md`; downloads are under ignored `generated/gather_2302/`.
+Clock: start `date -u` **2026-12-08 06:03:53 UTC**; hard stop 09:03:53 UTC; the brief's reading mark was **07:53
+UTC** (110 minutes since 06:03). Reading sessions by `date -u`: the Stage 1 screen and the Japanese sweep
+06:04–06:35; Chinese, Russian, German, Polish, Spanish and Portuguese 06:35–07:12; the site-restricted Game
+Spark/Famitsu screen, the additional bodies and the source tables 07:12–07:30; the fold and the first receipt
+write-up 07:20–07:31; the **continuation session 07:31–07:52** (Stage 8: the CEDEC item, targeted
+interview-term queries in four languages, the second-source check on the GDC demo, the GCORES/indienova `Nolla`
+queries and the route refreshes). Reading figure: **about 100 minutes of source reading**, still under the brief's
+120-minute floor; the shortfall is a property of the slice, not an early stop — the named outlets published a small,
+finite set of Noita bodies, every one of them was screened, and what is left behind the maker-interview question is
+reviews, sale notes, store copy and news relays that carry no maker speech. Re-reading held works or counting
+title-only items would earn nothing, and the brief forbids padding. Checkpoints are in
+`results/gather_2302_20261208/CHECKPOINTS.md`; the held/dropped screen is in `SCREEN.md`; refusals are in
+`REFUSALS.md`; downloads are under ignored `generated/gather_2302/`.
 
 **Answer in short, first.** No Japanese, Chinese, Russian, German, Polish, Spanish or Portuguese body that this step
 could read names the first glyph (label 66), the splits at 2, 5, 9, 20 and 24, the 83-label set, the no-repeat rule,
@@ -213,6 +217,41 @@ The non-English, non-Finnish press holds **no** body naming a named property and
 statement the English and Finnish record does not hold. That is a good result for this slice: the corner is read
 out, and the one statement is a real addition to the writing-design record, not a decode lead.
 
+## Stage 8 — continuation session (07:31–07:52 UTC)
+
+This step ran in two sessions. The second session read **no held body again** and added no new counted item; it
+finished the outlet list and checked whether the one substantive find is single-sourced.
+
+**The CEDEC 2021 item.** The 4Gamer piece the game page tags Noita (2021-08-27) is ［CEDEC 2021］"12 marketing
+insights" — a report of a **journalist's** talk (Tokuoka Masataka) on indie marketing, written by an editorial
+staffer and keyword-tagged `PC: Noita`. It is not a Nolla talk, quotes no maker and says nothing about writing or
+the wall. Title and lede read; screened out as a non-maker, non-writing talk (S2302-60).
+
+**Interview-term queries.** Targeted Google News queries in Japanese (`Noita インタビュー`, `ノイタ 開発者`),
+Chinese (`Noita 采访`, `诺伊塔`, `Noita 触乐`, `Noita 游戏葡萄`), Russian (`Noita интервью`,
+`Noita разработчики`) and English controls (`Noita Interview`, `Nolla Games Interview`) return **zero** non-English
+maker interview. The Japanese and Chinese sets return only the bodies already read or held here plus
+third-party developer interviews that mention Noita as an inspiration (*Sandustry*, *Sephiria*); the English
+controls return only bodies the register holds (Game Developer's IGF Q&A, RPS, GamesIndustry.biz, the held 80.lv
+piece) (S2302-59). No body was counted from a title.
+
+**Second-source check on the GDC demo.** `Noita GDC` and `Noita デモ 2019` return only the 4Gamer 2019-03-22
+report already read; no second Japanese or other-language report of the same GDC floor demo was found. F2302-1 is
+therefore a **single-source** rendering of Teikari's remarks, and the Limits note below stands as written (S2302-62).
+
+**Chinese API routes.** GCORES's `gapi/v1/search?keyword=Nolla` returns `record-count: 0` (the `Noita` query was
+already zero), and indienova's `/search?q=Nolla` returns a 1,167-byte shell with no result list. Neither route
+reaches a maker interview in Chinese beyond the three essays 2220 already holds (S2302-61).
+
+**Route refresh.** 4Gamer's own `/search/?q=Noita` returns a 209-byte shell (site search is not usable), so the
+game page's article list remains the route; a Wayback CDX prefix query for `4gamer.net/games/423/G042319/*`
+returned the archive's "Temporarily Offline" page, the same dated refusal recorded earlier. The two 4Gamer "Access
+Accepted" IGF round-ups (2019-01-21, 2019-03-18) are IGF-nominee round-ups by title and are not indexed by the news
+feeds; they are screened by title and count nothing.
+
+**Result of the continuation:** the slice is read out. No new source passes the maker-speech filter, no named
+property appears, and the step's two Information rows and one Idea stand unchanged.
+
 ## Sources
 
 | ID | Body | Date | What was read |
@@ -275,6 +314,10 @@ out, and the one statement is a real addition to the writing-design record, not 
 | S2302-56 | [Famitsu, Early-Access introduction](https://www.famitsu.com/news/201909/30184271.html) | 2019-09-30 | Full body |
 | S2302-57 | [Famitsu, "Indie Pick"](https://www.famitsu.com/news/201912/02188113.html) | 2019-12-02 | Full body |
 | S2302-58 | [Famitsu, Steam winter-sale round-up](https://www.famitsu.com/article/202412/28269) | 2024-12-20 | Title/date only (sale list) |
+| S2302-59 | Google News targeted interview-term queries: Japanese `Noita インタビュー`, `ノイタ 開発者`; Chinese `Noita 采访`, `诺伊塔`, `Noita 触乐`, `Noita 游戏葡萄`; Russian `Noita интервью`, `Noita разработчики`; English controls `Noita Interview`, `Nolla Games Interview` | 2026-12-08 | Title/date screens; zero non-English maker interview |
+| S2302-60 | [4Gamer, CEDEC 2021 marketing talk report](https://www.4gamer.net/games/423/G042319/) (game-page item, 2021-08-27) | 2021-08-27 | Title and lede only; a journalist's talk, keyword-tagged Noita |
+| S2302-61 | 4Gamer `/search/?q=Noita` (209-byte shell), Wayback CDX `4gamer.net/games/423/G042319/*` ("Temporarily Offline"), GCORES `gapi/v1/search?keyword=Nolla` (`record-count: 0`), indienova `/search?q=Nolla` (1,167-byte shell) | 2026-12-08 | Route responses |
+| S2302-62 | Google News `Noita GDC` and `Noita デモ 2019` queries (Japanese edition) | 2026-12-08 | Only the held 4Gamer 2019-03-22 body; no second report |
 
 ## Information
 
@@ -345,7 +388,8 @@ out, and the one statement is a real addition to the writing-design record, not 
    no-repeat rule or its East/West sets.
 2. The Japanese outlets published eleven Automaton Noita-tagged items, eight 4Gamer game-page items, four Game Spark items and five Famitsu items, but no
    interview with a maker; the German, Russian, Polish, Spanish and Portuguese outlets published reviews and product
-   news only.
+   news only, and a second reading session's ten interview-term queries in Japanese, Chinese and Russian found no
+   further maker interview.
 3. Two real first-party design statements survive in this slice: at GDC 2019, 4Gamer reports Arvi Teikari saying
    the story was undecided because a magic-killed NPC could break a quest, and that the plan was to scatter books
    and diaries around the map; and a 2018 Chinese preview reports the makers removing polymorph from random wands
@@ -358,17 +402,19 @@ out, and the one statement is a real addition to the writing-design record, not 
 
 ## Limits
 
-- **Reading time** is about 85 minutes, under the brief's 120-minute floor. The named outlets hold a finite set of
-  Noita bodies; all were screened, the substantive ones read, and the rest are reviews/news that preserve no maker
-  speech. Re-reading held works or counting title-only items would not add a body. The shortfall is a property of
-  the slice, not an early stop: the site-restricted screen at 07:08 even found four Game Spark and five Famitsu
-  items the outlets' own search shells had hidden.
+- **Reading time** is about 100 minutes across two sessions, under the brief's 120-minute floor. The named outlets hold
+  a finite set of Noita bodies; all were screened, the substantive ones read, and the rest are reviews/news/store
+  copy that preserve no maker speech. Re-reading held works or counting title-only items would not add a body, and the
+  brief forbids padding. The shortfall is a property of the slice, not an early stop: the site-restricted screen at
+  07:08 even found four Game Spark and five Famitsu items the outlets' own search shells had hidden, and the
+  continuation ran four more interview-term query sets that returned nothing new.
 - **Title-only bodies:** Famitsu's 2024-12-20 sale round-up (a sale list), GameStar's 2024 sale note and 2022 physics-list page 2 (Cloudflare 403), VK Play's
   review (bot block) and 33bits' review (Cloudflare). None is a candidate design source by title, and none is
   counted.
-- **The GDC quote is a report of speech, not a transcript.** It is a Japanese reporter's rendering of Teikari's
-  remarks at a demo booth; the English wording above is a translation, and no audio or English transcript was
-  checked. It establishes the plan as reported, not the final implementation.
+- **The GDC quote is a report of speech, not a transcript, and it is single-sourced.** It is a Japanese reporter's
+  rendering of Teikari's remarks at a demo booth; the English wording above is a translation, and no audio or English
+  transcript was checked. The continuation's `Noita GDC` and `Noita デモ 2019` queries found no second report of the
+  same demo (S2302-62). It establishes the plan as reported, not the final implementation.
 - **The Chinese sheep quote is a translated reprint.** It appears in Sina's reprint of a GamerSky piece, not in a
   first-party channel; the English wording and the original English body it may translate were not identified. It
   is counted as a first-party statement because the article attributes it to the makers ("据他们的话说"), not

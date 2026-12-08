@@ -16,3 +16,16 @@
 
 The note's longer session bands are estimates from the order of work between these observed clock readings, not
 per-minute logs. Hard stop 09:03:53 UTC.
+
+## Continuation session (second session of the same step)
+
+| Clock (`date -u`) | Stage |
+| --- | --- |
+| 2026-12-08 07:19:36 | continuation start; prior note, receipts and `git log -3` read |
+| 07:24 | CEDEC 2021 item screened (journalist's marketing talk, not a maker) |
+| 07:29 | interview-term queries, Japanese/Chinese/Russian plus English controls |
+| 07:34 | second-source check on the GDC demo; GCORES/indienova `Nolla` routes |
+| 07:47 | 4Gamer site-search shell and Wayback CDX route refusal |
+| 07:52 | reading mark; note and receipts updated, checks and commit |
+
+Reading figure after both sessions: **about 100 minutes**. Hard stop 09:03:53 UTC.

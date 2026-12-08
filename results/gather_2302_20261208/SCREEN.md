@@ -61,3 +61,12 @@ across `notes/gather/*.md`:
 
 - AUTOMATON WEST (English) and `automaton-china.com` were checked only to avoid double-counting; the Chinese API
   returns zero Noita items. No translated duplicate of a read body was counted.
+
+## Continuation additions (2026-12-08, second session)
+
+| Outlet/item | What was found | Why not counted |
+| --- | --- | --- |
+| 4Gamer, CEDEC 2021 marketing-talk report (2021-08-27) | A journalist's indie-marketing talk, keyword-tagged `PC: Noita` | Not a Nolla talk; no maker speech |
+| 4Gamer "Access Accepted" IGF round-ups (2019-01-21, 2019-03-18) | IGF-nominee round-ups, not indexed by the news feeds | Screened by title; no maker interview |
+| GCORES / indienova `Nolla` searches | Zero records; 1,167-byte shell | No body |
+| Interview-term queries (ja/zh/ru + English controls) | Third-party dev interviews citing Noita as inspiration; held English bodies only | No non-English maker interview |

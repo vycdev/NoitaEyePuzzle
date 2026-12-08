@@ -15,3 +15,15 @@
   results; not used for discovery after the first attempts.
 - **Google News article links**: resolved through the public `batchexecute` endpoint for the items whose bodies were
   read; no login or account was used.
+
+## Continuation-session refusals (all dated 2026-12-08)
+
+- **4Gamer site search** (`/search/?q=Noita`) returns a 209-byte shell; the game page's article list remains the only
+  route to 4Gamer bodies.
+- **Wayback CDX** prefix query for `4gamer.net/games/423/G042319/*` returned the archive's "Temporarily Offline" page.
+- **GCORES `gapi/v1/search?keyword=Nolla`** returns `record-count: 0`; **indienova `/search?q=Nolla`** returns a
+  1,167-byte shell with no result list.
+- **Google News interview-term queries** in Japanese, Chinese and Russian (ten queries) return zero non-English maker
+  interview; English controls return only bodies the register already holds.
+- The two 4Gamer "Access Accepted" IGF round-ups (2019-01-21, 2019-03-18) are not indexed by the news feeds and are
+  screened by title only.
