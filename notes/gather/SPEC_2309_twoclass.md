@@ -1086,3 +1086,19 @@ remain as written; nothing was re-evaluated and no count was recomputed.
 **Scratch.** This step wrote no generated files of its own; `generated/` holds 1.8 GiB from earlier
 steps (`g38r1411` 315 M largest), all untouched, plus two untracked directories from other steps
 (`gather2245c`, `oa1347`) left in place because they are not this step's to delete.
+
+## Seventh session — continuation close (record-only, no new reading)
+
+Clock: reopened **2026-12-08 12:55 UTC**, closed **12:58 UTC**. The continuation's reading window
+(110 minutes from 11:04) had already elapsed at 12:54 UTC, and the sixth session had verified the
+lane's not-yet-visited list was empty, so this sitting opened no source and added no observation.
+
+**Verified once more, without re-reading:** `notes/gather/SPEC_2309_twoclass.md` (stages 1–5),
+`results/gather_2309_20261208/` (four receipts), `notes/pending/step2309_IDEAS_ROWS.md`
+(I2309-1, I2309-2, the grep record, the planner-only recommendation), and the stage-4 repair in
+`notes/gather/SYNTHESIS_windows_sets.md` at commit `3ae7c04ee` (ten drops, three redirects
+43→61, 48→57, 55→56; summary item 5 reads as done). `git status` shows no tracked change and only
+two untracked `generated/` directories belonging to other steps.
+
+Whole-step counts stand: **0 sources, 0 information items, 2 ideas**. No readable text appeared;
+nothing was fitted, evaluated or recomputed; no Eye input was opened or hashed.
