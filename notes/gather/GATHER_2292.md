@@ -158,8 +158,7 @@ nula" — a line-initial sign makes everything after it null. And the cipher coe
 "Cifrario E se utilizó desde mediados de 1565 hasta, al menos, mediados de 1567", while "Cifrario F" was used
 concurrently and then exclusively, in both Italian and Spanish.
 
-**Philip III's 1610 nomenclator, one pool and two secretaries (S2292-11, new).** The closest documented case
-to the question itself. One royal nomenclator is shared by two secretaries: "Prada used the same nomenclator and
+**Philip III's 1610 nomenclator, one pool and two secretaries (S2292-11, new).** The clearest case of one pool shared by two hands. One royal nomenclator is shared by two secretaries: "Prada used the same nomenclator and
 preferred other homophones (na or 15 for a, 30 for e, 45/50 for i, 60/65 for o, 16 for c, 31 for q, xi for t) and
 more codes", while "the two offices did not use every sign identically". The pool is mixed: letters as numbers
 "with homophones for frequent letters: a = 10, 15, 20 ... e = 25, 35, 30; i = 40, 45, 50", a numeric syllabary
@@ -189,9 +188,10 @@ por Felipe II, Juana de Austria y Duque D'Alba". A key document is "habitualment
 very small sign hand, and a reconstruction "nunca ofrece un cifrario completo" — the working key is often a
 partial table, and identification proceeds from fragments.
 
-**Gate passed**: two sourced statements about sharing (S2292-2's multi-user keys; S2292-6's one key over three
-documents and two correspondents; S2292-9's named general/mixed ciphers with user sets and durations), plus a
-sourced statement of fixed sign-to-meaning across documents (S2292-3, S2292-5).
+**Gate passed**: three sourced statements about sharing (S2292-2's multi-user keys; S2292-6's one key over three
+documents and two correspondents; S2292-9's Cifrario B with seven named users over five years and S2292-14's one table
+across a nunciature's despatches), plus sourced statements of fixed sign-to-meaning across documents (S2292-3,
+S2292-5, S2292-11) and of the two ways an opening is handled (S2292-11, S2292-13).
 
 **What the practice says, in one paragraph.** In every many-document system read, the table is one object with a
 column per letter; the same sign means the same letter in every document that holds that table; homophone counts
@@ -319,7 +319,7 @@ Every row has a link and a date; the three R rows are routes, not sources, and e
 
 | F2292-23 | S2292-12 | At corpus scale the documentation models a key and a ciphertext as a *pair*: the archive holds 2,939 records as of 4 April 2022, "1 272 (44%) are ciphertexts and 1 667 (56%) are cipher keys", and "this relationship is for key–cipher pairs". A key that served many letters is therefore not the unit the largest database records, which is one reason the allocation question has no corpus-level literature. |
 | F2292-24 | S2292-13 | A 1629 imperial order shows the opening mechanism directly. Its **salutation is clear** ("The clear salutation and subscription are in a cursive chancery hand"), and immediately after it comes a cipher **opening group**: a barred square, the numeral 15, "&", the letter d, the numeral 20, i, e, then a clear "A." The numerals are title codes - 20 "stands for a title or office before 'Herrn'", and both 15 and 20 are of unknown value - while d, i, e are ordinary letter signs of the same table. The author's next step is to find "another letter in the same system that uses codes 15 and 20", i.e. the codes belong to the key and repeat across the system. The page also shows what nulls are for: of sixteen null signs, "Eleven stand between two identical letters ... Placed this way they hide the doubled letters that would otherwise betray ss, rr and mm to a reader counting signs", so a mute between a doubled pair is a documented way to make a stream with no adjacent repeats. |
-| F2292-25 | S2292-14 | Scale, and what happens at a change of office-holder. A papal nuncio's 1625 cipher is reconstructed from one letter and its contemporary Roman decipherment; the frozen key then covers **143 cipher half-pages** (about 173,000 digits of one year's despatches) and "reproduces the Roman decipherment for 94% of the two-digit groups", decoding every block into Italian far closer to a language model than a shuffled-key control - "one table" for a whole nunciature. His successor's cipher is a different table, filed separately. |
+| F2292-25 | S2292-14 | Scale, and what happens at a change of office-holder. A papal nuncio's 1625 cipher is reconstructed from one letter and its contemporary Roman decipherment; the frozen key then covers **143 cipher half-pages** (about 173,000 digits of one year's despatches) and "reproduces the Roman decipherment for 94% of the two-digit groups", decoding every block into Italian far closer to a language model than a shuffled-key control - "one table" for a whole nunciature. His successor's cipher is a separate table whose architecture is identical and whose assignments all differ - "a secretariat issuing each nuncio a fresh table built on a fixed template" - so *template sharing* and *table sharing* are different things, and only the second makes a sign mean the same letter in two documents. Even here, whether the letters of 1621–22 used the same table is left as further work, so continuity across years is an open question even in a well-kept archive. |
 
 Twenty-five items, each one passage making one point.
 
