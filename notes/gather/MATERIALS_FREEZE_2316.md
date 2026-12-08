@@ -648,3 +648,9 @@ requests, 0 image reads**, no earlier receipt edited, nothing written outside th
 step's outputs. Clock at close of the tenth session 15:55 UTC, inside the
 17:00:42 deadline and well inside the reading window the continuation named; the
 step's counts stay **0 / 0 / 0** and testing still waits for the owner.
+
+After the tenth session's commit (`d995bb90b`) the same checker was run once more
+at the new HEAD, so the receipt's first line names a commit a sitter can check out
+rather than a parent: **22/23 pins equal, 0 drift, 1,027 rows, 0 pairs built**.
+The commit that carries this sentence touches only this note and that receipt;
+no pinned path is in it.
