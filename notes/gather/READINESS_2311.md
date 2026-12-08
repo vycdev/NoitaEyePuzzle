@@ -577,3 +577,38 @@ four-sitting result instead of leaving it to a later refinement.
 **0 sources, 0 information items, 0 ideas**, no network request, no image read, no docketed test run,
 no formula evaluated, no count taken on the eyes. Nothing readable appeared, because nothing was run.
 No scratch was written or kept.
+
+## Continuation 13 (independent mechanical re-check, 13:28–13:40 UTC)
+
+Thirteenth session, clock read at 13:28 UTC (limit 13:54:47 UTC), clean tree at `f83cd294b`
+(= `origin/main`). It opened no source and ran no docketed test: the task body fixes this step as a
+record audit with an explicit 0-source count and no reading floor, so the continuation template's
+"keep reading new sources" clause still has nothing to apply to. What it added is a committed
+checker, `results/gather_2311_20261208/verify_2311.py`, which replays every stage-5 invariant
+directly from the docket and the four receipts instead of restating the earlier sessions' prose.
+
+Result of that run, all checks pass:
+
+- 40 docket rows, 40 `inputs.tsv` rows, 40 `readiness.tsv` rows, 6 sitting rows; the input string of
+  every one of the 40 tests is byte-identical to the docket's `inputs` field, and ids are in docket
+  order (no rewrite, no reorder).
+- 40 distinct ids, each once; statuses 30 `held`, 7 `held as a quote only`, 3 `needs the eyes or an
+  image`, of which `I2274-20` and `I2270-4` are the image-blocked pair, leaving **30 + 7 + 1 = 38**
+  runnable.
+- Every slash-led path token in `held_at` exists on disk (16 there; 21 across `held_at`,
+  `row_id` and `cheapest_way`, none missing). All 17 distinct `F…/S…/I…` row ids grep verbatim in
+  the gather note their prefix names.
+- Sitting assignments in `readiness.tsv` agree with `passes.tsv` for all 21 in-sitting tests (alias
+  ids included); the other 17 carry `-`, and the two image-blocked tests sit in S5. Per sitting,
+  `held + one_input_short + blocked + image_blocked = tests_total`, summed over all six = 21, and
+  21 + 17 + 2 = 40.
+- The two controls were grepped again by hand: `GATHER_2294.md` prints "`5, 49` at positions 2–3 of
+  the six shared openings" on F2294-8 and on I2294-2, and `results/retspec_1248_20261110/GAPS.csv`
+  opens `body,gap,count,exposure,first_return_count,first_return_risk,raw_count` beside
+  `EYE_FACTS.md` line 202 ("First returns through…"). Both `held`.
+
+**0 sources, 0 information items, 0 ideas**, no network request, no image read, no docketed test run,
+no formula evaluated, no count taken on the eyes. No status, no count and no sitting cell changed.
+Nothing readable appeared, because nothing was run. No scratch was written or kept.
+`notes/pending/step2307_IDEAS_ROWS.md` is still absent; `notes/pending/step2311_IDEAS_ROWS.md` still
+declares zero rows and was left in place.
