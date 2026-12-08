@@ -804,3 +804,128 @@ lane-2/lane-3 note is modified.
   statistics and costs are lane 3's, and writing them is a later fold, not this step's.
 - The step still opens no public source and still has no reading floor; the 74-minute figure is the sum
   of six wall-clock sessions, not continuous work.
+
+## Seventh session of the same step (same 2-hour limit)
+
+**Clock.** `date -u` at the first command: **17:36:08 UTC**; close read below. Sessions one to six ran
+16:17:01–16:35:35, 16:36:32–16:59, 17:00:46–17:08, 17:09:44–17:16, 17:18:57–17:26 and
+17:28:24–17:33. This session changes no ledger row, cost cell, status, docket cell or shortlist line.
+It closes the record-repair audit with five machine checks the six prose passes asserted but did not
+derive, and corrects one wording in this note. **Counts for the whole step remain 0 sources, 0
+information items, 0 ideas.**
+
+**What was read.** `git log` and the stat lines of all ten 2320 commits; this note; its receipts and
+`continuation6/` outputs; `notes/gather/LEDGER_2312.md` stage 3 together with
+`results/gather_2312_20261208/fold_gate.tsv` (to test check H's G0–G10 against the gate the earlier
+step actually wrote); `LEDGER_2318.md` stage 4 (to re-read the 3 / 25 / 12 sentence and the twelve
+orphans it names); the ten non-standard row-leading lines of `notes/IDEAS.md`; the five pre-existing
+duplicate ids; and the 2320 daily summary. Our own record only.
+
+**Why no public source was opened, and what this session did instead.** The continuation's reading
+order ends with "new sources"; the task's stage 6 says "no test run; no network; no image", and
+`RESEARCH_STATE.md:`98 gives a docket/ledger step no reading floor while lane 1's sweep is closed until
+**2026-12-11 03:30 UTC**. Opening a body would therefore break either the network rule or the 72-hour
+sweep clock. The reading time went to the record places the brief names that were still unread: the
+2312 gate receipt itself (check AK) and the 2318 stage 4 paragraph (check AI).
+
+### New check AC — row order, insertion and duplication (`continuation6/row_order.tsv`)
+
+Parsing every line that begins `| I<digits>-<digits>[a-z]` (the canonical row shape, 594 before and
+**595** after): **one id inserted, `I2242-7`; none deleted; no existing id moved.** Five ids already
+carried two such rows before this step and still do — `I2247-1`, `-3`, `-4`, `-5`, `-6`, the correction
+rows the 2312 gate calls out — and **none of the five is docketed**, so the fold neither created nor
+touched a duplicate docketed row. Under the control's broader regex (control c) the file has **605**
+rows both before and after; the difference is ten row-leading lines the numeric shape cannot match:
+`I2309-TC`, `I2306-SYN`, two prose lines beginning `I1:`/`I2:`, and `I2230-1 … -6` whose id cell carries
+a `· label` suffix. The 604 → 605 history is the broad count; both counts are now stated so neither can
+be quoted as the other.
+
+### New check AD — whole-file status preservation, not only the four edited lines (`continuation6/status_preserved.tsv`)
+
+Comparing every pre-existing ledger line before (`fd6de37a6^`) and after HEAD: **exactly four lines
+changed** — `I2295-4`, `I2248-1`, `I2251-2`, `I2251-4` — each with the same cell count (5) and with
+**exactly one changed cell, index 3 (0-based)**, the cost cell. No hypothesis, prediction, test, status,
+result or id cell differs anywhere in the file. One wording correction follows: the earlier sentence
+"each changed field index 4 (the fifth pipe field)" is true of a raw `split("|")`, whose first element
+is the empty string before the leading pipe, but the changed markdown column is the **fourth**; cell 4
+in the raw split and cell index 3 over stripped cells are the same cost field. Nothing in the audit
+numbers changes.
+
+### New check AE — the alignment receipt is complete and keyed to the docket (`continuation6/align_integrity.tsv`)
+
+`docket_align.tsv` has **40 data rows, 6 columns, 40 unique ids, and its id set equals the docket's 40
+ids**; no action cell and no authoritative-figure cell is empty. The action column totals the same
+11 update / 23 keep / 2 unresolved / 2 not-a-ledger-idea / 2 strike = 40 the earlier sessions reported,
+recounted from the cells.
+
+### New check AF — the declared receipt set (`continuation6/receipts_present.tsv`)
+
+All seven named outputs exist and are non-empty: `recon.tsv` 4,140 B / 41 lines, `orphans.tsv` 4,368 /
+13, `cost_alignments.tsv` 5,620 / 29, `new_rows.tsv` 713 / 2, `docket_align.tsv` 6,446 / 41,
+`audit.tsv` 4,398 / 54, `COUNTS.txt` 2,418 / 31. Each data-row count matches its stage: 40, 12, 28, 1,
+40. `orphans.tsv`'s decisions tally **8 live (7 pasted pointers + 1 folded) + 2 facts + 2 struck = 12**,
+and `new_rows.tsv` carries exactly `I2242-7`.
+
+### New check AG — the daily summary (`continuation6/summary_shape.tsv`)
+
+The 2320 summary is **one paragraph of five sentences** (1,516 characters), the house style the owner
+requires: what was tried, that seven of twelve were already pasted rows, the struck/fact/folded split,
+the four corrected and two unpriced cells, and the docket-side alignment. No idea number, abbreviation
+or unexplained count appears in it.
+
+### New check AH — controls at close (`continuation6/controls_close.tsv`)
+
+All five pass: (a) 40 docket rows; (b) `docket_costs.tsv` **3 / 25 / 12** from its verdict column;
+(c) **605** rows by the control regex and **595** by the canonical shape (check AC explains the gap);
+(d) `notes/pending/` absent; (e) `I2298-8`'s cost cell begins `1 h` and `I2298-4`'s begins `2 h`
+(cell 4 of the markdown row, raw-split index 4 under the empty-leading-element convention of check AD).
+
+### New check AI — the step's own diff, re-derived (`git diff --numstat`)
+
+Across the step: `notes/IDEAS.md` **22 added / 4 removed** (the four replaced cost lines plus the
+folded-row block and the summary paragraph), `notes/GATHER_SHORTLIST.md` **1 / 1** (rank 9's cost
+clause). The four provenance tails `(cost from its own gather row, step 2320)` sit on exactly the four
+corrected lines — `I2295-4` (:242), `I2248-1` (:1773), `I2251-2` (:1814), `I2251-4` (:1816) — and on no
+other line. Ten commits touch this note, these receipts, those two ledger files, and 2321's no-row
+pending file; no lane-2 or lane-3 note and not the docket appears in any of them.
+
+### New check AJ — 2318's stage 4, re-read against this step
+
+`LEDGER_2318.md:110` prints the same **3 / 25 / 12**, the same four named figure conflicts and the same
+twelve orphan ids that control (b) and Stage 1 use; nothing there is contradicted. Its "10 non-numeric
+costs" list and this step's 11 docket updates overlap on four ids, as check I recorded.
+
+### New check AK — check H's gate, tested against the gate 2312 wrote
+
+`results/gather_2312_20261208/fold_gate.tsv` defines eleven checks G0–G10, and check H's labels match
+them in order and substance: G0 the pending step's journal result, G1 the id verbatim (owning step from
+the id, not the heading), G2 owning step vs heading, G3 one pending file per row, G4 source note exists,
+G5 the `##` heading names the owning step (or a fold heading whose paragraph does), G6 the verdict with
+a `grep -F`-verifiable clause, G7 an exact-id duplicate count, G8 the destination table's column count
+(a 4-cell table cannot carry a status), G9 file by id not by the nearest `#`, G10 re-run. The only
+exception this step takes is G3, for the brief's direct-from-gather-row route; it is stated in check H
+and is the one gate line that does not apply. The gate's G7 header warns that ids "already appear
+twice"; the count is **five ids in two named groups** (the I2247 correction rows and the I2247 idea
+rows), matching check AC's five. The folded row itself sits under `# Step 2320 — …` (`:46151`), a fold
+heading whose paragraph names `GATHER_2242.md:295`, so G5 and G9 hold by the gate's own alternative.
+
+### Close of the seventh session
+
+`date -u` at close: **17:42 UTC**. Session length about 6 minutes; the step's seven sessions total
+about **80 minutes** of the 120-minute cap, and that sum is the step's true recorded duration as far as
+the clock records it. Controls re-run at close and all five pass; `python3 scripts/build_research_map.py`
+reports 332 nodes, `node tests/test_research_map.cjs` exits 0 with `fail 0`;
+`python3 scripts/check_artifact_budget.py` passes on the staged set. This commit touches this note,
+`results/gather_2320_20261208/continuation6/` and `COUNTS.txt`; no ledger row, cost cell, status, docket
+cell, shortlist line or lane-2/lane-3 note is modified. `notes/pending/` remains absent at close.
+
+### Limits (seventh session)
+
+- The row-shape parser sees only ids of the form `I<digits>-<digits>[a-z]`; the ten other row-leading
+  lines are counted by the broad control but not classified, and no claim here rests on their content.
+- Check AK tests the *labels and rules* of the 2312 gate against check H, not the gate's behaviour on a
+  live pending file; G3's exception is argued from the brief, not from a gate run.
+- The duplicate-id finding is a raw count. It says two rows share an id; it does not decide whether the
+  five pairs are corrections or errors, which is the 2312 gate's own classification.
+- This session still opens no public source: the network and sweep rules above are the reason, and the
+  85-minute total is wall clock across seven sessions, not continuous work.
