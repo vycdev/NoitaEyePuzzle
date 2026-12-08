@@ -5,8 +5,9 @@ from another lane. Three idea rows, none tested. The full argument, the Stage 0/
 information items and one held-body item are in `notes/gather/GATHER_2295.md`; the reading receipts are in
 `results/gather_2295_20261208/`.
 
-**Two-sentence summary for the folder.** Twenty-two unread HistoCrypt bodies from the 2021, 2023, 2024 and 2025
-volumes were read (seventeen with a counted item, three as feeders, two for a negative check, and one skimmed) on repeated-passage alignment, on 80–100-label homophonic statistics and on how adjacent
+**Two-sentence summary for the folder.** Twenty-four unread bodies were read — twenty-three HistoCrypt papers from the
+2021, 2023, 2024 and 2025 volumes and one outside reference (eighteen with an item, four as feeders, two for a
+negative check, one skimmed) on repeated-passage alignment, on 80–100-label homophonic statistics and on how adjacent
 repeats are suppressed, and the 2026 alphabet-identification body was pursued on five new routes and refused on
 every one; nothing readable appeared and nothing was tested. The volumes establish that no published method
 aligns two ciphertext passages under an unknown alphabet, that real 80–100-label ciphers always have label counts

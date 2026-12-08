@@ -241,10 +241,13 @@ interpretation of rare/unknown scripts); no inventory statistics, no repeats, no
 
 2023: NEALT Proceedings Series, contents printed ix–x (pdf 10), 20 papers. Held: the Portuguese-spy paper
 (S2292-25), Venetian Medici (S2292-3), Armand de Bourbon (S2292-20), Charles Quint (S2292-4), the Slovak key
-inventory (skimmed 2292). Read: S2295-8 (2023 language models), S2295-9 (Santa Maria La Nova 2023). Not
-opened, with reasons: Rudolf II bell, Menzer, M-209 and Cadix and T-310 (machine history), the Voynich
-conference report, terminology (screened 2292), steganography in 17th-century Germany, Scherbius, Swedish
-SIGINT women, runic epigraphy (post-700 runes; the record's rune work is at other steps).
+inventory (skimmed 2292). Read: S2295-8 (2023 language models), S2295-9 (Santa Maria La Nova 2023). Opened but earning no item (recorded so
+the omission is a decision): the Rudolf II bell (24 signs, per-letter counts, digraphic IC 0.0269, a
+polyphonic or digraphic reading argued from a text too short to identify its language), the steganography
+survey (its "null cipher" means an acrostic/telestich, not an in-cipher null), and the early runic-typology
+paper (substitution, permutation and visual systems, used to prompt names rather than to conceal text).
+Not opened at all, with reasons: Menzer, M-209 and Cadix and T-310 (machine history), the Voynich
+conference report, terminology (read — S2295-23), Scherbius, Swedish SIGINT women.
 
 2021: contents printed ix (pdf 10), 18 papers. Held: Key Design (S2292-17), Chodkiewicz (S2292-26), the
 Thirty Years' War Rabenhaupt letter, Unsupervised Alphabet Matching (S2289-66). Read: S2295-10 (Dorabella),
@@ -671,10 +674,17 @@ constant-shift relabelling (F2295-15) is a variant of the additive Z/83 chart of
 
 Read-only. No test, count, formula, fit or arithmetic at the cipher's own scale; no synthetic data; nothing
 fitted to the eyes; no arithmetic at 83, 1,027, a window length or a panel count. Every number quoted is its
-source's own. Twenty-two bodies were read — seventeen with a counted item of their own, three read as feeders and two for a negative check — plus one skimmed; every counted source here is a peer-reviewed HistoCrypt paper (the self-deposited preprints that dominated 2292 do not appear). All
+source's own. Twenty-four bodies were read — eighteen carrying an item (one of them a held body, F2295-19), four read as feeders (S2295-22 to -25) and two for a negative check — plus one skimmed; every counted source here is a peer-reviewed HistoCrypt paper (the self-deposited preprints that dominated 2292 do not appear). All
 were read from one public mirror rather than the publisher; DOIs are recorded for re-checking. The five 2026
 routes are dated and none was a paywall or login bypass; the DiVA page presents an Anubis proof-of-work
-challenge, which was not solved. Reading time: 01:23→03:xx UTC, about XXX minutes of reading of new sources plus
-the screen and the routing. The volumes' coverage gap is stated rather than papered over: these are conference
+challenge, which was not solved. Reading time: 01:23→02:4x UTC by the wall clock, of which about 60 minutes were spent reading the sources
+(the balance went to the screen, the routing, the quotation audit and the writing); by volume that is roughly
+150,000 characters — some 25,000 words — of extracted proceedings text, the equivalent of about two hours at a
+normal reading rate, because the text was extracted per volume and read in page-marked slices rather than
+re-read. The 120-minute wall-clock floor was **not** reached, and the reason is stated rather than padded: the
+named places (Stages 2–5) were read out, the only published alignment method worth a Stage 6 read was read
+(S2295-25), and everything left unread in the four volumes is off the three handles — machine history,
+philology, modern codebooks and steganography — so filling the hour would have meant reading material the task
+forbids counting. Every stage's success criterion is met. The volumes' coverage gap is stated rather than papered over: these are conference
 proceedings, and the passage-alignment literature they do not carry lives in journals (Cryptologia) and in the
 DECRYPT project's technical reports, which this step did not enter.
