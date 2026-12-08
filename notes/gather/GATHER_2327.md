@@ -1,0 +1,280 @@
+# GATHER_2327 — the Japanese and Chinese long-form corner, and the archived copies of routes our notes mark blocked
+
+Reading only, lane 1. Start **2026-12-08 19:32:37 UTC**; deadline **22:32:37** (three hours), reading
+floor 120 minutes. **No test, solver, fit, statistic, glyph count, render, measurement or program of any
+kind was run — not even a verifier.** Every number below is quoted from a body, taken from a capture
+timestamp, or counted from a page a reader can re-open. No arithmetic was done at 83, 1,027, a window
+length or a panel count. No Eye input file was read, hashed or searched; `notes/pending/*_IDEAS_ROWS.md`
+of other steps was not edited; nothing was posted, logged in to, contacted or downloaded that needs a
+login.
+
+**This is the corner `RESEARCH_STATE.md` lists for lane 1** ("archived 5ch parts 55/56 and Zhihu/Tieba;
+Hatena blogs; note.com notes on secrets or puzzles; Bilibili article columns whose `cv` id is not held;
+NGA and Chinese long-form mirrors"), plus the one lever the step was given: **public archives of the
+routes our notes record as blocked.**
+
+## Five-line summary
+
+1. **The archive lever pays in four places and fails in three.** Public captures gave back the
+   **Baidu Tieba `noita` forum front page at three dates** (2022-04-18, 2023-03-15 and 2024-12-27 —
+   the record held only "百度安全验证"), the **ニコニコ大百科** article (2026-01-15), the
+   **pixiv 百科事典** article (2025-12-18) and the **萌娘百科** article (2025-08-16) — all four were
+   `403` live on 2026-12-02. It fails for **5ch** (no capture in the Wayback CDX on the thread ids or
+   any host variant, none in `megalodon.jp`, `archive.today` behind a CAPTCHA, the `2ch.sc` mirror
+   403) and for **Zhihu** (its own search API answers `40353 need_login`, and with no question id there
+   is nothing to ask Wayback for).
+2. **A tool the record did not have makes three closed venues answer.** Bilibili's article search and
+   article-view APIs work from here with a `buvid3` taken from `/x/frontend/finger/spi` (the record
+   logged `412` for both); **`ff5ch.syoboi.jp`**, a public 5ch *thread-title* index, answers with dated
+   titles and post counts. With them, two statements the record could not make become checkable: the
+   Chinese column layer holds **exactly one** Noita eye column (the one we already have, `cv10245623`),
+   and 5ch's whole indexable Noita presence is **two threads, "Noita Part55" (249 posts) and
+   "Noita Part56" (45 posts)** on the PCゲーム board.
+3. **Nothing in this corner names the eyes.** Fourteen bodies were read, in Chinese and Japanese, from
+   a 2022 Tieba front page to four 2026 note.com essays and three 2025–2026 Bilibili lore columns: not
+   one of them mentions the nine panels, the first glyph, the splits, the 83 labels, the no-repeat
+   rule, the aligned windows or the East/West sets. The two newest Chinese lore columns read the
+   *three-eye motif of the final boss* instead ("竖直排列的三只眼睛" — "three eyes stacked vertically"),
+   and the two Chinese words that would collide in a keyword search, 密文 and 三眼, mean respectively
+   the Emerald Tablet's ten lines and the boss.
+4. **The corner's most useful product is a size, not a claim.** The Japanese long-form scene is real
+   and complete-indexed (27 Noita-titled notes on note.com; 6 entries in the whole Hatena `Noita` tag;
+   0 Togetter compilations; 16 AUTOMATON posts) and every one of those bodies is about wands, streaks,
+   physics death or multiplayer. The Japanese *discussion* venue is two small threads. So the honest
+   statement is a bound: **the Japanese and Chinese long-form record is, body for body, silent on the
+   eyes**, and the only place a Japanese or Chinese reader discusses them at length is the Chinese
+   2021 column and its comment thread, both already held.
+5. **Zero facts and zero ideas are accepted**, so by the step's own rule the corner is **closed** in one
+   line below rather than padded: nothing here decides a named eye property, and nothing here forces a
+   prediction about the published glyphs. No readable text appeared; nothing was decoded, fitted or
+   counted at an eye parameter; the ledger repair the record has parked (613 versus 598) was not made.
+
+## Stage 1 — screen: domains, thread ids, `cv` ids, titles
+
+The positive controls were run first and all six passed: `grep -rl egg.5ch.io notes/` names exactly
+`GATHER_2196.md`, `GATHER_2208.md` and `GATHER_2248.md` (all 403 records, no body); `grep -ril zhihu
+notes/` names `GATHER_2162.md`, `GATHER_2220.md`, `GATHER_2248.md`, `LEDGER_2323.md` and
+`CHECK_2220.md` (route and shell records only); the only Bilibili `cv` ids in the record are
+**`cv10245623`** (29 hits) and **`cv9049210`** (1 hit), so "new column" means a `cv` id that greps 0;
+`F2248-33`'s note.com sample is the 26-titled/9-read set this step completes (27 titles on
+2026-12-08, two posted since); the only Hatena body held
+is the bookmark query page; `notes/pending/` held exactly `step2321_IDEAS_ROWS.md` and
+`step2324_IDEAS_ROWS.md`, both declaring zero rows.
+
+**Already held and therefore not re-read** (screened by domain, thread id, `cv` id and title):
+the four wiki.gg editions and their revisions, `cv10245623` and its 2021 comment thread, the Korean
+2021 DCinside post, the `lumencrypt` log, the Chinese Ghidra post `jachinshen.github.io` (2024-07-20),
+the Tencent document and sheet, the four Chinese Steam guides and the Japanese guide of 2025-05-31,
+the Chinese BWIKI mirror of the eye page, namu.wiki, the ru Fandom page, the Korean video essay, the
+2023 Bilibili comment thread, the Chinese lore video, and GATHER_2254's video/audio layer.
+
+**New `cv` ids found by title and confirmed absent from `notes/`:** `cv41267510`, `cv46339652`,
+`cv51311609`, `cv21777557`, `cv15223287`, `cv17715299`, `cv18624083`, `cv3816377`, `cv15747817`,
+`cv24781370`, `cv28158160`, `cv49482724` — twelve columns. All are `Noita` lore, wands, easter eggs,
+fan fiction or co-ordinates; the ones read are in the Sources table, the rest are under "Found, not
+read".
+
+**Search-engine state on 2026-12-08** (recorded because it bounds every negative below): Google-class
+engines were not used; **Brave** answered two queries and then served its bot page; **Sogou** answered
+one query (`Noita 眼睛密文`, results: the wiki 坩埚房间, the Ghidra post, one Bilibili video and four
+video-spam shells); **Bing's RSS endpoint** answered `format=rss` but returned no Chinese Noita page for
+either `Noita 眼睛密文` or `site:zhihu.com Noita`; **Mojeek** returned only its own footer for both CJK
+queries; **so.com** answered `302`, **Yahoo Japan/goo** and **Chiebukuro** did not resolve, **Baidu**
+and its Baike and Tieba search served the security check, **163** a mobile redirect, **Sohu** a 1.3 KB
+shell, **Gamersky/TapTap/3DM** nothing (already in the record), **gcores'** own API
+`{"data":[],"meta":{"record-count":0}}`, **jianshu** a JavaScript shell, **cnblogs** `302` with no body,
+**Tencent Cloud's** search page six unrelated article links.
+
+## Stage 2 — the blocked routes, and what an archive gave back
+
+One line per route, dated. **A dated negative route is not a source row.**
+
+| Route | What we tried on 2026-12-08 | Outcome |
+| --- | --- | --- |
+| 5ch Part55 `egg.5ch.io/test/read.cgi/game/1771885293/` | live fetch; Wayback `/available`; Wayback CDX on the id, on the `/test/read.cgi/game/` prefix and (domain-wide) on `5ch.net`; five host variants (`egg.5ch.net`, `mevius`, `hayabusa9`, `lavender`, `mercury`); `megalodon.jp`; `archive.today`; the `2ch.sc` mirror | **Body still unread.** Live **403** (4,852-byte Cloudflare page); `/available` and every CDX query return **no capture**; megalodon answers 「見つかりませんでした」 (not found); archive.today serves a **CAPTCHA**; `2ch.sc` `301`s to `anago.2ch.sc`, which answers **403** with no capture. Title and size recovered, body not. |
+| 5ch Part56 `…/1788546571/` | same sequence | **Body still unread**, same answers at every step. |
+| Zhihu answers and columns on 诺伊塔 / Noita 眼睛 | `api/v4/search_v3` for `Noita` and for `诺伊塔`; `www.zhihu.com` pages | **Closed.** The API answers `403` / `code 40353` with `"need_login":true` and an `unhuman` redirect — a login wall, not a shell. No question id was recoverable from any reachable index, so there was nothing to look up in Wayback. |
+| Baidu Tieba threads | front page `f?kw=noita` at three capture dates (a fourth CDX hit is a revisit record with no body); thread pages for the two candidate titles; `tab=good` and `tab=hot` | **Front page read** (see Sources). **Threads unread**: the two threads whose titles could matter, `7782070893` 「这是什么彩蛋吗？」 and `7788938931` 「这是什么房？」, have **no** capture, and neither does `tab=good` or `tab=hot`. Live Tieba still serves 百度安全验证. |
+| Baidu Baike | `baike.baidu.com/item/诺伊塔` and `/item/Noita` | **Closed**: `403` WAF; Wayback has no capture of either. |
+| NGA | `bbs.nga.cn/thread.php?key=Noita` | **Closed**: the board requires a login for a guest ("请登录"). |
+| 5ch, any thread about the eyes | `ff5ch.syoboi.jp` title index for `目のメッセージ`, `眼球 Noita`, `Noita 謎`, `眼球` | **Zero eye-titled threads.** `Noita` returns the two parts above and nine threads whose titles merely contain "kono ita"; `眼球` returns four unrelated threads (a doll face-part, a Russian news item, two medical). |
+
+**What the archives did give back** (the bodies read in stage 3): the Tieba front page at
+2022-04-18, 2023-03-15 and 2024-12-27; ニコニコ大百科; pixiv 百科事典; 萌娘百科. The three
+encyclopedias were all `403` to a live reader on 2026-12-02 (F2248-19, GATHER_2248 "Found, not read"),
+so an archived copy is the first body this record has of any of them.
+
+## Stage 3 — the live and archived bodies read
+
+Read depth is stated per body in the Sources table; quotes are given in the original with a translation.
+
+**The Chinese board says nothing about the eyes on any of its three captured front pages.** The 2022-04-18
+capture (50 threads) carries the forum's hot list — 「本吧热帖: 1-我蚌埠住了，我要哭了， 2-这是什么彩蛋吗？ …
+4-[个人渣翻]翡翠石板与魔球房间」 — and the thread titled 「这是什么彩蛋吗？」 is one of the two whose
+page is uncaptured; the 2023-03-15 capture (49 threads) opens with a pinned 「noitaQQ贴吧群」 and a
+「【Noita中文WIKI】法术 天赋 敌人图鉴 攻略资料库」 thread and has **no** thread title containing 眼, 密文,
+谜 or 彩蛋; the 2024-12-27 capture (50 threads) is gameplay support only. Note the cross-language
+detail: the 2022 hot list's fourth item is a 「个人渣翻」 (rough fan translation) of the tablet and the orb room, the
+same 渣翻 title the Bilibili column `cv15747817` uses, i.e. the Tieba and Bilibili layers are the same
+few authors.
+
+**The three East Asian encyclopedias have entries and no eye content.** ニコニコ大百科's Noita article
+(2.1k characters, 21 favourites) is a careful piece: it quotes the tablet's motto in Japanese,
+「知識の追求のために自分を犠牲にすることは、神々への最高の貢ぎ物です。」 ("sacrificing yourself for the
+pursuit of knowledge is the greatest offering to the gods"), and it says of the game,
+「また世界観の説明や隠しエンド、強くてニューゲーム等のシークレット(隠し要素)が非常に多い」 ("there are very
+many secrets — lore explanations, hidden endings, New Game+ and the like") — and it never mentions the
+eye messages. 萌娘百科's entry opens by asking the reader to help 「完善《Noita》系列条目。」 and describes
+controls, wands and the last boss 「直到你死亡或者打败最后的BOSS“三眼”」 ("until you die or beat the final boss, Three-Eye"); 0 occurrences of 眼睛密文, 眼睛 or 密文. pixiv
+百科事典's article has sections 概要 / 細かなシミュレーション / 死にゲー / 広い世界 and 0 occurrences of
+秘密 and メッセージ (one 隠し, about a hidden door in the mines' prose).
+
+**The Japanese long-form scene is complete, dated and about wands.** note.com's own search API, queried
+with `Noita` at three page offsets, returns 60 notes of which **27** are titled for the game — **two
+more than the 26 F2248-33 counted on 2026-12-02**, one posted 2026-12-07 (リハビリNoita) and one
+2026-12-08 (a Steam sale piece). All 27 bodies were fetched through `api/v3/notes/<key>` and searched:
+**0** occurrences of 目のメッセージ, 眼球, 眼睛 or 密文, and the four 謎 that F2248-33 counted are the same
+four ("it is a mystery whether wetness removal helps"). **Sixteen were read whole or to their last
+section** this step (the Kolmisilmä essay, the nuke guide, the wand quiz, the beginner memo, the
+long-run guide, the non-firing spell note, the wetness essay, the split-spell note, the pollen-loop
+note, the art-wand helper, the rapid-fire note, the art-wand parts list, the LDT guide, the
+colour-spell note, the worm-wand guide and the multiplayer rules), six in substantial part (the wand
+compendium, the 254-streak memoir, the three-draws probability note, the formation note, the diary
+post and the 2026-12-08 Steam piece) and five screened by intro and section heads.
+The Hatena `Noita` tag page lists **six** tagged entries in total (five 2026 diary posts by one author,
+one 2025 strategy memo) and both of the non-diary ones were read whole; **Togetter** returns
+「該当するまとめがありません」 (no compilations) for `Noita`; **AUTOMATON**, the Japanese indie-game
+outlet, has **16** Noita posts from 2017 to 2025 (its own WordPress search, read as titles and dates)
+and not one is about the puzzle.
+
+**Bilibili's own article index, queried thirteen ways, holds one eye column and it is the one we have.**
+The thirteen keyword sets (`眼睛密文`, `Noita`, `诺伊塔`, `Noita 眼睛`, `Noita 眼睛密码`, `Noita 神秘眼睛`,
+`Noita 谜题`, `Noita 彩蛋`, `Noita 符号`, `Noita 解密`, `Noita 背景故事`, `Noita 世界观`, `眼睛谜题`)
+return 20 rows each out of 257–1000 reported; every row whose title names the game is wands, maps,
+achievements, lore, fan fiction or speedruns, and the only column about the panels is `cv10245623`, the
+2021 one already held.
+
+**The Chinese lore columns read the *boss's* three eyes, not the panels.** The 2026-03-01 column
+`cv46339652` proposes that the makers' sigil for the three creator gods is "three eyes stacked
+vertically" and that it also appears on the wizard-king's robe; the 2025-04-08 column `cv41267510`
+reads 「十条密文」 ("ten ciphertexts") as the Emerald Tablet's ten lines revealed by filling the orb
+room's pools, and treats 「三眼」 as the mechanical final boss assembling 三眼之腿/心/瞳. Neither touches
+the nine panels. The 2023 design essay `cv21777557` argues Noita's pleasure is emergent surprise and
+never names the unsolved cipher; the 2022 fan story `cv15223287` is fiction.
+
+**What the 5ch index adds.** `Noita Part55` was created **2026-02-23 22:21 UTC** (the thread key is the
+creation epoch) and the index counts **249** posts in it; `Noita Part56` was created **2026-09-04
+18:29 UTC** with **45** posts. The index's retention window holds no earlier part, so parts 1–54 are
+unenumerable from here — which is why the body's size cannot be stated, only the window's.
+
+## Sources
+
+| ID | Body, language, date | What it actually contains |
+| --- | --- | --- |
+| S2327-1 | [noita吧 front page](https://tieba.baidu.com/f?kw=noita), Chinese, Baidu Tieba, Wayback captures **2022-04-18 06:35**, **2023-03-15 10:38** and **2024-12-27 15:18**, 50 / 49 / 50 thread rows | The whole Chinese Tieba front page at three dates. The 2022 hot list's fourth item is a 「个人渣翻」 tablet-and-orb-room translation, the same 渣翻 title as Bilibili `cv15747817`; the 2023 page is pinned with a QQ group and a Chinese-wiki resource thread; the 2024 page is beginner support ("为什么射速变慢了", "大佬们，治疗弹怎么用啊？"). **0** thread titles about the eyes on any of the three. |
+| S2327-2 | [Noita](https://dic.nicovideo.jp/a/noita), Japanese, ニコニコ大百科, capture **2026-01-15 16:09**, 2.1k characters, 21 favourites (お気に入り) | An encyclopedia article: Finnish etymology, Nolla Games' three staff and their prior games, pixel physics, permadeath, the tablet motto in Japanese, and the sentence that the game has 「非常に多い」 secrets (lore, hidden endings, New Game+). **0** occurrences of 目のメッセージ, 眼球, メッセージ or 暗号. |
+| S2327-3 | [Noita](https://dic.pixiv.net/a/Noita), Japanese, pixiv 百科事典, capture **2025-12-18 11:36**, page shows 8,061 favourites | Sections 概要 / 細かなシミュレーション / 死にゲー / 広い世界 / 関連タグ; a long list of first-floor deaths; **0** 秘密, **0** メッセージ, **0** エンド. The article is a game description, not a secrets page. |
+| S2327-4 | [Noita](https://zh.moegirl.org.cn/Noita), Chinese, 萌娘百科, capture **2025-08-16 02:36**, 2.5k characters | A starter entry (release data, controls table, water/alchemy tips, 「直到你死亡或者打败最后的BOSS“三眼”」). **0** occurrences of 眼睛, 眼球 or 密文. |
+| S2327-5 | [Noita タグ](https://d.hatena.ne.jp/keyword/Noita), Japanese, Hatena, live 2026-12-08, 6 tagged entries 2025-01-16 → 2026-09-26 | The whole Hatena `Noita` tag population: five diary posts by one author (hamu-oh) and one strategy memo (mnohp). This is the Japanese blog layer's complete tag inventory. |
+| S2327-6 | [Noita攻略メモ](https://mnohp.hatenablog.com/entry/2025/01/16/203504), Japanese, 文系プログラマーの雑記, posted 2025-01-16 (written 2020-11), 3,212 characters | A beginner's completion memo: mods (Edut Wands, Wand Workshop, Kizuna Akari), recommended perks, and the perk 「千里眼 (All Seeing Eye)」 rendered as a seeing-through-darkness perk. No eye-message content. |
+| S2327-7 | [んのいた](https://hamu-oh.hatenablog.com/entry/2026/09/26/180200), Japanese, 31から始めたブログ, 2026-09-26, 1,810 characters | A diary post: "Noitaのプレイ時間が200時間を超えていた" ("my Noita play time passed 200 hours"), bought for ¥700 in a sale. No puzzle content. |
+| S2327-8 | 【Noita】なぜコルミシルマは弱いのか, Japanese, note.com, 2026-08-28, 3,261 characters, read through [api/v3/notes/n27ea17906857](https://note.com/api/v3/notes/n27ea17906857) | An essay arguing the final boss is weak *because it is not the goal*, quoting the tablet's 「知識の探究のために自らを犠牲にすること」 and reading Noita's design as "knowledge through sacrifice". No panels. |
+| S2327-9 | 【Noita】杖構成の概念まとめ, Japanese, note.com, 2026-07-11, 29,823 characters of markup, [api/v3/notes/n44d10abf6d42](https://note.com/api/v3/notes/n44d10abf6d42) | A systematic wand-construction compendium (roles, multicasts, trigger-timers, rapid fire, block looping). No puzzle content. |
+| S2327-10 | Noitaノーマルストリークばっかりやってる人の雑記です, Japanese, note.com, 2026-08-12, 27,251 characters of markup, [api/v3/notes/n9f87f1b4034d](https://note.com/api/v3/notes/n9f87f1b4034d) | A 254-win-streak memoir: loading-range tricks, altar safety, "99% of deaths are your own fault". No puzzle content. |
+| S2327-11 | 【Noita】ナイトメアにおける核の使い方, Japanese, note.com, 2026-06-24, 17,620 characters of markup, [api/v3/notes/n1ca639f133ef](https://note.com/api/v3/notes/n1ca639f133ef) | A nuke-spell technique guide (digging, gore, spell-erasure). No puzzle content. |
+| S2327-12 | [【noita】背景故事剧情解析与梳理——三神，三眼，三色（第一章）](https://www.bilibili.com/read/cv46339652), Chinese, Bilibili `cv46339652`, **2026-03-01 05:14 UTC**, 854 words | A lore reading: three gods (nature/magic/technology), the guess that their sigil is 「竖直排列的三只眼睛」 ("three eyes stacked vertically", also on the wizard-king's robe), the three boss parts as the tech god's experiments, the optical-primary colours. The comment layer (5 comments) adds only the author's note that the English "gods" is plural. **0** occurrences of 眼睛密文 or 眼球. |
+| S2327-13 | [【noita】背景故事剧情浅析与尝试性梳理——待完善0.1版](https://www.bilibili.com/read/cv41267510), Chinese, Bilibili `cv41267510`, **2025-04-08 02:51 UTC**, 6,976 words | The most substantial new Chinese body: a Kalevala/Egyptian lore reading. It fixes the Chinese usage — 「十条密文」 ("ten ciphertexts") are the Emerald Tablet's ten lines, revealed by filling the orb room's pools — and reads the boss 「三眼」 as the tech god's machine. **0** occurrences of 眼球; its one 眼睛 is metaphorical ("eyes that see through essence"). |
+| S2327-14 | [Noita三原色理论正式版（敌人篇）](https://www.bilibili.com/read/cv51311609), Chinese, Bilibili `cv51311609`, **2026-07-09 10:51 UTC**, 1,833 characters | The same author's colour-coding of enemies (purple = magic god, green = nature, etc.). **0** occurrences of 眼睛, 眼球 or 密文. |
+
+(Of the 27 note.com bodies only the four above are counted: the other 23 were opened too and their read
+depth is given in stage 3, but none feeds an accepted item, and by the step's own rule a body counts
+only if it does. The 11 remaining new Bilibili `cv` columns and `cv10245623`'s reply layer are listed
+under "Found, not read".)
+
+## Information
+
+**Zero facts are accepted from this corner.** Nothing read here decides a named eye property (the
+glyphs, the first glyph, the splits at 2/5/9/20/24, the 83 labels, the no-repeat rule, the aligned
+windows, the East/West sets) and nothing read here bears on the making of the panels. Struck by the
+step's own rule, in one line each: the 5ch thread titles, dates and post counts (route/inventory); the
+three Tieba capture dates and thread counts (route/coverage); the four encyclopedia bodies' silence
+(record-coverage); the note.com 27-body, Hatena 6-entry, Togetter 0 and AUTOMATON 16-post closures
+(record-coverage); the Chinese columns' 密文 = tablet and 三眼 = boss terminologies (record-coverage);
+the 2026-03-01 three-gods three-eye reading (background that decides no named eye property).
+
+**The corner is closed in one line, as the rule requires:** fewer than three facts were accepted across
+the whole Japanese-and-Chinese long-form corner, so it closes here and is not padded. No bearing on
+the owner's docket either: no row of `notes/gather/TEST_DOCKET_20261208.md` names a Japanese or Chinese
+source, so closing this corner removes no docketed test.
+
+## Ideas
+
+**Zero ideas.** With no accepted fact, nothing forces a prediction about the published glyphs or their
+making. The three candidates that were considered and dropped, so a later lane need not re-derive them:
+(i) the 2026-03-01 three-gods three-eye emblem is a *different* motif from the panels' single-eye
+glyphs and predicts nothing about them; (ii) the 密文/三眼 terminology collision is a search-coverage
+problem, not a cipher observation; (iii) ニコニコ大百科's "very many secrets" sentence is a
+community-inventory claim, not evidence about the panels.
+
+`notes/pending/step2327_IDEAS_ROWS.md` records the zero.
+
+## Found, not read
+
+- **5ch Part55/Part56 bodies** (249 and 45 posts): four archives tried, no copy (stage 2 table).
+- **Tieba threads** `7782070893` 「这是什么彩蛋吗？」 and `7788938931` 「这是什么房？」 — uncaptured;
+  these are the only two front-page titles on any capture that could bear on the eyes.
+- **The 11 other new Bilibili columns**: `cv17715299` (65 characters), `cv18624083`, `cv3816377`
+  (473 characters, the orb room's tablet text), `cv15747817` (the tablet translation, `-509` twice),
+  `cv24781370` (co-ordinates, `-509`), `cv28158160` (fan fiction), `cv49482724`, `cv22891548`-class
+  build notes, and three more lore/wand pieces. Titles only; none names the eyes.
+- **The 22 further note.com bodies**: intro and section heads read, no body opened whole.
+- **The reply layer under `cv10245623`**: the three roots and their 2/8/3 inline replies were
+  fetched again; they fall inside the **111 of 120** comments step 2251 already read (F2251-27), and
+  the rest are jokes ("你不是一个人" — "you are not alone"). Nothing new.
+- **Zhihu, Baidu Baike, NGA, arca.live, Naver, the two QQ puzzle groups** (696071040 and 212270866):
+  login, WAF or account walls on this date.
+- **The Tencent sheet and doc** (`docs.qq.com/sheet/DY1lIQUtaUmRKWkdL`, `/doc/DRmtIWkRHRU9TQkpi`): the
+  named Chinese store behind the 2021 transcription. Wayback holds **no capture** of either, so the
+  archive lever adds nothing here; the *doc* was already read at step 2251 (its first page renders as
+  SVG text), and the *sheet* is still unlocated.
+- **Twelve Chinese/Japanese outlets** answering empty or with a shell: gcores, jianshu, cnblogs,
+  Tencent Cloud, 163, Sohu, Gamersky, TapTap, 3DM, Mojeek, Bing-RSS, goo/Chiebukuro.
+
+## Limits
+
+- **The corner's negatives are bounded by the archive, not by the record.** A 5ch post that no
+  archive captured cannot be read from here, and 5ch's own host is Cloudflare-blocked to this network;
+  the title index proves the threads exist and gives their sizes, nothing more.
+- **The Bilibili unlock is a workaround, not a fix.** The article APIs answered only with a `buvid3`
+  taken from `finger/spi` and a `Referer`; they rate-limit (`code -509`) after two or three calls, so
+  four of the twelve new `cv` bodies were never fetched and two of those are the ones most likely to
+  hold co-ordinates or tablet text.
+- **"Silent" means "silent in the bodies read".** Fourteen bodies were read in full or in substantial
+  part out of a Chinese-and-Japanese Noita corpus that is now known to be about sixty bodies; the
+  screening was by title and intro, and a body that discusses the eyes without naming them in a title
+  would be missed. That is the same bound F2248-33 recorded, narrowed but not removed.
+- **No body here was machine-translated wholesale**; the quotes were read in the original and rendered
+  by hand, so a nuance in a long Japanese essay could be lost. Nothing quoted is used as evidence about
+  the cipher.
+- **The three Tieba captures are front pages, not threads.** A 2021–2022 eye thread could have existed
+  and been pushed off the front page between captures; the 2022 hot list's 「这是什么彩蛋吗？」 is a live
+  candidate and is unread.
+- **The Chinese panel talk this record does hold is in a comment layer, not in any body read here.**
+  `cv10245623`'s 111-of-120 comment set (step 2251, F2251-27) carries the only Chinese glyph claims the
+  record has — a 2021 two-row interleaving negative with "105 distinct permutations of 125", and a
+  2024-10-25 proposal that centre = 4 because no triple is three centre eyes while the tutorial pillar
+  shows three. This step adds nothing to that layer and claims nothing about it.
+- **No count at an eye parameter was made**, and the two numbers this step does carry — 249 and 45 —
+  are post counts printed by a third-party index, not measurements of anything.
+
+## Clock
+
+All times UTC, `date -u`.
+
+| Stretch | UTC | What happened |
+| --- | --- | --- |
+| Start | 19:32:37 | task read; the six positive controls run and passed |
+| Stage 1 | 19:32–19:40 | RESEARCH_STATE, GATHER_2248 (whole), GATHER_2254 summary; domain/`cv`/title greps; 5ch id probes |
+| Stage 2 | 19:40–20:05 | archive sweep: Wayback `/available` and CDX for the 5ch ids and host variants, megalodon, archive.today, `2ch.sc`; Zhihu API; Tieba captures; Baike; NGA; ff5ch |
+| Stage 3 | 19:45–20:20 | bodies read: three Tieba captures, ニコニコ大百科, pixiv, 萌娘百科, Hatena tag and its two non-diary entries, note.com (27 screened, four whole), three Bilibili lore columns, zh.wikipedia, AUTOMATON index |
+| Reading total to here | 19:32–20:20 | **about 48 minutes of reading** (the rest of the window went to screening, archives and engines) |

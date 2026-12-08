@@ -1,0 +1,42 @@
+route	id_or_url	date_utc	method	outcome	body
+5ch_part55\tegg.5ch.io/test/read.cgi/game/1771885293/\t2026-12-08 19:33\tlive fetch\t403 Cloudflare (4,852 B)\tno
+5ch_part55\tsame\t2026-12-08 19:33\twayback /available\tno snapshot\tno
+5ch_part55\tsame\t2026-12-08 19:34\twayback CDX (id, prefix, 5ch.net domain)\tno capture\tno
+5ch_part55\tsame\t2026-12-08 19:52\t5 host variants (egg/mevius/hayabusa9/lavender/mercury)\tno capture; live 403\tno
+5ch_part55\tsame\t2026-12-08 19:34\tmegalodon.jp\t"not found" (見つかりませんでした)\tno
+5ch_part55\tsame\t2026-12-08 19:34\tarchive.today\tCAPTCHA wall\tno
+5ch_part55\tsame\t2026-12-08 19:58\t2ch.sc mirror\t301 to anago.2ch.sc, then 403; no capture\tno
+5ch_part55\tsame\t2026-12-08 19:57\tff5ch title index\ttitle + 249 posts + creation 2026-02-23 22:21 UTC\tno
+5ch_part56\tegg.5ch.io/test/read.cgi/game/1788546571/\t2026-12-08 19:33-19:58\tsame seven methods\tsame outcomes; 45 posts; creation 2026-09-04 18:29 UTC\tno
+zhihu\tapi/v4/search_v3 q=Noita, q=诺伊塔\t2026-12-08 19:42\tsearch API\t403 / code 40353 need_login (unhuman redirect)\tno
+zhihu\twww.zhihu.com pages\t2026-12-08 19:42\tpage fetch\tlogin wall; no question id recoverable to target an archive\tno
+tieba\ttieba.baidu.com/f?kw=noita\t2026-12-08 19:38\twayback 20220418063525\t200, 50 thread rows, read\tYES
+tieba\tsame\t2026-12-08 19:38\twayback 20230315103815\t200, 49 thread rows, read\tYES
+tieba\tsame\t2026-12-08 19:38\twayback 20241227151829\t200, 52 thread rows, read\tYES
+tieba\ttieba.baidu.com/p/7782070893, /p/7788938931\t2026-12-08 19:40\ttwo candidate thread pages\tno capture for either\tno
+tieba\ttieba.baidu.com/f?kw=noita&tab=good, &tab=hot\t2026-12-08 19:41\twayback\tno capture\tno
+tieba\tlive tieba search\t2026-12-08 19:38\tlive\t百度安全验证\tno
+baidu_baike\tbaike.baidu.com/item/诺伊塔, /item/Noita\t2026-12-08 19:47\tlive + wayback\t403 WAF; no capture\tno
+nga\tbbs.nga.cn/thread.php?key=Noita\t2026-12-08 19:47\tlive\tlogin required for guest ("请登录")\tno
+nicovideo_dic\tdic.nicovideo.jp/a/noita\t2026-12-08 19:45\twayback 20260115160908\t200, 2.1k chars, read\tYES
+pixiv_dic\tdic.pixiv.net/a/Noita\t2026-12-08 19:45\twayback 20251218113636\t200, read\tYES
+moegirl\tzh.moegirl.org.cn/Noita\t2026-12-08 19:45\twayback 20250816023627\t200, 2.5k chars, read\tYES
+ja_wikipedia\tja.wikipedia.org/wiki/ノイタ\t2026-12-08 19:47\tlive\t404 (no article)\tno
+zh_wikipedia\tzh.wikipedia.org/wiki/Noita\t2026-12-08 19:47\tREST html\t200, read, 0 eye terms\tYES
+hatena_tag\td.hatena.ne.jp/keyword/Noita\t2026-12-08 19:36\tlive\t200, 6 tagged entries, read\tYES
+hatena_tag\td.hatena.ne.jp/keyword/ノイタ, /keyword/目のメッセージ\t2026-12-08 19:37\tlive\t404 (no such tag)\tno
+hatena_bookmark\tb.hatena.ne.jp/entrylist?url=noita.wiki.gg\t2026-12-08 19:48\tlive\t200, no entry items served\tno
+togetter\ttogetter.com/search?q=Noita\t2026-12-08 19:44\tlive\t200, "該当するまとめがありません" (0 compilations)\tno
+note.com\tapi/v3/searches?q=Noita x3 pages\t2026-12-08 19:58\tplatform API\t60 notes, 27 Noita-titled, bodies fetched\tYES
+note.com\tapi/v3/searches q=Noita 目 / 眼球 暗号\t2026-12-08 19:44\tplatform API\tsame scene + anime/fiction; no eye post\tno
+automaton\tautomaton-media.com/wp-json/wp/v2/posts?search=Noita\t2026-12-08 19:50\tWord Press REST\t16 posts 2017-2025, none about the puzzle\tno
+gcores\tgapi/v1/search?keyword=Noita\t2026-12-08 19:47\tplatform API\t{"data":[],"meta":{"record-count":0}}\tno
+bilibili\tsearch/type article: 6 keyword sets\t2026-12-08 19:40-20:05\tplatform API + buvid3\t1 eye column (held cv10245623); 12 new cv ids\tYES
+bilibili\tread/cv46339652, /cv41267510, /cv51311609, /cv21777557, /cv15223287, /cv24781370\t2026-12-08 19:44-20:20\tarticle view API\t200 (two needed a 60 s pause), read\tYES
+bilibili\tarticle view /cv15747817, /cv18624083, /cv17715299, /cv3816377\t2026-12-08 19:45-20:10\tarticle view API\t-509 rate limit (two), 200 with 65/473 chars (two)\tpartial
+engines\tBrave, Sogou, Bing-RSS, Mojeek, so.com, Yandex, goo, Chiebukuro, 163, Sohu, jianshu, cnblogs, Tencent Cloud\t2026-12-08 19:40-20:05\tquery + parse\tnone returned a Chinese or Japanese eye page; several bot-walled after one query\tno
+tencent\tdocs.qq.com/sheet/DY1lIQUtaUmRKWkdL, /doc/DRmtIWkRHRU9TQkpi\t2026-12-08 20:17\twayback /available\tno capture for either\tno
+note.com\thashtag API /api/v3/hashtags/<name>\t2026-12-08 19:56\tplatform API\t404 for Noita, ノイタ, 目のメッセージ (endpoint shape wrong)\tno
+tieba_page2\ttieba.baidu.com/f?kw=noita&ie=utf-8&pn=50\t2026-12-08 19:54\twayback\tno capture (only front page page 1)\tno
+tieba_thread\tp/7782070893, ?pn=1, /mo/q/m?kz=, p/7788938931, ?pn=1\t2026-12-08 20:29\tfive URL shapes\tno capture for any shape\tno
+tieba_front\tf?kw=noita (CDX, all captures)\t2026-12-08 20:00\twayback CDX\t4 captures (2022-04-18, 2022-11-08 revisit, 2023-03-15, 2024-12-27)\t3 read
