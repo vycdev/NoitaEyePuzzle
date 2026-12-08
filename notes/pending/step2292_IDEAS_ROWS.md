@@ -7,13 +7,15 @@ information items are in `notes/gather/GATHER_2292.md`.
 **One correction to I2289-4 that the folder should carry.** I2289-4 made *recurrence* the discriminating
 prediction: if the head is part of the pool every document uses, its labels must also appear at body positions.
 The practice record read here weakens that: in every many-document system read, the openings are the part of the
-document NOT drawn from the table (clear prose in the 1565 Spanish and 1574 Italian ciphers; a named general or
-mixed cipher with its own user set and duration in the Spanish state ciphers), while the table is one sheet
+document NOT drawn from the table (clear prose in the 1565 Spanish and 1574 Italian ciphers; a fixed heading formula ahead of every letter in the
+1625 Roman register; a named general or mixed cipher with its own user set and duration in the Spanish state ciphers), while the table is one sheet
 several users hold. A head can therefore be ordinary table signs *and* never occur as a body letter — so presence
 alone does not separate the pool reading from the devise reading. What separates them is graphic module plus
 distribution, which is I2292-1 below. One further documented rule sharpens this: a 1566 general cipher puts
 letters, syllables and whole words on the same numbers up to 100 and lets a mark above the number decide the
-class, so a head sign may be the *same base* as a body sign with a different class mark (I2292-3).
+class, so a head sign may be the *same base* as a body sign with a different class mark (I2292-3). The 1629 Kuefstein
+opening group is the concrete template: two title codes of unknown value followed by ordinary letter signs, after a
+clear salutation (I2292-1, I2292-2).
 
 | id | idea | predicts | what a test would do and cost | status |
 |---|---|---|---|---|
