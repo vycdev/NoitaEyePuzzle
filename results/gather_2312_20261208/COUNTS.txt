@@ -52,3 +52,24 @@ from the entry's group sentence (I2214-3, I2216-2/3, I2217-1/2/3/5, I2230-2, I22
 I2233 x11) and 3 same-id specific-quote swaps (I2214-1, I2216-1, I2217-4); 46/46 repaired cells
 now contain their quoted clause; 26 heading/clause pairs + the `none` pair pass, 0 failures.
 No verdict, count, row or other cell changed.
+
+Continuation verification (same step, later sitting) — every gate re-derived, nothing trusted:
+  Stage 1 re-run: 601 idea rows; 517 five-or-more-cell; 84 under five (51 three-cell, 33 four-cell);
+    37 six-column; 14 cells containing "gathering; unrun" (inside the repaired I2239-* Result cells).
+    Naive split re-check: awk -F'|' with NF<=6 gives 85/516, off by I2306-SYN's missing trailing pipe.
+  Stage 1 source: notes/gather/LEDGER_2308.md, `## Audit` — "each of `## Iteration 2304 result` and
+    `## Iteration 2305 result` is found exactly once by `grep -cF`" (the convention Stage 2 applies).
+  Stage 2 re-grep: 119/119 heading-bearing rows of result_cells.tsv pass (0 heading failures,
+    0 clause failures); 46/46 repairs_2312.tsv rows pass both tests; 46/46 "after" cells found
+    verbatim in notes/IDEAS.md.
+  Cell-only re-check: all 46 rows differ in exactly one pipe-delimited field from
+    git show 2e2449b67^:notes/IDEAS.md; no row added or removed (net +2 lines = the daily summary).
+  Stage 3: misheaded.tsv = 10 rows, all "listed"; no heading line in the ledger diff.
+  Stage 4: 20/20 recert ids identical, in order, to the current shortlist section; all PASS.
+  Stage 5: artifact budget PASS; research map 332 nodes / 7 routes / 105 scoped exclusions;
+    node tests/test_research_map.cjs 11 pass, 0 fail.
+  notes/pending/ at this sitting: step2309_IDEAS_ROWS.md, step2311_IDEAS_ROWS.md,
+    step2313_IDEAS_ROWS.md (arrived late). None opened. `## Iteration 2309 result` and
+    `## Iteration 2311 result` now grep exactly once in the journal; `## Iteration 2313 result`
+    greps 0. No fold performed: this step's task forbids it and the gate belongs to the next fold.
+  No cell, verdict, count or heading changed in this pass.

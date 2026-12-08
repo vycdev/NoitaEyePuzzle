@@ -108,9 +108,14 @@ no journal result entry, take the owning step from the id not the heading, recor
 record the `##` heading the row will sit under, copy the verdict with a `grep -F`-verifiable clause, run a duplicate
 count against the ledger's existing row for that id, record the destination table's column count (a four-cell table
 cannot carry a status cell), never file by the nearest `#`, and re-run the gate over the result before the commit.
-**Nothing was folded:** `notes/pending/step2309_IDEAS_ROWS.md` and `notes/pending/step2311_IDEAS_ROWS.md` were not
-opened, read, edited or quoted, because neither step has a journal result entry and the prefix's blanket fold
-instruction does not apply to them.
+**Nothing was folded.** Three pending files sat in `notes/pending/` by the end of this step and none of them was
+opened, read, edited or quoted: `step2309_IDEAS_ROWS.md` and `step2311_IDEAS_ROWS.md`, which this step's task barred
+outright, and `step2313_IDEAS_ROWS.md`, which appeared while the step was finishing and whose step has no result entry
+(`grep -cF '## Iteration 2313 result'` on the journal returns 0). The two barred steps have since finished:
+`## Iteration 2309 result` and `## Iteration 2311 result` each grep exactly once, so gate check G0 now passes for
+both.
+The fold itself is the next fold's work, not this step's — this step's task says not to fold anything — and the gate is
+written for whoever runs it, over all three files.
 
 ## Stage 4 — re-certify the twenty (gate)
 
@@ -132,6 +137,36 @@ Checks: `python scripts/check_artifact_budget.py` on the staged changes, `python
 `result_cells.tsv`, `repairs_2312.tsv`, `misheaded.tsv`, `fold_gate.tsv`, `shortlist_recert_2312.tsv`, `audit.tsv`,
 `COUNTS.txt`.
 
+## Continuation verification (same step, later sitting)
+
+The receipts above were written in an earlier sitting; this sitting re-derived every gate from scratch rather than
+trusting them, with `grep`, `awk`, `sort` and `wc` over files already in the clone and the local journal.
+
+- **Stage 1 counts, re-derived.** `scripts/ledger_2312_inventory.awk` over `notes/IDEAS.md` gives 601 idea rows: 517
+  with five or more cells, 84 with fewer, 37 in six-column tables, and fourteen cells still carrying "gathering;
+  unrun" (inside the repaired `I2239-*` Result cells, where the original parenthetical is kept). The naive split that
+  misses by one reproduces too: `awk -F'|'` with `NF<=6` counts 85 low and 516 high, off by `I2306-SYN`, whose row has
+  no trailing pipe.
+- **The 2308 convention.** `notes/gather/LEDGER_2308.md`'s `## Audit` section states the test this step reuses —
+  "each of `## Iteration 2304 result` and `## Iteration 2305 result` is found exactly once by `grep -cF`" — and Stage
+  2 applies it to every heading and its clause.
+- **Stage 2 gates.** All 119 rows of `result_cells.tsv` that name a journal heading were re-grepped: 0 heading
+  failures (each heading exactly once) and 0 clause failures (each clause at least once). All 46 rows of
+  `repairs_2312.tsv` pass the same two tests, and all 46 "after" cells were found verbatim in `notes/IDEAS.md`.
+- **Cell-only, re-derived.** Against `git show 2e2449b67^:notes/IDEAS.md`, each of the 46 rows differs in exactly one
+  pipe-delimited field, the repaired one; no row was added or deleted (the only net addition to the file is the daily
+  summary's two lines).
+- **Stage 3.** `misheaded.tsv` holds ten rows, every one `listed`, and no heading line appears in the ledger diff.
+- **Stage 4.** The twenty ids of `shortlist_recert_2312.tsv` are the same twenty, in the same order, as the ranked list
+  under `## Step 2310 refresh — the ranked twenty after the status audit (December 8, 2026) — **current**` in
+  `notes/GATHER_SHORTLIST.md`; all twenty `PASS`.
+- **Stage 5 checks.** `python scripts/check_artifact_budget.py` reports "PASS: artifact budget (metadata only; …)",
+  `python scripts/build_research_map.py` builds 332 nodes and 105 scoped exclusions, and
+  `node tests/test_research_map.cjs` passes 11 tests with 0 failures.
+
+This pass changed no cell, verdict, count or heading; it is a re-measurement of the same receipts, and its numbers are
+appended to `COUNTS.txt`.
+
 ## Limits
 
 Nothing was read, fetched, run or evaluated. No Eye input was opened, hashed, searched or measured; no test, score,
@@ -139,6 +174,7 @@ fit, formula, statistic or arithmetic at 83, 1,027, the window lengths or the pa
 fetch, no game, login or download. Only `grep`, `sort`, `comm`, `wc` and `awk` were used for every count, join and
 check over files already in the clone and the local journal; the cell and receipt edits were literal text
 substitutions made with the editor, not a program. Counts for this step are 0 sources, 0 information items and 0 ideas: a ledger repair
-proposes no idea. `notes/pending/` was not touched and neither of its two files was opened. The eighteen ambiguous
+proposes no idea. `notes/pending/` was not touched: none of the three files in it (the two barred ones and the 2313
+file that arrived late) was opened. The eighteen ambiguous
 rows are named above and in `result_cells.tsv`, not silently changed; the ten mis-headed places are listed in
 `misheaded.tsv`, none renamed.
