@@ -6,8 +6,9 @@ eyes. Timings by `date -u`: step began **2026-12-08 17:04 UTC** (orchestrator
 clock); first session 17:05:09 → 17:20; this continuation session started
 **17:23:11**, re-fetched the bodies at 17:24:50, re-read the two Lymm wiki pages
 at **17:39**, and closed at **17:48**; a third session opened **17:50:31** and
-closed at **18:02** without fetching any body. Step wall clock **58 minutes**,
-inside the two-hour limit. Reading stopped because no body left in the task's
+closed at **18:02** without fetching any body; a fourth session verified at
+**18:03–18:12**, also without fetching. Step wall clock **68 minutes**, inside
+the two-hour limit. Reading stopped because no body left in the task's
 allowlist carries either menu (see the continuation sections), and the lane's
 next delta sweep is not due until 2026-12-11 06:58 UTC.
 
@@ -191,8 +192,8 @@ fact, and it required no body fetch and no digit read.
 
 ## Stage 6 — audit
 
-`audit.tsv` records twenty-one checks (eighteen from the first two sessions,
-three from session 3), all passing: 25/25 phrases on their own
+`audit.tsv` records twenty-three checks (eighteen from the first two sessions,
+three from session 3, two from session 4), all passing: 25/25 phrases on their own
 lines; 9/9 transcript rows verbatim after the one correction; all links present;
 the four fixed controls (a)-(d) re-verified; no count, range, frequency or gap
 evaluated; no digit build; no arithmetic at 83, 1,027, the window lengths or the
@@ -258,10 +259,43 @@ arithmetic from continuation 1) and **0 ideas**. No menu row was added; both
 statuses are unchanged from Stage 5, and the lane-2 docket line gains only the
 six-row coincidence.
 
+## The fourth session: one independent enumeration scan, and no body to read
+
+Instruction for this session was to keep reading new sources to the 110-minute
+mark. There was nothing to read: stage 3's four named bodies are all read, the
+two record-held wiki pages are re-read, `~/eyeloop/RESEARCH_STATE.md` lists no
+unvisited corner and forbids a sweep before 2026-12-11, and the one remaining
+promising reference — Toboter's Progress document — is outside the allowlist
+and is not cached anywhere in the repository, so fetching it would be a new
+body. No request was made; the step's network log stays at six URLs.
+
+The session spent its time on a different kind of check, one the earlier
+sessions had not done systematically: whether any of the six cached bodies
+prints an **enumeration** that a table-shape scan would catch even where the
+words "reading order" never appear.
+
+- **Table shapes.** A block scan over the six bodies finds no run of 36 or more
+  table rows anywhere: the Korean log's 305 table lines fall into blocks of at
+  most 19 rows (its §4 order table is six rows); `wiki.wikitext`'s 14 table
+  lines are seed/coordinate cells and image markup; `cw0.txt` and both Lymm
+  pages contain no table rows at all; `toboter.py` has no table and its only
+  `print` emits the surviving tuple plus a length.
+- **Control (d) re-run on machine-readable files.** `git grep -E '4,?320'`
+  restricted to `*.tsv`, `*.csv` and `*.json` hits only three kinds of file:
+  the two raw message dumps and the `messages.json` derivation (where the four
+  digits occur *inside* longer base-5 strings), and manifest/PINS files where
+  the number is an unrelated size. No committed data file enumerates 36 orders
+  or 4,320 charts.
+
+So the scan produced a negative and no rows: it strengthens Stages 2–4 without
+adding a source, a fact about the eyes, or an idea. The step's count is
+unchanged at **0 new sources, 1 information item, 0 ideas**, and both statuses
+stand as printed in Stage 5.
+
 ## Receipts
 
 Paths under `results/gather_2321_20261208/`: `held_rows.tsv` (25 rows),
-`verdicts.tsv` (2), `transcripts.tsv` (9), `status.tsv` (4), `audit.tsv` (21),
+`verdicts.tsv` (2), `transcripts.tsv` (9), `status.tsv` (4), `audit.tsv` (23),
 `verify_2321.tsv` (34 check rows), `charts4320_spec.md`; SHA-256 in
 `RECEIPTS.sha256` at close. Checker: `scripts/gather_2321_verify.py`.
 
