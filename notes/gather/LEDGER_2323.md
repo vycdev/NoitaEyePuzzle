@@ -142,3 +142,20 @@ fixed output is **0 sources, 0 information items, 0 ideas**, it forbids opening 
 early close is correct once the edit, receipts and audit are committed. `~/eyeloop/RESEARCH_STATE.md` confirms every
 territory is read out and lane 1's next delta sweep is not due before 2026-12-11 03:30 UTC. Nothing was fetched,
 run, fitted or computed, and no arithmetic was performed at 83, 1,027, the window lengths or the panel counts.
+
+## Continuation 3 — gate replay at HEAD, 2026-12-08 18:31–18:37 UTC
+
+A fourth resumed sitting (continuation 4 of the prompt) re-read the committed note and receipts, then replayed the
+fixed controls against the pre-edit parent `6ad7007fc^` and every Stage-5 gate against the committed file:
+**42 checks, 0 fails**, in `results/gather_2323_20261208/verify_continuation_3.tsv`
+(blob `cb7931506135a9b51f078dc76acaa0259a583df2`). Parent count 605, HEAD 613; each of the eight ids has 0
+parent-anchored rows and exactly 1 at HEAD, each escaping to five cells; the seven live statuses and the strike read
+as specified; `I2237-18` carries the escaped `\|u\| = \|v\| = \|h`-form clause and `I2258-1` the appended `unrun`;
+`I2240-9`/`-14`/`-26` are byte-identical to the parent; `notes/pending/` is still absent; the conversion commit is
+still 11 added, 9 removed. `docket_align.tsv` still carries the instruction "strike the docket cell" for
+`I2237-10`, so lane 2's obligation is unchanged and no docket was touched here. All cited blob hashes re-hash
+identically at HEAD. The three checks again PASS (`check_artifact_budget.py`; `build_research_map.py` 332 nodes /
+7 routes / 105 scoped exclusions; `test_research_map.cjs` 11 pass, 0 fail). The generic reading-floor appendage was
+not followed, as in the two earlier sittings, because the body fixes the output at 0 sources / 0 information /
+0 ideas, forbids opening Eye-derived files, and calls an early close correct once edit, receipts and audit are
+committed. Nothing was fetched, run, fitted or computed; no ledger byte changed in this sitting.
