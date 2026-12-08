@@ -233,7 +233,8 @@ The third session added three, one of which changes conclusions.
   excess of copy boundaries or fork endpoints (1 of 72 window endpoints on a seam, exact p .948394).
   Under the trigram unit a line cuts *through* labels rather than between them, so the per-line count
   is a count of something other than the rule. What would settle it: count the rule per unit — per row
-  pair, per body, per panel — and compare all three, as `I2301-20` already does for the bodies.
+  pair, per body, per panel — and compare all three; `I2301-20` (struck) frames the same question as
+  where the repeats that remain fall, which is the cheapest form of it.
 - **C15, the universal premise against the used bigrams.** `FACT45` refutes shared stateless maps
   because "all 729 adjacent plaintext pairs being no double requires adjacent map images to be
   disjoint" — the rule as a universal statement about every adjacent pair. `FACT26` says the opposite
@@ -303,7 +304,9 @@ struck or restating entries (`I2301-20`, `I2291-6`, `I2291-8`, and `I2234-1`'s c
 ranked and marked, not dropped, so the list can be audited. A crosswalk in the receipt maps each of
 the sixteen contradictions to the ranked test that would settle it (or to "none", for C5, C6, C9,
 C11, C12 and C16 — six contradictions no named test addresses, which is the strongest single argument
-for the six ideas that propose one).
+for the six ideas that propose one). Ranks 1 and 2 share one pass over the same comparison table —
+rank 1 reads lag two, rank 2 reads lag one from the observed histogram — so whoever runs one can run
+the other in the same sitting; that is the practical recommendation this synthesis ends on.
 
 ## Stage 6 — new ideas
 
