@@ -497,3 +497,57 @@ source in this lane's remit to open, and opening one would break the counts this
 step must report. With the deliverables, the audit and the one docket sentence
 already committed and pushed, the step closes here, inside the 17:00:42
 deadline, as its instructions permit.
+
+## Continuation 7 — the recorded cells agree with each other
+
+An eighth session opened at 15:44 UTC (`date -u`), read this note, every receipt
+under `results/gather_2316_20261208/` and the six-commit log, and found the tree
+clean at HEAD `85cc4e69f` — no later lane had moved the pins. It wrote one
+checker, `verify_record_2316.py`, and its receipt `verify_record_2316.tsv`
+(**42 rows, 0 failures**). Four comparisons here are new to the step; the sixth
+session had proved that a pin's named cell lands inside the pinned bytes, but no
+session had yet compared the pins, sizes, drift rows and cost cells *against each
+other*. Clock at close 15:47 UTC, two hours inside the deadline; the step is
+record work with no reading floor.
+
+1. **The stream's recorded source hash is the source's real hash.**
+   `stream_manifest.json` records `source_sha256`
+   `5b29cbef844adecf90b8c77ee9f9a47b125c26d78c91017bce0d432a6d38a466` for
+   `data/derived/trigrams.csv`; the file on disk hashes to that value, and its
+   git blob `1692167db…` is still the `sha_start` the manifest pins. So the
+   transcription's provenance chain (stream → source bytes → source blob) closes
+   with no unexplained link.
+2. **Every recorded size is still the file's size.** All 22 present rows were
+   measured again: **0 differ** from `size_start`. Sizes are a weaker check than
+   the hashes, but they are the column a reader can verify without git, and it
+   had never been checked.
+3. **`drift.tsv` says what `manifest.tsv` says.** 23 rows in the same path order;
+   every present row satisfies `sha_pack` = `sha_start` = the manifest's
+   `sha_start`; the only distinct flag values are `none` (22) and `not in clone`
+   (1, the photograph pseudo-file). No drift row claims a comparison it did not
+   make.
+4. **The sheet's order and costs are the pack's own cells.** For each of the six
+   sittings the sheet's `position:test` list equals the `docket_no:id` sequence in
+   `protocols.tsv` (**0 of 6 differ**) and its `printed_cost_rows` equals that
+   sitting's `printed_cost` cells in order (**0 of 21 tests differ**). No cost was
+   invented, rounded or totalled; the sheet quotes the pack and nothing else.
+   The pair spec still names both frozen `STAGE0.json` receipts, both check
+   targets (`unique_pairs`, `unique_aligned_pairs`) and `extra_removals`, and
+   **0 pair rows were built**.
+
+No cell of any earlier receipt was edited. The checker itself failed once on its
+first run — it looked for a `present_pack` column in `drift.tsv`, which carries
+`path|sha_pack|sha_start|drift|evidence` and no presence column — and was fixed
+before any verdict was recorded. Bars held for the eighth session as for the
+first seven: **0 pairs built, 0 statistics computed, 0 tests run, 0 network
+requests, 0 image reads**; nothing edited outside this step's own outputs except
+the one docket sentence disclosed in stage 4.
+
+**On further reading.** The continuation template asks for new sources until 110
+minutes past 15:00 UTC. This step's counts are fixed at **0 sources, 0
+information items, 0 ideas**, it bars every network request, and the lane's
+not-yet-visited list in `~/eyeloop/RESEARCH_STATE.md` is empty in so many words,
+with lane 2's next sweep not before 2026-12-11 05:30 UTC. There is no new source
+in this lane's remit to open; manufacturing one would break the counts the step
+must report. The deliverables, the audit and the one docket sentence are
+committed and pushed, so the step closes here.

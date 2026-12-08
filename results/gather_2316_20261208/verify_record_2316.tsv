@@ -1,0 +1,43 @@
+check	subject	expected	observed	verdict
+sha_source	data/derived/trigrams.csv	5b29cbef844adecf90b8c77ee9f9a47b125c26d78c91017bce0d432a6d38a466	5b29cbef844adecf90b8c77ee9f9a47b125c26d78c91017bce0d432a6d38a466	PASS
+sha_source_blob	data/derived/trigrams.csv	1692167dbf64cd33fdd2ecff856624df33f04e6e	1692167dbf64cd33fdd2ecff856624df33f04e6e	PASS
+size_start	data/derived/messages.json	834847	834847	PASS
+size_start	data/derived/trigrams.csv	22756	22756	PASS
+size_start	data/raw/ngraham_trigrams.csv	3714	3714	PASS
+size_start	data/reference_texts/kalevala_english_pg5186.txt	870311	870311	PASS
+size_start	data/reference_texts/kalevala_finnish_pg7000.txt	658382	658382	PASS
+size_start	notes/EYE_FACTS.md	225349	225349	PASS
+size_start	notes/gather/GATHER_2229.md	75633	75633	PASS
+size_start	notes/gather/GATHER_2240.md	192054	192054	PASS
+size_start	notes/gather/GATHER_2242.md	153080	153080	PASS
+size_start	notes/gather/GATHER_2251.md	154442	154442	PASS
+size_start	notes/gather/GATHER_2258.md	40647	40647	PASS
+size_start	notes/gather/GATHER_2288.md	89520	89520	PASS
+size_start	notes/gather/GATHER_2294.md	75920	75920	PASS
+size_start	notes/gather/GATHER_2298.md	135660	135660	PASS
+size_start	notes/gather/SYNTHESIS_opening.md	76506	76506	PASS
+size_start	results/fixsize_2041_20261128/STAGE0.json	5472	5472	PASS
+size_start	results/retspec_1248_20261110/GAPS.csv	7231	7231	PASS
+size_start	results/windowimply_2013_20261128/STAGE0.json	108961	108961	PASS
+size_start	scripts/lag83_and_progressive_form_20261027.py	43609	43609	PASS
+size_start	published panel images	-	absent (declared)	SKIP
+size_start	notes/gather/GATHER_2247.md	106878	106878	PASS
+size_start	notes/gather/GATHER_2248.md	107485	107485	PASS
+size_start	results/gather_2307_20261208/docket.tsv	11621	11621	PASS
+size_start_summary	22 present rows	all sizes equal	0 differ	PASS
+drift_rows	drift.tsv vs manifest.tsv	23	23	PASS
+drift_path_order	same paths, same order	equal	equal	PASS
+drift_consistent	present rows: sha_pack == sha_start == manifest sha_start	0 exceptions	0	PASS
+drift_flags	distinct drift values	none/not in clone	none/not in clone	PASS
+sheet_sitting_set	sheet sittings vs protocols sittings	1,2,3,4,5,6	1,2,3,4,5,6	PASS
+sheet_order_summary	6 sittings, ordered test lists	0 differ	0	PASS
+sheet_cost_summary	21 tests, printed cost cells	0 differ	0	PASS
+spec_token	fixsize_2041_20261128/STAGE0.json	present	present	PASS
+spec_token	windowimply_2013_20261128/STAGE0.json	present	present	PASS
+spec_token	unique_pairs	present	present	PASS
+spec_token	unique_aligned_pairs	present	present	PASS
+spec_token	extra_removals	present	present	PASS
+pairs_built	pair rows built by this step	0	0	PASS
+bars	statistics computed / tests run / network / image reads	0/0/0/0	0/0/0/0	PASS
+pins_at_HEAD	re-hash of the 22 present files	22 equal	22 equal	PASS
+head	commit this receipt was written at	one commit behind its own carrier	85cc4e69f	INFO
