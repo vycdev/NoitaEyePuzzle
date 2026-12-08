@@ -279,3 +279,18 @@ recorded this correction. The four accepted facts and the zero accepted ideas ar
 - Screen re-run in session 4 gives the same verdict with higher counts (pikabu 7, dtf 7, arca.live 2, naver 2,
   dcinside 9 files): every extra file is another lane's note (GATHER_2326, GATHER_2327), not a body this step
   counts. No counted body is named by the screen.
+
+## Session 5 (20:56:46–20:58:40 UTC) — one further query, one near-duplicate
+
+| Clock (UTC) | What was done |
+| 20:56:46 | `date -u`; re-read the note, receipts, `git log -3`; pending-rows file was absent and is created here |
+| 20:57:00 | `grep -ril` re-screen unchanged; one new query: Naver **blog** search `노이타 눈동자` (344,305-byte page saved under ignored `generated/gather_2325/`, text extracted 5,088 bytes) |
+| 20:57:28 | Row-level greps: `수천 명이` is held in GATHER_2248 / GATHER_2254 (S2248-3, S2254-14); `125가지` held in four notes; `차대오` held. The Naver head result is the **same video** (`xxjr5yX4cK4`), re-indexed "1주 전", same credits and chapter list plus one unquoted chapter "1:06 평행세계의 벽" |
+| 20:58:40 | Session-5 paragraphs added to the note; `generated/gather_2325/` deleted; artifact check, commit |
+
+Result: **0 new sources, 0 facts, 0 ideas** in session 5. Accepted totals for the whole step stand at
+**36 sources (S2325-1…-44, with refusal batches counted as single rows), 4 facts (F2325-1…-4), 0 ideas**.
+Reading figure updated to about **97 minutes** of wall clock (94 + session 5); the step remains under the
+brief's 120-minute floor and says so.
+- Session-5 quote check: the three quoted strings in the new section all grep in the saved Naver page
+  (`수천 명이 모였지만 6년째 해결 안 되는 게임 사건`, `1:06`/`평행세계의 벽`, the credit line `FuryForged`).

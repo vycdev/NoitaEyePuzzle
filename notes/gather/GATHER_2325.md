@@ -9,10 +9,12 @@ here by design.
 
 Clock: start `date -u` **19:10:00 UTC** (session 1); continuation session 2 ran **20:00–20:32 UTC**;
 continuation session 3 ran **20:33:40 UTC → its commit at 20:48:27 UTC**; a short continuation session 4
-(20:49–20:58 UTC) read no new page, verified the clock and closed the note. Hard stop 22:10 UTC; the brief's
+(20:49–20:58 UTC) read no new page, verified the clock and closed the note; **session 5** (20:56:46–20:58:40
+UTC) ran one further Korean blog query and caught a near-duplicate (see below). Hard stop 22:10 UTC; the brief's
 reading mark was **21:10 UTC**, and the continuation's was **20:59 UTC** (110 minutes after 19:09).
-Reading figure: **about 94 minutes of wall-clock reading (19:10–20:32 with a 15-minute overlap between
-sessions 1 and 2, plus 20:33–20:48)**, spent on about **31 bodies and 75 result pages** — roughly 30,000 words.
+Reading figure: **about 97 minutes of wall-clock reading (19:10–20:32 with a 15-minute overlap between
+sessions 1 and 2, plus 20:33–20:48, plus 20:56:46–20:58:40 in session 5)**, spent on about **32 bodies and 75
+result pages** — roughly 31,000 words.
 **Clock correction (session 4).** Session 3's closing lines above the first commit originally read "20:52–20:57"
 for its quote audit and note write-up; those rows were written ahead of the clock and cannot stand: the commit's
 `%ct` and the note's mtime are both **20:48:27 UTC**, so session 3 ended there. The honest total elapsed from
@@ -280,6 +282,18 @@ that session 3's closing timestamps had been written ahead of the clock (see the
 the commit and the note's mtime are both 20:48:27 UTC. Nothing else changed; the four facts and the zero ideas
 stand as accepted.
 
+### Session 5 (20:56:46–20:58:40 UTC) — one more query, one near-duplicate caught
+
+Re-read this note, the receipts and `git log -3`, then ran **one** query the note had not used: Naver **blog**
+search for `노이타 눈동자` ("Noita pupil"), as distinct from the held `노이타 눈`. The served result set holds the
+**held** 2021-03-14 and 2021-03-24 DCinside posts (snippets only), and at its head a Korean video indexed "1주 전"
+(≈ 2026-12-01) titled "수천 명이 모였지만 6년째 해결 안 되는 게임 사건". Its snippet carries the same source
+credits (FuryForged, Captain Freefall, Nolla Games, GLoWhNo, Tedanor) and the same chapter list as **S2248-3 /
+S2254-14** (the 2026-11-25 video `xxjr5yX4cK4`), with one chapter the held row did not quote — "1:06 평행세계의
+벽" ("the wall of the parallel world"). It is therefore a **re-index or re-upload of an already-held video**, not a
+new body; it counts nothing, and the extra chapter is a quotation completion, not a fact. Session 5 adds **no
+source, no fact and no idea**; it exists so the `눈동자` query is not re-run by a later lane.
+
 ## Sources
 
 | ID | Body | Date | Language | What it contains |
@@ -465,9 +479,10 @@ Session 3 additions, struck for the same rules:
 
 ## Limits
 
-- **Reading time is about 94 minutes of wall clock** (19:10–20:32 across sessions 1–2, with a 15-minute overlap
-  between them, plus 20:33–20:48 in session 3; total elapsed to the commit 99 minutes), **under the brief's
-  120-minute floor by 21 minutes and short of the continuation's 20:59 mark by 11.** Session 3's first note
+- **Reading time is about 97 minutes of wall clock** (19:10–20:32 across sessions 1–2, with a 15-minute overlap
+  between them, plus 20:33–20:48 in session 3, plus 20:56:46–20:58:40 in session 5; total elapsed to the first
+  commit 99 minutes), **under the brief's 120-minute floor by about 23 minutes and short of the continuation's
+  20:59 mark by one minute at the close.** Session 3's first note
   claimed a 20:57 stop; the commit clock is 20:48:27, so that claim is withdrawn (see the clock correction). The shortfall is the corner's small readable size plus the walls above, not a skim:
   every named place was probed in all three sessions, the DTF Noita set was enumerated and its readable items
   read in full, the DCinside gallery was swept by fifteen subject keywords and five more, the Korean
