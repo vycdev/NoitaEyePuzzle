@@ -1,8 +1,8 @@
 # Audit: which window-synthesis rows are still accepted, and what each count counts
 
 Lane 3, step 2306, three sittings. Clock: `date -u` start **2026-12-08 09:05:12 UTC**, first close **09:44 UTC**;
-continuation sitting **09:47–10:02 UTC**; third sitting **10:02–10:35 UTC**, final close **10:35 UTC**
-(90 minutes of the two-hour limit). Audit
+continuation sitting **09:47–10:02 UTC**; third sitting **10:02–10:16 UTC**, final close **10:16 UTC**
+(71 minutes of the two-hour limit). Audit
 and record repair only: no network fetch, no test, no formula evaluated, no arithmetic
 at 83, 1,027, the window lengths or the panel counts, no research code written or run, no Eye input read
 or hashed. Receipts: `results/gather_2306_20261208/`.
