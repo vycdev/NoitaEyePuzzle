@@ -232,3 +232,8 @@ scratch limit) so that the verbatim check can be re-run exactly:
 Re-running `python3 scripts/gather_2321_verify.py` reproduces 33 rows, 0
 failures; with the cache deleted it would still verify 25/25 held rows and would
 report the transcript stage as `NO-BODY-CACHE`.
+
+The mandated `notes/pending/step2321_IDEAS_ROWS.md` was written by the first
+session (no Tier 1 rows; two-sentence summary) and cleared upstream by step
+2320's fold while this continuation ran, so it is not in this commit. No other
+pending file was touched.
