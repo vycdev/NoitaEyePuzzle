@@ -1,0 +1,20 @@
+# Step 2329 — Tier 1 rows for lane 1 to fold into `notes/IDEAS.md`
+
+Lane 2, step 2329, 2026-12-08. Reading only; no test was run, so both rows are **unrun** and both carry a cost.
+Report: `notes/gather/GATHER_2329.md`.
+
+**Two-sentence summary (plain English).** I read nine French and Italian books, articles and encyclopedia
+entries about how old cipher keys were laid out and how their makers stopped the same symbol appearing twice in
+a row. Two of them show that a key's numbers can be read off their neighbours — one French archive says the
+numbers between two known words can only mean the words alphabetically between them, and an Italian encyclopedia
+says a whole cipher can be opened by how far each group sits from the front of the book — but none of them
+describes a genuinely new way of preventing two equal symbols from touching.
+
+| # | Date | Tier | Idea | Hypothesis and expected observation | Test and cost | Status |
+| --- | --- | --- | --- | --- | --- | --- |
+| I2329-1 | 2026-12-08 | Tier 1 | A free "use as many different signs as possible" rule and a doubled-letter sign leave different repeat-distance traces | If the maker followed the Italian maxim "utilizzare il maggior numero di segni diversi ed evitare le ripetizioni" (F2329-10), repeats are suppressed beyond the immediate neighbour and the deficit decays over the first few lags; if only a doubled-letter class was in use, the deficit sits at lag 1 and longer lags match a marginal-preserving null. | Repeat counts by lag on the stored windows against a null that keeps lag 1 empty and preserves each label's marginal. Overlaps the recorded descriptive "lag 2 deficit" row, which does not discriminate the two mechanisms. 1 h, no solver. | unrun |
+| I2329-2 | 2026-12-08 | Tier 1 | A two-part label (row number + permuted page) leaves a detectable block partition in the label set | F2329-6's labels join an arithmetic row number to a *conventionally renumbered* page, and F2329-5 says block-level frequency is the only lever left on such a book; so labels sharing a block behave as near-substitutes (equal frequency, similar neighbour profiles, little cross-block co-occurrence), while a single-pool key shows no partition surviving the null. | Fit a partition to the published label frequencies and neighbour profiles; compare within-block homogeneity against a null that preserves every marginal and breaks only block membership. 2 h, stored windows only, no key and no search. | unrun |
+
+Neither row duplicates an entry in `notes/IDEAS.md`: `grep -ci` for "variety" gives 3 hits, none about a
+maker's variety rule; the nearest recorded row is the descriptive lag-2 deficit, which I2329-1 extends rather than
+repeats.

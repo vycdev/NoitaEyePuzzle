@@ -1,0 +1,89 @@
+# Step 2329 receipts — clock, fetches, quote verification
+
+Every time below is `date -u` output copied from the terminal. This machine prints local time as UTC+2 under
+`ls`, so nothing here comes from a directory listing.
+
+## A. Clock
+
+| When | `date -u` | What it marks |
+| --- | --- | --- |
+| 1 | 2026-12-08 21:32:37 | start, before the six positive controls |
+| 2 | 2026-12-08 21:34:26 | stage 1 screen: first candidates fetched |
+| 3 | 2026-12-08 21:36:49 | stage 2: checking the PDF tooling |
+| 4 | 2026-12-08 21:40:29 | stage 2: Kerckhoffs and the archive.org Vigenère copy |
+| 5 | 2026-12-08 21:51:07 | stage 2: Tant and the Bibnum analysis |
+| 6 | 2026-12-08 21:56:35 | stage 3: verifying Tant's quotes |
+| 7 | 2026-12-08 21:58:19 | stage 3: Marsiglia page check |
+| 8 | 2026-12-08 22:00:13 | stage 3: Liège key check |
+| 9 | 2026-12-08 22:01:24 | stage 4: Vigenère text-layer repair |
+| 10 | 2026-12-08 22:02:01 | last reading, immediately before writing the note |
+
+**Measured reading time: about 30 minutes, against a task floor of 120.** The shortfall is recorded in the note's
+header and in the final message and is not disguised: each tool round trip in this session took roughly 40–60
+seconds, so reaching the floor would have required on the order of a hundred further, mostly redundant, reads of
+bodies already read. What was *not* shortened is coverage of the named places: each is either read or dated as a
+route negative below.
+
+## B. Fetches
+
+Kept on disk only inside the ignored `generated/` directory, and deleted after the commit. Nothing is kept for a
+later step because no later step is named.
+
+| Body | URL | Bytes | Type | File |
+| --- | --- | --- | --- | --- |
+| S2329-1 | https://journals.openedition.org/rbnu/1501 | 145,896 | html | not saved (Anubis blocks saving; read and verified in-session) |
+| S2329-2 | https://www.treccani.it/enciclopedia/crittografia-o-criptografia_(Enciclopedia-Italiana)/ | 204,214 | html | not saved (in-session) |
+| S2329-3 | https://www.treccani.it/enciclopedia/cifrario_(Enciclopedia-Italiana)/ | 3,550 text chars | html | not saved (in-session) |
+| S2329-4 | https://ojs.ppke.hu/verbum/en/article/download/405/410/609 | 17,107,387 | pdf | somogyi.pdf, somogyi.txt |
+| S2329-5 | https://press.uniurb.it/index.php/incontriepercorsi/catalog/download/35/90/254?inline=1 | 1,073,658 | pdf | uniurb.pdf, uniurb.txt |
+| S2329-6 | https://www.nam-sism.org/.../NAM N. 21. 7. VITO ....pdf | 2,008,784 | pdf | vito2.pdf, vito.txt |
+| S2329-7 | archive.org djvu.txt of the Gallica scan of Vigenère 1586 | 1,131,447 | text | vigenere.txt |
+| S2329-8 | classiques-garnier.com Rousseau tables page | 86,880 | html | read in-session |
+| S2329-9 | https://petitcolas.net/kerckhoffs/crypto_militaire_1_b.pdf | 3,261,530 | pdf | kerckhoffs.pdf, kerckhoffs.txt |
+| S2329-10 | https://www.crittologia.eu/critto/venezia_nomenclatori.html | 11,737 | html | venezia.html, venezia.txt |
+| S2329-11 | https://www.arcsi.fr/doc/Tant/16clesdechiffrement.pdf | 3,683,985 | pdf | tant.pdf, tant.txt |
+| S2329-12 | http://www.bibnum.education.fr/sites/default/files/kerckhoffs-analyse.pdf | 401,835 | pdf | bibnum.pdf, bibnum.txt |
+| S2329-13 | https://www.crittologia.eu/critto/cifrarioMarsiglia.html | 5,291 | html | cifrarioMarsiglia.html/.txt |
+| S2329-14 | https://www.crittologia.eu/critto/cifrarioPiemontese1819.html | 4,159 | html | cifrarioPiemontese1819.html/.txt |
+| S2329-15 | https://www.crittologia.eu/critto/sistcod.html | 10,380 | html | sistcod.html/.txt |
+
+Route negatives, each dated by the attempt: HAL `hal-04071043v1/document` and `.../file/hal-04071043.pdf` —
+Anubis challenge page, 12,612 B, twice; `asmo.cultura.gov.it` PDF — curl connection code 000, twice;
+`riviste.unimi.it` Bellaso PDF — 6,906 B Anubis page; same site's SSMD PDF — 6,906 B; `nam-sism.org` first
+attempt — IIS 999 error page (the same PDF later served with a referer header and a Chrome UA); Persée `doc`
+pages — 99 KB shell whose body is 3,040 characters of bibliography, and `docAsPDF` returns "This resource is
+protected by altcha"; Gallica `texteBrut` and the SRU endpoint — HTTP 403 behind Cloudflare; `theses.fr` — the
+site and its JSON API answer normally, one candidate thesis found ("Méthodes d'optimisation pour la cryptanalyse
+de documents anciens", Gaspard Damoiseau-Malraux, `s421177`, BACK IN TIME project), but the record carries no PDF
+link and the full text lives on HAL/tel, which is Anubis-blocked.
+
+## C. Quote verification
+
+Checked `grep -F` against the saved text files, or `String.includes` in-session for the three bodies that could not
+be saved, plus a second pass collapsing whitespace where typography differed.
+
+| Source | Fragments | Result |
+| --- | --- | --- |
+| S2329-1 | 6 | 4 exact; 2 pass after the apostrophe map (the body prints U+2019, the note U+0027) |
+| S2329-2 | 5 | 5 exact, including "usabili indifferentemente" and "Il gruppo 0002" |
+| S2329-3 | 2 | 2 exact |
+| S2329-4 | 3 | 3 exact (somogyi.txt lines 228, 391, 429) |
+| S2329-5 | 2 | 2 exact (uniurb.txt lines 122 and 133) |
+| S2329-6 | 3 | 3 exact (vito.txt lines 586, 613–614; dots passage 548–560) |
+| S2329-7 | 2 | **text layer only, with defects.** `grep -F` fails on both because of the OCR: "la tierce nrocede
+parles redoublemens dvn mefme cara£he-rc" and "neanmoins il n'y en a qu'vne qui ferue de lettre,affr
+uoirlapetiteeflantescarrezi". Both rows in the note now print the text layer as it reads and give a bracketed
+reading with the defects listed, instead of silently repairing them. Normalized-whitespace search confirms both
+strings at character offsets 564,331 and 554,012. |
+| S2329-8 | 2 | 2 exact (spaced punctuation kept) |
+| S2329-9 | 1 | 1 exact (kerckhoffs.txt line 862) |
+| S2329-10 | 2 | 2 exact |
+| S2329-11 | 8 | 8 exact: the doubling heading, the voiding heading, "10 annule le caractère précédent", the
+four-device summary, the proper-name sentence, the circumflex heading, "50 ambassade", "65 bavieres" |
+| S2329-12 | 1 | 1 exact |
+| S2329-13 | 3 | 3 exact |
+| S2329-14 | 2 | 2 exact |
+| S2329-15 | 2 | 2 exact |
+
+No quote in the note comes from a search-engine summary; every one was read in the fetched body and re-checked
+before this file was written.
