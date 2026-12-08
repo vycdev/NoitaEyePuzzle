@@ -397,8 +397,8 @@ A sixth session opened at 15:24 UTC (`date -u`), read this note and every
 receipt already under `results/gather_2316_20261208/`, and added one checker,
 `verify_pointers_2316.py`, writing `verify_pointers_2316.tsv` (65 rows, **0
 failures**). It adds no research work and no count over glyphs: every row below
-compares bytes, object ids, header names or identifier presence. Clock at close
-15:33 UTC — eighty-eight minutes inside the 17:00:42 deadline.
+compares bytes, object ids, header names or identifier presence. Clock at close 15:29 UTC (`date -u` read immediately before the commit that
+carries this section) — ninety-one minutes inside the 17:00:42 deadline.
 
 The earlier sessions certified that each file is the same file. That is only half
 of what a sitter needs: the pack also says *which cell* to open, and a pin is
