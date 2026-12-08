@@ -137,6 +137,30 @@ synthesis, the spec, the research state and the 2309 entry are all already summa
 step with no reading floor and a count of 0 sources / 0 information items / 0 ideas, so nothing new was read. Lane 3's
 2313 sheet and its pending rows file were not opened.
 
+## Continuation (18) — new-source pass requested; none remains, checks re-run
+
+This session resumed at 15:05 UTC, read this note and `results/gather_2315_20261208/` and `git log -3` first, and did
+not redo the fold. The continuation ordered a new-source pass in three places. All three are empty of material:
+
+- **The places named in the task not already in the note.** `notes/gather/LEDGER_2312.md` (its G0–G10 gate and the
+  ten mis-headed places) and `results/gather_2312_20261208/fold_gate.tsv` are read here for the first time in this
+  session and add nothing to Stage 1: the gate's G7 count and G0 test are exactly what stage 1 applied, and the
+  mis-headed mapping is a 2312 finding, not a 2315 fold input. The synthesis, the spec, the two pending files and the
+  2309 entry are already summarised above.
+- **Lane 1's not-yet-visited list** (`~/eyeloop/RESEARCH_STATE.md`, "Not yet visited", lines 52–56) says every
+  territory is read out and no outside corner remains on a named property; lane 1's next reading is the delta sweep
+  not before **2026-12-11 03:30 UTC**. There is no named source for this step to open.
+- **The most promising references met so far** are the ones already folded: this is a record step and the fold
+  transcribed them.
+
+So the reading pass found no new source, and the step's counts remain **0 sources, 0 information items, 0 ideas** for
+the fold. Nothing was fitted, run, measured or counted on the eyes. All stage-7 acceptance checks were re-run against
+the commit rather than trusted and all pass: controls (b) `I2298-4` costs `2 h`, (c) `I2230-2`'s Result cell keeps its
+2312 strike and adds the 2315 pointer, (d) `## Iteration 2313 result` greps 0 and `notes/pending/` holds only the 2313
+file; each of `I2309-1`, `I2309-2`, `I2309-TC`, `I2228-3`, `I2298-4` and `I2230-2` appears once as a row start; the
+journal clause greps and heading counts are unchanged (2309 ×1, 2311 ×1, 2230 ×1, 2228 ×2 genuine entries); the
+`notes/IDEAS.md` diff is +15/−3. Lane 2's 2314 pack and lane 3's 2313 sheet were not opened.
+
 ## Limits
 
 Nothing was read, fetched, run, fitted or evaluated. No Eye input was opened, hashed, searched or measured; no
