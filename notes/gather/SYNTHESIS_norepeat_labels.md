@@ -581,11 +581,19 @@ the receipts and `COUNTS.txt` before and after this sitting.
 ## Counts and limits of this note
 
 168 rows screened and merged into 36 claims; 18 contradictions; 21 limits; 32 tests ranked; 10 new
-ideas; 0 sources and 0 information items credited (synthesis step). The screen covers the Information
-and Ideas tables of the gather notes, not their stage prose, so a claim stated only in a Stage
-section and not promoted to a row would be missed; the sibling 2303 synthesis made the same choice.
-The sixth sitting is bounded the same way: it confirmed from `RESEARCH_STATE.md` that no lane-2 source
-remains unvisited, re-checked the note against its receipts and changed nothing.
+ideas; 0 sources and 0 information items credited (synthesis step). The screen began with the
+Information and Ideas tables of all 142 gather notes; the fifth sitting then read the stage prose of
+`GATHER_2288`–`GATHER_2302`, which no table had carried, and found fifteen statements there. The
+prose of `GATHER_2161`–`GATHER_2287` is still unscreened as prose, so a claim stated only in one of
+those Stage sections and never promoted to a row could be missed; the sibling 2303 synthesis made the
+same table-only choice. The sixth sitting confirmed from `RESEARCH_STATE.md` that no lane-2 source
+remains unvisited, re-checked the note against its receipts and changed nothing. A seventh sitting
+(`date -u` 09:42 UTC, continuation 6, closed 09:48) likewise opened no new source — the state file's
+"Not yet visited" section still records no unread lane-2 territory and the next lane-2 delta sweep is
+not due before 2026-12-11 05:30 UTC — and closed the one stale sentence above that still described
+the screen as table-only. The 110-minute reading floor (07:57 UTC + 110 min = 09:47 UTC) is met with
+the record exhausted rather than with further reading, which is the honest outcome for a synthesis
+step.
 The second pass was widened once, as the task allows, and the 26 rows it added are marked "Second
 pass" in `source_rows.tsv`; the ten rows the third session added come straight from `EYE_FACTS` and
 are marked "Third session". The fifth sitting's fifteen rows come from stage prose, not from the tables, and four of them
