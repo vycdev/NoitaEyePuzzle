@@ -31,7 +31,7 @@ handful of plain text substitutions and text-matching commands (one `perl -pi`, 
 to list and dedupe ids and row lines) were issued, none of which computed a statistic or read an input. `ORCHESTRATOR.md` is not in this clone, so the sixth-pass
 review is used only as the brief quotes it; the album-ring rows and the maker records are used as already quoted
 in `GATHER_2262`, `GATHER_2265`, `GATHER_2268`, `GATHER_2287`, `GATHER_2296`, `GATHER_2299` and `GATHER_2302`,
-not re-read at source. Receipts: `results/gather_2305_20261208/` (twenty-six files). No scratch was created.
+not re-read at source. Receipts: `results/gather_2305_20261208/` (twenty-two files). No scratch was created.
 Runner counts: **0 sources, 0 information items, 0 tests**; five ideas, each new reasoning from named rows
 (I2305-1…-5 in `notes/pending/step2305_IDEAS_ROWS.md`).
 
