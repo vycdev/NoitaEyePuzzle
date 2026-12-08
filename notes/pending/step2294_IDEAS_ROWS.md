@@ -11,7 +11,7 @@ labels cover all 31 projective rays of `F5^3`; the ledger line can be closed for
 loop tracks. A third session added that the factoradic first-glyph order is not a static global key
 (five header interfaces close), that the nine panels are primitive and borderless, and that the
 odd-East first glyphs 50, 63 and 33 equal the wall texts' 50 periods, 63 *you*-tokens and 33 question
-marks — so nineteen sources and fifteen statements in all; the ledger's own pages are read out, but
+marks, and that the 83 visible values are not a literal synchronizing code — so twenty sources and sixteen statements in all; the ledger's own pages are read out, but
 the public reference corpus it cites still holds dozens of unread reports on the same properties.
 
 | # | Idea | Test | Expected | Result |
@@ -36,7 +36,7 @@ consumer tested on the decomposition closes, so it predicts nothing beyond itsel
 sub-reports `symbol`, `space`, `play` and the research note were already read in full at 2288 (S2288-27
 lists their byte counts); steps that meet them again should not count them as new bodies.
 
-(g) **Three statements accepted in continuation 2** (`GATHER_2294.md` F2294-13…-15): the factoradic
+(g) **Four statements accepted in continuation 2** (`GATHER_2294.md` F2294-13…-16): the factoradic
 first-glyph order is not a static global key (header orbit, marker-ordered no-repeat rank, trie
 syndrome, codebook rank/omission and group-element relabeling all close, the last invariant under any
 renaming); the nine panels are primitive and borderless; and the odd-East first glyphs 50/63/33 equal
