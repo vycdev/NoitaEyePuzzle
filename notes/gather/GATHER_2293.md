@@ -1,7 +1,11 @@
 # GATHER 2293 — the maker's own blank slots: the 2024 ESA stands and their unread record
 
 Lane 1, step 2293, gathering mode, no boost. Start **2026-12-07 23:28 UTC**; close **2026-12-08
-02:0x UTC**; measured reading about **125 minutes by `date -u`**. Read only: no posting, comment,
+00:30 UTC**; wall **62 minutes**, of which about **54 minutes of reading** by `date -u` —
+**below the 120-minute floor**: the object's unread bodies were exhausted by about 00:20, and every
+remaining named route was a refusal (wiki.gg, PCGamingWiki, SteamDB, NamuWiki, TV Tropes, Reddit, the
+Wayback Machine) or a held re-read, so the shortfall is stated rather than filled with unrelated pages.
+Read only: no posting, comment,
 vote, account, login, contact, purchase, game launch, download or image read; no Steam client.
 
 Counts: **15 sources**, **14 information items**, **2 ideas**. Nothing was tested, counted, fitted or
@@ -16,7 +20,7 @@ no post-port source I could reach states the column order of the letters, a dire
 or a solved reading; the maker and the port author published nothing about the added letters (the maker's
 only statement about the room, in 2015, called its six then-blank pillars "just decoration"); the two
 ESA wikis have no page for the room, one of them because it stopped before the port and the other
-because it is an actively edited fork that still never wrote one; and the only new community material
+because it is an actively edited sibling wiki that still never wrote one; and the only new community material
 is a zero-reply question, one enumerated list of the game's real keyboard spots with a failed attempt
 at the stands, an achievement list (held, re-read) that has no stand achievement, and two post-port
 maps that treat unlisted secrets as cosmetic. An early close was not available — unread bodies did
@@ -86,7 +90,8 @@ holding a scale means nothing at all… it's just there"; and a 2025 thread enum
 keyboard spots — the fire-sector stand and the sign spots past the clock room — reports that typing
 `ESA` at the stands did nothing, and records the theory that something should be typed near the statue
 with "no progress" made (S2293-6). The one maker statement about the room is older and direct: in June
-2015 a player asked whether "the 6 pillars in the top right room" were "just red herrings", and Hempuli
+2015 a player asked whether "the 6 pillars in the top right room" (the room the later threads place at
+28-02) were "just red herrings", and Hempuli
 [developer] answered "The pillars are just decoration" (held thread S2290-49, ○; the passage is new —
 the record quoted the same post for the Z rune and "MYSTERY PRESERVED!!" only). So the maker had
 declared the six pillars decorative nine years before he added two more and inscribed them; the 2024
@@ -98,7 +103,8 @@ pillars** does exist, from 2015, and the record had not read it.
 ## Stage 3 — the community record since the port
 
 I enumerated the whole ESA General Discussions index (255 unique topic rows across the 17 index pages;
-the forum reports 267 active topics) and screened the titles against the three held threads. Post-2024-10-11 topics that mention the room,
+the forum reports 267 active topics) and screened the titles against the three held threads.
+Post-2024-10-11 topics that mention the room,
 the letters or new content are exactly: the held `Possible New Content?` (2024-10-16), the held
 `What's the deal with the pillars in the temple?` (2025-01-04) and the held `I'd like a hint` thread
 (2026-05-17); plus four unheld ones — `The Scales Statue Room` (2024-12-29, **0 comments**),
@@ -127,14 +133,21 @@ no blog post in the window mentions the added letters, the circles, or a hint. T
 (held) is the only prose account of the update and lists fixes and platforms only; the 2025-12-30 year
 review (read) names ESA 2 and not the port; the monthly updates around the port do not discuss it. That
 silence is a fact about the maker's practice, not a gap to fill: he added the inscription without
-announcing it and has not spoken about it in two years. A November 2024 interview transcript
+announcing it and has not spoken about it in two years. The contrast with his earlier habit is sharp:
+in July 2015 two ESA Steam announcements said "a new, secret room – we'll see who'll find it first" and
+"a secret easter egg… a cool reward for those who manage to locate and access it" (held register,
+DEV_STATEMENTS); the 2024 letters got no such line. A November 2024 interview transcript
 (Dracneck and Friends, S2293-17) is the one post-port long-form maker text I could read: it covers his
 history, Baba's rules code, ESA's release and its post-release maintenance, and Noita's origin, and it
 never mentions the port, the stands or their letters; the 2025 Nice Games Club episode page publishes
 no transcript, so it yields nothing. One 2017 thread (uncounted, outside the window) has the maker
 diagnosing ESA's own signposting: "I feel that ESA had a situation where players couldn't really
 determine which puzzles were related to which secrets, which kinda hurt some of the secret-hunting
-gameplay" — context for why an added panel can sit unread, not a statement about the stands.
+gameplay" — context for why an added panel can sit unread, not a statement about the stands. The same
+complaint comes from the other side in a 2017 player critique (held thread S2290-51, ○): "You can find
+many 'post-game' rooms during normal play. There is no indication that these are 'post-game' content,
+and can lead the player on wild goose chases for no reward." Both sides agree that the maker's rooms do
+not announce which puzzle they belong to, which is exactly the position the 2024 stands put a reader in.
 
 The port itself is attributed to **MP2 Games**, a co-dev studio whose public site lists about fifteen
 projects (Baba Is You, Pepper Grinder, OMORI, Astral Ascent, Cyber Shadow, Iconoclasts, Freedom Planet,
