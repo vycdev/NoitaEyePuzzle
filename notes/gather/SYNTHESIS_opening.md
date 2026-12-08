@@ -238,6 +238,31 @@ The pass-2 top ten is superseded: it ranked four struck rows (`I2302-1`, `I2274-
 `I2274-19`'s family through the strike pointer, and no live cheap test reads the last cell; that is a loss the
 strike creates, and it is recorded rather than hidden.
 
+**The top twelve, with reasons.** Each rate is the row's plausibility over its stated cost; the ranking files hold
+the other 105. The first three are the only ones whose questions have an answer in published positions and whose
+cost is under half an hour; the fourth is the sharpest and the fifth is the cheapest split test.
+
+| rank | id | question | cost | rate/h | why here |
+|---|---|---|---|---|---|
+| 1 | I2294-2 | are positions 2–3 a header field (`66 5`, then `5, 49` on six) | 10 min | 24 | prices C6 and C11 at once, four cells |
+| 2 | I2278-5 | are the cells after the head the most variable (a relation slot) | 25 min | 9.6 | only cheap test predicting a value *pattern* |
+| 3 | I2278-3 | does type diversity jump at the first split | 30 min | 7 | only test asking whether the split separates kinds |
+| 4 | I2301-20 | adjacent equalities at the splits, against a within-body shuffle | 30 min | 6 | sharpest split-edge form; positional |
+| 5 | I2278-1 | do the bodies diverge by eight different lengths | 30 min | 5 | geometry, no content |
+| 6 | I2277-10 | does the slot after the head carry a recurring grouping value | 30 min | 5 | the discriminator slot a copier drops |
+| 7 | I2274-20 | is the seam after the head a layout seam | 45 min | 3.3 | strongest label claim, but blocked by the image rule |
+| 8 | I2290-10 | does one subset of bodies show a changed convention | 40 min | 2.5 | needs images for the strongest form |
+| 9 | I2270-4 | is the split a source seam with a raggedness trace | 60 min | 2 | one-sided trace, needs images |
+| 10 | I2256-6 | is the head an initial or monogram channel | 60 min | 2 | predicts an inventory shape |
+| 11 | I2274-8 | is every copy-level difference positional | 15 min | 1.6 | cheapest pass-5 row, decides M35 |
+| 12 | I2301-9 | does label 66 have successor dependence | 60 min | 1 | first by consequence; decides C1 |
+
+First by consequence overall is still `I2301-9` (rank 12 by rate): it is the one run that would move C1 from open
+to decided, and it is the sharpened form of `I2292-1`. The table's tail is dominated by analogy rows whose rates
+sit below one per hour; they are ranked in the receipts and not reproduced here.
+
+
+
 ## Stage 6 — new ideas (five, in `notes/pending/step2305_IDEAS_ROWS.md`)
 
 Two from pass 1. `label 5` occurs never, `monument` only in I2302-1, `quotable` only in I2265-4.
@@ -266,6 +291,12 @@ result entry (it was folded early at `3f60daf11`, before any journal entry, whic
 2304's pending files untouched, since their steps have no journal entry yet. Refreshed the shortlist from the kept
 rows. No pending file remains for a step with a journal entry except this step's own
 `notes/pending/step2305_IDEAS_ROWS.md`, whose journal entry is this note and which the next lane-1 step folds.
+
+**One stale premise, recorded.** The task said to leave 2303's and 2304's pending files alone because their steps
+had "no journal entry yet". By this sitting both notes exist in this clone (`SYNTHESIS_windows_sets.md` and
+`SYNTHESIS_norepeat_labels.md`), and both pending files say in their first line that they await lane 1's fold. The
+instruction to leave them is followed, so two pending files now exist for steps with journal entries; the next
+lane-1 step should fold them, and this note records why they were not folded here.
 
 ## Stage 8 — correctness check (23 rows, in `correctness_check.tsv`)
 
@@ -357,9 +388,9 @@ a row from the table as evidence that the record does not contain it.
 (`I2278-5`, `I2278-3`, `I2270-4`, `I2274-20`), three maker (`I2268-3`, `I2268-7`, `I2290-10`) and three struck
 (`I2274-11`, `I2290-1`, `I2302-1`). Id, step and claim matched in all ten; `I2290-10`'s wording was already the
 trimmed form the fold records. This brings the step's spot check to 33 rows; the fourth sitting adds three more
-(36 in all, in `correctness_check_pass4.tsv`) and the fifth six more — `I2274-2`, `I2274-8`, `I2274-16`,
-`I2275-15`, `I2275-16` and `I2267-12`, all kept, all matched id, step and claim (`correctness_check_pass5.tsv`) —
-for forty-two in all. No code was written or run.
+(36 in all, in `correctness_check_pass4.tsv`) and the fifth ten more — `I2274-2`, `I2274-8`,
+`I2274-16`, `I2275-15`, `I2275-16`, `I2267-12`, `I2288-1`, `I2288-4`, `I2284-3` and `I2277-4`, all kept, all
+matched id, step and claim (`correctness_check_pass5.tsv`) — for forty-six in all. No code was written or run.
 
 ## Pass 4 — the fifth screen (fourth sitting, 08:52–09:26)
 
