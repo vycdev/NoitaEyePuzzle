@@ -129,7 +129,7 @@ and `results/gather_2307_20261208/docket.tsv` keeps its 40 rows untouched.
   from `docket.tsv`, 41–43 new), 12 columns, the twelfth naming each new row's source row;
   seven sittings are recorded in the note's table and in this receipt's stated counts.
 - `results/gather_2322_20261208/sitting7_rows.tsv` — the six tests, class and pointer.
-- `results/gather_2322_20261208/audit.tsv` — 52 checks, 0 fail, one `PARTIAL` (control (b) above).
+- `results/gather_2322_20261208/audit.tsv` — 51 checks, 0 fail, one `PARTIAL` (control (b) above).
 - `results/gather_2322_20261208/hashes.tsv` — SHA-256 of the docket receipt, 2317's two receipt
   files and the output table.
 - `scripts/gather_2322_docket_fold.py` — the builder; it only copies cells and compares strings.
@@ -201,10 +201,21 @@ An independent re-check of the committed output, not a rerun of the step, found:
 - The artifact-budget check was re-run on a temporary detached worktree at `a15d659ee` with those
   eight files staged: **PASS**, 4 results files, 19,019 new bytes, largest 14,109 bytes; no generated
   path and no archive. The temporary worktree was removed afterwards.
-- The audit receipt remains 52 checks, 0 fail and one recorded `PARTIAL` (control (b): four of six
-  protocol rows carry the literal "none:" prefix, while all six name no docket number and all six
-  ids grep zero in `docket.tsv`).
+- The audit receipt remains 51 checks (50 `PASS`, one `PARTIAL`; header line not counted), 0 fail
+  (control (b): four of six protocol rows carry the literal "none:" prefix, while all six name no
+  docket number and all six ids grep zero in `docket.tsv`). An earlier sentence in this note said
+  52; it counted the receipt's header line as a check and is corrected here.
 
 Nothing was run, computed or fetched in either session; the only arithmetic anywhere is the quoted
 245 and 95, and the budget check's byte sum. Nothing readable appeared, because nothing was read for
 reading and nothing was run.
+
+**Second continuation (18:03 UTC).** Read-only re-check of the committed receipts against the
+requirements: `docket.tsv` 40 data rows, `docket_after.tsv` 43 rows in 12 columns with rows 1–40
+field-for-field identical and the new numbers exactly 41, 42, 43; `protocols.tsv` six rows and
+`inputs.tsv` thirteen; `sitting7_rows.tsv` six tests; the docket's 43-row table, absorbed pointers,
+sitting-7 row and flag, three count corrections and changelog all present; `check_artifact_budget.py`
+PASS (nothing staged, 0 bytes). One defect found in this note only: it called the audit "52 checks",
+counting the receipt's header line; the receipt holds 51 data rows (50 `PASS`, 1 `PARTIAL`), and both
+occurrences are corrected above. No receipt, docket row or other file changed. Counts remain
+**0 sources, 0 information items, 0 ideas**.
