@@ -1,0 +1,32 @@
+Step 2310 ledger status audit — counts
+=====================================
+Clock: start 2026-12-08 11:31 UTC. Stages 1-6 inside the two-hour limit.
+
+Rows inventoried (every idea row in notes/IDEAS.md): 601
+  rows with a status column (5-column ID/Hypothesis/Prediction/Cost/Status): 517
+  rows without one (four-cell tables, 84)
+Status cells beginning "unrun", before repair: 455   (matches the task's own scan)
+Status cells beginning "unrun", after repair: 449
+Classes after repair:
+  live 449
+  struck 29
+  merged 2
+  answered 37 (old six-column Result cells; 14 of them read "gathering; unrun")
+  no status cell 84
+
+Cells that contradicted their own section's verdict: 6
+  I2278-3, I2278-4, I2278-6, I2278-7, I2278-8, I2278-9
+  deciding entry: ## Iteration 2278 result (found exactly once by grep -F)
+Cells repaired: 6 (status cell only; no hypothesis, prediction or cost text touched)
+Ambiguous cases left unrepaired: 0
+Reverse direction: 31 struck/merged cells checked; 0 repairs
+  3 rows listed only (I2284-1, -2, -3: section heading still says "all unrun",
+  the deciding strike is the 2284 journal entry the cell already names)
+  2 merged rows checked, both targets live (I2304-1, I2281-1)
+
+Shortlist: 20 before, 20 after; I2278-3 left, I2301-2 entered.
+
+Counts for this step: 0 sources, 0 information items, 0 ideas.
+Nothing was read, fetched, run or evaluated on the eyes; no test, score,
+fit, formula or measurement; no arithmetic at 83, 1,027, the window
+lengths or the panel counts.
