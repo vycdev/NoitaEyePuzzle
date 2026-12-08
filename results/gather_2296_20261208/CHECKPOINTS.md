@@ -11,7 +11,8 @@ Compact receipts for `notes/gather/GATHER_2296.md`. Bulk downloads stay in the i
 | Stage 2 surfaces (Steam, Mastodon, Bluesky, blog, release notes, itch, GOG, SteamDB, YouTube, news) | 2026-12-08 01:44–01:53 |
 | Stage 3 threads (port thread 7 pages, 1.C3, blog post, itch) | 2026-12-08 01:47–02:04 |
 | Stage 3/4 extension (38 itch devlog posts, Noita itch page, two lead-up Steam threads) | 2026-12-08 01:51–02:06 |
-| Stage 5 references | 2026-12-08 02:06–02:10 |
+| Stage 5 references and full-text thread pass | 2026-12-08 02:06–02:20 |
+| Note, ledger fold, checks, commit | 2026-12-08 02:20–02:32 |
 
 Reading sits are in the note's header; the note-writing sits are excluded from the reading figure.
 

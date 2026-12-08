@@ -19,7 +19,7 @@ than printed, under the run's token rule. Checkpoints are in
 receipts under [`results/gather_2296_20261208/`](../../results/gather_2296_20261208/).
 
 **Answer in short — territory current as of 2026-12-08.** Nothing was published on any named maker or game surface
-between the record's cut (**2026-12-07 20:50 UTC**) and this read (**2026-12-08 02:35 UTC**): the newest official
+between the record's cut (**2026-12-07 20:50 UTC**) and this read (**2026-12-08 02:20 UTC**): the newest official
 Noita note and build are still 2025-01-25, the newest maker post is still Arvi Teikari's 2026-12-07 Bluesky reply,
 and every feed, storefront, build list, archive and index is byte-for-byte where 2287 left it. **The comment threads
 add nothing on the named properties.** The 2024-10-11 port announcement's thread holds 103 comments across seven pages and not one mentions the added letters, the pillars, the circles, new content or a hint; the 2026-01-27
