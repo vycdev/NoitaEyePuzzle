@@ -55,9 +55,26 @@ the repository tree read here; the log prints no list.
 > "Of 4,320 charts the first 26 East 1 triangles leave two tied and triangle 27
 > reads 82 or 86."
 
+**Lymm, wiki page `Reading Orders`** (S2205-17; re-read 2026-12-08; the record
+already holds this body):
+> "the fact that there are only 83 unique trigrams is an invariant, and every
+> reading order is technically a substitution of every other, on the set of even
+> and odd position trigrams."
+
+That sentence is the rule behind the 36 (and therefore the 4,320): independent
+substitutions on the even- and odd-triangle positions. The page prints no
+permutation, no table, no member. Its sibling page `Trigrams` (S2205-18, 622
+bytes) prints one paragraph and no list either.
+
 ## What is absent
 
 No source read for this step prints a chart table, a member list, or names for
 the 4,320 charts. The census is therefore a **rule**, fully determined by the
 three permutation dimensions above, not a transcribed menu. Building it is a
 generator, not a transcription; it is left unevaluated here (see `status.tsv`).
+
+A map from chart to distinct-value count could be produced from any of three
+starting points, none of them evaluated here: (i) the repository's committed
+grouping; (ii) Toboter's script, which embeds the nine messages inline and can
+be run without any external data file; (iii) the Korean log's `alt1.py`, which is
+not in the tree read here.
