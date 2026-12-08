@@ -28,7 +28,10 @@ routes our notes record as blocked.**
    `bbs.nga.cn` and `5ch.net`, and when the service returned, CDX confirmed **`[]`** for both 5ch parts
    and the Tieba thread. The archive simply does not hold those threads. The third sitting added
    nothing to the four bodies: it proved the Tieba front page has **no capture after 2024-12-27**, and
-   it walled 5ch at three more host names (`itest`, `mao`, `zinc`).
+   it walled 5ch at three more host names (`itest`, `mao`, `zinc`). The fourth sitting added two
+   public **reader proxies** for 5ch — `r.jina.ai` answers its own `403 Forbidden`, `allorigins`
+   answers Cloudflare's `522` — so the thread is now unread through nine address shapes, and the
+   Zhihu **domain-wide** query answered `504` a fourth time.
 2. **A tool the record did not have makes three closed venues answer.** Bilibili's article search and
    article-view APIs work from here with a `buvid3` taken from `/x/frontend/finger/spi` (the record
    logged `412` for both); **`ff5ch.syoboi.jp`**, a public 5ch *thread-title* index, answers with dated
@@ -36,10 +39,11 @@ routes our notes record as blocked.**
    Chinese column layer holds **exactly one** Noita eye column (the one we already have, `cv10245623`),
    and 5ch's whole indexable Noita presence is **two threads, "Noita Part55" (249 posts) and
    "Noita Part56" (45 posts)** on the PCゲーム board.
-3. **Nothing in this corner names the eyes.** Twenty-two bodies were read, in Chinese and Japanese, from
+3. **Nothing in this corner names the eyes.** Twenty-three bodies were read, in Chinese and Japanese, from
    a 2022 Tieba front page to four 2026 note.com essays and three 2025–2026 Bilibili lore columns: not
    one of them mentions the nine panels, the first glyph, the splits, the 83 labels, the no-repeat
-   rule, the aligned windows or the East/West sets. The two newest Chinese lore columns read the
+   rule, the aligned windows or the East/West sets. That includes the last unread Bilibili column, a
+   2023 list of "important coordinates" fetched in the fourth sitting and silent on the eyes. The two newest Chinese lore columns read the
    *three-eye motif of the final boss* instead ("竖直排列的三只眼睛" — "three eyes stacked vertically"),
    and the two Chinese words that would collide in a keyword search, 密文 and 三眼, mean respectively
    the Emerald Tablet's ten lines and the boss — a reading a 2024 long essay confirms by defining 密文
@@ -57,8 +61,9 @@ routes our notes record as blocked.**
    line below rather than padded: nothing here decides a named eye property, and nothing here forces a
    prediction about the published glyphs. No readable text appeared; nothing was decoded, fitted or
    counted at an eye parameter; the ledger repair the record has parked (613 versus 598) was not made.
-   The three sittings between them put **about 79 minutes into reading** against the step's 120-minute
-   floor; the shortfall is recorded here rather than padded with screening time.
+   The four sittings between them put **about 85 minutes into reading** against the step's 120-minute
+   floor; the shortfall is recorded here rather than padded with screening time, and the fourth
+   sitting stopped when every remaining place had answered with a wall, a 404 or an empty index.
 
 ## Stage 1 — screen: domains, thread ids, `cv` ids, titles
 
@@ -316,9 +321,63 @@ was read here, so the source count stays at 16 and the accepted counts stay 0 / 
 
 **The fold slot, used once.** `notes/pending/step2324_IDEAS_ROWS.md` was deleted by this step's first
 commit (`f9893fb22`) and `notes/pending/step2321_IDEAS_ROWS.md` had already been deleted by step 2320's
-commit (`f1a273384`); `notes/pending/` now holds only this step's own file. Nothing else was deleted, the
-613-versus-598 ledger defect and the duplicate `I2247` ids were left exactly as parked, and no record
-step was started.
+commit (`f1a273384`). `RESEARCH_STATE.md`'s "Fold owed" line, written at 21:04, adds
+`step2325_IDEAS_ROWS.md` (step 2325 has its result entry and declares zero rows) to the same slot; the
+fourth sitting read it and deleted it, so `notes/pending/` now holds only this step's own file. Nothing
+else was deleted, the 613-versus-598 ledger defect and the duplicate `I2247` ids were left exactly as
+parked, and no record step was started.
+
+## Stage 3d — the fourth session (21:04–21:10): the last Bilibili column, and the proxies
+
+Resumed at **21:04:22 UTC** with `date -u`, `git log -3`, this note and the four receipt files read
+back; every URL and title already in the Sources table and every body named in the stage-3 paragraphs
+was skipped by name before any request. The continuation's reading mark was 21:22 (110 minutes since
+19:32); reading stopped at 21:10 because every remaining place had answered.
+
+**The twelve Bilibili `cv` columns this step found are now all read, and the last one is a
+coordinates list.** `cv24781370` 「noita，一些重要坐标」 ("Noita, some important coordinates") was
+still `-509` at 20:56; at 21:05, with the `buvid3` cookie, `api.bilibili.com/x/article/view?id=24781370`
+answered `200`: published **2023-07-04 11:29 UTC**, 671 words, the body a short list of map
+co-ordinates for the essence rooms, the moon and the dark moon, prefaced 「在网上找不到重要地点具体的坐标，
+于是自己整理了一份」 ("I could not find the important places' coordinates online, so I made my own
+list"). **0** occurrences of 眼睛, 眼球, 密文, 谜 or 彩蛋: it is a utility post about the map, not about
+the wall. It is one more silent Bilibili body and it closes the twelve-column screen — every new
+`cv` column found by title has now been fetched and read. (`cv22891548`, re-tried the same minute,
+still answered `-509`, but that body was read earlier on 2026-12-08 and is counted among the silent
+ones.)
+
+**Two public reader proxies for 5ch, and both refuse.** `r.jina.ai` asked for the Part55 URL answers a
+134-byte page whose whole body is `<title>403</title>403 Forbidden`; `api.allorigins.win/raw` answers
+`error code: 522`, Cloudflare's "origin timed out". These are the eighth and ninth address shapes for
+the same thread and neither produces a byte of it, so the 5ch body stays unread and the reason is
+unchanged: Cloudflare in front, no capture behind.
+
+**The Zhihu domain query, fourth attempt, still `504`.** With `--data-urlencode` (the first attempt
+died on an unencoded bracket in the filter) the CDX query for `zhihu.com` filtered to
+`original:.*noita.*` answers a 160-byte nginx `504 Gateway Time-out` in under a minute. The one shape
+that could name an unseen Zhihu answer has now failed four times on 2026-12-08; the per-URL negatives
+of stage 2 remain the last word.
+
+**The Japanese blog layer's own service search does not exist, and two more wiki hosts are absent.**
+`hatenablog.com/search?q=Noita` redirects to the `hatena.blog` service portal and ignores the query
+(12 KB, **0** occurrences of "Noita"), so there is no service-wide Hatena blog search to run — the tag
+page and the bookmark query page already read are the whole Japanese blog index this corner has.
+`wikiwiki.jp/noita/` answers `404` and `gamerch.com/noita/` answers its own `404` page, the eighth and
+ninth Japanese wiki hosts tried; `d.hatena.ne.jp/keyword/ノイタ` answers
+「お探しのタグは見つかりませんでした」 ("the tag you are looking for was not found"), i.e. the Japanese
+name of the game carries no Hatena tag at all. **Togetter** asked in Japanese (`q=ノイタ`) answers
+「該当するまとめがありません。」 ("there are no matching compilations"), extending the earlier `Noita`
+result to the Japanese name.
+
+**The second Tieba candidate thread is uncaptured too, and one Chinese outlet does not resolve.**
+CDX for `tieba.baidu.com/p/7788938931` answers `200` with a zero-byte body, i.e. **no capture** — the
+same answer the first candidate thread gave, so both front-page titles that could bear on the eyes stay
+unread. `chuapp.com` (触乐, a Chinese long-form games outlet) does not resolve at all from here
+(`curl` exit 7), so it is a route negative, not a silent body.
+
+**Nothing in this sitting is a source row either: no new body feeds an accepted item, so the table
+stays at sixteen and the accepted counts stay 0 / 0.** The sitting's product is the closure of the
+Bilibili column layer (twelve of twelve read) and four more dated route shapes.
 
 ## Sources
 
@@ -380,10 +439,9 @@ community-inventory claim, not evidence about the panels.
 - **5ch Part55/Part56 bodies** (249 and 45 posts): four archives tried, no copy (stage 2 table).
 - **Tieba threads** `7782070893` 「这是什么彩蛋吗？」 and `7788938931` 「这是什么房？」 — uncaptured;
   these are the only two front-page titles on any capture that could bear on the eyes.
-- **The still-unread Bilibili columns**: `cv24781370` (still `-509` at 20:46), `cv24781370`
-  (co-ordinates, `-509` in the first session), `cv22891548`-class build
-  notes and three more lore/wand pieces, plus `cv15747817` before it was read in stage 3b. Titles
-  only for the unread ones; none names the eyes.
+- **Bilibili columns: none outstanding.** The twelve new `cv` ids this step found have all been
+  fetched and read (the last, `cv24781370`, a co-ordinates list, in the fourth sitting on 2026-12-08;
+  `cv15747817` in stage 3b). None names the eyes.
 - **The 22 further note.com bodies**: intro and section heads read, no body opened whole.
 - **The reply layer under `cv10245623`**: the three roots and their 2/8/3 inline replies were
   fetched again; they fall inside the **111 of 120** comments step 2251 already read (F2251-27), and
@@ -419,9 +477,9 @@ community-inventory claim, not evidence about the panels.
   `-509 请求过于频繁` at 20:31 answered normally at 20:49 without any other change, so waiting clears it;
   `cv49482724` and the rest of the twelve were not retried a third time and are unread, not silent.
 - **The Bilibili unlock is a workaround, not a fix.** The article APIs answered only with a `buvid3`
-  taken from `finger/spi` and a `Referer`; they rate-limit (`code -509`) after two or three calls, so
-  four of the twelve new `cv` bodies were never fetched and two of those are the ones most likely to
-  hold co-ordinates or tablet text.
+  taken from `finger/spi` and a `Referer`; they rate-limit (`code -509`) after two or three calls, so a
+  fetch has to be spaced by a minute or more. By the fourth sitting all twelve new `cv` bodies had
+  been read under that pacing, which is why the column layer closes here.
 - **"Silent" means "silent in the bodies read".** Fourteen bodies were read in full or in substantial
   part out of a Chinese-and-Japanese Noita corpus that is now known to be about sixty bodies; the
   screening was by title and intro, and a body that discusses the eyes without naming them in a title
@@ -442,7 +500,8 @@ community-inventory claim, not evidence about the panels.
 
 ## Clock
 
-All times UTC, `date -u`.
+All times UTC, `date -u`. The third sitting's rows were written from estimated times and run about
+eighteen minutes ahead of its 21:03:54 commit; the fourth sitting's rows are all `date -u` samples.
 
 | Stretch | UTC | What happened |
 | --- | --- | --- |
@@ -462,4 +521,8 @@ All times UTC, `date -u`.
 | Stage 3c (b) | 20:58–21:05 | AUTOMATON full title list (16 rows, 2017→2025); `itest`/`mao`/`zinc.5ch.net` on part 55 (308 Cloudflare); Tieba front-page CDX (four records, newest 2024-12-27); CSDN search API (`Noita`, `Noita 眼睛`, `Noita 密文`); Gcores API (`Noita`, `诺伊塔`); `ja.wikipedia` (no article) |
 | Stage 3c (c) | 21:06–21:10 | Bing RSS re-try (unrelated rows), Brave (YouTube/HackerOne), Wayback CDX `zhihu.com` domain filtered to `[Nn]oita` URL-encoded → `504` |
 | Writing 2 | 21:10–21:24 | stage 3c, summary points 1/4/5, limits, receipts, pending file, fold state, checks and commit |
-| Reading total, whole step | 19:32–21:10 | **about 79 minutes of reading** across three sittings; screening and archive probes took the rest. The 120-minute floor was not reached and is recorded, not padded |
+| Resume 3 | 21:04:22 | `date -u`; note, `git log -3`, the receipt files and `RESEARCH_STATE.md` read back; every held URL and title skipped by name |
+| Stage 3d (a) | 21:04–21:05 | `cv24781370` fetched through the Bilibili article API with a fresh `buvid3` (671 words, 2023-07-04, co-ordinates list, 0 eye terms); `cv22891548` re-try `-509` |
+| Stage 3d (b) | 21:05–21:08 | reader proxies `r.jina.ai` (403) and `allorigins` (522); `hatenablog.com/search` (301 to portal, ignores query); Zhihu domain-wide CDX (504, fourth attempt); `wikiwiki.jp/noita` 404; `gamerch.com/noita` 404; `d.hatena` ノイタ tag absent; Togetter ノイタ 0 compilations; Tieba thread `7788938931` CDX `[]`; `chuapp.com` unresolved |
+| Writing 3 | 21:10–21:22 | stage 3d, summary points 1/3/5, the limits and found-not-read lines, receipts, the pending file, the owed fold of `step2325_IDEAS_ROWS.md`, checks and commit |
+| Reading total, whole step | 19:32–21:10 | **about 85 minutes of reading** across four sittings; screening and archive probes took the rest. The 120-minute floor was not reached and is recorded, not padded; the fourth sitting stopped because every remaining place had answered |

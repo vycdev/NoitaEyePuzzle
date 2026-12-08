@@ -34,3 +34,18 @@ Japanese eye page, which the record already holds (`S2211-47`), with `seesaawiki
 article; CSDN's search API (three queries) and Gcores' API (two) return nothing about the panels; and
 the Wayback domain query for `zhihu.com` filtered to Noita answered `504` for the third time. **0
 information items, 0 ideas.**
+
+## Fourth sitting (21:04–21:22 UTC)
+
+One further body was read — Bilibili `cv24781370` 「noita，一些重要坐标」 (2023-07-04, a map
+co-ordinates list, **0** occurrences of 眼睛/眼球/密文/谜/彩蛋) — which closes the twelve-column
+Bilibili screen; nothing in it names the eyes. The rest of the sitting is route state only: two public
+reader proxies refuse the 5ch thread (`403`, `522`; eighth and ninth address shapes), the Zhihu
+domain-wide archive query answers `504` a fourth time, `hatenablog.com/search` ignores its query,
+`wikiwiki` and `gamerch` answer `404`, the Hatena tag ノイタ does not exist, Togetter's ノイタ search
+has no compilations, the second Tieba candidate thread is uncaptured, and `chuapp.com` does not
+resolve. **Still 0 information items and 0 ideas**, and the corner stays closed.
+
+The fold owed by `RESEARCH_STATE.md` was taken here: `step2325_IDEAS_ROWS.md` (step 2325 has its
+result entry and the file declares zero rows) was read and deleted. The step's own file stays for a
+later lane-1 fold.

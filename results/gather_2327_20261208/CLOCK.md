@@ -69,3 +69,18 @@ Reading total across the three sittings: **about 79 minutes** (48 + 16 + ~15 of 
 counts only where a body was read, and none was in this sitting). The 120-minute floor was not reached;
 the shortfall is recorded, not padded. No clock estimate was used in this sitting: every time above is a
 `date -u` sample.
+
+## Fourth session (21:04:22–21:22, continuation 3)
+
+Resumed at **21:04:22** under the continuation's mark of **21:22** (110 minutes since 19:32:37); the
+note, `git log -3`, all four receipt files and `RESEARCH_STATE.md` were read back first, and every
+held URL and title was skipped by name. Reading stopped at **21:10** because every remaining place had
+answered with a wall, a 404 or an empty index; the rest of the window went to write-up and checks.
+
+| Stretch | UTC | What happened |
+| --- | --- | --- |
+| Resume 3 | 21:04:22 | `date -u`; note, receipts, `RESEARCH_STATE.md`; held URLs skipped |
+| Stage 3d (a) | 21:04–21:05 | `finger/spi` `buvid3`; `cv24781370` whole (671 words, 2023-07-04, 0 eye terms); `cv22891548` still `-509` |
+| Stage 3d (b) | 21:05–21:08 | `r.jina.ai` (403), `allorigins` (522); `hatenablog.com/search` (301, ignores query); Zhihu domain CDX (504, fourth); `wikiwiki`/`gamerch` 404; Hatena tag ノイタ absent; Togetter ノイタ 0; Tieba `7788938931` `[]`; `chuapp` unresolved |
+| Writing 3 | 21:10–21:22 | stage 3d, summary 1/3/5, limits, found-not-read, receipts, pending file, owed fold of `step2325_IDEAS_ROWS.md`, checks and commit |
+| Reading total, whole step | 19:32–21:10 | **about 85 minutes of reading** in four sittings; 120-minute floor not reached, recorded not padded |
