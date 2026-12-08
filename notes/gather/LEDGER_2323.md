@@ -121,6 +121,9 @@ fetched or run.
 - `results/gather_2323_20261208/scripts/verify_head_c15.py` — `a17ae1bc90792ca858dbba2d7239289468d3d4c8b8209fd3f9eb0feeee68d2e6`;
   `verify_continuation_11.tsv` — `26954159d77851eb8cd0c6fb2a4a2423264d49c64d987c3c47ba34658d262c4b`
   (fresh script, reads HEAD and the parent through `git show`; 70 checks, 0 non-PASS)
+- `results/gather_2323_20261208/scripts/verify_head_c16.py` — `4950ea615f9f668b0be78ef45063318ffac878d2`;
+  `verify_continuation_12.tsv` — `bb975b404b62d7f82ef5da1431839cc6daa6a2ef` (independent rewrite,
+  74 checks, 0 non-PASS; `notes/IDEAS.md` blob `a7976e687aa872c535fbf5ac0aa8a3b20214f624` unchanged)
 
 ## Resumed sittings (continuations 1–12), 18:22–19:00 UTC
 
@@ -195,3 +198,22 @@ reading-floor appendage is again inapplicable (record step; Outputs fix 0/0/0; `
 at 19:01 UTC reports all three territories read out, no sweep due before 11 December, and lists 2323
 itself as in flight and uncredited), so this sitting adds one receipt and closes. Nothing was fetched,
 run, fitted or computed; no Eye-derived file was opened.
+
+## Continuation 16, 19:06–19:10 UTC
+
+Resumed at `290982b5d` (working tree clean). `notes/pending/` held the same two other-lane files at
+the start (`step2321_IDEAS_ROWS.md`, `step2324_IDEAS_ROWS.md`), untouched and unfolded as the task
+requires, so this run again folds nothing. A fresh, independently written replay —
+`scripts/verify_head_c16.py` → `verify_continuation_12.tsv` — **74 checks, 0 non-PASS** — re-confirmed
+at the current tip: parent `6ad7007fc^` at 605 id-anchored rows with 0 anchored rows and 1 paste per
+id, line 2401 the `I2237-10` paste, `I2237-18` at 8 naive cells and `I2258-1` at 4; HEAD at 613
+(605 + 7 live + 1 struck), each of the eight ids exactly one five-cell row, the seven live statuses
+and the strike verbatim, `I2237-18`'s four escaped pipes, `I2258-1` byte-equal to its old line plus
+` unrun |`, the three undocketed pastes unchanged, the conversion still 11 added / 9 removed with no
+docket, pending or lane note touched, and the daily summary present at five sentences with the
+corrected "four pipe characters" wording. No ledger edit, no new row: `notes/IDEAS.md` stands at
+`a7976e687aa872c535fbf5ac0aa8a3b20214f624` and still counts **613**. The reading-floor appendage is
+again inapplicable for the same reasons (record step; Outputs fix 0/0/0; `RESEARCH_STATE.md` at
+19:06 UTC reports all three territories read out and no outside corner left, with its "not yet
+visited" list a do-not-page list and no sweep due before 11 December). Nothing was fetched, run,
+fitted or computed; no Eye-derived file was opened.

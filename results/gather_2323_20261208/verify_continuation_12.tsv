@@ -1,0 +1,75 @@
+check	expected	actual	verdict
+CTRL parent id-anchored count	605	605	PASS
+CTRL parent line 2401 is I2237-10 paste	True	True	PASS
+CTRL parent I2237-4 anchored rows	0	0	PASS
+CTRL parent I2237-4 pasted lines	1	1	PASS
+CTRL parent I2237-9 anchored rows	0	0	PASS
+CTRL parent I2237-9 pasted lines	1	1	PASS
+CTRL parent I2237-10 anchored rows	0	0	PASS
+CTRL parent I2237-10 pasted lines	1	1	PASS
+CTRL parent I2237-11 anchored rows	0	0	PASS
+CTRL parent I2237-11 pasted lines	1	1	PASS
+CTRL parent I2237-15 anchored rows	0	0	PASS
+CTRL parent I2237-15 pasted lines	1	1	PASS
+CTRL parent I2237-18 anchored rows	0	0	PASS
+CTRL parent I2237-18 pasted lines	1	1	PASS
+CTRL parent I2240-12 anchored rows	0	0	PASS
+CTRL parent I2240-12 pasted lines	1	1	PASS
+CTRL parent I2240-16 anchored rows	0	0	PASS
+CTRL parent I2240-16 pasted lines	1	1	PASS
+CTRL parent I2237-18 naive cells	8	8	PASS
+CTRL parent I2258-1 naive cells	4	4	PASS
+GATE head id-anchored count	613	613	PASS
+GATE head converted-row count rose by 8	8	8	PASS
+GATE head I2237-4 anchored rows	1	1	PASS
+GATE head I2237-4 grep -F occurrences	1	1	PASS
+GATE head I2237-4 five cells	5	5	PASS
+GATE head I2237-4 status	unrun; transcribed from the pasted Tier1 block of 2026-12-02 at step 2323	unrun; transcribed from the pasted Tier1 block of 2026-12-02 at step 2323	PASS
+GATE head I2237-4 single row line, no second row-shaped line	1	1	PASS
+GATE head I2237-9 anchored rows	1	1	PASS
+GATE head I2237-9 grep -F occurrences	1	1	PASS
+GATE head I2237-9 five cells	5	5	PASS
+GATE head I2237-9 status	unrun; transcribed from the pasted Tier1 block of 2026-12-02 at step 2323	unrun; transcribed from the pasted Tier1 block of 2026-12-02 at step 2323	PASS
+GATE head I2237-9 single row line, no second row-shaped line	1	1	PASS
+GATE head I2237-10 anchored rows	1	1	PASS
+GATE head I2237-10 grep -F occurrences	1	1	PASS
+GATE head I2237-10 five cells	5	5	PASS
+GATE head I2237-10 status	struck at 2237: a pooling audit of our own record, not a test of the eyes	struck at 2237: a pooling audit of our own record, not a test of the eyes	PASS
+GATE head I2237-10 single row line, no second row-shaped line	1	1	PASS
+GATE head I2237-11 anchored rows	1	1	PASS
+GATE head I2237-11 grep -F occurrences	1	1	PASS
+GATE head I2237-11 five cells	5	5	PASS
+GATE head I2237-11 status	unrun; transcribed from the pasted Tier1 block of 2026-12-02 at step 2323	unrun; transcribed from the pasted Tier1 block of 2026-12-02 at step 2323	PASS
+GATE head I2237-11 single row line, no second row-shaped line	1	1	PASS
+GATE head I2237-15 anchored rows	1	1	PASS
+GATE head I2237-15 grep -F occurrences	1	1	PASS
+GATE head I2237-15 five cells	5	5	PASS
+GATE head I2237-15 status	unrun; transcribed from the pasted Tier1 block of 2026-12-02 at step 2323	unrun; transcribed from the pasted Tier1 block of 2026-12-02 at step 2323	PASS
+GATE head I2237-15 single row line, no second row-shaped line	1	1	PASS
+GATE head I2237-18 anchored rows	1	1	PASS
+GATE head I2237-18 grep -F occurrences	1	1	PASS
+GATE head I2237-18 five cells	5	5	PASS
+GATE head I2237-18 status	unrun; transcribed from the pasted Tier1 block of 2026-12-02 at step 2323	unrun; transcribed from the pasted Tier1 block of 2026-12-02 at step 2323	PASS
+GATE head I2237-18 single row line, no second row-shaped line	1	1	PASS
+GATE head I2240-12 anchored rows	1	1	PASS
+GATE head I2240-12 grep -F occurrences	1	1	PASS
+GATE head I2240-12 five cells	5	5	PASS
+GATE head I2240-12 status	unrun; transcribed from the pasted Tier1 block of 2026-12-02 at step 2323	unrun; transcribed from the pasted Tier1 block of 2026-12-02 at step 2323	PASS
+GATE head I2240-12 single row line, no second row-shaped line	1	1	PASS
+GATE head I2240-16 anchored rows	1	1	PASS
+GATE head I2240-16 grep -F occurrences	1	1	PASS
+GATE head I2240-16 five cells	5	5	PASS
+GATE head I2240-16 status	unrun; transcribed from the pasted Tier1 block of 2026-12-02 at step 2323	unrun; transcribed from the pasted Tier1 block of 2026-12-02 at step 2323	PASS
+GATE head I2240-16 single row line, no second row-shaped line	1	1	PASS
+GATE I2237-18 escaped pipes	4	4	PASS
+GATE I2237-18 five cells under escape-aware split	5	5	PASS
+GATE I2258-1 is old line plus a status cell	True	True	PASS
+GATE undocketed I2240-9 untouched	True	True	PASS
+GATE undocketed I2240-14 untouched	True	True	PASS
+GATE undocketed I2240-26 untouched	True	True	PASS
+GATE conversion numstat	11	9	notes/IDEAS.md	11	9	notes/IDEAS.md	PASS
+GATE no docket/pending/lane note in conversion commit	0	0	PASS
+GATE no Eye-derived file in conversion commit	0	0	PASS
+GATE daily summary present	1	1	PASS
+GATE daily summary sentence count	5	5	PASS
+GATE daily summary says four pipes	True	True	PASS
