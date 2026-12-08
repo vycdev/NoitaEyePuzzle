@@ -1013,8 +1013,8 @@ the eyes; the only numbers this session produced are line numbers and row counts
 
 ### Close of the eighth session
 
-`date -u` at close: **17:50 UTC**. Session length about 7 minutes; the step's eight sessions total about
-**87 minutes** of the 120-minute cap. The brief's 110-minute reading mark (18:06 UTC) was **not reached**:
+`date -u` at close: **17:49 UTC**. Session length about 6 minutes; the step's eight sessions total about
+**86 minutes** of the 120-minute cap. The brief's 110-minute reading mark (18:06 UTC) was **not reached**:
 reading stopped at 17:47 because the only remaining items were public sources, and `RESEARCH_STATE:57`
 and `:99` forbid a sweep before 2026-12-11 03:30 UTC and place this step among those with no reading
 floor. That is a rule closing the gate, not a shortage of time. `notes/pending/` absent; ledger 605
