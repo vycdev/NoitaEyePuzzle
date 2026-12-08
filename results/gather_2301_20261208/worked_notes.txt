@@ -1,0 +1,349 @@
+# Scratch notes, step 2301 (working file, ignored)
+
+## Stage 1 — V3R1T4S bank pages (read in full this step)
+
+Bank id->path resolution: `bank/targets.json` entries have keys
+id,name,category,kind,tractability,compute_profile,statement,success_criterion,partial_wins,
+verification_method,primary_sources,status_source,status_checked,disclosure,angles,pitfalls.
+There is no `path` field. The page path is `known-unknowns/{category}/{id}.md`.
+That is the id/path mismatch 2298 recorded (F2298-35): it tried `voynich-plaintext` etc. as
+file paths under a guessed directory.
+
+### Moustier (unbroken-ciphers/moustier-altar-inscriptions.md, page open as of 2026-10-28)
+CONFIRMED all of: (1) transcription frozen and published before solving, from Pelling, checked
+against Schmeh 2015 photos, every ligature and special sign given a declared reading; (2) one
+method declared before solving, with plaintext language and lexicon named before, decrypts every
+character of one inscription into text with >=90% of letters in lexicon words, abbreviations only
+from a pre-fixed standard list, at most 3 characters unexplained; "A language model or a reader
+saying the text 'makes sense' is not evidence"; (3) "Key bits stay below 0.5 x length x 3.5"; the
+same method family applied to the second inscription either decrypts under the same rule or is
+shown to need a different key of the same form; (4) "Under the same solver budget, 1,000 random
+strings with the same character frequencies never reach the lexicon-coverage score of the claimed
+plaintext."
+p1 (the two-passage tier): "a mechanically checkable demonstration that the two inscriptions share
+a key or a plaintext (for example aligned repeats, an isomorph, or one being a transposition of the
+other), with a shuffle null at p < 0.001".
+p2: over-budget candidate, <50% over the key-bit limit.
+Verification: re-implement the method, recompute key bits, run the 1,000-string frequency-matched
+null with the same budget.
+
+### Cypro-Minoan (undeciphered-scripts/cypro-minoan-signary-crossscript.md, open as of 2026-10-03)
+(A) sign-merge: fixed on <=70% of inscriptions, then on held-out it must raise cross-inscription
+sequence recurrence (repeated sign-groups >=3 long) by >=25% over the raw signary; null = matched
+random merge set; p<0.01.
+(B) value transfer: >=3 sign-groups matching a pre-frozen list of Cypriot/Ugaritic names or
+toponyms; null = phonological-latitude-adjusted random value permutations; p<0.01; full null
+distribution reported; must survive Bonferroni over all sign-group lengths tried.
+p1/p2 weaker thresholds (15%, 2 groups). p3: sequence-only classifier separating CM1/CM2 on
+held-out inscriptions, label-permutation p<0.01, controlling for text length.
+Every inscription must be checked against HoChyMin or Ferrara; "the hawkinsnick corpus cannot be
+the sole source". Verifier checks a random 10% against images and rebuilds its own name list.
+
+### Voynich generator held-out fingerprints (open as of 2026-10-03)
+(A) generator must reproduce, per Currier dialect and on both ZL3b and IT2a, within the 95%
+envelope: (i) the two Naibbe failure statistics of 2608.17096; (ii) all four signatures of
+2604.19762; (iii) Parisel's per-folio switch statistic; plus at least 4 further pre-registered
+statistics never used in tuning; hand-executable (<=200 table entries + written procedure, <=1
+per-folio state bit); run on >=20 plaintexts, >=2 period languages x 10 seeds.
+(B) falsification of Naibbe on a pre-registered statistic not among those, outside the 99.9%
+envelope on A and B and both transliterations.
+"Neither outcome is a decipherment." Published numbers used as the envelope: Naibbe edge coupling
+about 0.006 bits vs 0.197; singleton rate 41-42% vs about 70%.
+
+### Indus decipherment (open as of 2026-10-03)
+(1) frozen sign-to-value table. (2) paragorth validator + planted-key test on synthetic corpora
+matched to the Indus scale (>=400 sign types, M77 frequency distribution, mean text length about 5,
+about 4,000 texts): the method ranks the true key first against 100 random AND 100 adversarially
+optimized wrong keys in >=90% of replicates. (3) on a verifier-chosen held-out set, readings give
+lexicon matches beyond scrambled-sign controls at p<0.001. (4) predicts >=5 field-symbol or
+object-type correlations confirmed on held-out.
+Page text: "paragorth/Indus- (September 2026) shows that decipherment validators accept wrong
+keys. Its 2026-09-25 correction found that with more than about 150 signs, wrong keys beat the true
+key under every objective tested; only small syllabaries (about 80 signs) let correct keys win."
+
+### Hutton part 5 (open as of 2026-10-03)
+CONFIRMED: both keywords (<10 letters each) such that the procedure decrypts the ENTIRE 4,250-letter
+ciphertext to fluent contemporary English with >=97% of letters in dictionary words, zero edits, and
+re-encryption reproduces the ciphertext byte for byte. "Key space is about 85 bits against about
+13,000 bits of plaintext redundancy, so a fluent full decrypt is decisive."
+p1/p2: blind benchmark on 3 fresh 4,250-letter texts, exact re-encryption, >=2 of 3.
+
+### Spanish Strip 3 (open as of 2026-10-20)
+(1) homophone-to-letter key respects SSC structure under a variant declared before searching;
+(2) all 142 tokens decrypt to coherent Spanish/Basque telegraphic text, >=90% of letters in words
+or telegram abbreviations, at most 3 declared garbles; (3) key-entropy accounting: "with 55
+distinct homophones, a free mapping costs about 55 x log2(28) ~ 264 bits, against roughly 142 x 3 ~
+426 bits of plaintext redundancy. Free mappings are therefore marginal." A claim must derive the
+mapping from a keyword-and-shift table (<=about 100 bits) or pass (4) by a wide margin; (4) null:
+"200 random token sequences matched on length and repeat profile never reach comparable fluency";
+(5) content plausible for summer or fall 1936.
+
+### Chaocipher (open as of 2026-10-28)
+Freeze a benchmark BEFORE attacking: 100 English plaintexts of stated length L from a corpus not
+used in development, each under a fresh uniformly random key, with an independent reference
+implementation first checked against Byrne's Exhibit 1 and solved Exhibit 6.
+(A) Classic single-message CT-only: >=98% of plaintext letters for >=50 of 100 messages with
+L<=1000, within 2 laptop-hours per message. (B) Extended KPA: starting alphabets + left/right
+selection key for >=90 of 100 pairs with L<=500. p3: key from <=30 in-depth messages, >=80%.
+
+### Additional bank cipher pages read (same field, for criterion types)
+- mtc3-double-transposition-reloaded: two keys with stated ranges + coprimality + exact columnar
+  convention; full plaintext >=97% dictionary, no edits; exact re-encryption; Part 2 both
+  interleaved texts must read when de-interleaved.
+- mtc3-spirale-4: four 7-letter keys; the unmodified Spirale2.1.3.py must encrypt the claimed
+  plaintext to the ciphertext byte for byte.
+- liber-primus-lp2: one deterministic rule decrypts >=150 consecutive runes to English at >=90% word
+  coverage; "the same rule family must also reproduce at least one already-solved section"; running
+  the rule on rune-shuffled pages must not give English; independent re-implementation required.
+- censorship-manual-steganograms: pre-declared reading rule and Morse table; "the same rule applied
+  to 20 control images of similar line density, chosen and hashed before reading, must never decode
+  to a string with 3 or more consecutive dictionary words of 4 or more letters"; "a second reader
+  given only the rule and the image must reproduce the mark list within the stated error allowance".
+- adfgvx-1918-nine-open: key must ALSO decrypt at least one other message of the same date window;
+  <=4% or 3 edits, each listed; total hypothesis count reported; claimed German score must exceed
+  the best score over the same search on wrong-key and shuffled-ciphertext controls by a margin
+  corresponding to p<1e-6 after correction.
+- tamam-shud-initialism: >=40 of 44 letters from initials of a pre-1948 published text, M/W plus at
+  most 2 further mismatches; "the expected number of such matches in the searched corpus under a
+  word-initial-frequency model must be below 1e-4"; per-line expectations multiplied by the number
+  of passage combinations; "Free-form 'phrase invention' ... is never acceptable."
+- beale-1-and-3: single pre-declared numbering rule; >=90% of numbers to coherent text; hypothesis
+  count reported; the decode must beat the best decode over at least 1000 permuted copies of the
+  cipher numbers (p<1e-6 after Bonferroni); <=3% declared errors; "A hoax proof is NOT a confirmed
+  solve".
+- debosnys-1883: one mapping fixed across ALL documents; >=300 consecutive glyphs at >=85% coverage;
+  "a held-out document never used in fitting must decode with the same mapping"; transcription
+  frozen with SHA-256 BEFORE any fitting.
+- chinese-gold-bars: one deterministic system and key decodes ALL 16 lines "with no per-line keys
+  unless a documented indicator rule selects them"; or a generator that reproduces all 16 lines
+  exactly from bar data.
+- dorabella-1897: method family declared before searching from systems Elgar is documented to have
+  known, total key bits stated; all 87 symbols to grammatical English with <=2 exceptions; key bits
+  below 0.5 x 87 x 3.2 ~ 140; 1000 random 87-symbol strings with the same symbol-frequency profile.
+- ultimate-enigma-challenge: ONE daily key decrypts at least TWO messages of the SAME date; both
+  indicators must decrypt consistently; any non-standard wiring must be documented or derived once
+  then held fixed across both messages; shuffled nulls per message.
+- cryptocellar-enigma-1941-remaining: for any message under 60 letters, at least one independent
+  external check: the same daily key decrypts another message of that day; or the key matches a
+  published key for that date and the same batch; or the plaintext matches an independently held
+  text.
+- cryptocellar-truppenschluessel-1941: full key for both 5x5 squares + exact procedure cited to
+  section and page; >=85% German coverage; shuffled null rerun by the verifier.
+- dagapeyeff-1939: single procedure from the 1939 book with page reference, no rule changes
+  mid-text; entire ciphertext to >=95% English with at most 4 declared single-slip errors; "the bits
+  in all keys combined must be below 0.6 x (decoded plaintext length x 3.2 bits)"; same pipeline on
+  500 shuffled ciphertexts never yields comparable English.
+- kryptos-k4-method: key bits <=60; two fixed cribs exact; remaining 73 letters >=85% English; no
+  per-position exceptions; same family on 1000 random 97-letter strings must never satisfy both
+  cribs plus coverage.
+
+## Stage 2 — cipher-lab
+Cases: exactly four. Task excluded CASE-002 (Dorabella) and CASE-004 (K4). The other two:
+- CASE-001 D'Agapeyeff: gate = unicity gating inside the harness + "linguistic viability must beat
+  negative-control shuffles"; errata "as part of the claim, not optional footnotes". Result:
+  "working reconstruction ... under active peer review", landing pages "avoid 'case closed' language".
+- CASE-003 Shugborough: gate = Shannon unicity before optimisation. Outcome: refused. The paper's
+  own numbers: N=8, at most ~37.6 bits; U0 >= 28.5 chars (monoalphabetic), >100 (polyalphabetic);
+  "no mathematical technique can prove that a proposed decipherment is unique"; and the triviality
+  proof: "for any arbitrary 8-letter English word, an exact Vigenere key exists by construction
+  (K = C - P mod 26)". Exhaustive search over 600k+ Latin words: 0 single-word readings. The lab
+  formally abstains even from its own preferred initialism.
+- No fifth case exists. Section-level gates in SCIENTIFIC_LIMITATIONS.md: falsification criteria with
+  numeric bars (Q > -740 without errata; IoC 0.065-0.068; chi2 < 22), Bonferroni
+  alpha = 0.05/N_trials over the cumulative trial denominator, and a gauge-invariance admission:
+  "Any permutation of these rare cells produces identical decipherment" (18 cells used in Square 1,
+  17 in Square 2; rare letters Q,Z,X,K,V,P).
+- Policy lines applied per case (SCIENTIFIC_BOUNDS.md): (1) compute U0 = H(K)/D and if N<U0 "declare
+  the corpus underdetermined and refuse unconstrained text generation"; (2) 1,000 order-shuffled
+  surrogates AND negative-control twins at p<0.001 with FDR; (3) abstentions stay in the DuckDB
+  denominator; (4) error-slip operators bounded at 1-2 edits with explicit penalties.
+
+## Stage 3 — the four programmes
+- open-indus split_leakage (prereg hashed before run): 200 random object splits, ~20% test. Share of
+  test texts with a copy in training: primary rule (within 1 edit or contained) 62.3% with all
+  texts, 37.3% after exact repeats are removed. So "held out by object" is not clean.
+- open-indus split_witness count_gate: gate FAILS on both conditions; 25 eligible units against >=200
+  needed, and the null's minimum achievable p is 1.0 because every unit has exactly one capacity
+  placement. "Either condition alone closes the study." Also: the brief's "60 cases, 29 junctions"
+  does not reproduce.
+- open-indus sigil_heldout (sealed 2026-11-23): kill test FAILED, so the test is untestable and the
+  Indus held-out set was not read. The statistics reject 98 of 100 planted SIGIL corpora against a
+  bar of at most 5; rejecting Ur III and Linear B therefore says nothing.
+- open-indus rank_ladder: pre-registered held-out bar 85%; held-out agreement 83% (M77) and 82%
+  (ICIT) -> claim not granted ("no status ladder"). Several dev effects did not replicate.
+- open-indus typology: registered verdict "inconclusive" because H3 missed by 0.003 (0.933 vs <0.93)
+  although 4 of 5 tests passed.
+- open-indus redteam_local_repeats: verdict vocabulary weakened / untestable by design / survives but
+  smaller / weakly informative / no power. R1d (held-out test of the formula) is "untestable by
+  design" because the family split put all formula texts in dev. Novelty check found the formula
+  already published (STATE.md line 336).
+- open-indus uniformity paper revision: the MD-Harappa tie does not pass equivalence at +-0.05; the
+  smallest supported margin is 0.10-0.11 AUC; "It may not say 'equivalent within 0.05'".
+- open-indus decipherability red team: C1/C2/C4 survive, C3 "weakened" (72% of runs, 100% at 2.5k,
+  67% at 10k, 50% at 30k). A greedy climb from the true key always ends higher and 66-83% right.
+- kaphtor language-id prereg: split by sha256(document id) mod 4 into gate/dev/training parts;
+  "The parts separate documents, not word types: a word of a test document may also stand in a
+  training document of its own language (25% to 63% of development types do). The own condition is
+  therefore a test with a shared vocabulary; the sister and absent conditions ... are the ones that
+  stand for Linear A." Gate G1-G4: Greek as Greek >=0.70, Hebrew as Hebrew >=0.70, sister >=0.70
+  each, "No wrong language: by the definition of theta, no corpus that is not Semitic passes = 0".
+- kaphtor shoresh prereg line 68: "No corpus-scale statistic has yet survived a selection-aware
+  null." Blind corpus test on 24 never-cited inscriptions Z=-0.72; bulk skeleton null Z=1.95,
+  "not Bonferroni-significant".
+- kaphtor Test K/L (significance report 2026-11-24): deduplicated accounting tiers LA_DEDUP_7/9/12
+  drop PO-TO-KU-RO "so KU-RO is never double-counted"; the PA-RA tablet heading is demoted to a
+  sensitivity tier as "header inference rather than direct ligature". Single-sign open-dictionary
+  ligatures saturate a ~60-sign syllabary: Linear B fails its own Greek calibration gate
+  (Z=+0.503, p=0.39521).
+- glossa-lab freeze-gate C1 battery: the evaluator flags NONE of four defective designs; planted
+  unfalsifiable claim scored 1.0 on falsifiability "because the evaluator grades a falsifier's
+  presence, not its content"; wrong pin 52 vs 47 not flagged; unsupported citations not flagged.
+  Each is a named blind spot; C2 (independent recomputation of every gate-turning quantity plus 25%)
+  and C3 (verifier reads the cited text) carry those classes; C4 is a mechanical CI check that is
+  "NOT a required check in branch protection".
+- glossa-lab spec 098 (identifiability over the 65): population 71 signs (65 I candidates + 6
+  externally credited); held-out iff int(sha256("098-split-v1:"+cluster_id)) mod 5 == 0; dedup by
+  normalised diplomatic text code precedes the split; seal record carries only the count and the
+  SHA-256; identification bar = penalised margin >= 10 nats over the best rival, above the 999-
+  permutation null's 99th percentile, with a flexibility penalty of 2 nats per free choice;
+  outcome vocabulary includes UNDECIDABLE AT THIS POWER and NOT IDENTIFIABLE; the freeze states
+  "52 of 71 signs fall below the minimum held-out count ... UNDECIDABLE AT THIS POWER is therefore
+  the expected majority outcome ... so the result cannot be re-narrated afterwards".
+  Stage-3 outcome: of 69 signs, 1 DISCRIMINATED ON PSEUDO-HELD-OUT (M375, margin 16.224 nats),
+  22 NOT IDENTIFIABLE, 46 UNDECIDABLE AT THIS POWER.
+  Claim C098-4: "Success must be value-relevant... success on language-neutral position or
+  frequency alone - including beating the structural-only rival R-D - never suffices".
+- glossa-lab spec 119 power audit: injection grid k=0,3,6,9,12 correspondences x detection rate
+  0.50/0.75/1.00, 500 replicates per cell. Question A: the strong model (k=9,r=1.00) is excluded,
+  P(S<=1)=0.000; the exclusion "stops at k = 3, r = 0.50, where P(S <= 1) = 0.128". Question B: the
+  moderate model (k=6,r=0.75) is also NOT compatible, P(S<=4)=0.012. "Where a model is compatible,
+  that is non-exclusion, never affiliation".
+- ZFD decoy language audit: lift = real match rate / shuffled match rate (3 within-word character
+  shuffles per type); all six Croatian-minus-control paired intervals include zero; Croatian-minus-
+  Latin -1.924 [-4.340, +0.049]; "The higher Latin point estimate does not establish Latin identity".
+- ZFD blind decode v1: INCONCLUSIVE, "TEST DESIGN ERROR" - the test measured word order but the
+  decoder is position-independent (bag-of-words). v2 (vocabulary specificity) PASSED 5/5 with three
+  baselines (synthetic EVA frequency-matched, character-shuffled, random Latin); the v3 rerun with
+  the current tokenizer gives 4/5.
+- ZFD coverage report v4.0: morpheme inventory 94 -> 141; unique words covered 93.5% -> 95.9%, but
+  token coverage 94.7% -> 92.1% (the table's delta column prints +2.1 pp, which contradicts its own
+  values). Adding morphemes raised word coverage and lowered token coverage.
+
+## Stage 4 — recipes
+### 2610.08861 (Zenil & Uthamacumaran)
+- §2 framework: model M=(F,B,D,T,G); two-part objective L=K(M)+K(X|M); operational statistic is the
+  matched-perturbation difference Delta_C(M->M';X)=C(R_M'(X))-C(R_M(X)); no exact K.
+- Interior-shift null (§3.14, not §2): tokens get relative centres v_j=(j+1/2)/b zero-based; only
+  interior tokens eligible (first and last excluded); each interior token in a row takes the nearest
+  interior centre in the next row; 999 nulls each circularly shift EVERY eligible row interior
+  independently while keeping endpoints fixed, the same sampled shift reused wherever that row
+  participates, so the perturbation is coherent across the record; it retains row membership,
+  inventory, endpoint positions and cyclic interior order while changing which categories face one
+  another; the equality statistic is recomputed with the same nearest-centre rule. Exact ordered
+  row-pair dedup is then applied and the test repeated.
+  Result: Rongorongo 213 pairs 0.02493 vs 0.02277 null (Holm p=0.49); Voynich 3,592 pairs 0.01 vs
+  0.01 (p=1.00); Indus 9 pairs 0 edges observed and null (uninformative).
+- Duplicate-family split (§3.3): withhold one group, and separately the entire duplicate family; the
+  stricter split keeps the first-order gain and removes the second-order increment. Table:
+  "One group" vs "Duplicate family" pooled costs for A, B, AB.
+- Boundary transfer (§3.4) requirements: learn a boundary score on one face, evaluate on the other;
+  Monte Carlo floor about 2e-4 for length-permutation tests that randomise training OR target
+  dividers independently; report AUC, AP, top-K recovered; then the stricter adjacent-pair embargo:
+  "removes every training gap whose ordered sign pair occurs anywhere on the target face"
+  (A->B 31/122 training gaps excluded; AUC 0.763 -> 0.695; B->A 21/118; 0.864 -> 0.799), with
+  Holm-adjusted probabilities 0.0012/0.0052 and 0.0052/0.0008. "The embargo uses target sign
+  identities but not target boundary labels."
+- §3.6 ablation: lag-25 periodicity p=0.0010 with 19 exact matches among 98 pairs, 15 of them from
+  one repeated passage; deleting the second copy gives p=0.1015; four remaining matches in 83 pairs.
+- §3.9 Rongorongo: tablets H, P and Q (the parallel material) withheld together; 4,059 test gaps,
+  61 line breaks, AUC 0.510, p=0.382 - "a traversal can preserve strong sequential regularity
+  without furnishing transferable line endings".
+- §3.1 Arecibo known-answer control: raw BDM minimum at width 11, shape-normalised BDM at the true
+  width 23; 99 bit-count-preserving shuffles per width; 199 shuffled full-width scans; p=0.005.
+- §4.3: a proposed reading "should avoid treating the lag-25 repetition as independent evidence for
+  a periodic key"; for Indus, "a row-final hypothesis should predict withheld row breaks after
+  controlling inscription family, site and available space".
+- §3.11: keep local features fixed and "exchange binary structural roles within each held-out
+  object"; Table 14 generalises: local reuse -> "Embargo shared feature pairs" -> original held-out
+  objects.
+
+### 2608.17096 (Rozanova & Temerev)
+- Token-order null: I_excess = I(T_t;T_t+1) - E[within-line shuffle]; "The null independently permutes
+  token order inside each line 100 times. It preserves token frequencies, line membership, and line
+  lengths while removing the observed local sequence."
+- Edge-composition null: "preserves the observed left-edge and right-edge glyph distributions of each
+  boundary class while breaking their pairing. It asks how much of a boundary score is attributable
+  to the marginal glyph preferences at the two edges." Numbers: observed I=0.494, null 0.177,
+  residual 0.317; residuals 0.090-0.116 for certain/first/mid-line separators, 0.013 at line breaks.
+- Resampling: headline intervals resample the 16 quires with replacement, 1,500 draws, fixed seeds,
+  recomputing unigram/bigram tables, anchors and boundary means in every draw; plus leave-one-quire-
+  out and quire-wise sign analyses.
+- Two generator controls (§3.9): Naibbe (verbose homophonic substitution, respaced, each unit one of
+  six table-specific EVA strings) reproduces h2 2.71/2.34, BPE trough at 64 merges, learned units
+  crossing 1.9-2.2% of hidden boundaries, token-order share 1.1-1.3%, and defeats the calibrated
+  attack (+0.002/-0.008 vs +0.13..+0.52 for concatenative synthetic ciphers). Self-citation
+  generator (Timm-Schinner) reproduces h2 2.57-2.70, a trough at 64 merges, token-order 0.5-0.6%, an
+  excess of near-identical neighbours, and a null differential of -0.02..+0.02.
+  Neither earns: edge coupling "0.006-0.009 bits, 0.2-0.3% of the next first glyph's entropy,
+  against 0.197 bits, 5.7%, in Voynichese"; hapax "41-42% and 59-60% singleton types against 70%".
+  Self-citation has a deeper trough (0.65-0.86) and varies between seeds; Naibbe has a more closed
+  vocabulary (5.2-5.5k types) and slightly more token order; "Neither has a second class of
+  separator".
+- Discriminating profile: four features (low entropy, learned-unit scale, weak token identity, null
+  attack differential) are necessary but not discriminating; the three that are not earned are
+  edge coupling, the vocabulary tail, and graded boundaries.
+- Edge detail §3.2: nearly half the 0.197 bits is the single pair y->q; present in both dialects
+  (A 0.137, B 0.248); 88-93% destroyed by within-line shuffling.
+- Separator validation §3.4: 22,227 labelled intra-line separators; mean normalised box gap 0.1285
+  certain vs 0.0043 uncertain; bounding-box gap alone AUC 0.9053; leave-one-folio-out threshold
+  86.7% sensitivity / 80.1% specificity, balanced 83.4%; the glyph-derived score vs box gap
+  r=-0.152 and non-monotonic, so they decline to call it a calibrated gap predictor.
+- Table 4 (Currier A): edge 0.137 bits (3.9%), token-order -0.043 bits (-0.50%), edit-1 ratio 1.20.
+
+### 2604.19762 (Parisel)
+- Cross-boundary test: for each consecutive word pair take the last n graphemes (condition) and the
+  first n of the next (target); H(target|condition) forward and backward; "Word-internal grapheme
+  order is never modified; only the sequence of words varies between conditions." Delta_CB =
+  H_fwd - H_bwd, positive = RTL. CIs by paired bootstrap over sentences (B=500), resampling
+  sentences with equal weight; "When these disagree in sign, the n-gram order is treated as
+  inconclusive." Word-order shuffle control within sentences.
+- Within-unit direction is a separate measure from prior work: Delta = X_LTR - X_RTL on n-gram
+  per-token cross-entropy, positive = RTL.
+- MI decomposition: MI_total = MI_class + MI_within, with word-order shuffling applied to both
+  components to separate structural (order-independent) from sequential (order-dependent).
+- Polarisation index: graphemes classed start-/end-preferring by a 2:1 ratio of word-initial to
+  word-final counts.
+- Four signatures, calibrated per Currier dialect on 10 evaluation chunks with CIs: Sig1 E->S rate
+  in dialect range; Sig2 bilateral positional extremity; Sig3 cross-boundary MI in range; Sig4
+  boundary distribution shape. Currier A MI bar >=0.29, B >=0.25; E->S A [56%,86%], B [50%,79%].
+- Slot generator: 12 ablations + 7 sweeps, >2,000 runs, best 3/4. Cardan grille: 15 configurations,
+  5 sweeps. "no configuration achieves all four signatures simultaneously against either Currier A
+  or Currier B".
+- Six properties: RTL-inside/LTR-at-boundary (reproduced by a word-level Markov chain in 10/10 runs,
+  so "reducible"); 80.6% end-class->start-class transition (19.8-35.5% in the four languages);
+  bilateral extremity >100:1; Zipfian boundary distributions; total cross-boundary MI 0.230 bits with
+  21% retained after word-order shuffling; class labels account for only 3% of cross-boundary MI.
+
+## Extra met this step
+- Rongorongo bank page (undeciphered-scripts/rongorongo-graphemes-parallels.md): the closest published
+  two-passage criterion. (A) a new parallel passage between two different tablets, or two sections
+  at least 2 lines apart: >=10 aligned positions, at most 2 mismatches, further substitutions only
+  for accepted allograph pairs; "Alignment p < 0.001 against glyph-shuffled tablets of the same
+  composition, with Bonferroni correction over all tablet pairs searched"; absent from the published
+  parallel lists (Barthel 1958, Pozdniakov 1996/2007, Horley 2009/2021, Sproat 2003, ipezygj
+  parallels3); visually confirmed on the tracings; "Passages made only of high-frequency formula
+  signs ... must also beat a shuffle null that preserves local repetition." (B) a merge set derived
+  without held-out tablets recovering >=20% more known parallels on held-out tablets, p<0.01 against
+  random merge sets matched in size, inventory size AND sign-frequency bands; "Results must hold
+  under at least 2 catalogues".
+  Also: "the choice of catalogue (CEIPP L=1,897 / CEIPP numeric L=633 / Horley basic L=125) moves
+  conditional entropy about 4x more than the signal".
+- Indus temporal held-out bank page: time split M77 -> post-1977; dedup by object ID and exact
+  sequence, and "sealings of the same seal count once"; paired-bootstrap p<0.001 against BOTH a
+  tuned Kneser-Ney 3-gram on the same data and a SIGIL-style non-linguistic synthetic control matched
+  on unigram and length; replicate on >=2 sites; "checks that no held-out sequence appears in the
+  training data"; novelty vs the programme's frozen predictions.
+- paragorth/Indus- README: "Correction (25 Sept): passing keys do not recover planted readings, and
+  when only the common signs are decoded, wrong keys beat the true key under every objective tested.
+  Only a small (80-sign) syllabary makes the true key optimal; at 150+ signs wrong keys win even with
+  the exact vocabulary."
