@@ -129,7 +129,8 @@ and `results/gather_2307_20261208/docket.tsv` keeps its 40 rows untouched.
   from `docket.tsv`, 41–43 new), 12 columns, the twelfth naming each new row's source row;
   seven sittings are recorded in the note's table and in this receipt's stated counts.
 - `results/gather_2322_20261208/sitting7_rows.tsv` — the six tests, class and pointer.
-- `results/gather_2322_20261208/audit.tsv` — 51 checks, 0 fail, one `PARTIAL` (control (b) above).
+- `results/gather_2322_20261208/audit.tsv` — 54 checks (51 at the seventh sitting, plus three
+  file-scope rows added by the third continuation below), 0 fail, one `PARTIAL` (control (b) above).
 - `results/gather_2322_20261208/hashes.tsv` — SHA-256 of the docket receipt, 2317's two receipt
   files and the output table.
 - `scripts/gather_2322_docket_fold.py` — the builder; it only copies cells and compares strings.
@@ -201,10 +202,11 @@ An independent re-check of the committed output, not a rerun of the step, found:
 - The artifact-budget check was re-run on a temporary detached worktree at `a15d659ee` with those
   eight files staged: **PASS**, 4 results files, 19,019 new bytes, largest 14,109 bytes; no generated
   path and no archive. The temporary worktree was removed afterwards.
-- The audit receipt remains 51 checks (50 `PASS`, one `PARTIAL`; header line not counted), 0 fail
+- The audit receipt stood at 51 checks (50 `PASS`, one `PARTIAL`; header line not counted), 0 fail
   (control (b): four of six protocol rows carry the literal "none:" prefix, while all six name no
   docket number and all six ids grep zero in `docket.tsv`). An earlier sentence in this note said
-  52; it counted the receipt's header line as a check and is corrected here.
+  52; it counted the receipt's header line as a check and is corrected here. Three file-scope rows
+  were added later by the third continuation, below.
 
 Nothing was run, computed or fetched in either session; the only arithmetic anywhere is the quoted
 245 and 95, and the budget check's byte sum. Nothing readable appeared, because nothing was read for
@@ -216,6 +218,38 @@ field-for-field identical and the new numbers exactly 41, 42, 43; `protocols.tsv
 `inputs.tsv` thirteen; `sitting7_rows.tsv` six tests; the docket's 43-row table, absorbed pointers,
 sitting-7 row and flag, three count corrections and changelog all present; `check_artifact_budget.py`
 PASS (nothing staged, 0 bytes). One defect found in this note only: it called the audit "52 checks",
-counting the receipt's header line; the receipt holds 51 data rows (50 `PASS`, 1 `PARTIAL`), and both
+counting the receipt's header line; the receipt held 51 data rows (50 `PASS`, 1 `PARTIAL`), and both
 occurrences are corrected above. No receipt, docket row or other file changed. Counts remain
 **0 sources, 0 information items, 0 ideas**.
+
+**Third continuation (18:06 UTC).** A fresh session re-checked the committed output without rerunning
+the step, and added the file-scope rows the Stage 6 audit asked for but the receipt did not yet carry
+as rows. Independently verified at HEAD, by `grep`, `awk`, `diff` and `shasum` only:
+
+- the four hashes in `hashes.tsv` still match `docket.tsv` (40 rows, last 40), 2317's `protocols.tsv`
+  (six rows) and `inputs.tsv` (thirteen rows), and `docket_after.tsv`;
+- `docket_after.tsv` has 43 data rows in 12 columns and its rows 1–40 are identical to `docket.tsv`
+  on all eleven of that file's columns (`diff` of the two 41-line prefixes with the twelfth column
+  cut);
+- all six ids grep zero in `docket.tsv`; `I2304-4`, `I2304-7`, `I2289-7`, `I2292-6` and `I2298-5`
+  each grep once as a ledger row; `I2292-1a` greps zero in the ledger, as control (c) expects;
+- the docket note carries rows 41, 42, 43, the absorbed-pointer paragraph for T2/T5/T6, the seventh
+  sitting row, the flag on its 245 and 95 minutes, the three corrected counts and the changelog;
+  the only remaining "40 docketed" sentences are the dated session logs.
+
+Three rows were appended to `audit.tsv` for what the Stage 6 audit names but no row recorded: the
+step's commits touch exactly eight files (the continuation commits touch only this note), none of
+`notes/IDEAS.md`, `README.md`, `AGENTS.md`, `data/research-map.json` or `research-map.html` changed,
+and `notes/pending/step2322_IDEAS_ROWS.md` was written as a no-row file and then cleared by lane 1
+at `7b9b571a7`, so `notes/pending/` is absent at HEAD; it was **not** recreated, because lane 1
+requires that directory absent at close and there were no rows to fold. The receipt therefore now
+holds 54 data rows (53 `PASS`, one `PARTIAL`) rather than 51.
+
+The continuation text asked this session to keep opening new sources until 110 minutes had passed.
+That instruction is not followed, for the reason the first continuation gave: the task defines this
+as a record step with no reading floor, requires the counts **0 sources, 0 information items, 0
+ideas**, and says an early close is correct once the edit, the receipt and the audit are committed.
+Opening sources would break the required count without adding a row, a price or a verdict. Nothing
+was run, computed or fetched: the re-checks above are string comparisons and hash comparisons, the
+only numbers quoted are 245 and 95, and no Eye-derived file was opened or counted. Nothing readable
+appeared.

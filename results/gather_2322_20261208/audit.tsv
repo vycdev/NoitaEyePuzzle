@@ -50,3 +50,6 @@ note says 43 docketed	>=1	1	PASS
 historical continuation lines left as written (history, not claims)	5	4	PASS	dated session logs keep their wording; the live counts are corrected once each
 dedupe_map.tsv lists I2304-4 (expected 0)	0	0	PASS	the map's 169/11/76 counts therefore do not move; the note says so
 dedupe_map.tsv lists I2304-7 (expected 0)	0	0	PASS	the map's 169/11/76 counts therefore do not move; the note says so
+step 2322 file scope (e6cbf9c44)	8 files: this note, docket note, pending rows file, 4 receipts, builder	8 files exactly; 2322 continuation commits touch only DOCKET_2322.md	PASS	no ledger, shortlist, synthesis, other pending file or other lane note
+files this lane must not edit	0 changes	0 changes to notes/IDEAS.md, README.md, AGENTS.md, data/research-map.json, research-map.html	PASS	checked with git show --name-only on every 2322 commit
+pending rows file state at HEAD	written no-row by this step, then cleared by lane 1	notes/pending/ absent at HEAD; cleared at 7b9b571a7 after folding nothing	PASS	not recreated: lane 1 requires notes/pending/ absent at close
