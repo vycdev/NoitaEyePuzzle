@@ -166,7 +166,9 @@ Six further Finnish-language bodies in the same archives were opened and are **n
 earlier games' territory (2290/2293): Pelaaja's "Swapper – Seuraava suomalainen hittipeli?", Muropaketti's Swapper
 review and three Swapper news notes, and V2's 2019 "Noita" homonym hits (Knights Contract, Square Enix's engine
 demo, *Hannu ja Kerttu – Noitajahti*). A seventh, Muropaketti's 2020 committee report, was read and holds no Noita
-sentence at all.
+sentence at all. Two further texts complete the twenty-two: **Pelaajacast 20**, the 2013 episode whose guest list the
+search surfaced, holds about thirty words of show notes and no maker content beyond a thanks list (read and empty,
+not counted as a source), and the game's own **Steam store page in the Finnish locale**, which is S2299-27.
 
 **What the Finnish press says about how these makers work.** All five Finnish reviews of the finished game — Pelit
 2021 (held), Pelaaja 2021, Muropaketti 2020, Gamereactor 2020, and V2's 2019 early look — describe the game as
