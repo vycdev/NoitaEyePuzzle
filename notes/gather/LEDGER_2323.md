@@ -102,7 +102,9 @@ fetched or run.
 - `results/gather_2323_20261208/verify_continuation_3.tsv` — `cb7931506135a9b51f078dc76acaa0259a583df2`
 - `results/gather_2323_20261208/verify_continuation_4.tsv` — `1fa486d7561eab87c7ee0eefa1ab895fae1e6853`
 - `results/gather_2323_20261208/verify_continuation_5.tsv` — `3ae763283c310e63527742757d3aae4be04ddbea`
+- `results/gather_2323_20261208/verify_continuation_6.tsv` — `065891df631f539eba18372c1151025a01785243`
 - `results/gather_2323_20261208/scripts/{build_map.py,convert_rows.py,audit_rows.py}`
+- `results/gather_2323_20261208/scripts/verify_head.py` — `71e0b73812aea39ffdcca0a4d73139a8dae6ef7e`
 
 ## Continuation — independent re-verification, 2026-12-08 18:22–18:2x UTC
 
@@ -237,3 +239,29 @@ Post-commit note, same sitting: the push was rejected once and `git pull --rebas
 this step's: it was not read, not folded and not deleted here, and it is the state the prompt allows ("if a
 pending file appears, leave it untouched and say so"). The ledger was untouched by the rebase (`notes/IDEAS.md`
 still at `a7976e687aa872c535fbf5ac0aa8a3b20214f624`, count still 613).
+
+## Continuation 7 — continuation-9 replay at HEAD, 2026-12-08 18:45–19:0x UTC
+
+The eighth sitting (prompt continuation 9) found the body already complete, read the committed note and receipts
+instead of redoing the edit, and replayed the fixed controls and every Stage-5 gate from the clean tip. New
+receipt: `results/gather_2323_20261208/verify_continuation_6.tsv`, produced by
+`results/gather_2323_20261208/scripts/verify_head.py`: **83 checks, 0 fails**. The parent `6ad7007fc^` really has
+**605** id-anchored rows, **0** rows and **1** paste for each of the eight ids, line 2401 equal to `I2237-10`'s
+paste, `I2237-18` at 8 naive cells and `I2258-1` at 4. At HEAD: **613**; each of the eight ids exactly one
+anchored five-cell row; the seven live statuses and the strike verbatim; every cost cell verbatim equal to the
+last cell of its own gather row; `I2237-18` and `I2258-1` repaired, the latter still equal to its old line plus
+` unrun |`; `I2240-9`/`-14`/`-26` byte-identical to the parent at 10/6/6 naive cells; `grep -F I2237-18` returns
+the row at `:2413` and one pre-existing prose mention at `:2000`, so exactly one **row**; `git diff --numstat`
+against the parent is still **11 added, 9 removed**; no docket file changed since the parent; all three checks
+pass. `notes/pending/step2321_IDEAS_ROWS.md` is present again (lane 3 restored it); it declares **no Tier 1
+rows**, so there was nothing to fold, and it was not read beyond that declaration, not folded and not deleted,
+per the task's rule for a running step. **The docket cell for `I2237-10` still has to be struck by lane 2 from
+`docket_align.tsv`.**
+
+The generic reading-floor appendage was again not followed, for the seventh time and for the same reason: this
+step fixes the output at **0 sources / 0 information / 0 ideas**, forbids opening any Eye-derived file, and
+calls an early close correct once the edit, receipts and audit are committed. `~/eyeloop/RESEARCH_STATE.md`
+(line 57) reports all three territories read out and lane 1's next delta sweep not due before
+**2026-12-11 03:30 UTC**, so there was no admissible new source. Nothing was fetched, run, fitted or computed;
+no ledger byte changed in this sitting; no arithmetic at 83, 1,027, the window lengths or the panel counts was
+performed.
