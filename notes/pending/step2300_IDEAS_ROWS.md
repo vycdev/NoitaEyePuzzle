@@ -9,7 +9,8 @@ the four adjacent-geometry pair reports are now read, adding four countable fact
 calibration that demotes the locale and gap-11 leads, a 22-letter minimum for the shared 30-symbol
 plaintext, the 49-body/47-empty-thread export, and that the three unresolved window pairs are
 satisfiable without coordinate injection, so the obstruction is distinctness rather than chord
-algebra), with nothing readable in any of them.
+algebra, and a provenance boundary that leaves Petri Purho as the only named candidate for later Eye
+work while no shipped Gate or Eye asset can be attributed to him), with nothing readable in any of them.
 
 Tier 1 rows (SIGNAL / NOTHING / UNCLEAR plus one numerical line):
 
@@ -25,12 +26,21 @@ Tier 1 rows (SIGNAL / NOTHING / UNCLEAR plus one numerical line):
 | WAK diff at the eye manifest (community thread) | The eye patch can be isolated in the manifest diff | read the lab's chronology audit quoting the thread | NOTHING readable; a making-side fact | 1,402 added / 145 removed / 980 changed, so the diff does not isolate the eyes |
 | Copied-opening bound (new idea, I2300-4) | The shared openings need a plaintext pair with a long common run | compare the quoted 24- and 20-glyph openings with the game's best related pair (17, and 18 across 36 pairs) | NOTHING tested; a gate for readings | quoted openings 24/20 glyphs against a quoted best in-game match of 18; no in-game pair can fill them |
 | Adjacent-window pair status (new bodies) | The three UNKNOWN window pairs are a chord contradiction or a solver limit | read the four pair reports (69th–72nd) | NOTHING readable; a status correction | injection-disabled exact solve SAT for all three pairs in under 3 s at 24/31, 33/54, 37/54 occupied coordinates; CNF witness for one pair at 5.458 s; finite-domain gate failed at 73,079 nodes |
+| Petri provenance boundary (new bodies, F2300-10) | The makers' attribution can be narrowed to a single developer for later Eye clues | read the 44th (Silmä delta) and 45th (Petri provenance) reports and greet the 48th against `MECHANISM_SOURCES` | NOTHING readable; a making-side fact | one 2023-07-27 NollaArvi message names Petri for future Eye additions; release posts under `petri.purho`; Gate files already in the mirror's 9 Feb 2021 first snapshot, no Gate file names a developer |
 
 No idea was tested; no arithmetic was run at the eyes' parameters. Full report:
 `notes/gather/GATHER_2300.md`. Receipts: `results/gather_2300_20261208/`.
 
 Fourth session close (06:41–06:45 UTC): a final live re-check of both wikis (06:00–06:50 window, zero
 edits each) and r/noita after 05:55 (zero new posts; newest `1yfptk1` at 06:00:14Z, already listed)
-found no change, so the counts stand at 25 source rows, 9 information rows and 5 ideas, and the
-territory is current as of 2026-12-08. Measured reading span about 107 minutes against the
-120-minute floor; the shortfall is stated in the note's Clock section.
+found no change, so the counts stood at 25 source rows, 9 information rows and 5 ideas, and the
+territory is current as of 2026-12-08.
+
+Fifth session close (06:46–07:05 UTC): the 110-minute continuation mark was reached at 06:46. The live
+surfaces were re-checked again (06:30–07:10 window: zero wiki.gg rows, zero Fandom rows, and r/noita's
+only post after 06:00 is the already-listed `1yfptk1`), and the last ten property-adjacent corpus
+reports were read — eight held, two new (the 44th and 45th passes). Final counts: **27 source rows,
+10 information rows, 5 ideas**, with the territory current as of 2026-12-08. Measured reading span
+about 112 minutes against the 120-minute floor; the shortfall and its reason are stated in the note's
+Clock section. Nothing readable appeared; no counted fact was contradicted.
+

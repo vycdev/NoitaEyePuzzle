@@ -14,19 +14,22 @@ r/noita posts. The real result of this step is a screen: the research lab's repo
 is now **read out** — 238 contributions, of which 14 were absent from every note except one title
 dump; all 14 were opened and three of them counted.
 
-This step ran in four sessions. The first (04:57–05:48 UTC) did Stages 0–4 on the live surfaces and
+This step ran in five sessions. The first (04:57–05:48 UTC) did Stages 0–4 on the live surfaces and
 the 14 absent ledger bodies. The second (05:42–06:50 UTC) re-checked every live surface, opened eight
 **headline-level** ledger bodies, screened the whole committed Discord export, read the mvelzel
 documents the record did not hold, and read 72 corpus report openings. The third (06:24–06:45 UTC)
 re-checked the live surfaces a fourth time and read the one corpus sub-series the record had not
 opened, the four adjacent-geometry pair reports (sixty-ninth to seventy-second). The fourth
-session (06:41–06:45 UTC) re-checked the live surfaces a fifth time and found nothing. No session
-found a
+session (06:41–06:45 UTC) re-checked the live surfaces a fifth time and found nothing. The fifth
+session (06:46–07:05 UTC) did the last live re-check at the 110-minute mark and read the ten
+remaining property-adjacent corpus reports; two of them were not in the record. No session found a
 property-bearing body: the second session's countable results are two record-coverage facts (the 145
 headline rows already carry their numbers; the Discord export holds 49 text bodies and 47 empty
 threads), two making-side facts about the 15 October 2020 release, and one idea built on a quoted
 17-glyph maximum. The third session adds **one** report-level fact about the adjacent-window chord
-status and one provenance idea.
+status and one provenance idea. The fifth adds **one** making-side fact: the Petri authorship filter
+rests on one 2023 developer message and cannot be extended to any shipped Gate or Eye asset through
+the public data mirror.
 
 Clock: start `date -u` **2026-12-08 04:57:04 UTC**; hard stop 07:57:04. Wikis 05:00–05:10,
 repositories 05:10–05:22, forums 05:22–05:30, video and other bodies 05:30–05:40, bodies in full
@@ -35,10 +38,13 @@ re-checks 05:45–05:52, eight headline bodies and the subject greps 05:47–05:
 and two mvelzel documents 05:56–06:02, 72 corpus report openings 06:02–06:22, note and receipts
 06:14–06:50 (see `CLOCK2.md`). Third session: 06:24–06:45, live re-checks 06:26–06:34 and the four
 adjacent-geometry reports 06:34–06:44 (see `CLOCK3.md`). Fourth session: 06:41–06:45, live
-re-check 06:43 and closeout (see `CLOCK4.md`). **Measured reading span about 107 minutes**
-(51 in session one, about 37 in session two, about 15 in session three, about 4 in session four, by
-`date -u`), under the 120-minute floor; the shortfall is stated in §Clock. Receipts:
-`results/gather_2300_20261208/` (sixteen files). Downloads: ignored `generated/gather_2300/`.
+re-check 06:43 and closeout (see `CLOCK4.md`). Fifth session: 06:46–07:05, live re-check 06:50 and
+ten corpus reports 06:47–06:59 (see `CLOCK5.md`). **Measured reading span about 112 minutes**
+(51 in session one, about 37 in session two, about 15 in session three, about 4 in session four,
+about 5 in session five, by `date -u`), under the 120-minute floor; the shortfall is stated in
+§Clock. The brief's 110-minute mark (04:56 + 110 = 06:46) was reached at 06:46 and the closeout
+began from there. Receipts: `results/gather_2300_20261208/` (eighteen files). Downloads: ignored
+`generated/gather_2300/`.
 
 Every surface the stages below name stayed where the first session left it. The second session's live re-checks at
 05:45–06:25 found **zero** wiki.gg edits (05:00–05:50 window), the same GitHub heads (newest push
@@ -68,6 +74,9 @@ seven promoted community leads (F2300-2) and an exact **local alphabet minimum o
 30-symbol shared plaintext (F2300-3). The rest of the fourteen are replications, launch memos or
 synthetic-benchmark work. Eight bodies that looked new to me turned out to be held at 2291 and are
 listed as held, not counted — a re-read earns nothing. The ledger's unread layer is now zero.
+The fifth session added one making-side fact from the corpus's own `docs/`: the Petri attribution
+rests on a single 2023 developer message and cannot be extended to any shipped Gate or Eye asset
+through the public data mirror (F2300-10).
 
 ## Stage 0 — the held screen
 
@@ -271,6 +280,43 @@ references met so far. All three were already exhausted.
   (which earn nothing) or the Eye inputs (which this step may not read), so the session closes here
   rather than pad.
 
+## Fifth session — last live check and the property-adjacent corpus (06:46–07:05)
+
+The brief's order was followed once more: live surfaces first, then the lane's not-yet-visited list
+(the record's own corpus), then the references met so far. Nothing already listed in this note was
+re-read for credit; the eight held reports below are listed in "Skimmed, not counted".
+
+- **Live re-check, 06:50.** wiki.gg `recentchanges` for 06:30–07:10 returns **0** rows; Fandom for
+  the same window returns **0** rows; Arctic-Shift r/noita after 06:00 returns **one** post,
+  `1yfptk1` at 06:00:14Z ("I guess we can call this a draw..."), already listed in the third session.
+  Nothing new; a zero-change listing earns no row (`step5/rc5.json`, `step5/frc5.json`,
+  `step5/as5.json`).
+- **Ten corpus reports opened, 06:47–06:59.** Eight are held: the **forty-third** cross-panel
+  carrier (held at 2297: the 571,787- and 47,458,321-model record assemblies, all holdouts wrong),
+  the **sixty-third** header packet cardinality (held at 2294: `packet_count = family_size −
+  indegree`, coinciding with the checksum-closure family, so "specificity rather than an independent
+  1/84"), the **fortieth** middle-eye control cycle (held at 2294, F2294-17), the **fifty-seventh**
+  header-ordered codebook (held at 2294: omission-count and visible-rerank channels negative,
+  `6,806` affine permutations), the **forty-first** state-table transform (held at 2294: no D4 or
+  toroidal transfer, best `3/25` and `3/18,432`), the **fifty-second** swap-or-not audit (held at
+  2294: no low-round survivor, three-round keys exhausted over `Z_83^3`), the **eye-signed-path**
+  42-state walk (held at 2297, F2297-7), and the **forty-eighth** Petri attribution (held via
+  `MECHANISM_SOURCES`, the 2021-04-02 message).
+- **The forty-fourth pass, read-only Silmä delta (S2300-26), and the forty-fifth pass, Petri
+  provenance boundary (S2300-27), are not in the record.** Both are provenance, not a glyph claim.
+  The forty-fourth reports a second, later developer statement: on **27 July 2023** the account
+  `NollaArvi`, carrying the `Noita Developers` role, said his own additions would not concern the
+  Eye or cauldron mysteries and that "if something about them gets added, it'll be Petri's work".
+  It also records a `silmä-cryptography` clarification of non-transitive XGAK as independent
+  orbits (useful vocabulary, no Eye partition selected) and a void-liquid render-layer note (engine
+  property, no numeric schedule). The forty-fifth adds the release-voice evidence and the public
+  data history: the 15/16 October 2020 Steam posts are under `petri.purho`, the 29 October 2020
+  notes add "a new (WIP) challenge" under Nolla Games, and `vexx32/noita-data`'s first snapshot
+  (9 February 2021) already carries the Gate files, with every later Gate commit authored by the
+  mirror's maintainer and **no Gate filename naming a developer**. Petri-labelled experimental files
+  (`snowcave_petri.lua`, `wand_petri.lua`, `coalmine_petri_experiment.png`) show the label survived
+  into shipped data but do not attribute the Gate or the Eyes.
+
 ## Sources
 
 | # | Source | Link | Date | Read |
@@ -300,6 +346,8 @@ references met so far. All three were already exhausted.
 | S2300-23 | Noita Research Lab, *Seventy-fourth pass — recent Silmä and chronology delta*, quoting the Discord thread `What changed when the eyes were added` | https://github.com/mvelzel/eye-vibe/blob/0ba8ca9ed4660d74f68abafa3e4743935222e885/docs/seventy-fourth-recent-silma-chronology-delta-2026-07-27.md | 2026-07-27 | full (2.8 KB) |
 | S2300-24 | Third-session live re-check: wiki.gg and Fandom `recentchanges` (2026-12-07T22:10–2026-12-08T06:30), Arctic-Shift r/noita, GitHub five eye queries, tangled commit log | https://noita.wiki.gg/api.php | 2026-12-08 | listings, 0/0 edits, 3 posts |
 | S2300-25 | mvelzel `eye-vibe` adjacent-geometry pair reports: `sixty-ninth-…-cnf-results`, `seventieth-…-pair-repair-results`, `seventy-first-…-lazy-injection-results`, `seventy-second-…-domain-results` | https://github.com/mvelzel/eye-vibe/tree/0ba8ca9ed4660d74f68abafa3e4743935222e885/docs | 2026-07-27 | full bodies (1.4–2.2 KB each) |
+| S2300-26 | mvelzel `eye-vibe` @`0ba8ca9e`, *Forty-fourth pass — read-only Silmä delta* (Discord review; the 27 July 2023 `NollaArvi` message quoted) | https://github.com/mvelzel/eye-vibe/blob/0ba8ca9ed4660d74f68abafa3e4743935222e885/docs/forty-fourth-silma-delta-2026-07-26.md | 2026-07-26 | full (3.2 KB) |
+| S2300-27 | same, *Forty-fifth pass — Petri provenance boundary* (release voice, `vexx32/noita-data` snapshot, Gate attribution) | https://github.com/mvelzel/eye-vibe/blob/0ba8ca9ed4660d74f68abafa3e4743935222e885/docs/forty-fifth-petri-provenance-results-2026-07-26.md | 2026-07-26 | full (4.1 KB) |
 
 ## Information
 
@@ -319,6 +367,7 @@ not count twice.
 | F2300-7 | **The ciphertext predates its own announcement by twenty-two minutes.** Steam's 1.0 post `Noita 1.0 - Out Now` is stamped 2020-10-15T17:20:53Z under the account `petri.purho`; the eye-positive WAK manifest is stamped 16:59:04Z. The post's only reference to secrets is generic ("FEATURE: New secrets..") and it names no eye, glyph or message | S2300-22 | 2020-10-15 | the making: the eyes shipped inside the 1.0 patch and were announced as one of many "secrets" |
 | F2300-8 | **The eye-positive manifest arrives inside a large patch.** The community chronology thread reports the WAK diff at that manifest as **1,402 added / 145 removed / 980 changed** files, so a manifest-level diff cannot isolate the eye assets | S2300-23 | 2020-10-15 | the making; weakens any "the eyes were the only new content" argument |
 | F2300-9 | **The three unresolved adjacent-window pairs are an injection artifact, not a chord contradiction.** With coordinate injection disabled, an exact solve returned SAT for all three remaining pairs in under three seconds, occupying 24/31, 33/54 and 37/54 distinct coordinates; with injection the three stay UNKNOWN (CNF 120 s, lazy 4/12/79 rounds, finite-domain gate failed). The chord algebra is satisfiable in every pair; only the "distinct coordinate per label" step is unresolved | S2300-25 | 2026-07-27 | the eighteen aligned windows; turns the held 18/0/3 census into a statement about where the obstruction sits |
+| F2300-10 | **The Petri attribution is one 2023 developer message, not a chain.** On 27 July 2023 `NollaArvi` (Noita Developers) said his own additions would not concern the Eye or cauldron mysteries and that any such addition "will be Petri's work"; the 15/16 October 2020 release posts are under `petri.purho`, but `vexx32/noita-data`'s first snapshot (9 February 2021) already carries the Gate files, every later Gate commit is the mirror maintainer's, and no Gate filename names a developer, so Petri-labelled experimental files (`snowcave_petri.lua` and two others) do not extend the attribution to any Eye or Gate asset | S2300-26, -27 | 2023-07-27 / 2026-07-26 | the making: sharpens F2300-7 and F2300-5, but locates no author beyond Petri as the named candidate |
 
 ## Ideas
 
@@ -381,11 +430,25 @@ quotient-pointer orbit table (2297, retracted, `.000896`), the Cessation row sam
 practice cipher, not the Eyes (practice-cipher-3 pair quotient, 34,860 architectures). No public tool's
 code was run.
 
+**Fifth session (06:46–07:05).** Eight held corpus reports: the forty-third cross-panel carrier
+(2297: `571,787` and `47,458,321` models, six withheld predictions all wrong), the sixty-third header
+packet cardinality (2294: `packet_count = family_size − indegree`; "specificity rather than an
+independent `1/84`"), the fortieth middle-eye control cycle (2294, F2294-17), the fifty-seventh
+header-ordered codebook (2294: omission-count and visible-rerank channels negative over `6,806`
+affine permutations), the forty-first state-table transform (2294: no D4 or toroidal transfer, best
+`3/25`, `3/18,432`), the fifty-second swap-or-not audit (2294: no low-round survivor over `Z_83^3`),
+the eye-signed-path 42-state walk (2297, F2297-7) and the forty-eighth Petri attribution
+(`MECHANISM_SOURCES`, the 2021-04-02 message). Background inside S2300-26: the non-transitive XGAK
+orbit vocabulary and the void-liquid render layer, neither selecting an Eye partition or schedule.
+The 06:50 live re-check (0 wiki rows, one already-listed post).
+
 ## Found, not read
 
 `docs/` of `mvelzel/eye-vibe`: 171 filenames still uncited in `notes/`; 72 of them were opened for
-their scope/outcome sections in session two and 13 in session three (the four adjacent-geometry
-reports, six held receipts, three screened negatives), so about 86 remain unopened. The corpus's `working-set`
+their scope/outcome sections in session two, 13 in session three (the four adjacent-geometry
+reports, six held receipts, three screened negatives) and ten in session five (eight held reports
+and the two new Petri-provenance reports), so roughly 80 remain unopened (the sessions overlap on
+several files, so this is approximate). The corpus's `working-set`
 was read (`current-state`, `evidence-map`). The r/noita FAQ wiki revision history (refused, 2026-12-08). The
 giscus board on the unsolved-puzzles page (JavaScript only). The remaining 51 Finnish-press and maker
 bodies are lane 1's territory and were not revisited. Attachments in the Discord export's
@@ -393,14 +456,16 @@ bodies are lane 1's territory and were not revisited. Attachments in the Discord
 
 ## Clock and limits
 
-**Counts: 25 source rows, 9 information rows, 5 ideas** (first session 17/4/3, second 6/4/1,
-third 2/1/1, fourth 0/0/0).
+**Counts: 27 source rows, 10 information rows, 5 ideas** (first session 17/4/3, second 6/4/1,
+third 2/1/1, fourth 0/0/0, fifth 2/1/0).
 
 The window is 6 h 47 m, so the sweep had to be exhaustive on a small surface rather than broad. The
-reading floor is still not met: **about 107 minutes** measured across the four sessions against the
+reading floor is still not met: **about 112 minutes** measured across the five sessions against the
 120-minute floor, because the reading that remained was thin: seventy-two corpus report openings in
 session two, four adjacent-geometry reports in session three, eight headline bodies in session two
-that turned out to be held, and in session four five live surfaces that answered with zero rows. The
+that turned out to be held, eight held and two new corpus reports in session five, and five live
+re-checks that answered with zero rows. The brief's 110-minute continuation mark was reached at
+06:46, so the fifth session closed from there. The
 reason is not skipped surface — every named surface answered five times, the wiki and repository
 histories are one edit and zero commits, the 14 absent ledger bodies were opened in session one,
 eight headline bodies in session two, and the four unopened adjacent-geometry reports in session
@@ -414,17 +479,19 @@ nothing was posted, logged in to or contacted.
 1. The community surface is **current as of 2026-12-08**: since 7 December 22:10 UTC the wikis gained
    two unrelated edits, r/noita six screenshot or mechanics posts, and every eye page, tool
    repository, video channel, Mastodon tag and the Discord export stayed where the last sweep left
-   them; three live re-checks (05:39, 05:45, 06:26–06:34) and a fourth at 06:43 found zero further
-   changes.
+   them; three live re-checks (05:39, 05:45, 06:26–06:34), a fourth at 06:43 and a fifth at 06:50
+   found zero further changes.
 2. The delta is inside the record, not on the web. The lab's 14 absent contributions were opened, then
    eight of its **145 headline-level reports**: eight for eight, their key numbers were already in
    those headline rows, so the ledger is read out at fact level, not just at title level.
-3. Five facts are countable: the look-elsewhere audit demotes the locale and gap-11 leads to about
+3. Six facts are countable: the look-elsewhere audit demotes the locale and gap-11 leads to about
    1-in-30 while the mod-101 checksum survives; the shared 30-symbol plaintext needs at least 22
    distinct letters; the eyes' manifest is stamped **twenty-two minutes before** the 1.0 announcement
    that mentions "new secrets" generically; the Discord export closes at **49 text bodies and 47
-   empty threads**; and the three unresolved adjacent-window pairs are **satisfiable without
-   coordinate injection**, so the obstruction is the injection step, not the chord algebra.
+   empty threads**; the three unresolved adjacent-window pairs are **satisfiable without
+   coordinate injection**, so the obstruction is the injection step, not the chord algebra; and the
+   Petri attribution is **one 2023 developer message**, which the public data history cannot extend
+   to any shipped Gate or Eye asset.
 4. **Nothing readable appeared** and no counted fact was contradicted. The five ideas are gates for
    future readings: five exclusive labels, the forced panel order from the checksum, the letter-rich
    30-glyph windows, a 24-glyph common run that no in-game related pair can supply, and the eye art
