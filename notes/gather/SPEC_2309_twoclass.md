@@ -1054,3 +1054,35 @@ appeared; nothing was fitted; no Eye input was opened or hashed.
 
 Close `date -u`: **2026-12-08 12:50 UTC** (108 minutes of the two-hour limit; the specification and
 the repair were complete, and the continuation's reading window was used on the kept-row check).
+
+## Sixth session — continuation check (record-only, no new reading)
+
+Clock: reopened **2026-12-08 12:50 UTC**, closed **12:54 UTC**. The fifth session had already spent
+the continuation's reading window (108 minutes from 11:04), so this sitting only verified what was
+committed and recorded the state of the ignored scratch; no source was opened.
+
+**Checked, all present and committed:**
+
+- `notes/gather/SPEC_2309_twoclass.md` (this file) — stages 1–5, five-line summary, close.
+- `results/gather_2309_20261208/` — all four receipts present, `rank_repair.tsv` matching the
+  synthesis item 5 text.
+- `notes/pending/step2309_IDEAS_ROWS.md` — I2309-1, I2309-2, the grep record and the
+  planner-only recommendation.
+- `notes/gather/SYNTHESIS_windows_sets.md` — the ten ranks (17, 18, 19, 31, 39, 51, 63, 65, 67, 70)
+  are gone from the prose-ranked list with item 5 naming them, and the three redirects
+  (43→61 `I2240-21`, 48→57 `I2301-3`, 55→56 `I2234-7`) are in place with deciding entries.
+  The stage-4 repair is a shipped change, not a to-do.
+
+**Lane's not-yet-visited list.** `~/eyeloop/RESEARCH_STATE.md` (2026-12-08 12:28 UTC) still reads
+"Every territory is read out and no outside corner remains on a named property"; the next lane-3
+delta sweep is not due before **2026-12-11 06:58 UTC**. There is therefore no unvisited source on
+this lane's list for 2309 to read, which is why the note closes with 0 new sources.
+
+**No new observation, no change to any earlier text.** The graph verdict (different graphs; C07 is
+the within-body adjacency graph, I2228-3 is the 246-pair relabelling graph), the unit arms
+(246 runnable, 250 same-class constraints, 336 a scoring ledger), the specification and its cost
+remain as written; nothing was re-evaluated and no count was recomputed.
+
+**Scratch.** This step wrote no generated files of its own; `generated/` holds 1.8 GiB from earlier
+steps (`g38r1411` 315 M largest), all untouched, plus two untracked directories from other steps
+(`gather2245c`, `oa1347`) left in place because they are not this step's to delete.
