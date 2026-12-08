@@ -194,6 +194,26 @@ Continuation (7) again asked for new sources until 110 minutes past 10:14 UTC; t
 ledger step with no reading floor, 0 sources, 0 information items and 0 ideas and says not to sit out a clock,
 so no source was read.
 
+## Ninth sitting (continuation 8), 2026-12-08 10:53–10:57 UTC
+
+This sitting read the committed note, `results/gather_2308_20261208/`, `notes/GATHER_SHORTLIST.md` and `git log -3`,
+then re-verified every stage mechanically; the working tree was clean before and after and no verdict changed.
+Re-checked: the 2305 section keeps three of five with `I2305-3` and `I2305-4` struck on `## Iteration 2305 result`
+and `I2305-1`, `-2`, `-5` unchanged; `I2306-SYN` is struck on the same pointer and appears nowhere as live; the 2304
+section has ten rows — `I2304-1` (kept, merged with -10), `-4`, `-5`, `-7`, `-8` live, `-2`, `-3`, `-6`, `-9`
+struck, `-10` merged — matching its header's "five kept, one merged, four struck". The current shortlist section
+extracts exactly twenty numbered ids, each resolving to exactly one `unrun` row in `notes/IDEAS.md`, and the only
+struck or merged ids inside that section sit in its removal paragraph. `notes/pending/` holds only
+`step2307_IDEAS_ROWS.md`, which states "Tier 1 rows: **none**"; step 2307 has a plan entry but no result entry, so
+the stage-5 rule permits the file and folding it would repeat the `I2306-SYN` defect. `grep -cF` finds
+`## Iteration 2303 result`, `## Iteration 2304 result` and `## Iteration 2305 result` once each in
+`~/eyeloop/journal.md` and `## Iteration 2306 result` zero times. All four forbidden opening phrasings return zero
+hits in both files. The six stage-5 receipts are present and named in the task. `check_artifact_budget.py`,
+`build_research_map.py` (332 nodes, PASS) and `test_research_map.cjs` (0 fail) pass. Continuation (8) again
+instructed reading new sources until 110 minutes past 10:14 UTC; the task body sets this as a ledger step with no
+reading floor, 0 sources, 0 information items and 0 ideas, and says not to sit out a clock, so no source was read
+and the counts stay 0 / 0 / 0.
+
 ## Limits
 
 Nothing was read, fetched, downloaded, run or evaluated. No source was opened, no note of another lane was edited,
