@@ -298,3 +298,13 @@ inside the three merges performs the check. The unsettled count stays seventeen 
 Two of the five Stage-1 checks were re-run after the edit: the repaired cross-note phrases still grow one
 hit each, and `grep` for "reading floor" still returns only the honest sentence in the 2304 note. Zero
 sources, zero information items, zero ideas; no test, count or formula was run.
+
+A seventeenth continuation (`date -u` 11:44–11:46 UTC) opened no new source: `git fetch` then
+`git log HEAD..origin/main` returns nothing, `notes/gather/GATHER_2307.md` still does not exist, and
+`~/eyeloop/RESEARCH_STATE.md` records no unread lane-2 territory (its lane-2 sweep is not due before
+2026-12-11 05:30 UTC). The working tree was clean and HEAD equalled origin/main, so the docket stays
+closed on completion: 40 docketed tests (38 runnable, 2 image-blocked), six sittings for the top
+twenty, seventeen unsettled entries, zero sources, zero information items, zero ideas. No test, count
+or formula was run — including none at 83, 1,027, the window lengths or the panel counts — and nothing
+readable appeared because nothing was run. The task forbids inventing work to fill the remaining
+minutes, so none was invented.
