@@ -390,3 +390,81 @@ information items, 0 ideas** and it bars network requests, so there is no new
 source in this lane's remit to open and opening one would break the counts it must
 report. The step closes here, well inside the 17:00:42 deadline, as its
 instructions permit.
+
+## Continuation 5 — do the pack's pointers actually land?
+
+A sixth session opened at 15:24 UTC (`date -u`), read this note and every
+receipt already under `results/gather_2316_20261208/`, and added one checker,
+`verify_pointers_2316.py`, writing `verify_pointers_2316.tsv` (65 rows, **0
+failures**). It adds no research work and no count over glyphs: every row below
+compares bytes, object ids, header names or identifier presence. Clock at close
+15:33 UTC — eighty-eight minutes inside the 17:00:42 deadline.
+
+The earlier sessions certified that each file is the same file. That is only half
+of what a sitter needs: the pack also says *which cell* to open, and a pin is
+worthless if the cell it points at is not in the pinned bytes. So each manifest
+row's `cell_or_key_opened` was resolved against the bytes at the pack commit
+`00eb5d9f9` (not the working tree): **35 pointer tokens over 22 files, 0 that do
+not land.** Concretely, the quoted row ids `F2229-17`, `F2240-29`, `F2242-14`,
+`F2251-19`, `F2251-20`, `F2258-9`, `F2288-25`, `F2294-8`, `F2298-34` are each
+present in their note; facts 2, 3, 7, 28 and 38 are each present as numbered
+items in `EYE_FACTS.md`; the JSON keys `orientation_labels`, `windows`,
+`unique_pairs`, `unique_aligned_pairs`, `extra_removals` and `layout` are present;
+the `GAPS.csv` header carries `first_return_count` and `first_return_risk`;
+`trigrams.csv` carries `message` and `value`; `ngraham_trigrams.csv` carries `Pos`,
+`East 1` and `West 1`; `def plant_clean` is in the lag-83 script; and docket row
+`I2274-20` is in `results/gather_2307_20261208/docket.tsv`. The 23rd row,
+"published panel images", correctly has no token to resolve.
+
+Four more record facts, all new to this step:
+
+- **Deliverables.** The seven files the task names are all present, with the
+  header columns it asks for: `manifest.tsv` 11 columns (no missing),
+  `drift.tsv` 5, `canonical_stream_1027.tsv` `message|position|label`, plus
+  `stream_manifest.json` (701 B), `pairs_build_spec.md` (3,150 B),
+  `sittings_materials.tsv` (2,695 B) and `audit.tsv` (596 B).
+- **Pins at HEAD.** Re-hashed at `3eda7f4f9`: **22 equal, 0 differ, 0 missing**,
+  with the one byte-less photograph row skipped under the same convention
+  continuation 4 used (a row may be absent only when the manifest itself says
+  `present_start=no`).
+- **Every protocol has a pinned file.** All 21 ids in `protocols.tsv` appear
+  once, and each carries at least one manifest row: **21 of 21 covered, 0 with
+  none.** The `used_by` column holds one annotated token,
+  `I2237-9 (F2258-9 drop)`, whose base id `I2237-9` is carried by four files
+  including `GATHER_2258.md` itself; the three `-` cells are the gap-only files
+  no sitting uses.
+- **The sheet's numbers are the docket's numbers.** `sittings_materials.tsv`
+  lists 6 sittings and 21 tests; every one of its 21 `position:test` pairs equals
+  the `no` column of `results/gather_2307_20261208/docket.tsv` for that
+  `canonical_id` (**0 mismatches**), and its 21 ids are exactly the 21 protocol
+  ids.
+
+Two defects were found in the *checker*, not in the record, and both were fixed
+before any verdict was recorded: the photograph row was first counted as a
+missing file, and the docket's id column is `canonical_id`, not `id`, so a first
+pass reported 21 false "absent from docket" mismatches. Neither correction
+touched a manifest cell, a hash, a protocol, the sheet, the stream or the docket.
+
+Bars held, for the sixth session as for the first five: **0 pairs built, 0
+statistics computed, 0 tests run, 0 network requests, 0 image reads**, nothing
+edited outside this step's own outputs except the one docket sentence disclosed
+in stage 4. Files opened this session: this note, the step's own receipts
+(`manifest.tsv`, `drift.tsv`, `sittings_materials.tsv`, `canonical_stream_1027.tsv`,
+`stream_manifest.json`, `audit.tsv`, the four `verify_*` receipts and their
+scripts), `results/gather_2314_20261208/protocols.tsv`, and the `no` /
+`canonical_id` columns of the already-pinned `docket.tsv`. No new source, no
+reading for meaning.
+
+**On further reading.** The continuation template asks for new sources until 110
+minutes past 15:00 UTC. This step's counts are fixed at **0 sources, 0 information
+items, 0 ideas**, it bars every network request, and its own note already covers
+the fixed set of pack files and receipts; the lane's not-yet-visited list in
+`~/eyeloop/RESEARCH_STATE.md` is empty in so many words and lane 2's next delta
+sweep is not before 2026-12-11 05:30 UTC. Opening a new source would break the
+counts this step must report, so the step closes early, as its instructions
+permit.
+
+The owner's sitting decision therefore rests on slightly more than frozen bytes:
+on bytes whose every named cell has been shown to resolve inside them, on a
+stream whose row count and hash are pinned, and on one visible gap — sitting 2's
+246-pair table, which still needs an authorised measurement step to build.

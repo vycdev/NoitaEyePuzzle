@@ -1,0 +1,66 @@
+check	subject	value	verdict
+deliverable	manifest.tsv	cols 11, missing 0	PASS
+deliverable	drift.tsv	cols 5, missing 0	PASS
+deliverable	canonical_stream_1027.tsv	cols 3, missing 0	PASS
+deliverable	stream_manifest.json	701 B	PASS
+deliverable	pairs_build_spec.md	3150 B	PASS
+deliverable	sittings_materials.tsv	2695 B	PASS
+deliverable	audit.tsv	596 B	PASS
+manifest_rows	manifest.tsv	23	PASS
+pointer	data/derived/messages.json :: orientation_labels key	1	PASS
+pointer	data/derived/trigrams.csv :: value column	1	PASS
+pointer	data/derived/trigrams.csv :: message column	1	PASS
+pointer	data/raw/ngraham_trigrams.csv :: Pos column	1	PASS
+pointer	data/raw/ngraham_trigrams.csv :: East 1 row	1	PASS
+pointer	data/raw/ngraham_trigrams.csv :: West 1 row	1	PASS
+pointer	data/reference_texts/kalevala_english_pg5186.txt :: corpus title token	152	PASS
+pointer	data/reference_texts/kalevala_finnish_pg7000.txt :: corpus title token	33	PASS
+pointer	notes/EYE_FACTS.md :: fact 2	1	PASS
+pointer	notes/EYE_FACTS.md :: fact 3	1	PASS
+pointer	notes/EYE_FACTS.md :: fact 7	1	PASS
+pointer	notes/EYE_FACTS.md :: fact 28	1	PASS
+pointer	notes/EYE_FACTS.md :: fact 38	1	PASS
+pointer	notes/gather/GATHER_2229.md :: the quoted row F2229-17	2	PASS
+pointer	notes/gather/GATHER_2240.md :: the quoted row F2240-29	3	PASS
+pointer	notes/gather/GATHER_2242.md :: the quoted row F2242-14	1	PASS
+pointer	notes/gather/GATHER_2251.md :: row F2251-19	2	PASS
+pointer	notes/gather/GATHER_2251.md :: row F2251-20	2	PASS
+pointer	notes/gather/GATHER_2258.md :: the normalisation row F2258-9	2	PASS
+pointer	notes/gather/GATHER_2288.md :: the quoted row F2288-25	1	PASS
+pointer	notes/gather/GATHER_2294.md :: the quoted row F2294-8	2	PASS
+pointer	notes/gather/GATHER_2298.md :: the quoted row F2298-34	3	PASS
+pointer	notes/gather/SYNTHESIS_opening.md :: model slot M1	53	PASS
+pointer	notes/gather/SYNTHESIS_opening.md :: model slot M6	6	PASS
+pointer	results/fixsize_2041_20261128/STAGE0.json :: windows key	1	PASS
+pointer	results/fixsize_2041_20261128/STAGE0.json :: unique_pairs key	1	PASS
+pointer	results/retspec_1248_20261110/GAPS.csv :: header column	1	PASS
+pointer	results/retspec_1248_20261110/GAPS.csv :: header column	1	PASS
+pointer	results/windowimply_2013_20261128/STAGE0.json :: unique_aligned_pairs key	1	PASS
+pointer	results/windowimply_2013_20261128/STAGE0.json :: extra_removals key	1	PASS
+pointer	results/windowimply_2013_20261128/STAGE0.json :: layout key	1	PASS
+pointer	scripts/lag83_and_progressive_form_20261027.py :: function plant_clean	1	PASS
+pointer	published panel images	no token to resolve (photo pseudo-file or whole-file pin)	SKIP
+pointer	notes/gather/GATHER_2247.md :: a quoted row id prefix	11	PASS
+pointer	notes/gather/GATHER_2248.md :: a quoted row id prefix	23	PASS
+pointer	results/gather_2307_20261208/docket.tsv :: docket row I2274-20	1	PASS
+pointer_tokens	distinct files with a pointer	22	PASS
+pointer_tokens	tokens checked	35	PASS
+pointer_tokens	tokens that do not land	0	PASS
+pins_at_HEAD	HEAD 3eda7f4f9	equal 22 / differ 0 / missing 0 / declared byteless 1	PASS
+stream	data rows	1027	PASS
+stream	sha256 equals stream_manifest.json	yes	PASS
+protocols	protocol ids	21	PASS
+protocols	distinct ids each appearing once	21	PASS
+protocols	ids with at least one pinned file	21	PASS
+protocols	ids with no pinned file	0	PASS
+protocols	annotated used_by tokens	1	PASS
+protocols	I2237-9 (F2258-9 drop) in notes/gather/GATHER_2258.md	annotated variant, base id covered	PASS
+sheet	sittings	6	PASS
+sheet	tests listed	21	PASS
+sheet	sheet position equals docket row number	21	PASS
+sheet	sheet ids equal the 21 protocol ids	yes	PASS
+bars	pair rows written	0	PASS
+bars	statistics computed	0	PASS
+bars	tests run	0	PASS
+bars	network requests	0	PASS
+bars	image reads	0	PASS
