@@ -204,8 +204,9 @@ stop rule (from `passes.tsv`, quoted), what counts as not run, and whether it ca
 **Not run** is defined once, in the sheet: a test not started when a sitting ends has no outcome and is
 not a negative result for its row; a capped plant run is not a band placement.
 
-`materials.tsv` lists every distinct file and row the pack uses once each — 19 committed files plus the
-one uncommitted image set — with what to open and which tests use it, so a sitter never greps. The
+`materials.tsv` lists every distinct file and row the pack uses once each — 19 committed files, the one
+uncommitted image set, and the eight quoted row ids — with what to open and which tests use it, so a
+sitter never greps. The
 three record tables that are *not* materialised as files (the histogram, the 246-pair list, the 1,027
 stream) are named as pass steps in that column, not as missing inputs.
 

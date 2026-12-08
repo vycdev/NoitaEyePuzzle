@@ -1,0 +1,23 @@
+check	result	detail
+pack_commit_read	9f235acc4	HEAD when the pack was audited (the stage-5 checkpoint)
+protocol_rows	21	21 distinct ids, each once
+sitting_counts	6/5/6/1/2/1	tally 6 + 5 + 6 + 1 + 2 + 1 = 21, equal to passes.tsv and the sheet
+control_a	pass	sitting 1 lists six tests and I2234-1 is among them
+control_b	pass	I2294-2 is in sitting 3 with its two cells (csv columns 3-4, canonical 2-3) and its file (data/raw/ngraham_trigrams.csv, row F2294-8)
+control_c	pass	I2288-7 marked blocked in sitting 3; sitting 5 marked image-blocked in sitting_checklists.tsv and gaps.tsv
+held_at_verbatim	21/21	every held_at cell equals readiness.tsv byte for byte
+paths_exist	19/19	every path token named in held_at or open_this exists on disk
+row_ids_grep	all	every F/S/I id named in row_id or open_this greps verbatim in its own GATHER_nnnn.md; all 21 test ids also grep in their own gather note
+materials_coverage	20 files + 8 rows	19 committed files plus the uncommitted panel-image row, and the eight quoted row ids; every path token in the protocols appears once
+quote_only_gaps	7	I2240-12, I2251-2, I2251-4, I2258-1, I2288-9, I2248-1, I2247-8 with their figures and quoting rows
+eye_image_gaps	3	I2288-7 (one cell, sitting 3), I2274-20 (sitting 5), I2270-4 (no sitting)
+reconstruction_246	written, not built	quoted from READINESS_2311; cost is a pass step in I2242-7 (0.5 h) and I2237-4 (30 min); no separate figure
+reconstruction_1027	written, not built	quoted from READINESS_2311 and GATHER_2258 F2258-9; a pass step inside sitting 1's about 4.5 h
+arithmetic_forbidden	none	no sum, product or probability at 83, 1,027, the window lengths or the panel counts; the only arithmetic is the sitting tally the task requires
+test_run	none	no docketed test executed; no statistic or formula evaluated; no image read; no Eye input read or hashed
+network	none	no request of any kind
+wording_fix	one header word	one_input_short -> one_input_short_quoted; 0 data rows, 0 counts, 0 statuses, 0 sitting cells changed; fix commit 9f235acc4
+knock_on_recorded	1	step 2311's verify_2311.py keys on the old header; untouched, documented
+lane_duty	done	notes/pending/step2311_IDEAS_ROWS.md deleted; no other pending file touched
+safest_first	sitting 4	I2258-1 alone, 15 min; settles C6 and the 2023 shape claim (L-L/D-D trigram present or the ten absences hold)
+counts	0 sources, 0 information items, 0 ideas	a protocol is a design, not a counted item
