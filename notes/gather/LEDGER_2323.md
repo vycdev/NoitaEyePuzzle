@@ -90,13 +90,16 @@ fetched or run.
 
 ## Receipts (paths, blob hashes via `git hash-object`)
 
-- `notes/IDEAS.md` — `83fd9304af168446c2c5c29632c157f7d439c645` (605 → 613 rows; 11 added, 9 removed)
+- `notes/IDEAS.md` — `83fd9304af168446c2c5c29632c157f7d439c645` at the conversion commit (605 → 613 rows;
+  11 added, 9 removed); the only later change is the daily-summary word corrected in continuation 5
 - `results/gather_2323_20261208/paste_map.tsv` — `155e69f9adbb9820fc56b88ff0b647bcc060e26f`
 - `results/gather_2323_20261208/converted_rows.tsv` — `9bacc4414eb2c7c51f5e96b2ba7ccc5171925138`
 - `results/gather_2323_20261208/audit.tsv` — `06226e807227c62f2babf7594d1fc70646b73a73`
 - `results/gather_2323_20261208/counts.txt` — `43c5cf9d7507a40dffbc3c62f959d360ed724854`
 - `results/gather_2323_20261208/verify_continuation.tsv` — `2e7f9783ea6974017c9d16ee24f0c8a2791f85c4`
 - `results/gather_2323_20261208/verify_continuation_2.tsv` — `ff2133a16f614ad6ba59d610ed66c143aa1caa5c`
+- `results/gather_2323_20261208/verify_continuation_3.tsv` — `cb7931506135a9b51f078dc76acaa0259a583df2`
+- `results/gather_2323_20261208/verify_continuation_4.tsv` — `1fa486d7561eab87c7ee0eefa1ab895fae1e6853`
 - `results/gather_2323_20261208/scripts/{build_map.py,convert_rows.py,audit_rows.py}`
 
 ## Continuation — independent re-verification, 2026-12-08 18:22–18:2x UTC
@@ -173,3 +176,21 @@ no docket was touched, so lane 2 still owes the `I2237-10` docket strike from `d
 re-pass. `~/eyeloop/RESEARCH_STATE.md` confirms every territory is read out and lane 1's next delta sweep is not due
 before 2026-12-11 03:30 UTC, so the generic reading-floor appendage again had nothing admissible to read under this
 step's fixed **0 / 0 / 0** counts. Nothing was fetched, run, fitted or computed; no ledger byte changed.
+
+## Continuation 5 — replay at HEAD and one summary correction, 2026-12-08 18:36–18:4x UTC
+
+The sixth sitting re-ran the controls and Stage-5 gates at the clean tip (`5be94ab55`, equal to `origin/main`):
+**19 checks, 0 fails**, in `results/gather_2323_20261208/verify_continuation_4.tsv` (blob
+`1fa486d7561eab87c7ee0eefa1ab895fae1e6853`). Count **613**; each of the eight
+ids has exactly one id-anchored row; the seven live statuses and the `I2237-10` strike read as specified;
+`I2237-18` carries the escaped `\|u\| = \|v\| = \|h` clause and `I2258-1` the appended `unrun`; `I2240-9`,
+`I2240-14` and `I2240-26` remain malformed pastes at 10/6/6 naive cells; `notes/pending/` is absent; the
+conversion commit is still 11 added / 9 removed. One correction was made in `notes/IDEAS.md`: the 2323 daily
+summary said "two pipe characters" where the repair escaped **four**, so the word was changed to "four". No
+other ledger character differs; this sitting's `git diff --numstat notes/IDEAS.md` is **1 added, 1 removed**.
+The generic reading-floor appendage was again not followed: the body fixes the output at **0 sources / 0
+information / 0 ideas**, forbids opening any Eye-derived file, and calls an early close correct once edit,
+receipts and audit are committed; `~/eyeloop/RESEARCH_STATE.md` still puts lane 1's next delta sweep no earlier
+than 2026-12-11 03:30 UTC and reports all three territories read out. No docket, pending file, lane-2 or lane-3
+note was written; nothing was fetched, run, fitted or computed; no arithmetic at 83, 1,027, the window lengths
+or the panel counts was performed.
