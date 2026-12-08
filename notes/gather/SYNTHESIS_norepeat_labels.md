@@ -1,10 +1,11 @@
 # Synthesis: the no-adjacent-repeat rule and the 83 trigram labels
 
-Lane 2, step 2304. **Synthesis only.** Clock read with `date -u` at 2026-12-08 07:57:55 UTC;
-screening to 08:06, receipts 08:06–08:10, note 08:10–08:30. No network fetch, no test, no formula,
-no arithmetic at 83, 1,027, the window lengths or the panel counts, no code run, no Eye input read
-or hashed. `ORCHESTRATOR.md` is not in this clone, so the sixth-pass review is used only as the
-task quotes it; the lab's reports only as already quoted in `GATHER_2291`, `GATHER_2295`,
+Lane 2, step 2304. **Synthesis only.** Clock read with `date -u` at 2026-12-08 07:57:55 UTC for the
+first session and 08:12 UTC for the continuation; the continuation re-screened with new synonyms,
+added 22 rows, extended the merge, the contradictions, the limits and the ranking, and re-ran the
+spot check on ten further rows. No network fetch, no test, no formula, no arithmetic at 83, 1,027,
+the window lengths or the panel counts, no code run, no Eye input read or hashed. `ORCHESTRATOR.md`
+is not in this clone, so the sixth-pass review is used only as the task quotes it; the lab's reports only as already quoted in `GATHER_2291`, `GATHER_2295`,
 `GATHER_2297` and `GATHER_2298`. Receipts: `results/gather_2304_20261208/` (seven files). No
 scratch was created.
 
@@ -29,24 +30,40 @@ both close as decoders (`F2297-7`, `F2297-8`, `F2294-12`). The thinness is real:
 contains nothing on either half, and the label half is mostly lineage (`F2245-*`) and inventory
 minima (`F2291-24`) rather than evidence about the glyphs.
 
+The continuation's second screen changed three things and added one. **Changed:** the rule's null now
+has a fourth currency (`F2229-40`: zero doubles in 0.65 of character-model and 0.21 of word-model
+runs); the record's distance-2/3 "deficit" has a dated public retraction (`F2229-17`: such a
+shortfall turns up in 12–26% of English and 13–18% of Finnish simulated deck ciphers); and the "83"
+count has a second live rival (`F2226-6`: an order giving 0–84, whose author accepts in the same
+minute that it destroys the isomorphs). The numbers are also **order-selected**: the carrier that
+calls the numbering unique says six of 36 schemes fit the statistics and this one was chosen
+(`F2205-37`, `F2245-38`). **Added:** the game's own wall texts repeat letters and typos while the eye
+panels never repeat adjacently (`F2211-45`), so the rule is what separates the two kinds of in-game
+text — and `F2215-77` dates the moment the trigram unit replaced pairing because pairing "happened
+often" to repeat. That last row is the sharpest new fact here: the zero may be partly a property of
+the unit choice, not only of the glyphs.
+
 ## Five-line summary
 
 1. **What was done:** screened the Information and Ideas tables of `GATHER_2161`–`GATHER_2302` plus
-   `EYE_FACTS`, `IDEAS` and `DEV_STATEMENTS`; 110 accepted rows name the property and merge into
-   twenty-one claims.
+   `EYE_FACTS`, `IDEAS` and `DEV_STATEMENTS`, twice with widened synonyms; 136 accepted rows name the
+   property and merge into twenty-two claims.
 2. **The rule:** it is observed once (`fact 2`) and read four ways (adjacent, distance-two, window,
-   per-line); its null is calibrated in three incompatible currencies (11.58% English, 0.087%
-   Finnish, community p≈2.0e-4 on trigrams), and its unit — glyph or trigram — is stated differently
-   by every carrier.
+   per-line); its null is calibrated in four incompatible currencies (11.58% English, 0.087%
+   Finnish, community p≈2.0e-4 on trigrams, 0.65/0.21 on the ladder models), and its unit — glyph or
+   trigram — is stated differently by every carrier; one 2021 comment says the zero appeared only
+   after the unit changed.
 3. **The labels:** 125 trigrams, 83 used, 0–82 no gaps, 82 nonzero over 31 projective rays and 42
    reflection orbits; but the count is chart-dependent (82 or 86), the numbering is not unique (432),
    and every quotient built on the set closes as a decoder.
-4. **Where it disagrees:** nine contradictions with both sides cited; the two that change conclusions
-   are the null calibration against the rule's use as a cipher constraint, and the window reading
-   against the adjacency reading (which `I2295-4` also misdescribes).
-5. **What comes next:** twenty-six named tests ranked; the top three are the lag-two equality count
-   (`I2237-9`, one hour), the L-L/D-D support check (`I2258-1`, fifteen minutes) and the equal-label
-   distance profile (`I2295-4`, one hour). Nothing readable appeared and nothing was run.
+4. **Where it disagrees:** thirteen contradictions with both sides cited; the four that change
+   conclusions are the null calibration against the rule's use as a cipher constraint, the window
+   reading against the adjacency reading (`I2295-4` also misdescribes `I2289-1`), an outside 2026
+   retraction that calls the distance-2/3 shortfall ordinary under deck-cipher nulls, and the 0–84
+   order against the "unique 0–82" claim.
+5. **What comes next:** thirty-two named tests ranked; the top three are the lag-two equality count
+   (`I2237-9`, one hour), the plug-in histogram null (`I2237-11`, fifteen minutes) and the L-L/D-D
+   support check (`I2258-1`, fifteen minutes). Nothing readable appeared and nothing was run.
 
 ## Stage 1 — the screen
 
@@ -56,10 +73,14 @@ orientation / flat / histogram / alphabet and returned about 230 candidate ids; 
 to "0–82", "no gaps", "five orientations", "83 symbols", "second lag" and the label-inventory terms.
 The inclusion rule was: the row's **claim** must quantify over the rule's scope or calibration, or
 over the trigram set's size, definition, inventory or decomposition. Rows that merely *use* a
-no-double control or an 83-way relabelling were excluded. That leaves **110 rows** (48 no-repeat, 49
-labels, 8 both, 5 neither-adjacent-but-cited for the label set's lineage or read order), listed with
-verdicts in `source_rows.tsv`. This is not thin, but it is thin *in evidence*: only about a dozen of
-the 110 report a measurement of the eyes; the rest are definitions, nulls, provenance or ideas.
+no-double control or an 83-way relabelling were excluded. That left 110 rows in the first session.
+The continuation re-screened with the wider terms "never twice", "without repeats", "82 nonzero",
+"31 projective rays", "0-84", "line-level", "retention" and "count signature", reviewed 250 candidate
+ids the first pass had classed as mere users, and found 22 more accepted rows — three of which change
+conclusions (C10, C11, C12). The final set is **136 rows** (63 no-repeat, 58 labels, 10 both, 5
+neither-adjacent-but-cited for lineage or read order), listed with verdicts in `source_rows.tsv`. It
+is thin *in evidence*: only about fifteen of the 136 report a measurement of the eyes; the rest are
+definitions, nulls, provenance or ideas.
 
 One finding worth recording separately: `DEV_STATEMENTS.md` has **nothing** on either half — no
 developer statement mentions repeats, doubles, trigrams, orientations or an 83-label inventory.
@@ -70,30 +91,31 @@ Everything the record holds is our own measurement or a community/lab claim quot
 | # | Claim | Rows |
 |---|---|---|
 | M1 | The rule itself: no label equals its immediate predecessor | fact2, F2205-20, F2251-16, F2298-33, F2245-55, I2211-2, I2234-1 |
-| M2 | The unit is contested: trigram (community) vs glyph (ours) | F2245-19, F2245-69, F2245-55, F2205-20, fact2 |
-| M3 | The null calibration: 11.58% EN / 0.087% FI; .0573064 exact EN; Finnish doubles 8.381% of bigrams | F2291-29, fact26, F2247-26, I2247-8, I2291-8 |
+| M2 | The unit is contested: trigram (community) vs glyph (ours); a 2021 comment says pairing repeated and trigrams did not | F2245-19, F2245-69, F2245-55, F2205-20, fact2, F2215-77 |
+| M3 | The null calibration in four currencies: 11.58% EN / 0.087% FI by simulation; .0573064 exact EN; 0.65/0.21 ladder models; ≥12.3 under the plug-in histogram; Finnish doubles 8.381% of bigrams; a soft filter at retention .18 leaves 0.66–0.68% elsewhere | F2291-29, fact26, F2247-26, I2247-8, I2291-8, I2237-11, F2229-40, F2289-10 |
 | M4 | Scope, adjacent only: an immediate ban gives a lag-two *excess*, so a deficit needs a second layer | I2289-1, I2298-4, fact27, I2237-9 |
 | M5 | Scope, distance two: a universal two-move stay-away is impossible (positive gap-2 returns) | fact27, I2289-1, I2237-9 |
-| M6 | Scope, window: a hard floor below the window, then chance (Z340, window 17) | I2295-4, F2298-34, F2298-50 |
+| M6 | Scope, window: a hard floor below the window, then chance (Z340, window 17); a soft filter predicts a residual instead of zero | I2295-4, F2298-34, F2298-50, F2289-10 |
 | M7 | Scope, per line or per segment: re-casting moves the count (7 → 11 → 9) | I2298-6, F2298-34, F2298-50, I2301-20 |
 | M8 | What the rule costs: (56/83)^27 of keys, 15.33 bits; 0.0175 bans per position against Enigma's 0.0566 | fact26, I2244-17, I2234-5, I2234-1 |
 | M9 | What the rule excludes: homophonic Finnish, move-top-to-k XGAK, arithmetic replacement, rank decoders | F2288-14, F2231-2, F2233-34, F2297-6, F2297-9 |
-| M10 | What it implies for a reading: a doubling convention and a small residual class | I2295-3, I2298-3, I2257-18, I2212-3, I2247-8, I2291-8 |
-| M11 | The trigram set's definition: five orientations, base 5, 125 values, 0–82 used with no gaps | F2245-4, F2245-11, F2205-18, F2205-22, F2219-30, F2219-42, F2258-1, F2298-33, F2219-43, F2219-12 |
-| M12 | Its size: 83 distinct values in 1,036 groups; a rejected rival grouping gives 85 | F2291-21, fact3, F2245-11, F2219-18, F2219-3, F2219-58 |
+| M10 | What it implies for a reading: a doubling convention and a small residual class; four mechanisms, one of them sign-free (sequential homophone choice) | I2295-3, I2298-3, I2257-18, I2212-3, I2247-8, I2291-8, F2295-33, I2246-17 |
+| M11 | The trigram set's definition: five orientations, base 5, 125 values, 0–82 used with no gaps | F2245-4, F2245-11, F2205-18, F2205-22, F2219-30, F2219-42, F2258-1, F2298-33, F2219-43, F2219-12, F2205-37, F2245-38 |
+| M12 | Its size: 83 distinct values in 1,036 groups; two rejected rivals give 85 (0–84), one with occasional doubles; a 2025 folklore count of missing last-line signs also lands on 82 | F2291-21, fact3, F2245-11, F2219-18, F2219-3, F2219-58, F2226-6, F2226-37 |
 | M13 | The decomposition: 1 zero + 82 nonzero; 31 projective rays (2/3/4 reps); 42 reflection orbits | F2294-12, F2297-7, F2297-8 |
-| M14 | The set is not canonical: 82 or 86 at East 1 triangle 27; 432 numberings; glyph 66 carries 27 labels | F2291-21, F2291-22, F2219-12, F2294-13 |
-| M15 | Shape constraints: 23 seen / 60 permitted / 42 excluded; minimum Hamming distance 1; 85 or 53 classes | F2291-21, F2294-16, F2297-4, I2258-1 |
+| M14 | The set is not canonical: 82 or 86 at East 1 triangle 27; 432 numberings; glyph 66 carries 27 labels; the numbering was chosen from 36 schemes for an unbroken range, relabelling leaves equality objects untouched, and the ASCII view only prints values at most 82 | F2291-21, F2291-22, F2219-12, F2294-13, F2205-37, F2245-38, F2226-6, I2251-11, F2219-55 |
+| M15 | Shape constraints: 23 seen / 60 permitted / 42 excluded; minimum Hamming distance 1; 85 or 53 classes; entropy ceiling at log2 82 | F2291-21, F2294-16, F2297-4, I2258-1, I2237-5 |
 | M16 | Inventory minima under named rules: 65/66 defaults, 79 homophone, 38 bag, 62 ranks, wheel 49–69, alphabet 22 | F2291-24, F2300-3 |
-| M17 | The statistical ceiling: near-flat is descriptive; the 60–83-label barrier; re-derivation required | fact3, F2301-8, F2301-20, F2301-29, F2294-12 |
+| M17 | The statistical ceiling: near-flat is descriptive; the 60–83-label barrier; re-derivation required; a legal reading should be a bijection on all 83 labels | fact3, F2301-8, F2301-20, F2301-29, F2294-12, I2223-4 |
 | M18 | The five orientations and their naming: center 0 … left 4 + newline 5; "neutral"; centre = newline on training | F2258-1, F2219-30, F2245-4, F2294-13, F2298-33 |
-| M19 | Lineage: no trigram or 83 in 2021; "83" and trigrams enter 2022-12-30; Reddit 2021-02-07 | F2245-1, F2245-4, F2245-30, F2245-57, F2245-58, F2215-72, F2215-76, F2219-43, I2245-1 |
+| M19 | Lineage: no trigram or 83 in 2021; "83" and trigrams enter 2022-12-30; Reddit 2021-02-07 records the pair-to-trigram move and its repeat argument; the no-double bullet is CodeWarrior0's oldest claim | F2245-1, F2245-4, F2245-30, F2245-57, F2245-58, F2215-72, F2215-76, F2219-43, I2245-1, I2245-9, I2245-12, F2245-60, F2215-77 |
 | M20 | What the label set did in decoding: every quotient and rank decoder closes | F2294-12, F2297-7, F2297-8, F2297-9, F2294-13, F2297-6 |
 | M21 | What the labels do carry that is not the cipher: digit chain 8/9, marker echo, four middle classes, primitivity | F2291-23, F2251-13, F2297-1, F2294-17, F2294-14 |
+| M22 | The rule is private to the eyes: the game's wall texts are ordinary letter texts with repeats and typos, only the eye panels never repeat adjacently | F2211-45, fact2 |
 
 ## Stage 3 — the contradictions (full table in `contradictions.tsv`)
 
-Nine, none smoothed. Two change conclusions.
+Thirteen, none smoothed. Four change conclusions.
 
 - **C1, the null against the constraint.** `F2291-29` calibrates zero doubles as a *chance* outcome in
   English (median 11.58%, range 1.1–45.7%) and a rare one in Finnish (0.087%); `fact26` adds the exact
@@ -118,6 +140,39 @@ replacement and rank tests); **C8** the same Finnish doubles counted twice, once
 (`I2291-8`, struck) and once as a repetition-sign saving (`I2295-3`); **C9** provenance
 (`F2245-19` says no carrier states the glyph version; `fact 2` states it).
 
+The continuation added four, two of which change conclusions.
+
+- **C10, the deficit against its retraction.** `I2289-1` (and `fact27`) build the distance-two layer on
+  the observed second-lag deficit. `F2229-17`, a dated public entry of 2026-10-17, retracts that
+  fingerprint: the distance-2/3 shortfall "is not unusual" once the null is a simulated deck cipher
+  on real text, appearing in 12–26% of English and 13–18% of Finnish runs, and the distance-4 excess
+  is repeated text rather than mechanism. The record has never restated M4/M5 in that light. What
+  would settle it: the same recount under a declared deck-cipher plant null instead of random noise.
+- **C11, the unique order against a second 0–84.** `F2205-37` and `F2245-38` call the numbering the
+  unique one giving an unbroken 0–82, chosen from 36 schemes of which six fit. `F2226-6` records
+  another order giving 0–84 "exactly (as opposed to the 0-82)" with a universal delimiter — and its
+  author accepts, in the same minute, that it removes the isomorphs. With `F2219-18`'s 0–84 rival
+  that makes two distinct 85-value orders, both rejected for stated reasons. The record does state a
+  criterion, and it is not only "fewest symbols": `F2226-11` says the script "brute forced the reading
+  order" over the whole menu and "couldn't" find another order "with as much significance" — so the
+  uniqueness claim is about significance (isomorphs included), not about the count alone. What would
+  settle it: whether "fewest symbols with an unbroken range" is evidence about the glyphs or a
+  consequence of choosing for significance, tested by tabulating value counts and gap-freeness over
+  the 36 orders.
+- **C12, hard ban against soft filter.** `fact 2`'s zero is exact; `F2289-10` reads another unread
+  text's 0.66–0.68% adjacent repeats as a soft filter at retention about 0.18. A filter of that kind
+  leaves repeats, and the record has never asked whether the eyes' zero is a ban or a filter below
+  the sample's resolution. What would settle it: the expected residual rate at this length for a
+  filter at a declared retention — below about one repeat in 1,027 the two are unobservable, so the
+  record may not be able to choose.
+- **C13, the unit's provenance.** `F2215-77` records Saint_Yin (2021-02-07) saying the trigram
+  reading "avoids repeated sequences in the same message (which happened often when only pairing
+  them)". If the zero appeared with the unit change, it is partly a property of the unit, not only
+  of the glyphs — which touches every row that treats it as a design constraint (`fact 2`,
+  `F2301-2`). It overlaps C2 but does not restate it: C2 asks which unit is meant, C13 asks whether
+  the choice of unit created the observation. What would settle it: the repeat rate counted under the
+  pair grouping on the same stream.
+
 ## Stage 4 — what the property does not decide (`limits.tsv`)
 
 It gives no letter value or reading (`F2291-25`: 570 question marks, only East 3 raw 69–75 forced);
@@ -127,36 +182,43 @@ distance-two, window or per line (`I2295-4`, `I2298-6`, `I2289-1`); no label cou
 level (`I2295-2`); no trigram geometry or band order (`F2219-25`, `F2219-12`, `F2291-21`); no
 transcription ranking (`I2289-3`, `I2291-6`, both struck because the glyphs are machine-rendered);
 no evidence of design rather than by-product (`F2297-9`, `F2301-2`); no anchor between panels
-(`I2298-6`, `F2298-50`); and no transfer to another corpus's inventory (`F2301-29`).
+(`I2298-6`, `F2298-50`); no transfer to another corpus's inventory (`F2301-29`); no
+ban-versus-filter distinction, because a filter at any retention with a residual above one repeat in
+1,027 cannot be seen at this length (`F2289-10`, C12); and no partition of the zero between the text
+and the grouping chosen to read it (`F2215-77`, C13).
 
-## Stage 5 — the ranked tests (`ranked_tests.tsv`, 26 entries)
+## Stage 5 — the ranked tests (`ranked_tests.tsv`, 32 entries)
 
 | Rank | Test | Question | Cost |
 |---|---|---|---|
 | 1 | I2237-9 | How many positions have x_i = x_{i+2}, against the memory-1 chain (mean 12.30, P(0) = (81/82)^1,009)? | ~1 h |
-| 2 | I2258-1 | Does the 83-value support contain L-L or D-D trigrams at components 1-2, 1-3, 2-3? | 15 min |
-| 3 | I2295-4 | Is the equal-label distance profile chance-like above adjacency, or floored? | ~1 h |
-| 4 | I2237-10 | Is each published no-double count pooled or per body (per-body p ≈ 0.31)? | 30–45 min |
-| 5 | I2298-6 | Do repeats cluster on row starts, and does the count move when re-cast? | ~1 h |
-| 6 | I2295-3 | Is there a small label class at the doubled-letter rate next to its twin? | ~1 h |
-| 7 | I2244-17 | What is the rule worth as a scoring filter at 83 labels? | ~1 h |
-| 8 | I2237-17 | Flat, alternating or zero lag-correlation profile? | 45–60 min |
-| 9 | I2237-18 | Any equal-multiset adjacent blocks at half-length 2–8? | 20–30 min |
-| 10 | I2234-1 | Is the adjacent-equal count inside the binomial band around 12.4? | 30 min |
+| 2 | I2237-11 | Under the plug-in histogram null, is the expected adjacent-equal count at least about 12.3, so the zero is outside every i.i.d. null? | 15–20 min |
+| 3 | I2258-1 | Does the 83-value support contain L-L or D-D trigrams at components 1-2, 1-3, 2-3? | 15 min |
+| 4 | I2295-4 | Is the equal-label distance profile chance-like above adjacency, or floored? | ~1 h |
+| 5 | I2237-10 | Is each published no-double count pooled or per body (per-body p ≈ 0.31)? | 30–45 min |
+| 6 | I2298-6 | Do repeats cluster on row starts, and does the count move when re-cast? | ~1 h |
+| 7 | F2229-17 | Does the lag-2/3 shortfall survive a simulated deck-cipher null (12–26% EN, 13–18% FI)? | 2–3 h |
+| 8 | I2295-3 | Is there a small label class at the doubled-letter rate next to its twin? | ~1 h |
+| 9 | I2244-17 | What is the rule worth as a scoring filter at 83 labels? | ~1 h |
+| 10 | I2237-17 | Flat, alternating or zero lag-correlation profile? | 45–60 min |
+| 11 | I2237-15 | How many body starts have 83 consecutive distinct glyphs (block draw vs chain)? | 30 min |
+| 12 | I2234-1 | Is the adjacent-equal count inside the binomial band around 12.4? | 30 min |
 
-Ranks 11–26 are in the receipt. **Why the top three:** rank 1 is the only named test that separates
+Ranks 13–32 are in the receipt. **Why the top three:** rank 1 is the only named test that separates
 all three live scopes in one counting pass, needs no key and no naming, and the record already holds
 the ingredients (`fact27`'s deduplicated G2 = 5) without ever comparing them at lag two. Rank 2 is
-the cheapest named test in the record — a support membership check on 83 values and ten predicted
-absences — and a 2023 design claim stands or falls on it. Rank 3 reads tables the record already has
-and yields the maker's parameter if a window rule is true; it is third only because at the smallest
-distance it partly duplicates rank 1. The four struck or restating entries (`I2301-20`, `I2291-6`,
-`I2291-8`, and `I2234-1`'s calibration half) are ranked and marked, not dropped, so the list can be
-audited.
+the continuation's addition and the cheapest test that settles the null side of C1 in the record's
+own currency: the expectation is a function of the observed histogram, so no language choice is
+needed, and either the eyes sit outside every compatible i.i.d. null or the published nulls are
+mis-specified. Rank 3 is a support membership check on 83 values and ten predicted absences; a 2023
+design claim stands or falls on it. Rank 7 (the retraction's own recount) would change more
+conclusions than ranks 4–6 but costs two to three hours, which is why it is not higher. The four
+struck or restating entries (`I2301-20`, `I2291-6`, `I2291-8`, and `I2234-1`'s calibration half) are
+ranked and marked, not dropped, so the list can be audited.
 
 ## Stage 6 — new ideas
 
-Three, each from two accepted rows and each checked against `notes/IDEAS.md` by its key noun; they
+Five, each from two accepted rows and each checked against `notes/IDEAS.md` by its key noun; they
 are in `notes/pending/step2304_IDEAS_ROWS.md` and are not folded here.
 
 1. **I2304-1 — the repetition-sign budget against the flat histogram.** `I2295-3` accepts a
@@ -173,19 +235,38 @@ are in `notes/pending/step2304_IDEAS_ROWS.md` and are not folded here.
    (no L-L, no D-D); `F2291-21` records 42 excluded shapes of which none appears in 716
    observations. Comparing the two lists decides whether the 2023 rule is a sub-case of the recorded
    shape census or is already refuted. Cost: 15 min of list comparison.
+4. **I2304-4 — the 83 count may be a selection artefact.** `F2226-6` (a 0–84 order exists, and its
+   author accepts that it destroys the isomorphs) read with `F2226-11`/`F2205-37` (the accepted order
+   gives the fewest symbols and the unique unbroken range). The inventory size then follows from the
+   selection criterion, and every argument that treats 83 as designed inherits it. Cost: tabulating
+   value counts over the 36 published orders.
+5. **I2304-5 — the block draw has an unread count signature.** `F2237-74` (a without-replacement block
+   is a uniform permutation) with `fact 3` (near-flat is descriptive). A block-built stream makes each
+   label's count a multiple of the block count — exact equality, not a chi-square — which the
+   published counts can show without a new count. Cost: bookkeeping.
 
 ## Stage 7 — the correctness check
 
-Ten rows re-read against their source note with line numbers: `F2291-29` (621), `F2294-12` (502),
+First session, ten rows re-read against their source note with line numbers: `F2291-29` (621), `F2294-12` (502),
 `F2297-4` (384), `F2297-9` (389), `F2298-33` (608), `F2298-50` (626), `F2301-2` (1185), `F2245-19`
 (808), `F2205-20` (74), `I2289-1` (1132). All ten matched on id, note, line and claim
-(`spotcheck.tsv`). One convention note: the step in an id is the gather step that recorded the row,
-not the date of the source it quotes (for example `F2291-29` quotes a 2026-11-23 report).
+(`spotcheck.tsv`). The continuation re-read ten more rows the first pass had missed — `F2226-6`
+(GATHER_2226:60), `F2229-17` (2229:289), `F2289-10` (2289:1066), `F2295-33` (2295:966), `F2215-77`
+(2215:150), `F2211-45` (2211:120), `F2205-37` (2205:91), `F2245-38` (2245:827), `I2237-11`
+(2237:956) and `I2237-15` (2237:960) — and all ten matched id, note, line and claim. A third batch of
+ten checked the rows cited in the amended claims (`F2226-11` 2226:65, `F2219-18` 2219:189, `I2251-11`
+2251:867, `I2246-17` 2246:745, `F2245-60` 2245:849, `F2226-37` 2226:156, `F2219-55` 2219:226,
+`I2223-4` 2223:924, `I2245-9` 2245:879, `I2245-12` 2245:882); all ten matched, and `F2226-11`
+corrected C11's criterion (significance, not symbol count). One convention
+note: the step in an id is the gather step that recorded the row, not the date of the source it
+quotes (for example `F2291-29` quotes a 2026-11-23 report).
 
 ## Counts and limits of this note
 
-110 rows screened and merged into 21 claims; 9 contradictions; 12 limits; 26 tests ranked; 3 new
+136 rows screened and merged into 22 claims; 13 contradictions; 14 limits; 32 tests ranked; 5 new
 ideas; 0 sources and 0 information items credited (synthesis step). The screen covers the Information
 and Ideas tables of the gather notes, not their stage prose, so a claim stated only in a Stage
 section and not promoted to a row would be missed; the sibling 2303 synthesis made the same choice.
+The second pass was widened once, as the task allows, and the 22 rows it added are marked "Second
+pass" in `source_rows.tsv`.
 Nothing was fetched, run, fitted or measured, and no Eye input was read.
