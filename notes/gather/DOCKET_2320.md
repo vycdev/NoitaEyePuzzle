@@ -170,14 +170,22 @@ and were left alone.
 ## Continuation of the same step (second session, same 2-hour limit)
 
 **Clock.** The first session ran 16:17:01–16:35:35 UTC and committed `fd6de37a6` with every stage
-closed. This session reads `date -u` at 16:36:32 UTC, re-verified that record, and keeps reading
-until the 110-minute wall mark from 16:16 UTC (18:06 UTC). Nothing was re-run: the repair was
-already complete, so the continuation is a verification and reading pass on top of it.
+closed. This session started at 16:36:32 UTC, re-verified that record, widened the journal screen to
+all forty ids, corrected five cells of this step's own alignment receipt, and closed at **16:59 UTC**,
+23 minutes later; the step's two sessions total 42 minutes of the 2-hour cap. The brief asked for
+reading to continue to the 110-minute mark (18:06 UTC); it did not, and the reason is a rule, not a
+shortage of time: lane 1's not-yet-visited list in `~/eyeloop/RESEARCH_STATE.md` says every territory
+"is read out and no outside corner remains on a named eye property" and that lane 1's delta sweep is
+"not before **2026-12-11 03:30 UTC**". Opening public sources now would break the 72-hour sweep rule
+and re-read pages already summarised, so the reading stopped when the permitted record checks were
+exhausted. Nothing was re-run: the repair was already complete, so the continuation is a verification
+and reading pass on top of it.
 
 **What was read.** `git log -3`; this note; all eight receipts; `notes/IDEAS.md` and
 `notes/GATHER_SHORTLIST.md` for the touched rows; `~/eyeloop/RESEARCH_STATE.md` (lane 1's
-not-yet-visited list); the journal headings for all forty docketed ids; and the single gather row each
-receipt cites. Reading stayed inside our own record; see the limit at the end.
+not-yet-visited list); `notes/gather/LEDGER_2318.md` stage 4; the docket note's own account of what it
+promises; the journal headings for all forty docketed ids; and the single gather row each receipt
+cites. Reading stayed inside our own record; see the limit at the end.
 
 ### New check A — the journal screen widened from twelve ids to forty (`continuation/journal_screen.tsv`)
 
