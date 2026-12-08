@@ -1,6 +1,6 @@
 # Synthesis: the eighteen aligned windows and the East/West sets, beside the lab's thirteen-window registry
 
-Lane 3, step 2303, three sessions. **Synthesis only.** First session start `date -u` 2026-12-08 07:08:13 UTC,
+Lane 3, step 2303, five sittings. **Synthesis only.** First session start `date -u` 2026-12-08 07:08:13 UTC,
 screening to 07:26, note to 07:50. Second session about 07:56–08:05: screened the two gather notes
 that landed after the first pass (`GATHER_2301`, `GATHER_2302`), widened the synonym set over `IDEAS.md`,
 merged and re-ranked. Third session 08:08–08:55: screened the duplicate/copy vocabulary that the window
@@ -323,6 +323,24 @@ Receipt consistency re-checked with text-join utilities: all 72 ranked ids, all 
 all 18 limit pointers and all 75 spot-check ids resolve to a row in `source_rows.tsv` (the lone apparent
 gap, `F2297-stage4`, is itself a row id carrying a stage suffix). Final counts stand: 173 rows, 20
 merged claims, 13 contradictions, 18 limits, 72 tests ranked, 75 spot-checks, 4 new ideas.
+
+## Fifth sitting (continuation 4, 08:51–08:58 UTC)
+
+The prompt's reading floor (07:08 + 110 min = 08:58 UTC) was within seven minutes of expiring when this
+sitting opened, and the fourth sitting had already reported that the lane's not-yet-visited list is empty
+and the sweep frozen until 2026-12-11 06:58 UTC. Nothing was re-read and no network source was opened.
+One new synonym family was run over the gather tables, chosen because the earlier passes had not used it:
+`tandem`, `duplication`, `self-copy`, `chiasmus`, `reiterat`, `echo`. It returned no property row — the
+hits are the opening's tandem-group idea (I2280-6, the head run, lane 1's property), the period-4
+"duplication artifact" retraction at lag four (F2229-11), and press *echoes* of the 2022 "solved" claim.
+`chiasmus` and `reiterat` have zero hits, `self-copy` one non-window use. So no row was added and no
+count moved; the merged table, contradictions, limits and ranking stand as committed.
+
+Receipt consistency was re-checked mechanically rather than by eye: `source_rows.tsv` holds 173 data
+rows and the verdict census resolves as recorded; all six receipt files are present at their committed
+sizes. Final counts unchanged: **173 rows, 20 merged claims, 13 contradictions, 18 limits, 72 tests
+ranked, 75 spot-checks, 4 new ideas**. No scratch over 1 GiB exists (`generated/gather2303_add*` deleted
+in the third session; `du` confirms none remains), so nothing further was deleted.
 
 ## Post-script
 
