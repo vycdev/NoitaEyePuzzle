@@ -137,7 +137,8 @@ found.
 
 Every test 1–20 sits in exactly one sitting; sitting 1 is not a new test but the shared stream the
 six counting tests all read. Nothing was evaluated to join them: the joins are the rows' own stated
-inputs.
+inputs. (Step 2316: the sitting section lists 21 tests, including `I2234-1` — docket test 31 — in
+sitting 1; the per-sitting protocols and materials are in `notes/gather/SITTING_PACK_2314.md`.)
 
 ## What the tests cannot settle
 
