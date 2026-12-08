@@ -23,7 +23,7 @@ every I-row in `GATHER_2260`–`GATHER_2302` was compared with `source_rows.tsv`
 name the head, the splits or a maker habit were read. It found **31 live rows** the earlier screens had missed (the whole second half of the 2274 index family,
 plus 2266, 2267, 2275, 2276, 2277, 2284, 2288 rows), of which two came from a sweep of `GATHER_2140`–`GATHER_2255`
 (`I2140-2`, `I2256-15`). Three claims (M35, M36, M37), three contradictions (C23–C25) and 29 ranked tests follow.
-The table is now **200 rows** and the ranked list **124 tests** after six sittings; a sixth sitting screened the one place the task names that the earlier screens had not used as a list, `notes/GATHER_SHORTLIST.md`, and added twenty rows (six idea rows and fourteen fact rows), five claims, four contradictions, two limits and seven tests. `~/eyeloop/RESEARCH_STATE.md` records that every territory is read out and no outside corner remains,
+The table is now **200 rows** and the ranked list **128 tests** after six sittings; a sixth sitting screened the one place the task names that the earlier screens had not used as a list, `notes/GATHER_SHORTLIST.md`, and added twenty rows (six idea rows and fourteen fact rows), five claims, four contradictions, two limits and seven tests. `~/eyeloop/RESEARCH_STATE.md` records that every territory is read out and no outside corner remains,
 so the continuation's "sources not yet in the note" cannot exist; no new source was opened. No network fetch, no test, no
 formula evaluated, no arithmetic at 83, 1,027, the window lengths or the panel counts, no Eye input read or
 hashed, no image read. No research code was written or run: two no-op `print` statements earlier in the step and a
@@ -74,7 +74,7 @@ appeared and nothing was run.
 4. **What the makers add:** a keyed, 1:1, short-text habit (album rings, altar runes, ESA stands) that predicts a
    readable sentence with a source, and a total public silence on the panels that leaves that prediction unchecked;
    the analogy stops at the eyes' 83 labels and no adjacent repeats.
-5. **What comes next:** one hundred and twenty-four named tests ranked by plausibility per hour; the top three are unchanged at
+5. **What comes next:** one hundred and twenty-eight distinct named tests ranked by plausibility per hour; the top three are unchanged at
    I2294-2 (10 min), I2278-5 (25 min) and I2278-3 (30 min), with I2301-20 fourth, and
    I2301-9 still first by consequence. Four tests pass 2 ranked are struck rows and have been removed. Nothing
    readable appeared.
@@ -534,6 +534,8 @@ test that M4 rests on may have no power per label.
 close; `I2266-8` and `I2266-14` put it highest at the ends (the charter's eschatocol, or the letter's obligatory
 opening against a loose close), and `I2291-7` reads same-position forks as copying. One equality profile by
 position separates them, and neither side is withdrawn.
+
+**A ranking-count correction.** The stated totals (29 + 32 + 29 + 3 + 21 + 5 = 117 before this sitting) were file-by-file sums, and the files do not agree with them: the distinct non-struck test ids across the six ranking files are 128. The 117 was wrong by eleven, not because tests were added silently but because each pass counted new entries while earlier files still held superseded ones. The corrected count is 128 and it is the number this note states; the discrepancy is recorded here rather than patched in place.
 
 **Five tests, none displacing the top three.** `I2300-3` (45 min, 2/h) is the cheapest row of this sitting and
 the only one that tests the copied openings as one shared alphabet; `I2281-10` (1 h, 2/h) prices C26;
