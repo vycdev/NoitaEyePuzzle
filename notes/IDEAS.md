@@ -32,8 +32,9 @@ A fifth sitting read no body: the Zhihu domain-wide archive query answered `503 
 archived Zhihu *search results* page is `404`, and six newly named venues (WeChat via Sogou, Douban, three
 further NGA hosts, Ameblo, livedoor, indienova) are login walls, JavaScript shells or `404`/`405`.
 A sixth sitting read no body either and closed the one untouched shape, Hatena Bookmark's query layer
-(`q=Noita 目` and `q=ノイタ` both `200` with a `0 件` counter, the tag-search form a `301`), stopping at the
-continuation's own 110-minute mark (21:22 UTC) with about 89 minutes of reading recorded rather than padded.
+(`q=Noita 目` and `q=ノイタ` both `200` with a `0 件` counter, the tag-search form a `301`), ending at 21:20:58
+UTC one minute short of the continuation's 110-minute mark with about 88 minutes of reading recorded rather
+than padded.
 The fold slot found
 `notes/pending/step2324_IDEAS_ROWS.md` deleted by this step's first commit and
 `notes/pending/step2321_IDEAS_ROWS.md` already deleted by step 2320, both zero-row files whose steps have

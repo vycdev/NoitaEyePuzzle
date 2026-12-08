@@ -66,7 +66,7 @@ routes our notes record as blocked.**
    line below rather than padded: nothing here decides a named eye property, and nothing here forces a
    prediction about the published glyphs. No readable text appeared; nothing was decoded, fitted or
    counted at an eye parameter; the ledger repair the record has parked (613 versus 598) was not made.
-   The six sittings between them put **about 89 minutes into reading** against the step's 120-minute
+   The six sittings between them put **about 88 minutes into reading** against the step's 120-minute
    floor; the shortfall is recorded here rather than padded with screening time, and each sitting stopped
    when every remaining place had answered with a wall, a 404 or an empty index.
 
@@ -433,11 +433,12 @@ Chinese or Japanese *long-form* platform rather than a forum the record already 
 Zhihu search-page 404, the 5ch re-confirmation, and the six venues above) and the statement that the corner's
 remaining places answer the same way they did in the first four sittings.
 
-## Stage 3f — the sixth session (21:18–21:24): the Hatena Bookmark query layer, and the mark reached
+## Stage 3f — the sixth session (21:18–21:21): the Hatena Bookmark query layer
 
 Resumed at **21:18:43 UTC** with `date -u`, `git log -3`, this note and the four receipt files read back;
-the whole Sources table was skipped by name before any request. The 110-minute reading mark of the
-continuation falls at **21:22**, so this sitting is four minutes of one untouched shape, then closeout.
+the whole Sources table was skipped by name before any request. `date -u` at the sitting's end read
+**21:20:58**, one minute short of the continuation's 110-minute mark (**21:22**), so this sitting is the one
+untouched shape the time allowed, then closeout.
 
 **The one place in the starting list still unread was the Hatena Bookmark *entry* layer.** The record holds
 only the query page `b.hatena.ne.jp/q/Noita`, so the two other query shapes named in the brief (Noita 目, and
@@ -461,8 +462,8 @@ six-entry `d.hatena.ne.jp/keyword/Noita` tag (S2327-5) and tightens point 4's bo
 Japanese Noita page under either the kanji-plus-eye query or the katakana name.
 
 **Nothing here is a source row**: a zero-result counter is route evidence, and it is recorded as such in
-`results/gather_2327_20261208/ROUTES.tsv`. With the mark reached, the corner is closed at **16 sources,
-0 facts, 0 ideas** and the note is finalised.
+`results/gather_2327_20261208/ROUTES.tsv`. The corner is closed at **16 sources, 0 facts, 0 ideas**, and the
+note is finalised one minute before the mark, with every place in the brief answered.
 
 ## Sources
 
@@ -617,6 +618,6 @@ eighteen minutes ahead of its 21:03:54 commit; the fourth sitting's rows are all
 | Writing 4 | 21:16–21:24 | stage 3e, summary points 1/4/5, this table, receipts, pending file and ledger summary; checks and one commit |
 | Reading total, whole step | 19:32–21:16 | **about 85 minutes of reading** across five sittings (the fifth read no new body — every place answered with a wall); screening, archive probes and route negatives took the rest. The 120-minute floor was not reached and is recorded, not padded |
 | Resume 5 | 21:18:43 | `date -u`; note, `git log -3`, the four receipt files; every held URL skipped by name |
-| Stage 3f | 21:19–21:22 | Hatena Bookmark query layers: `q=Noita 目` (200, 0 件), `q=ノイタ` (200, 0 件), `search/tag?q=Noita` (301, no body) |
-| Writing 5 | 21:22–21:30 | stage 3f, summary points 4/5 and the reading total, clock, receipts, checks, one commit |
-| Reading total, whole step | 19:32–21:22 | **about 89 minutes of reading** across six sittings (the fifth and sixth read no new body — every place answered with a wall or an empty counter); screening, archive probes and route negatives took the rest. The 120-minute floor was not reached and is recorded, not padded. The sixth sitting stopped at the continuation's own 110-minute mark (21:22) |
+| Stage 3f | 21:19–21:20 | Hatena Bookmark query layers: `q=Noita 目` (200, 0 件), `q=ノイタ` (200, 0 件), `search/tag?q=Noita` (301, no body) |
+| Writing 5 | 21:20–21:21 | stage 3f, summary points 4/5 and the reading total, clock, receipts, checks, one commit; `date -u` at the end **21:20:58** |
+| Reading total, whole step | 19:32–21:21 | **about 88 minutes of reading** across six sittings (the fifth and sixth read no new body — every place answered with a wall or an empty counter); screening, archive probes and route negatives took the rest. The 120-minute floor was not reached and is recorded, not padded. The sixth sitting ended at 21:20:58, one minute short of the continuation's 110-minute mark (21:22), with no place left unanswered |
