@@ -2,11 +2,11 @@
 
 Lane 2, step 2304. **Synthesis only.** Clock read with `date -u` at 2026-12-08 07:57:55 UTC for the
 first session and 08:12 UTC for the continuation; the continuation re-screened with new synonyms,
-added 22 rows, extended the merge, the contradictions, the limits and the ranking, and re-ran the
+added 26 rows, extended the merge, the contradictions, the limits and the ranking, and re-ran the
 spot check on ten further rows. No network fetch, no test, no formula, no arithmetic at 83, 1,027,
 the window lengths or the panel counts, no code run, no Eye input read or hashed. `ORCHESTRATOR.md`
-is not in this clone, so the sixth-pass review is used only as the task quotes it; the lab's reports only as already quoted in `GATHER_2291`, `GATHER_2295`,
-`GATHER_2297` and `GATHER_2298`. Receipts: `results/gather_2304_20261208/` (seven files). No
+is not in this clone, so the sixth-pass review is used only as the task quotes it; the lab's reports
+only as already quoted in `GATHER_2291`, `GATHER_2295`, `GATHER_2297` and `GATHER_2298`. Receipts: `results/gather_2304_20261208/` (seven files). No
 scratch was created.
 
 ## Answer
@@ -76,7 +76,7 @@ over the trigram set's size, definition, inventory or decomposition. Rows that m
 no-double control or an 83-way relabelling were excluded. That left 110 rows in the first session.
 The continuation re-screened with the wider terms "never twice", "without repeats", "82 nonzero",
 "31 projective rays", "0-84", "line-level", "retention" and "count signature", reviewed 250 candidate
-ids the first pass had classed as mere users, and found 22 more accepted rows — three of which change
+ids the first pass had classed as mere users, and found 26 more accepted rows — three of which change
 conclusions (C10, C11, C12). The final set is **136 rows** (63 no-repeat, 58 labels, 10 both, 5
 neither-adjacent-but-cited for lineage or read order), listed with verdicts in `source_rows.tsv`. It
 is thin *in evidence*: only about fifteen of the 136 report a measurement of the eyes; the rest are
@@ -267,6 +267,6 @@ quotes (for example `F2291-29` quotes a 2026-11-23 report).
 ideas; 0 sources and 0 information items credited (synthesis step). The screen covers the Information
 and Ideas tables of the gather notes, not their stage prose, so a claim stated only in a Stage
 section and not promoted to a row would be missed; the sibling 2303 synthesis made the same choice.
-The second pass was widened once, as the task allows, and the 22 rows it added are marked "Second
+The second pass was widened once, as the task allows, and the 26 rows it added are marked "Second
 pass" in `source_rows.tsv`.
 Nothing was fetched, run, fitted or measured, and no Eye input was read.
