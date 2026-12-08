@@ -68,8 +68,9 @@ pre-change state in `shortlist_before.tsv`. Forty live rows wait in the tail nam
 
 Receipts under `results/gather_2308_20261208/`. `pointer_audit.tsv`: each of `## Iteration 2304 result` and
 `## Iteration 2305 result` is found exactly once by `grep -cF` in `~/eyeloop/journal.md`; `## Iteration 2306 result`
-is found zero times, which is why the 2306 fold is void. `pending_audit.txt`: `notes/pending/` is empty (0 entries).
-`verdicts.tsv`: sixteen rows, their old and new status and pointer. `COUNTS.txt`: the tallies above.
+is found zero times, which is why the 2306 fold is void. `pending_audit.txt`: `notes/pending/` was empty at this sitting (0 entries); a sixth-sitting correction below records
+the step 2307 file committed afterwards. `verdicts.tsv`: sixteen rows, their old and new status and pointer.
+`COUNTS.txt`: the tallies above.
 
 The four forbidden phrasings were searched in both files. "66 glyphs", "shared 66" and "66-glyph" return no hits.
 A case-insensitive search for "the 66" first returned four strings in `notes/IDEAS.md`, all numerals about counts
@@ -136,6 +137,23 @@ continuation's instruction to keep reading new sources until 110 minutes past 10
 body, which sets this as a ledger step with no reading floor, 0 sources and an end when the five stages are done; as
 at the second, third and fourth sittings, no source was read and the counts stay 0 sources / 0 information items /
 0 ideas. `build_research_map.py`, `test_research_map.cjs` and `check_artifact_budget.py` pass.
+
+## Sixth sitting (continuation 5), 2026-12-08 10:42–10:50 UTC
+
+This sitting read the committed note, `results/gather_2308_20261208/`, and `git log -3`, then re-checked every
+stage. No verdict changed: the 2305 section keeps three of five with `I2305-3` and `I2305-4` struck on
+`## Iteration 2305 result`; `I2306-SYN` is struck on the same pointer and is live nowhere; the 2304 section has
+five kept plus one merged and four struck, all on `## Iteration 2304 result`; the current shortlist has twenty ids,
+all resolving to live rows with no struck or merged status; `grep -cF` finds `## Iteration 2303 result`,
+`## Iteration 2304 result` and `## Iteration 2305 result` once each in the journal and `## Iteration 2306 result`
+zero times; the four forbidden opening phrasings return no hit. One correction: `notes/pending/` is **not** empty.
+It holds `step2307_IDEAS_ROWS.md` from step 2307 (lane 2), committed as `9d82eaab3` after the first sitting wrote its
+"0 entries" audit. Step 2307 has a plan entry but no result entry, so the file is permitted to remain and is listed
+by name; it declares no Tier 1 rows, so there is nothing to fold, and folding it would repeat the `I2306-SYN`
+defect. `pending_audit.txt` and `COUNTS.txt` are corrected accordingly. The earlier sentences in this note that say
+the pending folder is empty are superseded by this paragraph. As at the second through fifth sittings, the
+continuation's instruction to read new sources conflicts with the task body's 0-source, no-reading-floor rule, so
+no source was read.
 
 ## Limits
 

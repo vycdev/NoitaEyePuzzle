@@ -1,7 +1,10 @@
-notes/pending/ audit, step 2308, 2026-12-08
-command: ls -A notes/pending/ | wc -l
-result: 0
-files: none
-Every step with a result entry has been folded and its pending file deleted; no file remains for a step
-without an entry. Journal check: grep -cF "## Iteration 2306 result" /Users/vycdev/eyeloop/journal.md -> 0,
-and no step2306 pending file exists, so nothing is owed there until 2306's review lands.
+notes/pending/ audit, step 2308, 2026-12-08 (sixth sitting, corrected)
+command: ls -A notes/pending/
+result: 1 entry
+files:
+  step2307_IDEAS_ROWS.md — step 2307 (lane 2), no result entry in ~/eyeloop/journal.md
+status: permitted to remain; per stage 5, a pending file for a step with no result entry is listed by
+name and is not folded. The file declares "Tier 1 rows: none" (0 sources, 0 information items), so there
+is nothing to fold; folding it would repeat the I2306-SYN defect this step repairs.
+stale receipt: the first sitting wrote "0 entries" here at 10:25 UTC, before step 2307 committed this
+file at commit 9d82eaab3. That earlier claim is superseded by this audit.

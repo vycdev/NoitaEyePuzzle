@@ -2,56 +2,8 @@ Step 2308 counts, 2026-12-08
 sources: 0
 information items: 0
 ideas: 0
-
-Rows whose status changed (7 struck, 1 merged):
-  struck I2305-3, I2305-4     (pointer: ## Iteration 2305 result)
-  struck I2306-SYN            (pointer: ## Iteration 2305 result; fold void)
-  struck I2304-2, -3, -6, -9  (pointer: ## Iteration 2304 result)
-  merged I2304-10 into I2304-1 (pointer: ## Iteration 2304 result)
-Rows amended without a status change: I2304-1 (carries -10's length prediction).
-
-Section status tallies as now written in notes/IDEAS.md
-  Step 2305 fold: 5 rows = 3 live (I2305-1, -2, -5) + 2 struck (I2305-3, -4)
-  Step 2306 fold: 1 row  = 1 struck (I2306-SYN)
-  Step 2304 fold: 10 rows = 5 live (I2304-1 as merged, -4, -5, -7, -8) + 1 merged (I2304-10) + 4 struck (-2, -3, -6, -9)
-
-Journal headings used as pointers, grep -cF in /Users/vycdev/eyeloop/journal.md
-  ## Iteration 2303 result  1
-  ## Iteration 2304 result  1
-  ## Iteration 2305 result  1
-
-Shortlist
-  before: 20 ranked entries at the 2299/2302 refresh plus 2305 addenda (state in shortlist_before.tsv)
-  after: 20 ranked entries, all live in notes/IDEAS.md (shortlist_after.tsv)
-  removed: I2305-3, I2305-4, I2306-SYN, I2304-2, I2304-3, I2304-6, I2304-9 (struck), I2304-10 (merged)
-  de-listed as listing errors: I2301-20 (struck at 2301), I2256-10 / I2256-11 / I2256-16 (no such rows)
-
-Forbidden-opening phrase greps (case-insensitive) over notes/IDEAS.md and notes/GATHER_SHORTLIST.md
-  "66 glyphs"   0 hits
-  "shared 66"   0 hits
-  "66-glyph"    0 hits
-  "the 66"      0 hits after the fourth-sitting correction. It had returned four numeral strings, none naming
-                the opening: "11 of the 66" (returns) and "the 661 K0" (cohort) were reworded at the third
-                sitting; "the 664 legal keys" and "the 662 receipt's" remained and were reworded at the fourth
-                sitting to "all 664 legal keys" and "that 662 receipt's". Numerals unchanged.
-
-notes/pending/: empty (0 entries).
-
-Second sitting (continuation), 2026-12-08 10:26-10:35 UTC: committed state ba256cc2d re-verified, no verdict changed.
-  20/20 shortlist ids resolve to live unrun rows; pending/ empty; journal pointers 2304=1, 2305=1, 2306=0.
-  Forbidden phrasings: live hits then were 664/661/662 numeral pairs, not the opening. sources 0, items 0, ideas 0.
-
-Third sitting (continuation 2), 2026-12-08 10:29-10:45 UTC: re-verified; reworded two of the four numeral hits.
-
-Fourth sitting (continuation 3), 2026-12-08 10:34-10:48 UTC: re-verified from git log -3 and the committed note;
-  changed no verdict; closed the two remaining "the 66" numeral hits (664, 662) and corrected the audit wording.
-  20/20 shortlist ids resolve live unrun; pending/ empty; journal pointers 2303=1, 2304=1, 2305=1, 2306=0.
-  sources 0, information items 0, ideas 0. No source read (the continuation's reading instruction conflicts
-  with the task body, which sets this as a ledger step with no reading floor).
-
-Fifth sitting (continuation 4), 2026-12-08 10:39-10:42 UTC: re-verified the committed repair; no verdict changed.
-  20/20 shortlist ids resolve live unrun; pending/ empty; journal pointers 2304=1, 2305=1, 2306=0;
-  four forbidden opening greps 0 hits; build_research_map.py, test_research_map.cjs, check_artifact_budget.py pass.
-  sources 0, information items 0, ideas 0. No source read: the continuation named notes/gather/GATHER_2308.md,
-  which does not exist (the note is LEDGER_2308.md), and its reading-until-110-minutes instruction conflicts
-  with the task body, a ledger step with no reading floor that ends when the five stages are done.
+rows changed status: 9 (I2305-3, I2305-4, I2306-SYN, I2304-2, -3, -6, -9 struck; I2304-10 merged into I2304-1)
+rows kept live in the 2305 section: 3 of 5
+rows in the 2304 section: 5 kept + 1 merged + 4 struck = 10
+shortlist rows: 20 live, all resolving to unrun rows in notes/IDEAS.md
+pending files: 1 (step2307_IDEAS_ROWS.md, step 2307 has no result entry; listed, not folded)
