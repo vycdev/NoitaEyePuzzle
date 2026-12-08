@@ -6,7 +6,7 @@ eyes. Timings by `date -u`: step began **2026-12-08 17:04 UTC** (orchestrator
 clock); first session 17:05:09 → 17:20; this continuation session started
 **17:23:11**, re-fetched the bodies at 17:24:50, re-read the two Lymm wiki pages
 at **17:39**, and closed at **17:48**; a third session opened **17:50:31** and
-closed at **18:06** without fetching any body. Step wall clock **62 minutes**,
+closed at **18:02** without fetching any body. Step wall clock **58 minutes**,
 inside the two-hour limit. Reading stopped because no body left in the task's
 allowlist carries either menu (see the continuation sections), and the lane's
 next delta sweep is not due until 2026-12-11 06:58 UTC.
