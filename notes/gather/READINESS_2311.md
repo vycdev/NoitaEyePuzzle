@@ -1,0 +1,109 @@
+# Readiness audit: does the record hold what each docketed test names?
+
+Lane 2, step 2311. Clock read with `date -u` at **2026-12-08 11:54:47 UTC**; the two-hour limit ends
+13:54:47 UTC. Record audit only, in the family of 2307 and 2310: the docket is the authority for the
+id list, nothing was re-ranked, no test was run, no formula evaluated, no count taken on the eyes, no
+network request, no image read. Receipts: `results/gather_2311_20261208/`.
+
+## Answer
+
+**Thirty of the 38 runnable tests are fully ready; seven are one input short; one is blocked; the two
+image-blocked tests are separate.** Sitting 1 could start today, and so could sitting 6 (one test,
+the corpus/plant recount); every other sitting is short of at least one named input. The seven short
+tests all fail on a figure that exists in the record only as a quote of an outside page — the
+published duplicated-code densities (row 2), the "missing 42" trigrams (7), the two full-coverage
+cells (8), the binned East/West ladder (20), the Waite sentence's text (23), the Korean ASCII string
+(26) and the Finnish/English doubles rates (34). The one blocked test is `I2288-7`, whose input is an
+independent read of a single East 3 cell: an image or a second transcript. The two image-blocked
+tests are `I2274-20` and `I2270-4`.
+
+## Method
+
+1. **Inventory.** `inputs.tsv` transcribes the docket's `inputs` field verbatim for all 40 rows, with
+   each test's sitting from `passes.tsv` and its docket status. The two image-blocked ids are kept in
+   the table and flagged by their status, not dropped.
+2. **Resolve.** Each input was matched to a committed path and row id: the nine-body transcription
+   (`data/raw/ngraham_trigrams.csv`, `data/derived/trigrams.csv`), the 18-window receipt
+   (`results/fixsize_2041_20261128/STAGE0.json`, `results/windowimply_2013_20261128/STAGE0.json`),
+   the per-body gap table (`results/retspec_1248_20261110/GAPS.csv`), `notes/EYE_FACTS.md`, the
+   gather rows and the two committed corpora. Acceptance rule used throughout: **held** means the
+   bytes are in this checkout and a sitting can read the input without a fetch, an image or a new
+   measurement (indexing or counting the committed transcription is a pass step, not a missing
+   input); **held as a quote only** means the input exists only as a figure or claim copied from an
+   outside page, with the quoting row named; **needs the eyes or an image** means a cell read from a
+   photograph, a second transcript or the native bitmap.
+3. **Controls.** Both pre-declared controls pass. `I2294-2` resolves **held** at
+   `notes/gather/GATHER_2294.md` row `F2294-8` (the six shared openings carry `5, 49` at positions
+   2–3), and the transcription itself carries those cells at columns 3–4. `I2237-9` resolves **held**
+   at `results/retspec_1248_20261110/GAPS.csv` (the per-body equal-label distance table) and
+   `notes/EYE_FACTS.md` 37–39, the accepted lag-count rows (bands 14/70/119/191, first returns
+   14/82/182/320, G2/G3/G4=5/9/24). Five resolved rows were then re-read against the files and agree
+   (`audit.tsv`).
+4. **Readiness.** `readiness.tsv` gives, per test, id, sitting, input, path, row id, status and — for
+   the non-held rows — the cheapest named way to obtain the input. `sittings_ready.tsv` gives the six
+   sittings. Reconciliation: **30 held + 7 one input short + 1 blocked = 38**, and the 40-row table
+   carries 40 distinct ids once each, with `I2274-20` and `I2270-4` listed separately as image-blocked.
+5. **Audit.** Every path in `readiness.tsv` exists at commit `590cb5d84`; every quoted row id greps
+   verbatim; 40/40 ids covered; the five spot checks in `audit.tsv` match.
+
+## The short and blocked inputs, with their rows
+
+| row | id | input | where the record stops | cheapest named way |
+|---|---|---|---|---|
+| 2 | I2240-12 | the published density figures | quoted only, `GATHER_2240.md` F2240-29 (0.28 and 0.0034 pairs per symbol) | keep the quote labelled, or read S2240-19 later; the row prices 20 min of arithmetic |
+| 7 | I2258-1 | the 42 excluded shapes | quoted only, `GATHER_2258.md` background (b) ("the missing 42") | recompute absent trigrams from the committed transcription; read Chris Mzz's document later |
+| 8 | I2251-4 | the two full-coverage disjoint cells | quoted only, `GATHER_2251.md` F2251-19 | read the CptButtocks/NoitaEyes cell map (S2251-8) later, or rebuild the row-pair-8 map |
+| 20 | I2251-2 | the published binned table | quoted only, `GATHER_2251.md` F2251-20 | recompute the ladder from the transcription with F2251-20's bins, or read S2251-8 later |
+| 23 | I2288-9 | the Waite sentence | shape quoted only, `GATHER_2288.md` F2288-34 / S2288-37; the text is not printed | read S2288-37 (6,057 B) or the Hermetic volumes later |
+| 26 | I2248-1 | the Korean ASCII string | quoted verbatim, `GATHER_2248.md` F2248-3 | the quote is complete, so the comparison can run with it labelled a quote; otherwise read the Korean post later |
+| 34 | I2247-8 | the Finnish and English rates | quoted only, `GATHER_2247.md` F2247-26 (8.381% of 88,871,176 bigrams) | read S2247-14's bigram file later, or recompute doubles from the committed Kalevala |
+| 11 | I2288-7 | an independent read of the East 3 cell | the candidate values are quoted (F2288-25: 20/45/80); the read itself does not exist | photograph, second transcript or native bitmap — the row already marks this blocked in gathering mode |
+
+Nothing is `missing`: every input either sits in a committed file or is a named outside figure whose
+quoting row is on the record. That is itself the result: the docket's inputs are almost all local
+data, and the gaps are seven outside figures plus three cell reads.
+
+## Two record facts the audit turned up
+
+- **The 246-pair table is not a table file.** `I2242-7`, `I2237-4`, `I2281-5`, `I2281-11` and
+  `I2281-13` all name it; the record holds its 18-window coordinate list, the count 246 and the 30
+  removed occurrences in `STAGE0.json`, not a pair-level tsv. A sitting must reconstruct the pairs
+  (windows minus removals) before counting — a two-file step, not a missing input. The same applies
+  to the histogram (`I2237-11`), the label counts by body (`I2295-3`) and the successors
+  (`I2301-9`): the cells are committed, the summary table is not, and a pass must count it.
+- **The canonical 1,027 framing is a convention, not a file.** The committed transcription carries
+  each body with one extra leading symbol (99, 103, 118, 102, 137, 124, 119, 120, 114), and the
+  record's 1,027-character framing drops one per body (`GATHER_2258.md` F2258-9 records the
+  one-per-panel difference). Any sitting reading "the nine bodies' label stream" must apply that drop
+  first; it is stated on the record but not materialised as a stream file.
+
+## Sittings
+
+`S1` is fully ready (6/6) at its printed about 4.5 h; `S6` is fully ready (1/1) at 2–3 h. `S2` is
+3 held / 2 short at about 2.8 h; `S3` is 4 held / 1 short / 1 blocked at about 2.6 h; `S4` is
+0 held / 1 short at 15 min; `S5` is 1 held / 1 image-blocked at about 1.4 h. No sitting row prints a
+rate, only a summed cost, so no rate is quoted or computed. One docket inconsistency is recorded, not
+repaired: sitting 1's test list is six, not five, because it includes `I2234-1` (docket row 31), so
+the six sittings cover 21 tests although the note says the top twenty.
+
+## Limit
+
+No docketed test was run and nothing was read off the eyes. The statuses are statements about what
+the committed record holds at commit `590cb5d84`; a sitting may still be longer than its printed cost
+if the reconstruction steps above are slower than they look. **0 sources, 0 information items, 0
+ideas.**
+
+## Five-line summary
+
+1. **What was done:** checked, for all 40 docketed tests, whether the record in this clone actually
+   holds each input they name, and wrote a readiness table and a six-sitting sheet.
+2. **The result:** 30 of the 38 runnable tests are ready, seven are one input short and one is
+   blocked; the two image-blocked tests are listed separately.
+3. **What is short:** seven inputs exist only as figures quoted from outside pages (published
+   duplicated-code densities, the "missing 42" trigrams, the two full-coverage cells, the binned
+   East/West ladder, the Waite sentence, the Korean ASCII string, the Finnish doubles rate) and one
+   test needs a fresh cell read from an image or a second transcript.
+4. **What can start:** sitting 1 is fully ready today (six tests, about 4.5 h) and sitting 6 is fully
+   ready (one corpus recount, 2–3 h); the other sittings each wait on at least one quoted figure.
+5. **What comes next:** the owner's choice of sitting; sitting 1 is the only multi-test sitting that
+   needs no fetch, image or owner decision, and the cheapest single entry remains `I2294-2` at 10 min.
