@@ -61,13 +61,16 @@ family tests as a premise rather than as evidence**: `FACT45` refutes shared sta
 all 729 adjacent pairs cannot map to disjoint images while the eyes share 59 cross-clock glyphs,
 `FACT168` forces a physical space displacement at adjacent clocks, and `FACT169` counts space
 schedules only under "no adjacent spaces". That is the opposite of C1's use of the rule as a
-discriminating test, and it is a cleaner statement of the same disagreement.
+discriminating test, and it is a cleaner statement of the same disagreement. A last find from the
+same widened screen: the record's own combinatorics source carries a closed form for the zero-double
+null (`F2237-36`, the probability that a random i.i.d. word is Smirnov) and no row uses it, so the
+null side of C1 has five currencies rather than four.
 
 ## Five-line summary
 
 1. **What was done:** screened the Information and Ideas tables of `GATHER_2161`–`GATHER_2302` plus
    `EYE_FACTS`, `IDEAS` and `DEV_STATEMENTS`, twice with widened synonyms, then `EYE_FACTS` again fact
-   by fact in a third session; 146 accepted rows name the property and merge into thirty claims.
+   by fact in a third session; 149 accepted rows name the property and merge into thirty claims.
 2. **The rule:** it is observed once (`fact 2`) and read four ways (adjacent, distance-two, window,
    per-line); its null is calibrated in four incompatible currencies (11.58% English, 0.087%
    Finnish, community p≈2.0e-4 on trigrams, 0.65/0.21 on the ladder models), its cost is quoted in
@@ -105,7 +108,7 @@ earlier pass had taken it at second hand through gather quotations, and found te
 the property needed and no row carried: the primary double count (`FACT79`), the bank price
 (`FACT80`), the flatness measurement and its practice interval (`FACT66`), the row layout (`FACT98`),
 the crib pair bound (`FACT132`), and five later facts that assume the rule inside a larger exclusion
-(`FACT45`, `FACT46`, `FACT164`, `FACT168`, `FACT169`). The final set is **146 rows** (67 no-repeat,
+(`FACT45`, `FACT46`, `FACT164`, `FACT168`, `FACT169`). The final set is **149 rows** (70 no-repeat,
 61 labels, 13 both, 5 neither-adjacent-but-cited for lineage or read order), listed with verdicts in
 `source_rows.tsv`. It is thin *in evidence*: only about twenty-five of the 146 report a measurement of
 the eyes; the rest are definitions, nulls, provenance, premises or ideas.
@@ -121,7 +124,7 @@ requests, and it has none for trigram or orientation). Everything the record hol
 |---|---|---|
 | M1 | The rule itself: no label equals its immediate predecessor | fact2, F2205-20, F2251-16, F2298-33, F2245-55, I2211-2, I2234-1 |
 | M2 | The unit is contested: trigram (community) vs glyph (ours); a 2021 comment says pairing repeated and trigrams did not | F2245-19, F2245-69, F2245-55, F2205-20, fact2, F2215-77 |
-| M3 | The null calibration in four currencies: 11.58% EN / 0.087% FI by simulation; .0573064 exact EN; 0.65/0.21 ladder models; ≥12.3 under the plug-in histogram; Finnish doubles 8.381% of bigrams; a soft filter at retention .18 leaves 0.66–0.68% elsewhere | F2291-29, fact26, F2247-26, I2247-8, I2291-8, I2237-11, F2229-40, F2289-10 |
+| M3 | The null calibration in four currencies: 11.58% EN / 0.087% FI by simulation; .0573064 exact EN; 0.65/0.21 ladder models; ≥12.3 under the plug-in histogram; Finnish doubles 8.381% of bigrams; a soft filter at retention .18 leaves 0.66–0.68% elsewhere; plus a closed-form asymptotic (≈ C·ρ^−n) that exists in the record's own source and is never used | F2291-29, fact26, F2247-26, I2247-8, I2291-8, I2237-11, F2229-40, F2289-10, F2237-36, F2237-28, F2237-35 |
 | M4 | Scope, adjacent only: an immediate ban gives a lag-two *excess*, so a deficit needs a second layer | I2289-1, I2298-4, fact27, I2237-9 |
 | M5 | Scope, distance two: a universal two-move stay-away is impossible (positive gap-2 returns) | fact27, I2289-1, I2237-9 |
 | M6 | Scope, window: a hard floor below the window, then chance (Z340, window 17); a soft filter predicts a residual instead of zero | I2295-4, F2298-34, F2298-50, F2289-10 |
@@ -381,7 +384,7 @@ quotes (for example `F2291-29` quotes a 2026-11-23 report).
 
 ## Counts and limits of this note
 
-146 rows screened and merged into 30 claims; 16 contradictions; 17 limits; 32 tests ranked; 7 new
+149 rows screened and merged into 30 claims; 16 contradictions; 17 limits; 32 tests ranked; 7 new
 ideas; 0 sources and 0 information items credited (synthesis step). The screen covers the Information
 and Ideas tables of the gather notes, not their stage prose, so a claim stated only in a Stage
 section and not promoted to a row would be missed; the sibling 2303 synthesis made the same choice.

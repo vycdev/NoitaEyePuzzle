@@ -2,7 +2,7 @@
 
 Synthesis only; nothing was run. Full note: `notes/gather/SYNTHESIS_norepeat_labels.md`; receipts:
 `results/gather_2304_20261208/`. Counts: **0 new sources, 0 new information items** (synthesis step);
-146 accepted rows screened and merged into 30 claims; 7 new rows below, each reasoned from two
+149 accepted rows screened and merged into 30 claims; 7 new rows below, each reasoned from two
 accepted rows and checked against `notes/IDEAS.md` by its key noun. No readable text appeared.
 
 **Summary (two sentences, plain English).** I re-read everything the record already holds about the
