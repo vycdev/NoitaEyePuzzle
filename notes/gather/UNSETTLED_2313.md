@@ -7,7 +7,8 @@ code, evaluated no statistic and no formula, recomputed no count, and did no ari
 the window lengths or the panel counts. Read: `results/gather_2307_20261208/unsettled.tsv` and
 `docket.tsv` and `dedupe_map.tsv`, the three syntheses and their receipts, `AUDIT_2306_counts.md`,
 `SPEC_2309_twoclass.md` (pointer only), `notes/EYE_FACTS.md`, the named rows at their own gather
-notes and ranking receipts, and the journal's 2302, 2306 and 2309 result entries. Did not read or
+notes and ranking receipts, and the journal's 2302, 2303, 2304, 2305, 2306 and 2309 result
+entries (2303–2305 added in the fourth session; see the continuation reading log). Did not read or
 cite `READINESS_2311.md`, lane 1's 2312 note or receipts, or `LEDGER_2312.md`; those steps have no
 result entry. No network, no new body, no image, no Eye input. Receipts:
 `results/gather_2313_20261208/` (`unsettled_audit.tsv`, `proposed_tests.tsv`, `docket_overlap.tsv`).
@@ -263,6 +264,37 @@ sheet's line says it says. One addition and no change of substance: accepted fac
 step 2116) answers T6's question only inside a seven-order menu, so it is now recorded as a fifth
 overlap in `docket_overlap.tsv` and named in the T6 bullet and the overlap paragraph; no category,
 test, cost or count changed. Counts stay **0 sources, 0 information items, 0 idea rows**.
+
+### Continuation reading log (same step, fourth session)
+
+Clock at resumption: 2026-12-08 13:57 UTC. The earlier sessions named every source they used
+except the three journal result entries for the merges this sheet classifies against, so this
+session read those, and the lane's not-yet-visited list, and found nothing that changes a
+category, test or cost.
+
+- **Sources.** `~/eyeloop/RESEARCH_STATE.md` (13:52 UTC) and the journal's `## Iteration 2303
+  result`, `## Iteration 2304 result` and `## Iteration 2305 result`. The state file's "Not yet
+  visited" section is empty for this lane: all three territories are read out, no outside corner
+  remains on a named property, and lane 3's next delta sweep is not due before 2026-12-11 06:58
+  UTC. So the continuation's order-2 list holds nothing unread, order 3 ("references met so far")
+  is the record already screened, and no sitting was padded to fill a clock.
+- **Information.** (i) The 2303 entry states the two-class split rests on the 246 pairs being
+  copies, with about 22 of them expected false at the parent detector's quoted precision; the
+  2309 specification inherits that caveat and the M15/L6 pointer is unchanged. It also records
+  that the 2303 note's 173-row count is 171 accepted plus 2 struck (`I2300-4`, `I2301-10`), which
+  2306 repaired; our seventeen cite neither row. (ii) The 2304 entry confirms that the six
+  contradictions with no named test are exactly C5, C6, C9, C11, C12 and C16 — rows 1–6 here —
+  and that five of its ten ideas stand, none tested. (iii) The 2305 entry records the head's two
+  incompatible readings (fixed entry versus pooled text) and keeps `I2292-1a` and `I2292-6` live
+  at 60 min, which is the 2305-L6 category (a) pointer; `I2305-1` prices the same head census.
+- **Ideas.** None admitted. These are re-reads of the record, not two accepted rows forcing a new
+  prediction about the glyphs, so the counts stay **0 sources, 0 information items, 0 idea rows**.
+
+Re-ran the sheet's own checks on the committed receipts: the entry/kind/source-row/why cells
+`diff` clean against `results/gather_2307_20261208/unsettled.tsv` (17 of 17); the seventeen
+one-hit phrases still grep exactly once each in that file; the category tally is 6 (a), 2 (b),
+5 (c), 4 (d); both `L6` keys are present and distinct (`2303-L6-M15`, `2305-L6`); and every file
+named above as an input or pointer exists.
 
 ## Limits
 
