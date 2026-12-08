@@ -70,3 +70,12 @@ move is to run this same short delta again when new material exists, not to open
 the earlier session of this step. `notes/pending/step2294_IDEAS_ROWS.md` is **not** folded (2294 has no journal
 entry). `notes/pending/step2295_IDEAS_ROWS.md` is **not** folded either: `~/eyeloop/RESEARCH_STATE.md` still lists
 2295's and 2296's pending files as staying "until their steps are reviewed", and lane 2 may still be appending to it.
+
+## Continuation 4 (03:22–03:33 UTC)
+
+**Still none.** The fourth session read the two games' own hub indexes for the window: the Noita hub's 15 visible
+threads include exactly two posts after the cut ("nazi game", 01:40 UTC, 16 posts; a one-line mod-preference thread,
+01:48), both troll bait or preference with no eye, glyph, cipher, secret or puzzle line; the ESA hub's newest last
+post is 2026-12-05; `noita.wiki.gg` recorded zero edits in the window; and the Noita announcement comment route,
+retried through `/eventcomments/<gid>/`, 302s to the bare root, confirming the earlier refusal rather than opening it.
+Nothing here predicts a property of the published glyphs, so no row enters the ledger.

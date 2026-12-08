@@ -26,8 +26,9 @@ reply at all), the studio's and the maker's other Reddit accounts with their upd
 GOG changelog, which stops in April 2021, the blog's three-emoji reaction tally (eight anonymous taps on the port
 post, and the "one comment" an earlier step saw is one of them), the maker's itch shelf, which has no stations-game
 page at all, the second maker's dead personal domain, the 2026 item that turns out to be a fan-made Android port, and
-the official site's missing statement pages, whose account heads were still unchanged six and a half hours after the
-cut — and they are silent on the same points. So the record gains no maker-side
+the official site's missing statement pages, whose account heads were still unchanged eight and a half hours after the
+cut, with neither game's forum gaining a thread about the panels in that window and the community wiki holding no edit
+at all — and they are silent on the same points. So the record gains no maker-side
 statement about the first glyph (label 66), its splits, the 83-label set or the East/West sets, nothing readable
 appeared, and the next useful step in this lane is to run this same short delta again once new material exists rather
 than open a new field here.
