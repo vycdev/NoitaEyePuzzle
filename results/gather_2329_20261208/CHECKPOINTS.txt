@@ -142,3 +142,87 @@ print them as the layer reads and bracket the repair in the note.
 | S2329-19 | 7 | 7 found ("inu- tiles", "seoMid", "mèrûe" kept as the layer reads) |
 | S2329-20 | 4 | 4 found after the space-before-comma map |
 | S2329-21 | 14 | 14 found; the sentence around "attergato IL" is split by interleaved table columns, so the note quotes it with ellipses and says so |
+
+## E. Third sitting (same step, same day, new session)
+
+Every time below is `date -u` output copied from the terminal, in order.
+
+| When | `date -u` | What it marks |
+| --- | --- | --- |
+| 18 | 2026-12-08 22:20:34 | resume; `git log -3`, then the two earlier sittings' note and receipts re-read; no body re-read |
+| 19 | 2026-12-08 22:22:00 | Internet Archive title queries (French and Italian crypto titles) finished |
+| 20 | 2026-12-08 22:30:08 | Bellaso 1564 opened and recognised as the item already held at step 2143; Trithemius 1561 and Vesin 1857 text layers saved |
+| 21 | 2026-12-08 22:32:39 | clock check between bodies (before the Verbum volume and the Treccani checks) |
+| 22 | 2026-12-08 22:33:13 | Bigarrures 1640 saved; Simonetta/Perret 1883 read |
+| 23 | 2026-12-08 22:34:03 | clock check before the Mas Latrie classification |
+| 24 | 2026-12-08 22:37:20 | note edited (header, sources, ) — first writing pass |
+| 25 | 2026-12-08 22:40:23 | quote verification pass 1 (22 fragments, 7 misses from OCR) |
+| 26 | 2026-12-08 22:41:49 | quote verification pass 2 after repairs (2 misses, both spacing) |
+| 27 | (final reading below) | last reading, immediately before the final message |
+
+The sitting ran from 22:20:34 to the last reading above at the wall clock. The three sittings together are the
+step's measured reading time; the arithmetic is stated in the note header and the final message, and no time in
+either comes from `ls`.
+
+### Fetches, third sitting
+
+Kept only inside the ignored `generated/g2329b/`; all deleted after the commit. Nothing kept: no later step is
+named in the note.
+
+| Body | URL | Bytes | Type |
+| --- | --- | --- | --- |
+| S2329-22 | archive.org `polygraphieetvni00trit_djvu.txt` | 719,314 | text (French, 1561) |
+| S2329-23 | archive.org `lacryptographie00vesigoog_djvu.txt` | 261,169 | text (French, 1857) |
+| put down | archive.org `ilveromododiscri00bell_djvu.txt` | 33,204 | text (held at 2143) |
+| put down | archive.org `BSG_BR43743_djvu.txt` | 127,931 | text (Delastelle 1893) |
+| put down | archive.org `bub_gb_dtncwrQyse8C_djvu.txt` | 1,180,298 | text (Tabourot 1640) |
+| put down | Gutenberg `pg28227.txt` (Perret 1883) | 47,614 | text |
+| put down | archive.org `dictionnairedep00latrgoog_djvu.txt` | 4,486,542 | text (Mas Latrie 1854) |
+| put down | archive.org `La crittografia_djvu.txt` | 282,164 | text (Salvador) |
+| put down | `dovier_supe_2016_lez1.pdf` + pypdf text | 25,975,252 | pdf (91 slides, 35,616 chars of text) |
+| put down | archive.org Lucrezia Borgia article `_djvu.txt` | 12,285 | text |
+| screened | `Verbum_2016_17_1-2_.pdf` (296 pp.) | 18,690,547 | pdf; ToC read only, contains only the Somogyi article already read |
+| screened | Treccani « Cifra » page | 177,611 | html; numerals only (Nallino), out of scope |
+| screened | Treccani « Steganografia » page | 86,921 | html; body not served (shell) |
+
+Route negatives, third sitting (each dated by the attempt): `ia-fts.archive.org/api/v1/search/hits` — connection
+refused, code 000; `scholar.archive.org/search` — JavaScript bot wall, 4,428 B; `googleapis.com/books/v1` — HTTP
+429 quota exceeded; `journals.openedition.org/extremeorient/92` — Anubis 5,196 B shell; `crittologia.eu/sitemap.xml`
+— 404; `crittologia.eu/critto/` index — 200 with 0 bytes; eight guessed article slugs on the same site — 404;
+`archive.org` metadata and title queries for Italian cipher manuals returned only Bellaso (held), Zanotti and
+Sacco (already read), the music libretto *La cifra*, and modern books; OpenAIRE API for "cifrario nomenclatore"
+returned one Spanish item (held).
+
+### Quote verification, third sitting
+
+Normalisation: whitespace collapsed; U+2019 mapped to `'`; **spaces before `, ; . :` removed** (this text layer
+prints them, and the note does not); line-break hyphens **kept** as the layer prints them. Layer readings are
+bracketed in the note, never silently repaired.
+
+| Source | Fragments | Result |
+| --- | --- | --- |
+| S2329-22 | 8 | 8 found: `&C alphabets`, `note numeralerpour` (page header inside the phrase), `d'vn feul nom- bre`, `mef me diêlioru`, `poin<ft`, `ffifpicionfoit`, `quipourroit,`, `ce- lle progreftion` |
+| S2329-23 | 3 | 3 found: the counting rule, `jemsvanuro z t i`, `gcpbdfhqlxky` |
+| Bellaso (held) | 2 | 2 found |
+| Tabourot | 6 | 6 found after the space-before-comma map: `Jes cinq voyelles`, `11 faut mettre ync diftinâjpnen`, `Autre- ment`, `lignifiera A`, `félon que les lettres vont d'ordre`, `quelqu'yne` |
+| Delastelle 1893 | 1 | 1 found |
+| Simonetta/Perret | 2 | 2 found |
+| Trithemius cover-text rule | 1 | 1 found (`feule diârion`, `mef- me narration`) |
+
+Two fragments were rewritten during verification because the note first gave modern spellings where the layer
+prints OCR forms (`seule` for `feule`, `vne` for `yne`); the note now prints the layer's forms with bracketed
+readings.
+
+### G. Closing notes, third sitting
+
+- **Final clock reading:** 2026-12-08 22:47:43 UTC (`date -u`). Third sitting 22:20:34 → 22:47:43 = about 27
+  minutes; step total about 71 minutes (30 + 14 + 27). The 110-minute mark was not reached. The reason recorded
+  in the note is coverage: every named place is read or dated, the reachable public text for this exact question
+  is exhausted, and further reading in the two new bodies returned table OCR.
+- **Control (a), post hoc.** The control passed at the start (`grep` over `notes/` found no file). It is no
+  longer a meaningful grep, for two self-referential reasons: the note itself prints the control's search string,
+  and the Simonetta/Perret body used for one reader-side rule was printed in that journal (t. LI, 1890, as its
+  closing line states). That body is a deciphering manual, not chancery or register practice, and it is used only
+  for the rule that a doubled sign points at a doubled consonant. No chancery material is read from it.
+- **What was kept on disk:** nothing. The whole `generated/g2329b/` tree was deleted after the commit, and no
+  later step is named that would need it.

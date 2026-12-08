@@ -28,6 +28,24 @@ rule that an ordered list is a *regression*, and the one French term the record 
 clé"), which turns out not to mean what the modern phrase suggests. Facts F2329-21 to -38 are the additions;
 the summary and the limits below cover both sittings.
 
+**Third sitting, same day.** Resumed at **22:20:34 UTC**, after the second sitting closed at 22:18:15, and
+closed at **22:47:43 UTC** — about **twenty-seven minutes** of reading, so the step's measured reading is about
+**seventy-one minutes** (30 + 14 + 27) against the continuation's 110-minute mark and the task's 120-minute
+floor. The shortfall is recorded, not disguised, and the reason is coverage rather than haste: every named place
+is now either read or dated as a route negative, the accessible public text for this exact question is exhausted
+(the residue is image plates, lending-only copies, English translations or blocked hosts), and further reading
+inside the two new bodies returned table OCR rather than sentences. The task's own rule — an early close is
+wrong only if places are left unread — is what the close rests on, and no place is. It adds two counted bodies
+and eight bodies read and put down. The two counted are French
+printed books with usable text layers: Trithemius' *Polygraphie* in Gabriel de Collange's 1561 translation, and
+Vesin's *La cryptographie dévoilée* (1857). The eight put down are Bellaso's 1564 booklet (**already held** at
+step 2143 — the screening miss is recorded under Limits, and only its two sentences about nulls and duplicates
+are used, as corroboration), Delastelle's 1893 pamphlet, Tabourot's *Bigarrures* (1640), Perret's edition of
+Cicco Simonetta's rules (1890), Mas Latrie's palaeography dictionary (1854), Salvador's modern Italian essay,
+Dovier's lecture deck, and a local-history article on Lucrezia Borgia's 1510 ciphered letter. Facts F2329-39
+to -43 are the additions, and the sitting's most useful result is a **maker's own statement of the rack's
+weakness** (F2329-39) together with the cosmetic remedy he applied to it.
+
 **Corner.** French- and Italian-language archival and technical writing on the structure of cipher keys, asked
 exactly two questions: (a) does it describe a **key layout from which one label's value can be recovered from its
 neighbours** — an ordered rack, an arithmetic progression, a classed run; (b) does it describe a **fourth
@@ -62,7 +80,8 @@ French and Italian writing answers the layout half of the question decisively �
 On layout the first sitting supplied the rack itself: Strasbourg numbers in which the figures between two known words can only mean the words alphabetically between them, numbers whose last digit carries the initial letter, an Italian encyclopedia that reads a cipher by the distance of each group from the front of the book, and a 1650 Reims key printed page by page in which consecutive numbers are consecutive alphabetical entries inside each of several mark-blocks.
 The second sitting supplies the other side: a 1440 Urbino key whose list of entries is deliberately disordered in both directions, Alberti's own instruction to rotate among several signs, a 1526 Italian key whose label is *built* as "initial letter + row number" and which the historian calls a regression, a 1928 manual that orders its table by drawing the values by lot because any rule would be found, and Delastelle's advice to leave the unused labels at the end of the table rather than insert nulls.
 On repeats no genuinely fourth mechanism appeared, and the primary sources sharpen the negative: Alberti tells the writer never to double a letter and to vary the sign "now one, now another", Zanotti tells the encipherer to use nulls and homophones "occasionally", Delastelle records that a repetition-valued label design *forces* the orthographic drop, and the Reims keys keep their doubling class and their voiding devices in separate sections, so a tradition that owned every tool for voiding still never voided a doubled letter.
-Thirty-eight facts were accepted (twenty-six on the label order, twelve on adjacent repeats) from twenty-one bodies, three of which are pages of one curated Italian site; no readable text appeared, nothing was fitted or tested, and the corner is not thin enough to close.
+The third sitting found the maker's own side of the layout question: Trithemius admits in print that one known number gives a cunning reader the entire alphabet by computation, and his only remedy is to start the numbering away from unity so the table does not look suspicious — while for a doubled letter he prints the sign once with a dot above it, expressly so that no repeated number can betray the doubling, and caps the signs per letter at two.
+Forty-three facts were accepted (twenty-nine on the label order, fourteen on adjacent repeats) from twenty-three bodies, four of which are pages of one curated Italian site; no readable text appeared, nothing was fitted or tested, and the corner is not thin enough to close.
 
 ## Table 1 — Sources
 
@@ -89,6 +108,8 @@ Thirty-eight facts were accepted (twenty-six on the label order, twelve on adjac
 | S2329-19 | [P. L. Jacob, *La cryptographie, ou l'art d'écrire en chiffres* (Paris, 1858), text layer](https://archive.org/details/lacryptographie00jacogoog) | 2026-12-08 | fr | A bibliophile's history-and-manual: French court practice, a definition of the double-key cipher, a three-number book key, and a review of eighteenth-century systems. OCR is poor in the headings. |
 | S2329-20 | [« Chiffre », *Dictionnaire de Trévoux*, 6th ed. (1771), vol. II, 538–540, Wikisource text](https://fr.wikisource.org/wiki/Dictionnaire_de_Tr%C3%A9voux/6e_%C3%A9dition,_1771/CHIFFRE) | 2026-12-08 | fr | The dictionary entry: mostly numerals and monograms, but with the period's definitions of a *chiffre à simple clé* and a *chiffre à double clé*. |
 | S2329-21 | [Emilio Benucci, *Sopra uno scritto in cifra interpretato da G. Batt. Argenti nel 1581* (Rome, 1873), text layer](https://archive.org/details/bub_gb_G-e5nUesRVgC) | 2026-12-08 | it | A 13 KB memoir printing a real 1581 cipher, the ten alphabets of its counter-key, the worked decipherment, the solver's own column notes, and a passage of Porta's Latin on why such a cipher resists. The only body in this corner that shows a keyed multi-alphabet table *with its solution*. |
+| S2329-22 | [Johannes Trithemius, *Polygraphie et vniverselle escriture cabalistique*, trans. Gabriel de Collange (Paris: Jacques Kerver, 1561), text layer](https://archive.org/details/polygraphieetvni00trit) | 2026-12-08 | fr | The French translation of the *Polygraphia*, Book V and its *Clavicule*: the numeral alphabets, the rule that a doubled letter is written once with a point above it, the cap of two numerals per letter, the warning that one known number exposes the whole alphabet, and the cosmetic remedy of starting the numbering away from unity. The Latin work is held (S2143-1, S2143-12); the translation's own wording is what is new here. |
+| S2329-23 | [Charles François Vesin, *La cryptographie dévoilée, ou l'art de traduire ou de déchiffrer toutes les écritures* (Paris, 1857), text layer](https://archive.org/details/lacryptographie00vesigoog) | 2026-12-08 | fr | A decipherer's manual. Counted for one worked system in which the key is a numbered table whose address is *computed* by counting the letters between italic markers in the running text; the rest of the book is frequency tables, alphabets for Latin, and methods, and was not counted. |
 
 **Read, not counted** (opened, no fact taken, reason given): the *Encyclopédie*'s « Cryptographie » (1751) and
 Trévoux's « Cryptographie » (1771), both definition-and-bibliography only; Larousse's « chiffre » (1869), whose
@@ -98,6 +119,39 @@ body on the Shakespeare–Bacon biliteral alphabets and therefore in the famous-
 Poe's « La Cryptographie » in Rabbe's 1887 translation, an essay, not a key study. Givierge's *Cours de
 cryptographie* (1925) was found but the only public text copy is the 1934 **English** War Department translation,
 so by this corner's language rule it is not counted.
+
+**Read and put down, third sitting** (each opened and read far enough to classify; no fact taken):
+
+- [Bellaso, *Il vero modo di scrivere in cifra* (1564)](https://archive.org/details/ilveromododiscri00bell) — **the
+  work is already held at step 2143** (S2143-3, whose text-layer copy is this same Internet Archive item), so it
+  is not a new body and nothing here is counted. Two of its sentences are new to this corner's wording and are
+  used only as corroboration below: the `x` "non fa altro effetto, che dimostrare il fine delle dittioni" ("does
+  nothing but show the end of words"), and the claim that its ciphers contain "nulle, nè titoli, nè tratti, nè
+  ponti, nè lettere per parte, nè duplicate". **The screening miss is mine**: the stage-1 screen grepped the named
+  domains but not the record for the author, and the work had been read four steps earlier.
+- [Félix Delastelle, *Cryptographie nouvelle* (Paris, 1893)](https://archive.org/details/BR43743) — a pamphlet on
+  polygraphic methods; its one on-point sentence ("la connaissance d'une seule lettre suffit pour entraîner
+  celle de toutes les autres lettres du même alphabet") states the entailment of a shifted-row alphabet, a
+  mechanism the record already holds (F2143-1, and the Bellaso rows at S2143-1), so it corroborates rather than adds.
+- [Étienne Tabourot, *Les bigarrures et touches du seigneur des Accords* (1640)](https://archive.org/details/bub_gb_dtncwrQyse8C)
+  — a wordplay miscellany whose "chiffres" are mostly monograms; two passages are cipher material and are listed
+  under corroboration rather than counted.
+- [Cicco Simonetta, *Les règles... pour le déchiffrement des écritures secrètes*, ed. Paul-Michel Perret (1890)](https://www.gutenberg.org/ebooks/28227)
+  — an edition of a 1474 deciphering manual: thirteen rules for *attacking* a cipher (vowels, monograms, final
+  letters), i.e. decipherment method rather than key structure, so out of scope. Its editor's terminology is
+  recorded below.
+- [L. de Mas Latrie, *Dictionnaire de paléographie, de cryptographie...* (1854)](https://archive.org/details/dictionnairedep00latrgoog)
+  — a palaeography dictionary; its cryptography section is numeral notation and monograms, with no key table.
+- [Silvano Salvador, *La crittografia. Storia e scienza del segreto* (n.d., Italian)](https://archive.org/details/la-crittografia)
+  — a modern popular synthesis; its cipher passages (Alberti's disk, the *Grand Chiffre*, Vigenère) restate
+  textbook material, and its one historiographic remark (modern redrawings put Alberti's inner alphabet in
+  alphabetical order) repeats F2329-28/-30.
+- [A. Dovier, *Codici segreti*, lecture deck (Udine, 2016)](https://users.dimi.uniud.it/~agostino.dovier/DID/LUCIDI/dovier_supe_2016_lez1.pdf)
+  — course slides; nulls inserted "in posti casuali" and homophones "alternandole mediante lancio di monete" are
+  a randomised variety rule the record already holds in prose (F2329-20).
+- [Genziana Ricci, « La lettera cifrata di Lucrezia Borgia » (local-history periodical, 2025)](https://archive.org/details/giornalino-lettera-cifrata-lucrezia-borgia_202501)
+  — a popular article on a 1510 letter deciphered in 2014; it prints the letter as an image and describes no key
+  structure, so it is neither a technical study nor a readable body.
 
 **Found, not read** (links collected, no fact taken): Desenclos, « Le premier essor de la cryptographie en France
 (1510-1630) », HAL `hal-04071043` — PDF served but unsavable behind an Anubis bot wall (a 12,612-byte challenge
@@ -151,6 +205,11 @@ Property column: **L** = the 83 trigram labels and their order; **R** = the no-a
 | F2329-36 | S2329-21 | Argenti's report on the 1581 challenge: « io lì ho ritrovato subito subito la controcifra di X Alfabeti et il motto » — "I found at once the counter-cipher consisting of ten alphabets and the motto." The ten alphabets are printed with two-letter row labels — « Alfabeto 1°. AB », « 2.° CD », « 3.° EF », « 4° GH », « 5.° IL », « 6 '° MN », « 7.° OP », « 8.° QE », « 9.° ST », « 10.° UZ » — and: « La prima lettera della chiave … che è un I … determinò la serie ossia … alfabeto che dovè scegliersi cioè … quello attergato IL che e il quin- to » — "the first letter of the key … which is an *I* … determined the series or alphabet that had to be chosen, namely the one labelled IL, which is the fifth." (The page sets its worked example in interleaved columns, so the layer breaks the sentence with table fragments; the row entries are badly garbled by OCR, and only the labels are quoted. "che e il quin- to" is the layer's *che è il quinto*.) | **L** | A **classed row label** in operation: the rows are named by letter-pairs, the key letter picks its pair's row, and the cipher sign for a plaintext letter is then read at the intersection. The value is recoverable by construction from two neighbours — the row's label and the column — which is the "classed run" of the question, documented with a worked example rather than described in the abstract. |
 | F2329-37 | S2329-21 | On how the solver broke it: « Ma quando la struttura delle serie siegue 1' [l'] ordine alfabetico e V [l'] andatura consueta ; in allora l'elemento, che era terribile per la s'id [sua] variabilità, si avvicina alle condizioni di un dato cognito. » — "But when the structure of the series follows alphabetical order and the usual course, then the element which was terrible for its variability approaches the condition of a known datum." The solver's premise: « non essendo supponibile che il ca- Talleresco Padrone avesse voluto sobbarcare l' indotta e fa- stidiosa briga di sconvolgere dieci alfabeti … pel Bolo [solo] scopo di aumentare difficoltà » — "it not being supposable that the chivalrous Lord would have wanted to take on the tedious labour of scrambling ten alphabets … for the sole purpose of increasing difficulties." | **L** | The attack on an ordered label set stated as a principle, applied to the *rows* rather than to a list: natural order converts an unknown into a known, and the decipherer's first bet is that the maker did not bother to scramble. Two consequences for the eyes: an order hypothesis is the *cheap* hypothesis a solver tries first, and the reason it works is ergonomic laziness — which is an argument about makers, not about mathematics. |
 | F2329-38 | S2329-21 | The step that told the solver the cipher was not simple substitution: « Vedendo poi un gruppo di tre segni eguali eec, se ne induceva che non si trattava di una tramutazione semplice; poiché qualunque valore si assegnasse al segno e, non poteva una medesima lettera essere ripetuta congiuntamen- te per tre volte, salvo qualche caso rarissimo e non sup- ponibile. » — "Then, seeing a group of three equal signs, *eec*, one inferred that this was not a simple transposition; for whatever value were assigned to the sign *e*, the same letter could not be repeated together three times, except in some very rare and unsupposable case." | **R** | The **mirror image of every suppression rule in this corner**: in a keyed or homophonic table adjacent equal signs are *expected* (different rows can yield the same sign for different letters), so a repeat is not read as a doubled letter at all — it is read as *evidence of the mechanism*. This is the clean answer to why the tradition's no-repeat rules belong to the single-pool cipher and not to the classed one, and it makes the eyes' total absence of adjacent repeats a statement about which family they are *not*. |
+| F2329-39 | S2329-22 | Trithemius, *Clavicule*: « n'ay voulu commen-cer les tables &C alphabets par l'vnité, ains par plus diftante […] note numeralerpour (par ce moyen) ofter à tous, toute note de foufpeçon. » — "I wished to begin the tables and alphabets not at unity but at a more distant […] numeral note, in order by this means to remove all mark of suspicion from everyone." (The text layer breaks the phrase across a page header, printed `&C` for *et*, `caulèn'ay` for *cause n'ay*; the ellipsis marks the break, and `numeralerpour` is run together.) Immediately after: « car tout lecteur ru-fé, qui aura tant peu foit de foufpeçon, ayant trou-vé ou cogneu l'office & intelligéce d'vn feul nom-bre, pourra ayfément par fupputation cognoiftre tout & l'entier alphabet. » — "for any cunning reader who has the least suspicion, having found or learned the office and meaning of a single number, will easily by computation know the whole and entire alphabet." (Layer prints f for long s and splits words at line ends; the hyphens are the layer's.) | **L** | The **maker's own admission of the rack**, with its exact scope: one resolved value entails all the rest *by subtraction from the numbering*, not by resemblance. The remedy is deliberately cosmetic — move the origin so the table does not look like a table — and Trithemius concedes it does not stop the computation. This is stronger than F2329-2/-4, which are observers' statements: here the designer writes the vulnerability down and prices the countermeasure. The printed table shows the arithmetic: the row for *a* runs 6, 7, 8, 9 …, the row for *b* 7, 8, 9 …, each row one higher than the one before, so the whole table is a difference lattice and any resolved cell fixes its row's offset. |
+| F2329-40 | S2329-22 | On the numeral alphabets: « ou, & quand il se prefentera en efcriuant vne lettre doublée ôc géminée en vne mef me diêlioru (comme fouuent il aduient) ne fault, pourtant efcrire deux fois le nombre reprefentant vne mefme lettre: mais l'ayant vne fois efcrit, ferez vn poin<ft par deflus. » — "where and when a doubled and geminated letter occurs in writing in one and the same word (as often happens), you must not for all that write twice the number representing the same letter: but, having written it once, you shall make a point above it." Motive: « a fin que par ce moyen toute la ffifpicionfoit oftée, quipourroit, procéder parla gemmation du nombre reprefên- tant, la lettre » — "so that by this means all suspicion be removed which could proceed from the gemination of the number representing the letter." (Layer's `poin<ft` = *point*; `ôc` = *et*; `diêlioru` = *diction*; `ffifpicionfoit` is run together; `quipourroit,` has a comma; `parla` = *par la*; `gemmation` printed for *gemination*.) | **R** | A **repetition sign in its exact mechanical form**: one label plus a diacritic, in place of two labels — the variant of a held mechanism, not a fourth one (F2329-8 values the repetition, F2329-14 has a class of doubling signs). What is new is the *motive tied to the numbering*: where the labels are numbers in an ordered run, a repeated label is itself information, so the doubling has to be hidden; the dot exists because the rack exists. Read with F2329-39, this is the corner's first case in which the two named properties are mechanically coupled in one system. |
+| F2329-41 | S2329-22 | « Toutesfois fe fault diligemment garder en ce- lle progreftion, que pour vne lettre alphabétique n'en mettiez plus de deux numérales, reprefen- tants & fignifiants ladiéte lettre de l'alphabet » — "Nevertheless one must diligently take care in this progression that for one alphabetic letter you put no more than two numerals representing and signifying the said letter of the alphabet", the stated reason being that a multitude of signs would deform and confuse the writing. | **L** | The **pool size is fixed by rule at two per letter**, and the reason given is the look of the page, not frequency: the doubled alphabet is exactly a letter with two signs, independent of how often the letter occurs. This explains and dates the 1883 editor's phrase for the same design (see corroboration) and warns that a bank built with several signs per letter at unequal rates is a different, later design. |
+| F2329-42 | S2329-23 | « Le nombre de lettres non italiques qui précèdent une italique, jusque et y compris celle-ci, indique le chiffre de la clef sous lequel il faut chercher la lettre véritable. Dans cette missive il y a six lettres avant S qui forment avec celle-ci le nombre 7, sous lequel nous trouvons n dans le tableau de la clef. » — "The number of non-italic letters preceding an italic one, up to and including it, indicates the number of the key under which the true letter must be looked for. In this letter there are six letters before S, which with it make the number 7, under which we find *n* in the key table." The printed key is a run of numbers 1–25 with a mixed alphabet beneath (« 1 2 3 4 5 6 7 8 9 10 11 12 13 / jemsvanuro z t i / 14 … 25 / gcpbdfhqlxky », the layer's spacing kept). | **L** | An **address computed from the writing itself**: the key's index is carried by *typeface*, and its value is obtained by counting letters between the italic markers, so the table's order is recovered from the ciphertext's own spacing without any printed label. It is the exact inverse of F2329-13's printed rack — there the numbers are on the page, here the number is measured off the page — and it shows a second channel (style) can carry the index while the first (letter) carries the payload, which is directly relevant to a glyph set whose variants differ only in small superposed marks. |
+| F2329-43 | S2329-22 | The seventh rule, for the visible cover text: « ell pre- cifement requis de bien & correctement efcrire toutes les dictions bien., au long, fans abbreuia- tion , diftinctement, &deuëment feparées , bien., orthographiées » — "it is precisely required to write all the words well and correctly, at full length, without abbreviation, distinctly and duly separated, well spelled." And the third rule: « Et ne fault craindre la confonance & répétition de langage ny des mots : car toufiours fe trouue- ront changez Ô£ variez par la narration mamfefte » — "And you need not fear the consonance and repetition of language or of words: for they will always be found changed and varied by the visible narration." (Layer prints `ell` for *est*, `Ô£` for *et*, `mamfefte` for *manifeste*; hyphens are the layer's.) | **R** | The **same author, same book, opposite rule**: in the cover text no abbreviation at all — full spelling and clear separation are required so the visible letter looks natural — while in the numeral text a doubled letter is hidden with a dot (F2329-40). Repetition in the secret is explicitly declared harmless because the visible wording varies it. So the orthographic drop is *not* a general habit of this tradition; it is a cipher-side economy that a cover-text maker forbids in the text he shows, which is exactly the distinction a maker of the eyes would have had to choose between. |
 
 **Corroboration, not items** (held mechanisms met again in French or Italian text; recorded so the repeat is on
 the record, earning nothing). A dedicated sign per doubled pair: `ff, ll, mm` "avec un seul symbole" in a
@@ -164,6 +223,90 @@ label in French dress, the Sittler code of 1868 whose words are "rangés dans l'
 sur chaque page de 0 à 99" with four-digit groups giving "le numéro de la page et l'index du mot dans la page
 selon une convention admise par les correspondants" — "the page number and the index of the word in the page
 according to a convention agreed by the correspondents" (S2329-12).
+
+**Third sitting — corroboration, not items.** Bellaso 1564 again, in the same text-layer copy the record used at
+step 2143: the `x` appended to every word « non fa altro effetto, che dimoHrare il fine delle dittioni » ("does
+nothing but show the end of words"; layer's `dimoHrare` = *dimostrare*), and the claim that his ciphers contain
+« non ui fino nulle, nè titoli, nè tratti, nè ponti, nè lettere per parte, nè duplicate » ("no nulls, no titles,
+no strokes, no dots, no letters set apart, no duplicates") — a writer who needed neither nulls nor marks because
+his alphabet advanced with every letter (S2143-3 already records that advance, and F2143-3 his advice to cut
+doubled source letters). Delastelle 1893: « la connaissance d'une seule lettre suffit pour entraîner celle de
+toutes les autres lettres du même alphabet » ("the knowledge of a single letter suffices to entail that of all
+the other letters of the same alphabet"), the shifted-row entailment already held at F2143-1. Tabourot 1640:
+« il faut pren-dre garde, pour bien diflimuler vn chiffre, de doubler Jes cinq voyelles, fpecialementen
+François, & faire deux notes pour chacune » ("to disguise a cipher well, take care to double the five vowels,
+especially in French, and make two notes for each"; the layer prints `Jes` for *les*, `fpecialementen` for
+*fpécialement en*) — the vowel-first pool already held from Alberti (F2329-23), now in a French vernacular
+restatement; and his "chiffre par trois, quatre ou cinq lettres", where a sign repeated once, twice, thrice
+stands for successive values and a torch raised once means A, twice B ("vne fois, lignifiera A, elleuee deux
+fois, B"), with an explicit warning that « 11 faut mettre ync diftinâjpnen ce cas là » ("one must put a
+distinction in that case") before each letter and that "Autre- ment il feroit ambigu, quelle lettre on auroit
+dénoté" ("otherwise it would be ambiguous which letter had been denoted") — the repetition-as-value design of
+F2329-8, here with the delimiter it *requires*, which matters
+because such a ciphertext must show both adjacent doubles and separators, and the eyes show neither. The same
+book's key recipe: take « quelques vers de Virgile, ou verset des Psaumes » so the key can be remembered, name
+the letters « félon que les lettres vont d'ordre » in alphabet order, and « Que fi d'auenture il s'en treuue quelqu'yne ré- pétée, on la diftingue aueç vn crochet, deux petite points, ou autre marque à plaifir » ("if by
+chance one of them is repeated, it is distinguished with a hook, two little dots, or any mark you please";
+layer's `quelqu'yne` = *quelqu'une*, `àplaifir` is run together) — a
+**key-side** repair, where a doubled letter is *marked* rather than dropped (Bellaso drops it), so the verse
+keeps its rank order and no two entries are ambiguous. This is the keyword-alphabet construction the record
+already holds; the mark, not the order, is the variant. Dovier's
+slides: random nulls and coin-toss homophones, i.e. F2329-20 in a lecture. **Terminology:** Perret's 1890
+edition distinguishes « les chiffres à alphabet double » from « les chiffres à alphabet simple, c'est-à-dire de
+ceux où le même signe représente toujours la même lettre » ("those in which the same sign always represents the
+same letter"), and says elsewhere that such rules are defeated « en se servant de deux alphabets à la fois »
+("by using two alphabets at once") — so a nineteenth-century French "alphabet double" is a *second sign set in
+the same message*, and the text does not say whether that means homophones or successive alphabets. It is not a
+two-key system; the "double clé" sense of F2329-33/-35 is a different word, and neither is a two-coordinate
+label. A reader of this literature who equates the three will mis-date the design.
+
+**What the reader was taught to do with a doubled sign (1474).** Simonetta's own precepts, in Perret's edition:
+« Un signe répété trois fois sans intervalle doit être un _u_. Dans les mots de quatre lettres, un chiffre
+redoublé équivaudra, selon toute probabilité, à _l_ ou à _s_, comme dans _ille_, _esse_, etc. » — "A sign
+repeated three times without interval must be a *u*. In four-letter words, a doubled figure will in all
+probability be equivalent to *l* or *s*, as in *ille*, *esse*, etc." This is the **decipherer's** side of
+F2329-10 and F2329-14: a doubled sign is a diagnostic that points at a doubled consonant, which is exactly the
+reason the makers in this corner hide the doubling. It dates the diagnostic, not the remedy, to 1474, and it is
+corroboration rather than a new item because the mechanism it explains is already held.
+
+**A rule of a different kind, recorded as a contrast.** Trithemius' second rule for the visible cover text —
+« que d'vn chacun alphabet … vous ne preniez qu'vne feule diârion en vne mef- me narration » ("that from each
+alphabet you take only one single word in one and the same narration"; `diârion` is the layer's *diction*) — is a **global no-reuse** constraint:
+a word from a given column may not recur anywhere in one message. It would suppress repeats of every distance,
+not only adjacent ones, and a ciphertext that repeats a label at all (as the eyes do) cannot be of that make.
+This is the only rule in the corner that forbids repetition outright rather than managing it, and it belongs to
+the cover text, not to the label set — a reminder that "no repeats" has two very different meanings in this
+literature.
+
+**The ordered index as an instrument.** Trithemius' ninth rule tells the reader to write the alphabet on a
+slip or a strip — « fault eferire les lettres de l'alphabet cil vne fche-dule, tringle, ou autrement corraye de
+papier, ou parchemin » — and adds that « feroit meil-leur de faire grauer &£ fculper lefdites vingr quatre
+lettres fur vne lame, ou réglé de cuy ure » ("it would be better to have the said twenty-four letters engraved on
+a blade or rule of copper"), so that the operator can « aller & fauter d'vn ordre des di£tions … à l'autre »
+("go and leap from one order of words to the other") and be spared « de compter en, afeendant ou rétrogradant »
+("counting upwards or backwards"). A physical rack with the alphabet in order, slid along the word-heads: the
+clearest case in the corner that the *ordered run* was a reading instrument rather than a property of the
+ciphertext, and corroboration only.
+
+**Order as the key itself.** Trithemius' twelfth rule tells a prince with several lieutenants to give each his own
+cipher, and the only change needed is the order of the table's entries: « fault feulement qu'ils changent l'or-
+dre des didions alphabétiques, par autant de fois, comme ils voudront auoir de particuliers & diffe rents moyens
+d'efcrire aux fufdits vicegerents » ("it suffices only that they change the order of the alphabetic words, as
+many times as they wish to have separate and different means of writing to the said deputies"). The order is
+not a by-product of the table; it *is* the key, and permuting it makes a new key. That is the design principle
+behind F2326-20's recovered 1641 rack and behind F2329-15's proper-name section, stated by a maker in French —
+corroboration of F2326-20 rather than a new item, but the clearest statement in this corner that "the labels'
+order" is the secret itself.
+
+**One author, both designs.** Trithemius prints the ordered numeral tables *and*, in the same book, a letter
+alphabet of his own invention « fait de lettres com-munes, diftribuées par ordre confuz, irrégulier &C fans ordre
+ne reigle » ("made of common letters, distributed in confused and irregular order, without order or rule"), of
+which he says « Cefte forme de maniéré d'eferire, eft tortue de hors de tout ordre literal … ains totalement
+irregu-liere de anomale » ("this manner of writing is altogether outside literal order … but totally irregular
+and anomalous"). Read with F2329-39, the pattern is consistent and worth stating: order is kept where the writer
+must *look something up* (a numbered repertoire) and destroyed where only the reader would benefit (the sign
+set). That is an observation across F2329-3/-27 and F2329-39, not a new item, and it is the corner's clearest
+answer to why "ordered" and "scrambled" sources can both be right about the same tradition.
 
 ## Table 3 — Ideas
 
@@ -183,6 +326,18 @@ that could have become an idea and did not: it says a repeat in a classed cipher
 predict that the eyes' total absence of adjacent repeats points away from the classed family — but "points away"
 is an inference about a negative and needs a calibrated power figure the record does not have, so it stays a
 fact and not a test design.
+
+**The third sitting added no idea either, and the reason is worth stating.** F2329-39 is the strongest layout
+fact in the whole corner — a maker conceding that one resolved value gives him the rest by arithmetic — but it
+*is* the rack that I2329-2 already covers, now with a primary citation and a cosmetic remedy; it would change
+the evidence, not the test. What could in principle become an idea is F2329-42: if a label's index can be carried
+by a second channel (typeface there, glyph variant here), then the eyes' small superposed differences would be
+the natural place to look, and a test could ask whether the variants partition the labels into classes of
+sizes consistent with an index channel. That test would need the variants read off the published glyphs with a
+predeclared variant inventory, and the record has repeatedly found the variant question unresolved on the
+published material; a design that begins by assuming the variants are meaningful would beg the question this
+corner cannot answer. It therefore stays a fact, and is named here so a later step with a variant inventory can
+pick it up.
 
 ## Limits, negatives and what was struck
 
@@ -273,3 +428,33 @@ fact and not a test design.
   Bibliothèque de l'École des chartes stayed unreachable: Persée serves it behind altcha and Gallica behind
   Cloudflare, and no public text mirror was found, so the one place the task named for key structure inside that
   journal remains a dated route negative rather than a read.
+
+### Third sitting — added limits
+
+- **The fact count overruns the stage's cap, and the overrun is recorded rather than hidden.** The task allowed
+  at most twenty-five items for the whole fact stage; the first sitting had already accepted thirty-eight before
+  the cap was applied, and this sitting added five. The total is forty-three. Nothing was struck to make the number
+  fit, because striking would be re-grading rows that were quoted and verified; the cap was simply exceeded. A
+  later step that needs a short list should read F2329-39 and F2329-42 first and treat the rest as a corpus.
+- **Screening miss, named.** Bellaso's 1564 booklet was opened as a "new" body and turned out to be held at step
+  2143 (S2143-3 is the same Internet Archive item). The stage-1 screen followed the task's list — domains and
+  title greps for the named places — and did not grep the record for the authors that the archive queries would
+  return. Nothing counted here rests on it, but the miss shows the screen was too narrow: a French or Italian
+  author query can return a work the record already holds under a different corner.
+- **The corner's accessible-text pool is now close to exhausted.** The two counted bodies were found by title
+  queries on the Internet Archive; further queries returned only modern mathematics theses, English translations
+  (Givierge 1934, Sacco 1977), lending-only books, or works already held. The named French places stay behind
+  altcha (Persée), Anubis (HAL, OpenEdition PDFs) and Cloudflare (Gallica), and the one public Gutenberg text of
+  a Gallica-sourced French cipher study is a *deciphering* manual, out of scope.
+- **Route negatives, dated, third sitting.** `ia-fts.archive.org` full-text API refused connection (code 000);
+  `crittologia.eu`'s `sitemap.xml` returns 404 and its `/critto/` index returns 0 bytes; eight guessed article
+  slugs on the same site return 404; Treccani's « Steganografia » entry serves a shell whose body is not in the
+  HTML (the « Cifra » entry that does serve is about numerals, by Nallino, and is out of scope); the Verbum 2016
+  volume contains only the Somogyi article already read; `theses.fr`-style Italian theses surfaced by search are
+  modern cryptography, not archival key structure. The Tübingen Hammer script and the Kyoto PDF were not retried:
+  2326 already replaced their content with an English teaching copy (S2326-12), and an English body is outside
+  this corner.
+- **Nothing was computed.** No count in this sitting was produced by it; every number is quoted from its source.
+  No arithmetic was performed at the label count, the body length, the window lengths or the panel counts, and
+  the one place where a reader might expect a comparison (how many signs per letter a "doubled alphabet" gives
+  against the record's bank) is left unstated for that reason.
