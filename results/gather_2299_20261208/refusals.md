@@ -15,3 +15,14 @@ gamedev.place anonymous status search: zero statuses (held limitation, unchanged
 Not bypassed: Helsingin Sanomat paywall (held), Instagram, Facebook, Steam post history (all held).
 io-tech site search, 2026-12-08: 100 hits for 'noita', none of them the game (all the ordinary Finnish word).
 Mikrobitti, 2026-12-08: mikrobitti.fi 301-redirects to iltalehti.fi/bitti, so its archive is unaddressable.
+
+Continuation session, 2026-12-08:
+Yle, 05:12: /haku?q=, /haku/?query=noita&page=1, /api/search?query=noita&limit=20, /search?query=noita -> 404.
+Yle topic ids 18-265134 and 18-274059 -> children's-television topics (Sanapyramidi, Missä päin?), not the game.
+DuckDuckGo lite, 05:13: one site:yle.fi noita query answered (ten results: children's character, witch history,
+  archive pages; no game article); next four queries got a bot challenge, so only one query is claimed.
+Skrolli, 05:20: skrolli.fi/?s=noita -> one 2018 BBS-history article, ordinary word; no game body.
+Tamperelainen, 05:20: tamperelainen.fi/?s=noita -> 200 page, zero Noita hits.
+Konsolifin, 05:21: konsolifin.net/haku?q=noita -> 403.
+Nifflas, 05:35-05:40: nifflas.com does not resolve; nifflas.lp1.nl serves a login form and was not entered;
+  Bluesky archive 4,161 posts, oldest 2024-10-01 -> cannot hold the 2023-12-19 parent.

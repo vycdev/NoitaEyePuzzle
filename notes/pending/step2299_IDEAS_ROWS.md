@@ -2,7 +2,7 @@
 
 Written by lane 1, step 2299, 2026-12-08 UTC, for lane 1 to fold into `notes/IDEAS.md` (same lane, folded in the
 same step; this file is a receipt of the fold, not a hand-off to another lane). The full argument, the Stage 1
-screen and held list, the twenty source rows, the fourteen information rows and every dated refusal are in
+screen and held list, the thirty source rows, the twenty information rows and every dated refusal are in
 `notes/gather/GATHER_2299.md`; receipts are in `results/gather_2299_20261208/`.
 
 **Two-sentence summary for the ledger.** Twenty-two Finnish-language texts the record did not hold were read in
@@ -34,3 +34,9 @@ Three record corrections, entered as information rows and not as ideas:
    window, which makes it a per-outlet arrangement rather than an embargo on the Finnish press.
 4. **F2299-17** — across all three makers' Mastodon archives (480 + 98 + 315 statuses) there is exactly one sentence
    in the vocabulary of writing systems, and it is the diary line.
+5. **F2299-18** — the parent post's last public route is closed: its author's Bluesky feed begins 2024-10-01
+   (4,161 posts), after the 2023-12-19 date, and its seven writing-system hits are 2026 rendering remarks.
+6. **F2299-19** — Yle's indexed corpus holds no article about the game (one `site:yle.fi noita` query: the
+   children's character, witch history, archive pages); the broadcaster's own six search endpoints are 404.
+7. **F2299-20** — Purho's public Mastodon record is complete at 315, not "315 of 358": re-pagination with replies
+   and boosts returns the same 315, so the 43-status difference is deleted or non-public, not unread.

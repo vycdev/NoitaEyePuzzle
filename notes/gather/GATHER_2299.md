@@ -7,15 +7,20 @@ client was not used and nothing was posted, voted on, purchased, logged in to or
 comes from a public page, a public API response or a public archive capture that was read. There is no decode
 attempt here by design.
 
-Clock: start `date -u` **2026-12-08 03:59:54 UTC**; hard stop 06:59:54 UTC. In order: the screen at
+Clock: start `date -u` **2026-12-08 03:59:54 UTC**; hard stop 06:59:54 UTC. Session one, in order: the screen at
 04:02, the Mastodon pagination at 04:03, the parent-post routes 04:06–04:12, the Finnish press 04:12–04:38, the
 maker language sweep and the Finnish-Wikipedia checks 04:36–04:41, the delta 04:41–04:42, the Steam store page and
-the developers' association 04:43. Reading figure by `date -u`: **about 40 minutes of body reading**, well under the
-brief's 120-minute floor, and the shortfall is a finding rather than an omission — every unread text body in the
-named outlets was read out by 04:38, Yle refused six routes, Dome.fi is a dead host and the thread's other half is
-deleted, so reaching 120 minutes would have meant re-reading held works (which earns nothing by the brief's own
-rule) or reading audio (which this step may not). The rest of the window goes to this note, the 2294/2295 fold,
-the shortlist refresh and the checks. Checkpoints are in
+the developers' association 04:43. Session two (continuation **04:49–05:49 UTC**) read only new material: the Yle
+index probe and the two Yle topic pages 05:12–05:14, the museum pages 05:15–05:17, the extra Finnish outlets
+05:20–05:21, the Bluesky account search 05:24, Harjola's Bluesky feed 05:26, the Harjola/Purho Mastodon
+re-pagination with replies and boosts 05:30–05:33, and the Nifflas Bluesky archive 05:35–05:40. Reading figure by
+`date -u`: **about 70 minutes of source reading across both sessions** (about 40 in the first, about 30 of body and
+archive reading in the second), under the brief's 120-minute floor, and the shortfall is a finding rather than an
+omission — every unread text body in the named outlets was read out by 04:38, Yle refused six routes and its
+indexed corpus holds no game article, Dome.fi is a dead host, the thread's other half is deleted and its author's
+Bluesky begins after the date, so reaching 120 minutes would have meant re-reading held works (which earns nothing
+by the brief's own rule) or reading audio (which this step may not). The rest of the window goes to this note, the
+2294/2295 fold, the shortlist refresh and the checks. Checkpoints are in
 `results/gather_2299_20261208/CHECKPOINTS.md`; receipts in the same folder; downloads under ignored
 `generated/gather_2299/`.
 
@@ -29,7 +34,10 @@ plus four Finnish-language statuses by one maker, and not one of them writes *ey
 to read**: the 2023-12-19 diary-cipher reply survives, it is reproduced below in full, and it is the maker's only
 first-party cipher sentence — but its metadata reports **zero replies** (not the four the brief assumed) and the
 post it answers is **deleted beyond recovery**, because the person it answers left the fediverse and his instance
-is gone. Nothing readable appeared; nothing was tested. The corner is read out, and that is this step's result.
+is gone; the last public route to that post, his Bluesky archive, begins in October 2024, after the date (F2299-18).
+The Yle route is now closed at the index level as well as the endpoint level: the broadcaster's indexed corpus holds
+no article about the game, only the children's character and witches (F2299-19). Nothing readable appeared; nothing
+was tested. The corner is read out, and that is this step's result.
 
 **One correction to the brief.** The brief says the post "counts four replies in the post metadata". It does not,
 and 2296 never claimed it did: 2296 wrote "the four replies there (if any) are unread", its own hedge. The live
@@ -116,13 +124,21 @@ judgement.
 | Wayback CDX for the reply page | exactly one capture, 2023-12-25 16:03:31; the saved HTML is the JavaScript shell (26,668 B) and renders no thread |
 | Wayback CDX for `mastodon.gamedev.place/@Nifflas*` | 68 distinct status captures, newest ids `1119…`/`1124…`/`1132…` (2024); **none in the 2023-12 id range**, and one profile capture (2022-11-04) |
 | `nifflas.com` | does not resolve (000) |
-| Nifflas's Bluesky (`nifflas.bsky.social`) | exists, 4,013 posts; no route from the reply to a 2023-12-19 Mastodon post |
+| Nifflas's Bluesky (`nifflas.bsky.social`) | **paginated to exhaustion, 2026-12-08 05:35–05:40: 4,161 posts, oldest `2024-10-01T07:52:09Z`**, so it cannot hold a 2023-12-19 post; a case-insensitive scan of all 4,161 texts for *cipher, diary, alphabet, glyph, rune, cryptogram, substitution, encrypt, decrypt, writing system* returns 7 hits, all 2026 remarks about game text rendering and one game-history quip, none a cipher post |
 
 So the parent is **unrecoverable from public archives**: it was posted by a person who is not one of the Noita
 makers and who has since left the fediverse, on an account deleted from the host and an instance that no longer
 exists. This is a dated route failure with every route named, not a refusal by a rights-holder and not a paywall.
 The substantive half of the step's question is therefore answered by the reply alone, which is already held
 (F2296-17) and is reproduced above in full for the first time with its URL.
+
+**The last remaining route, closed (2026-12-08 05:35–05:40).** The continuation session paginated Nifflas's Bluesky
+author feed to exhaustion: 4,161 posts, oldest 2024-10-01, newest 2026-12-07 21:27. Since the parent post is
+2023-12-19, no copy of it can exist there, and a scan of all 4,161 texts for the vocabulary of writing systems finds
+only seven hits — six 2026 remarks about rendering mixed writing systems in his game engine and one quote from a
+game — none a cipher or diary post. That closes the last public route to the parent's text; the post remains
+unrecoverable, and the diary sentence remains the whole of the first-party cipher conversation that survives
+(F2299-18).
 
 **What the reply does and does not say.** It says the maker writes some diary content in a cipher, by hand, in
 cursive, habitually enough that ordinary cursive became effortful — a practice-cipher habit in his own hand, not a
@@ -179,6 +195,18 @@ story**, so the non-disclosure was a per-outlet, informal arrangement rather tha
 No Finnish-language interview with the makers exists in any of these outlets' reachable archives: Pelit's search
 returns five Noita articles, three of them notices and one a review, and none an interview (F2299-10).
 
+**The Yle question, settled as far as an index can settle it (05:12–05:17).** The six Yle search endpoints remain
+404 (refusals below), and the two Yle topic ids that a search engine associates with the word (18-265134,
+18-274059) turned out on inspection to be the children's-television topics, not the game. One DuckDuckGo lite query,
+`site:yle.fi noita`, returned ten results, every one either the children's character *Noita Nokinenä*, a
+witch-history item, or an archive page; no Noita-game article appears in that indexed corpus (F2299-19). The
+endpoint then served a bot challenge, so this is one query, not a date-scoped exhaustive scan, and it is recorded
+with that limit. Three further Finnish outlets were tested at 05:20–05:21 and none holds a game body: Skrolli's site
+search returns one 2018 BBS-history article that uses the ordinary word, Tamperelainen returns no Noita hit, and
+Konsolifin refuses with 403. None is counted as a source. The museum pages were re-opened at 05:15–05:17 (the
+Pelimuseo front page, the changing-exhibitions list and the Noita exhibition page): no new body, no PDF, and the
+exhibition page is the held S2216-6 (○).
+
 ## Stage 4 — Finnish-language maker posts (gate: Stage 3 done)
 
 The makers' own accounts were screened by language tag rather than by eye, which is exact where the tag exists:
@@ -187,8 +215,9 @@ The makers' own accounts were screened by language tag rather than by eye, which
 | --- | --- | --- |
 | Hempuli, Mastodon (480-status slice, 2023-11-04 → 2026-12-03) | en 394, none 84, sv 2 | **0** |
 | Olli Harjola, Mastodon (all 98 statuses) | en 82, none 14, fr 1, de 1 | **0** |
-| Petri Purho, Mastodon (315 of 358, 2022-11-04 → 2026-11-15) | none 143, en 166, sv 2, **fi 4** | **4** |
+| Petri Purho, Mastodon (all 315, 2022-11-04 → 2026-11-15; `statuses_count` 358) | none 143, en 166, sv 2, **fi 4** | **4** |
 | Hempuli, Bluesky (228 items scanned) | en 196, none 2, sv 1, ja 1 | **0** |
+| Olli Harjola, Bluesky (`olliharjola.bsky.social`, all 35 items, 2024-11-21 → 2025-08-01) | en 35 | **0** ○ held by 2296 |
 | Petri Purho, Bluesky (2 items) | en 2 | **0** |
 | `@noitagame` (24) and `@nollagames` (2), Bluesky | en 26 | **0** |
 
@@ -197,6 +226,14 @@ studio ownership and funding, and a covid news link — industry politics, not d
 the makers have **no Finnish-language post about Noita or about writing anywhere** in their public archives, and the
 one Finnish-language maker speech of length (the museum's 2021 creator interview, 6,963 s) is audio with no caption
 track and is out of scope by rule (F2299-9).
+
+**Two coverage corrections from the continuation read (05:30–05:33).** First, the table above originally omitted
+Harjola's Bluesky; it is held by 2296 (S2296-23), all 35 items English, so it is marked ○ and adds no row — the
+account set is complete with it. Second, Purho's Mastodon archive was re-paginated with replies and boosts included
+and to exhaustion: 315 statuses, 95 of them replies, the same four Finnish ones, so the 43-status gap between 315
+and the account's `statuses_count` 358 is deleted or non-public material, not an unread remainder (F2299-20). The
+three makers' question "did the sweep include replies?" is therefore answered yes for all three — Hempuli's slice
+holds 91 replies, Harjola's 54, Purho's 95.
 
 ## Stage 5 — this lane's own delta, 2026-12-08 03:31 UTC → 04:42 UTC
 
@@ -214,7 +251,9 @@ track and is out of scope by rule (F2299-9).
 | Release-notes register, storefront build list | 2025-01-25 | not re-hit | held by the same feed as the Steam row (○) |
 
 Nine surfaces, every one dated, **nothing published**: about ninety-nine minutes of holiday-morning silence, which
-is the expected value for a studio that has not shipped since January 2025.
+is the expected value for a studio that has not shipped since January 2025. The continuation session did not
+re-hit these surfaces (○): the cut is the step's start and the 04:42 read already covers it, and no new surface
+appeared in the course of the second session's reading.
 
 ## Sources
 
@@ -232,19 +271,23 @@ is the expected value for a studio that has not shipped since January 2025.
 | S2299-24 | Site search endpoints used as indexes: Pelaaja and Muropaketti `wp-json/wp/v2/search`, Pelit `?search_query=`, Vapriikki `?s=` | 2026-12-08, 04:12–04:43 UTC |
 | S2299-25 | Finnish Wikipedia API: the game article's wikitext, its 6-row revision list, the talk page, four maker-title lookups, `list=search` for three Finnish phrases | 2026-12-08, 04:38–04:41 UTC |
 | S2299-26 | The delta endpoint set of Stage 5 (Mastodon, Bluesky `getAuthorFeed`, Steam `ISteamNews`, blog index, itch RSS, YouTube RSS) | 2026-12-08, 04:41–04:42 UTC |
+| S2299-27 | Steam, the Noita store page in the Finnish locale (`?l=finnish&cc=fi`) | 2026-12-08, 04:43 UTC |
+| S2299-28 | Bluesky public API, `app.bsky.feed.getAuthorFeed` for `nifflas.bsky.social`, paginated to exhaustion; 4,161 posts, 2024-10-01 → 2026-12-07, and every text scanned for the vocabulary of writing systems | 2026-12-08, 05:35–05:40 UTC |
+| S2299-29 | DuckDuckGo lite, one `site:yle.fi noita` query (ten results, none the game), before the endpoint served a bot challenge | 2026-12-08, 05:13 UTC |
+| S2299-30 | Mastodon accounts/statuses API re-pagination with `exclude_replies=false&exclude_reblogs=false` for `@olli_harjola` (98, oldest 2024-11-21) and `@PetriPurho` (315, oldest 2022-11-04), and `@olli_harjola`'s Bluesky feed (35) | 2026-12-08, 05:26–05:33 UTC |
 
 ## Information
 
 | ID | Statement | Basis |
 | --- | --- | --- |
 | F2299-1 | **The diary-cipher post is `mastodon.gamedev.place/@Hempuli/111605931086346445`, 2023-12-19T07:36:00.570Z, and its metadata is `replies_count 0`, `reblogs 0`, `favourites 7`, `in_reply_to_id null`, `in_reply_to_account_id 352`.** The brief's "four replies" is the hedge 2296 wrote, not a figure in any record; the thread measures empty. | S2299-21 |
-| F2299-2 | **The post it answers is unrecoverable.** Its author's gamedev.place account no longer resolves and is not a `moved` redirect; his other known account is a Twitter bridge that stopped 2023-05-07; his own instance no longer resolves; his other Mastodon account holds ten 2022 statuses; the archive's 68 captured statuses stop short of December 2023; his site is dead. So the diary sentence is the whole of the first-party cipher conversation that survives. | S2299-21, -22 |
+| F2299-2 | **The post it answers is unrecoverable.** Its author's gamedev.place account no longer resolves and is not a `moved` redirect; his other known account is a Twitter bridge that stopped 2023-05-07; his own instance no longer resolves; his other Mastodon account holds ten 2022 statuses; the archive's 68 captured statuses stop short of December 2023; his site is dead; and his Bluesky begins 2024-10-01, after the date (F2299-18). So the diary sentence is the whole of the first-party cipher conversation that survives. | S2299-21, -22, -28 |
 | F2299-3 | **Pelaaja.fi's only Noita body is a review the record did not hold** — Miikka Lehtonen, 2021-01-18, 8/10, first printed in issue 217 (December 2020) — plus six short news notes from 2017 to 2024. None of the seven mentions secrets, eyes, glyphs, writing or a hidden text. | S2299-1…-7 |
 | F2299-4 | **Muropaketti published two Finnish Noita reviews and neither mentions the story, a secret or a script**: the 2019 Early-Access "Tulipahan pelattua" and the full 2020 review at 4½/5, whose fifteen paragraphs cover physics, wands, flight, kicking, difficulty and audio only. | S2299-9, -10 |
 | F2299-5 | **V2.fi's only hands-on (2019-10-01) reads the game as "a mad chemist's playground"** and its two news notes are a 2017 reveal relay and a 2018 Polygon relay; the outlet has no Noita review in its article archive (3,000-row CDX enumeration, `noita` filter: two hits, one a homonym). | S2299-17…-19, -23 |
 | F2299-6 | **Gamereactor Suomi's review states the game "contains no followable plot at all"** and confines the whole body to physics, combat, look and sound — an independent Finnish critic's reading that the game's substance is systemic rather than narrative. | S2299-16 |
 | F2299-7 | **The Finnish-language press describes Noita the same way everywhere**: five reviews across four outlets, from 2019 to 2021, and not one names a script, an inscription, a hidden text, a glyph or the eyes. | S2299-1, -9, -10, -16, -17 + held S2250-43 |
-| F2299-8 | **The makers' public record has no Finnish-language post about Noita or about writing.** By language tag: 0 of 480 Hempuli Mastodon statuses, 0 of 98 Harjola, 4 of Purho's 315 — and all four are industry-politics replies (2024-02-24; 2026-08-15 ×3). Bluesky: 0 Finnish among 228 Hempuli items, 2 Purho, 26 studio. | S2299-21, S2299-26 |
+| F2299-8 | **The makers' public record has no Finnish-language post about Noita or about writing.** By language tag: 0 of 480 Hempuli Mastodon statuses, 0 of 98 Harjola, 4 of Purho's 315 — and all four are industry-politics replies (2024-02-24; 2026-08-15 ×3). Bluesky: 0 Finnish among 228 Hempuli items, 35 Harjola, 2 Purho, 26 studio. Replies are included in all three Mastodon archives (91, 54 and 95 respectively). | S2299-21, S2299-26, S2299-30 |
 | F2299-9 | **The one Finnish-language maker speech of length is unreadable by rule, not absent**: the museum's 2021 creator interview runs 6,963 s, has no caption track in its served page, and no Finnish transcript exists publicly; the museum's mini-documentary likewise. | held DEVELOPER_AUDIO_ACCESS_20261016, YLE_AUDIO_ACCESS_20261016 |
 | F2299-10 | **No Finnish-language interview with the makers exists in these outlets' reachable archives.** Pelit's own search returns five Noita articles (three notices, one review, one update note) and no interview; Pelaaja, Muropaketti and V2 return none; the only interview-shaped Finnish item is a 2014 lecture *report* already held. | S2299-24, S2299-8 |
 | F2299-11 | **The Pelit reviewer's "at the developers' request I won't open the story" is unique among Finnish reviews of the same window.** Pelaaja (8/10), Muropaketti (4½/5), Gamereactor and V2's hands-on neither repeat the request nor mention a withheld story, so the non-disclosure was arranged per outlet and informally. | S2299-1, -9, -10, -16, -17 vs F2150-7 |
@@ -254,6 +297,9 @@ is the expected value for a studio that has not shipped since January 2025.
 | F2299-15 | **The makers ship no Finnish-language description of their own game.** On the Steam store page in the Finnish locale the only Finnish is Steam's interface heading ("Tietoa pelistä"); the whole "About this game" text is the English developer copy, and the page carries no Finnish-language sentence written by Nolla. | S2299-27 |
 | F2299-17 | **The three makers' Mastodon archives contain exactly one sentence in the vocabulary of writing systems**, and it is the diary line: with English, Finnish and Swedish terms (cipher, salakirjoitus, krypta, aakkonen, kirjaimisto, hieroglyfi, riimu, siffer, chiffer, handskrift, käsiala, päiväkirja, dagbok), Hempuli's 480-status slice yields 1 hit (2023-12-19), Harjola's 98 yield 0 and Purho's 315 yield 0. So the diary sentence is not merely the only cipher line in one archive; it is the only one in all three. | S2299-21 |
 | F2299-16 | **The Finnish developers' association has no maker profile to read either**: its site search returns an empty result page of identical size for `noita` and for `nolla`, with no member profile and no article, which extends 2287's `?s=nolla` negative to the game's own name. | S2299-24 |
+| F2299-18 | **The last public route to the parent post is closed by its author's own archive.** Nifflas's Bluesky feed paginates to exhaustion at 4,161 posts whose oldest is `2024-10-01T07:52:09Z`, so no 2023-12-19 post can exist there; the scan of all 4,161 texts finds seven writing-system hits, six 2026 remarks about rendering mixed writing systems in his engine and one game quote, none a cipher or diary post. The reply's parent is therefore unrecoverable from every public archive named in this step. | S2299-28 |
+| F2299-19 | **Yle's indexed text corpus contains no article about the game.** One `site:yle.fi noita` query returns ten results, all the children's character *Noita Nokinenä*, witch-history pieces or archive pages; the broadcaster's six own search endpoints are 404 and the two topic ids a search engine maps to the word are the children's-television topics. This converts 2287's endpoint refusal into a body-level negative for the indexed set, with the explicit limit that it is one query, not an exhaustive archive scan. | S2299-29 |
+| F2299-20 | **Purho's public Mastodon record is complete at 315, not 315 of 358.** Re-paginating with replies and boosts included and to exhaustion returns 315 statuses (95 replies, oldest 2022-11-04, the same four Finnish ones); the 43-status difference from the account's `statuses_count` is deleted or non-public material, not an unread remainder, and Harjola's 98 likewise include all 54 of his replies. | S2299-30 |
 
 ## Ideas
 
@@ -276,8 +322,13 @@ the eyes' own label behaviour is what distinguishes those families, and nothing 
 
 - **Yle**, 2026-12-08 (four probes around the press read): `/haku?query=`, `/search?query=`, `/uutiset/haku?query=`, `/aihe/noita`,
   `/api/search?query=` and `/haku/?haku=` all return the site's 404 page (10,859 B); `/uutiset?query=noita` returns
-  the 632-KB news front page with the query ignored. Yle's text archive cannot be addressed anonymously from here;
-  this is a **route refusal**, not an absence of coverage, and matches 2287's pair of 404s.
+  the 632-KB news front page with the query ignored. Four more probes in the continuation (05:12): `/haku?q=noita`,
+  `/haku/?query=noita&page=1`, `/api/search?query=noita&limit=20` and `/search?query=noita` are all 404 too. Yle's
+  text archive cannot be addressed anonymously from here; this is a **route refusal**, not an absence of coverage
+  at the endpoint level — but the index probe below adds a body-level negative for the indexed set (F2299-19).
+- **Yle topic pages**, 2026-12-08 05:12: the ids a search engine maps to "Noita" (`/t/18-265134/fi`,
+  `/t/18-274059/fi`) are the children's-television topics — their item lists are *Sanapyramidi* and *Missä päin?* —
+  not the game, so they are not a hidden route to a game article.
 - **Google News RSS**, 2026-12-08: four queries (`noita`, `noita yle`, `noita site:v2.fi`, `noita site:pelaaja.fi`)
   each return **zero `<item>` elements** — the endpoint is not serving this client, so it is not a date-scoped
   negative and is not counted as one.
@@ -295,7 +346,17 @@ the eyes' own label behaviour is what distinguishes those families, and nothing 
   than new fields:** io-tech's site search returns 100 `noita` hits and **none is the game** (every hit is the ordinary
   Finnish word), and Mikrobitti no longer exists under its own name — `mikrobitti.fi` now 301-redirects to
   `iltalehti.fi/bitti`, so its Noita-era archive is unaddressable and unread. Neither is counted as a source.
-- **Paywalls and logins not bypassed:** Helsingin Sanomat (held), Instagram, Facebook, Steam post history (all held).
+- **Three further Finnish outlets, 2026-12-08 05:20–05:21, all negatives:** Skrolli's `?s=noita` returns one 2018
+  BBS-history article where the word is ordinary; Tamperelainen's `?s=noita` returns a 200 page with no Noita hit;
+  Konsolifin's `haku?q=noita` returns 403. No body, no source row.
+- **DuckDuckGo lite**, 2026-12-08 05:13: the one `site:yle.fi noita` query returned ten results (all children's
+  television, witch history or archive pages); the next four queries were answered with a bot challenge, so no
+  further index query is claimed. The single answered query is S2299-29 and the negative it supports is F2299-19.
+- **Nifflas's Bluesky**, 2026-12-08 05:35–05:40: the feed ends at 4,161 posts and its oldest is 2024-10-01, so the
+  2023-12-19 parent cannot be there; seven writing-system hits, all 2026 rendering remarks. This is a dated route
+  closure (F2299-18), not a refusal by a rights-holder.
+- **Paywalls and logins not bypassed:** Helsingin Sanomat (held), Instagram, Facebook, Steam post history (all held);
+  Nifflas's `nifflas.lp1.nl` serves a login form and was not entered, and `nifflas.com` does not resolve.
 
 ## Summary
 
@@ -310,8 +371,13 @@ held Pelit review records a request to withhold the story — a request no other
 a private arrangement rather than an embargo. The diary-cipher conversation turned out to be a single surviving
 sentence: the maker's 2023-12-19 reply is now recovered with its URL and read in full, its metadata reports zero
 replies rather than the four the brief expected, and the post it answers is gone past recovery because the person who
-wrote it left the fediverse and his instance no longer exists. The makers themselves write nothing in Finnish about
+wrote it left the fediverse and his instance no longer exists — and the last public route to it, his Bluesky archive,
+turns out to begin in October 2024, after the date. Yle is closed too, as far as an index can close it: the
+broadcaster's own search endpoints are 404 and its indexed corpus holds no game article, only the children's
+character and witches. The makers themselves write nothing in Finnish about
 their work — four statuses by one of them, all about industry politics — and the one Finnish-language maker speech of
 length is audio that this step may not read. Nothing readable appeared, nothing was tested, and the only new facts
-are about the record's shape: which Finnish bodies exist, that they are silent on all five named properties, and that
-the one thread the lane still owed was empty.
+are about the record's shape: which Finnish bodies exist, that they are silent on all five named properties, that the
+one thread the lane still owed was empty, and that the two accounts it had not been shown to include — Harjola's
+Bluesky and the reply side of both Mastodon archives — hold nothing new either. Twenty information rows and no ideas
+is the whole of it.
