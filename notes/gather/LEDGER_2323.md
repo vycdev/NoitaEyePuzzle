@@ -231,3 +231,9 @@ next delta sweep is not due before **2026-12-11 03:30 UTC**; there is no admissi
 floor cannot be filled honestly. No docket, pending file, lane-2 note or lane-3 note was written; no ledger byte
 changed in this sitting; nothing was fetched, run, fitted or computed, and no arithmetic at 83, 1,027, the window
 lengths or the panel counts was performed. Nothing remains open on this step's body.
+
+Post-commit note, same sitting: the push was rejected once and `git pull --rebase` brought in lane 3's
+`3cdbe6d48`, which **restored** `notes/pending/step2321_IDEAS_ROWS.md` for the running 2321. That file is not
+this step's: it was not read, not folded and not deleted here, and it is the state the prompt allows ("if a
+pending file appears, leave it untouched and say so"). The ledger was untouched by the rebase (`notes/IDEAS.md`
+still at `a7976e687aa872c535fbf5ac0aa8a3b20214f624`, count still 613).
