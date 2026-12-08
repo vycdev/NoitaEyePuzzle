@@ -604,3 +604,47 @@ edited, and nothing written outside this step's own output directory and this
 note. Clock at close of the ninth session 15:51 UTC, inside the 17:00:42
 deadline. No new source was opened; see the paragraph above for why the 0/0/0
 count of this step forbids inventing one.
+
+## Continuation 9 — the reading question, and a pin check at the closing HEAD
+
+A tenth session opened at 15:52 UTC (`date -u`). HEAD was `4baae200e`, the tree
+was clean, and no commit by any lane had landed since the ninth session closed,
+so nothing had moved a pin. The session asked the continuation's three reading
+questions in order and answered each from what is already recorded, because this
+step's counts are fixed at 0 sources, 0 information items and 0 ideas.
+
+1. **Paths the brief names that the note had not yet covered.** None. The four
+   pack files (`materials.tsv`, `protocols.tsv`, `gaps.tsv`, `sitting_checklists.tsv`),
+   `readiness.tsv`, the two `STAGE0.json` receipts, `data/derived/trigrams.csv`,
+   `data/raw/ngraham_trigrams.csv` (shape only), the quoted rows, the docket
+   paragraph and this step's own receipts are all pinned, quoted or cited above.
+2. **This lane's not-yet-visited list.** `~/eyeloop/RESEARCH_STATE.md` (state
+   line of 15:17 UTC) records that all three territories are read out, that no
+   outside corner remains on a named eye property, and that lane 2's next delta
+   sweep is not due before **2026-12-11 05:30 UTC**. The list is empty, so there
+   is no new source this lane may open today.
+3. **The most promising references met so far.** Every one of them is a file in
+   the manifest above, already frozen by hash; re-reading them would add no field
+   to the record and would risk treating a second look as a new fact.
+
+So the session's work is a close check, not a reading pass, and it adds no
+research content: `verify_close9_2316.py` wrote `verify_close9_2316.tsv`
+(**22 checks, 0 failures**). It re-derived all 23 manifest pins from the working
+tree at HEAD and from the pack commit object (`22/23` equal on both, the 23rd
+being the byte-less photograph row), re-read `drift.tsv` (**22 hashed rows, all
+`none`; 1 row declaring no committed bytes**), re-read the stream (**1,027 rows,
+9 bodies, lengths 98/102/117/101/136/123/118/119/113, positions 1..n, sha256
+still `3699d498…91dc58`**), and re-read the docket sentence (**1 occurrence;
+docket blob unchanged since `121b373b8`**) and the pack's protocols (**21 rows,
+21 distinct ids, blob unchanged since `00eb5d9f9`**). One defect was found in
+the *checker*, not the record: its first run flagged the photograph row's
+`not in clone` as drift, which the manifest itself declares is the correct value
+for a file with no committed bytes; the verdict test now excludes that row and
+the receipt above is the corrected run. No manifest cell, hash, protocol, stream
+row or docket cell was touched.
+
+Bars unchanged: **0 pairs built, 0 statistics computed, 0 tests run, 0 network
+requests, 0 image reads**, no earlier receipt edited, nothing written outside this
+step's outputs. Clock at close of the tenth session 15:55 UTC, inside the
+17:00:42 deadline and well inside the reading window the continuation named; the
+step's counts stay **0 / 0 / 0** and testing still waits for the owner.
