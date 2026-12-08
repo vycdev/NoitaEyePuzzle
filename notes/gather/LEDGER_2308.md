@@ -155,6 +155,24 @@ the pending folder is empty are superseded by this paragraph. As at the second t
 continuation's instruction to read new sources conflicts with the task body's 0-source, no-reading-floor rule, so
 no source was read.
 
+## Seventh sitting (continuation 6), 2026-12-08 10:46–10:53 UTC
+
+This sitting read the committed note, `results/gather_2308_20261208/` and `git log -3`, then re-verified the
+committed state with the permitted tools and changed no verdict; the working tree was clean before and after.
+The 2305 section keeps three of five with `I2305-3` and `I2305-4` struck on `## Iteration 2305 result`;
+`I2306-SYN` is struck on the same pointer and is live nowhere; the 2304 section has five kept plus one merged and
+four struck, all on `## Iteration 2304 result`, and the header's "five kept, one merged, four struck" matches those
+statuses. Every one of the twenty shortlist ids appears exactly once as a row in `notes/IDEAS.md` with an `unrun`
+marker, and the only occurrences of struck or merged ids in the shortlist's current section sit inside its removal
+paragraph. `grep -cF` finds `## Iteration 2303 result`, `## Iteration 2304 result` and `## Iteration 2305 result`
+once each in the journal and `## Iteration 2306 result` zero times. The four forbidden opening phrasings, including
+a case-insensitive `the 66`, return no hit in either file. `notes/pending/` holds only `step2307_IDEAS_ROWS.md`,
+which states "Tier 1 rows: none", so there is nothing to fold and folding it would repeat the defect this step
+repairs. Continuation (6) asked again for new sources until 110 minutes past 10:14 UTC; the task body sets this as
+a ledger step with no reading floor, 0 sources, 0 information items and 0 ideas and says not to sit out a clock, so
+no source was read and the counts stay 0 / 0 / 0. `check_artifact_budget.py`, `build_research_map.py` and
+`test_research_map.cjs` pass; nothing was committed because nothing changed.
+
 ## Limits
 
 Nothing was read, fetched, downloaded, run or evaluated. No source was opened, no note of another lane was edited,
