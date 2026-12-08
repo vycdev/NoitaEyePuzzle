@@ -322,7 +322,8 @@ bodies are lane 1's territory and were not revisited. Attachments in the Discord
 
 The window is 6 h 47 m, so the sweep had to be exhaustive on a small surface rather than broad. The
 reading floor is still not met: **about 88 minutes** measured across the two sessions against the 120-minute floor, because the
-reading that remained was thin: twenty corpus reports, all negative or already held. The
+reading that remained was thin: seventy-five corpus report openings, every one a negative, a frozen
+protocol or a synthesis of facts already in `notes/`. The
 reason is not skipped surface — every named surface answered, the wiki and repository histories are
 one edit and zero commits, the 14 absent ledger bodies were opened in session one and eight headline
 bodies in session two, and the Discord export turned out to be 49 bodies (all held) plus 47 empty
