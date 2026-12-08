@@ -179,6 +179,15 @@ sources and zero information items were credited; no idea survived the two-row t
 
 ### Continuation audit (started 10:41 UTC)
 
+A fifth continuation (11:04-11:12 UTC) re-ran the four Stage-5 checks mechanically against the
+committed receipts: 40/40 docket ids appear in the note their `source` field names; the four current
+cross-note phrases grow exactly one hit each and the one vanished phrase zero (recorded in `C17`);
+40/40 costs name an owner; and no docket id, canonical or alternate, appears in 2306's fourteen
+struck rows, the opening's thirty-seven correction rows (thirty-six distinct ids; `status_corrections_pass4.tsv`
+has no header row) or the four the 2304 review lists. The one qualified status is `I2234-1`, marked
+live with its calibration half struck by 2304; the id itself is on no strike list. Nothing was changed
+by this pass and no test was run.
+
 The continuation read only the strike and status entries already in the clone: the `notes/IDEAS.md`
 fold tables for steps 2262, 2274, 2277, 2278 and 2279, and `~/eyeloop/RESEARCH_STATE.md`'s "Not yet
 visited" section, which still records no unread lane-2 territory (next delta sweep not before
