@@ -427,6 +427,12 @@ Four more record facts, all new to this step:
   with the one byte-less photograph row skipped under the same convention
   continuation 4 used (a row may be absent only when the manifest itself says
   `present_start=no`).
+  Lane 1's sitting-7 commit `25775e4a9` arrived on this branch while this
+  section was being pushed; the checker was re-run after the rebase and the
+  receipt on disk (`verify_pointers_2316.tsv`) now cites HEAD `4ac92c62a` with
+  the same result, 22 equal and 0 differ. A receipt cannot cite the commit that
+  carries it, so its `pins_at_HEAD` row is always one commit behind its own —
+  read it that way.
 - **Every protocol has a pinned file.** All 21 ids in `protocols.tsv` appear
   once, and each carries at least one manifest row: **21 of 21 covered, 0 with
   none.** The `used_by` column holds one annotated token,
