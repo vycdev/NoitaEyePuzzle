@@ -17,6 +17,11 @@ cells (8), the binned East/West ladder (20), the Waite sentence's text (23), the
 independent read of a single East 3 cell: an image or a second transcript. The two image-blocked
 tests are `I2274-20` and `I2270-4`.
 
+*Refined in continuation 10:* four of those seven quotes turn out to print the whole figure the test
+names, so **four sittings can run today — S1, S2, S4 and S6** — and the only true blockers are
+`I2288-7`'s single cell read (S3) and the image rule (S5). See that section; no status or count
+changed.
+
 ## Method
 
 1. **Inventory.** `inputs.tsv` transcribes the docket's `inputs` field verbatim for all 40 rows, with
@@ -366,6 +371,68 @@ Nothing else moved. Sitting sums still reconcile as 6+5+6+1+2+1 = 21 in-sitting 
 2–3 h) remain fully ready; no sitting row prints a rate. `notes/pending/step2307_IDEAS_ROWS.md` is
 still absent, so the lane duty stays satisfied, and `notes/pending/step2311_IDEAS_ROWS.md` still
 declares zero rows and was left in place.
+
+**0 sources, 0 information items, 0 ideas**, no network request, no image read, no docketed test run,
+no formula evaluated, no count taken on the eyes. Nothing readable appeared, because nothing was run.
+
+## Continuation 10 (13:09–13:40 UTC, are the seven quotes enough to run on?)
+
+Tenth session, clock read at 13:09 UTC (hard limit 13:54:47 UTC), tree clean at `cec0b5d69`
+(= `origin/main`). No source was opened, for the same reason as continuations 3–9. Instead this
+session asked the one question the earlier nine had not: **for each of the seven `held as a quote
+only` rows, does the quoting row print the whole figure the test names, or only part of it?** That is
+a record judgement, not a test, and it decides which sittings really could start today. Receipt:
+`quote_sufficiency.tsv`.
+
+**Four of the seven quotes are complete on the record.** `I2240-12` needs 0.28 and 0.0034 pairs per
+symbol, and F2240-29 prints both beside the 246-over-1,027 comparison; its own row calls it
+"arithmetic on recorded numbers only". `I2251-2` needs the binned ladder, and F2251-20 prints all
+eight of its numbers (0.069; 0.533/0.456/0.511; 0.478; 0.478; 0.544/0.567; 0.555; 4/15).
+`I2251-4` needs the two disjoint cells, and F2251-19 prints both with their East and West value sets.
+`I2248-1` needs the Korean ASCII string, and F2248-3 prints it in full. `I2258-1` needs the exclusion
+rule rather than the 42-shape enumeration, and background (b) prints the rule.
+
+**The other two are genuinely partial.** `I2247-8` names Finnish *and* English doubles rates; only
+the Finnish 8.381 % (7,448,536 of 88,871,176 bigrams, about 86 doubles per 1,027 letters) is printed
+anywhere in `GATHER_2247.md`, and the row calls itself "bookkeeping only". `I2288-9` needs the Waite
+sentence's text; the record holds only its two formatting anchors (81 characters from raw 37,
+67 from raw 32) and the repeated 14-character run 28 apart, never the sentence.
+
+**One execution dependency checked, and it holds.** Three of the four complete quotes still hand the
+sitting a *computation* rather than a finished answer, so the data for that computation had to be in
+the checkout: `data/derived/messages.json` carries a five-entry `orientation_labels` list
+(center/up/right/down/left) and a per-glyph `orientation` integer and `row`/`col`/`x2` for all nine
+bodies. So `I2258-1`'s L-L/D-D scan runs off the held orientation stream plus the quoted rule, and
+`I2251-4`'s E5 cell read is a `(row,col)` grouping away. (`data/derived/trigrams.csv` tabulates only
+`up`/`down`, 520/516 rows, which would *not* have been enough — the orientation stream is the file
+that carries left and right.)
+
+**Correction to the earlier prose, not to a status.** The continuation-1 note said `I2258-1` could
+"run on the quote" because "the ten predicted L-L/D-D absences are already quoted in background (b)".
+Background (b) quotes a *rule* and four absent projected vectors, not ten absences. The conclusion
+survives for a different reason — the rule plus the held orientation stream — and no status or count
+changes.
+
+**Refined answer to "could a sitting start today".** Nothing moves in the status counts, which stay
+**30 held / 7 quote-only / 3 image**, i.e. 30 + 7 + 1 = 38 runnable. But on the readiness the task asks
+about, four sittings can run today, not two:
+
+- **S1 (6/6) and S6 (1/1)** stay fully ready, unchanged.
+- **S2 becomes runnable.** Its two shortfalls were `I2240-12` and `I2251-2`, and both quotes are
+  complete; the other three tests were already `held`. About 2.8 h.
+- **S4 becomes runnable.** Its single test `I2258-1` has its rule quoted and its orientation stream
+  held. 15 min — the cheapest sitting on the docket.
+- **S3 stays blocked**, but on one test only: `I2288-7` still needs a fresh read of a single East 3
+  cell (image or second transcript). Its quoted input `I2251-4` is complete. About 2.6 h if that one
+  read is waived or supplied.
+- **S5 stays image-blocked** (`I2274-20`; `I2290-10`'s strong form).
+
+So the honest headline is: *the record holds enough to run four of the six sittings today, and the
+only true blockers are one cell read and the image rule.* No docketed test was run to establish this;
+it is a statement about the bytes at `cec0b5d69`.
+
+`notes/pending/step2307_IDEAS_ROWS.md` is still absent (lane duty satisfied);
+`notes/pending/step2311_IDEAS_ROWS.md` still declares zero rows and was left in place.
 
 **0 sources, 0 information items, 0 ideas**, no network request, no image read, no docketed test run,
 no formula evaluated, no count taken on the eyes. Nothing readable appeared, because nothing was run.
