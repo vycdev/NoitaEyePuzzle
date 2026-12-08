@@ -1,7 +1,7 @@
 # Gather 2292 — one pool of signs, many documents: how a codebook was built and allocated, and what that predicts about the first glyph (label 66)
 
 Lane 2, step 2292, 2026-12-07 23:18 → 2026-12-08 (UTC), in four sessions (first 23:18–00:08, second
-00:10–00:35, third 00:34–00:56, fourth 00:44–01:08 (the third and fourth overlap while the third closed out its commit); see `results/gather_2292_20261208/CHECKPOINTS.txt`).
+00:10–00:35, third 00:34–00:56, fourth 00:44–01:02 (the third and fourth overlap while the third closed out its commit); see `results/gather_2292_20261208/CHECKPOINTS.txt`).
 Mode: **gathering only**. No test, count,
 formula, fit or arithmetic at the cipher's own scale was run; nothing was fitted to the eyes; no synthetic
 packet was generated. Every number below is quoted from its source and used only as the source uses it.
@@ -709,12 +709,11 @@ The 2026 alphabet-identification paper remains unreached; every route is dated a
 recorded as R2292-4, because the route is part of the result. The 2020 papal-cipher study was reached only on a
 third attempt (`uu.diva-portal.org`, two truncated transfers before a complete one) and is counted, because the
 whole body was read.
-Reading time: 23:18–00:08, 00:10–00:35, 00:34–00:56 and 00:40–01:08 UTC, about 110 minutes across four sessions
-(47, 25, 22 and 16). The fourth session was spent on the three papers recovered from the 2025 volume, the one from
-the 2023 volume, the quote checks they required, and the note surgery they forced (two sources rows, five
-information items, one idea, the summary, the counts and the limits). The 120-minute floor is still not met by
-about ten minutes, and the reason is stated rather than padded: the fourth session's only productive route was the
-mirror, and after the spy cipher the remaining contents pages offered nothing that a pool or a head could use; the
-alternative would have been to re-read bodies already counted. A fourth body family that might have added volume
-(printed commercial telegraph codebooks) was deliberately not read because it is the closed signal-procedure
-family. Both are recorded above as decisions, not blanks.
+Reading time: 23:18–00:08, 00:10–00:35, 00:34–00:44 and 00:44–01:02 UTC, about 100 minutes across four
+sessions (47, 25, 10 and 18; the third and fourth overlap because the third was closing out its commit while this
+one began). The 120-minute floor is missed by about twenty minutes, and the reason is stated rather than padded:
+the fourth session's only productive route was the mirror, the information table was already over its soft cap
+when the session began, and after the last body nothing on the remaining contents pages could bear on a pool or a
+head; the alternative would have been to re-read bodies already counted. A fourth body family that might have
+added volume (printed commercial telegraph codebooks) was deliberately not read because it is the closed
+signal-procedure family. Both are recorded above as decisions, not blanks.family. Both are recorded above as decisions, not blanks.
