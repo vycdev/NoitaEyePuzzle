@@ -1,7 +1,8 @@
 # Test docket: one merged, strike-audited list for the three property merges
 
-Lane 2, step 2307. Clock read with `date -u` at 2026-12-08 09:57:14 UTC; the docket closed at 10:45
-and the fourth continuation closed it at 11:05 UTC, inside the two-hour limit. Consolidation only: no
+Lane 2, step 2307. Clock read with `date -u` at 2026-12-08 09:57:14 UTC; the docket first closed at
+10:45, the fourth continuation closed it at 11:05 and later continuations re-audited it, the last
+ending 11:20 UTC, inside the two-hour limit. Consolidation only: no
 test run, no formula evaluated, no count taken on the eyes,
 no arithmetic at 83, 1,027, the window lengths or the panel counts, no network request, no code.
 Read: `SYNTHESIS_opening` (lane 1, provisional, commit `85c9219b0`), `SYNTHESIS_windows_sets` plus
@@ -163,9 +164,13 @@ Nothing was run, fetched or evaluated; no Eye input was read or hashed, no netwo
 and no number here was taken on the eyes — every figure is a row's own. The opening merge is
 provisional (lane 1 may still be writing), so its ranks are read at commit `85c9219b0`; the file has
 since advanced to `af6af2dfe`, whose ninth sitting changed only bookkeeping tallies (claims, limits,
-clock lines) and left `ranking.tsv` and the 138-test ranking unchanged. The 2306 audit is itself
-unreviewed in the journal (step 2306 has no result entry yet), so its strikes are used as the task
-directs but remain provisional. The opening
+clock lines) and left `ranking.tsv` and the 138-test ranking unchanged. The 2306 audit was written
+before the journal reached it; its result entry now exists (`notes/IDEAS.md`, "2306's result entry
+now exists in the journal", added 2026-12-08 11:02 UTC) and `RESEARCH_STATE.md` records the review
+at 11:03 UTC with 0 sources, 0 information items and 0 ideas. The review adds no cipher result and
+regrades none of the audit's strikes, so those strikes are used as the task directs; step 2308's
+ledger repair (`notes/gather/LEDGER_2308.md`, first commit 10:25 UTC) touched only idea rows,
+`I2304-2/-3/-6/-9` struck and `I2304-10` merged, none of which is a docket id. The opening
 note prints only twelve of its 138 ids in its top table; all 138 are named in its `ranking_pass*.tsv`
 receipts and are mapped, and its live ids outside the top table are kept below the cut. The docket's
 order is a round-robin by each note's printed order, not a re-ranking: the notes' own orders are by
@@ -204,3 +209,16 @@ replaced in their same-note slots by `F2288-26` and `I2274-19`, and the twenty-e
 are now marked dropped (twenty-six) or merged (two, `I2256-14` and `I2256-16`). This adds no source
 and no information item: every finding is a status already on record,
 and no test, count or formula was run. No idea follows from it.
+
+An eighth continuation (`date -u` 11:16-11:22 UTC) opened the two ledger entries that landed while
+the docket was being finished: 2306's own result entry and review (`notes/IDEAS.md`, added 11:02 UTC;
+`RESEARCH_STATE.md`, 11:03 UTC, 0/0/0) and lane 1's step 2308 repair (`notes/gather/LEDGER_2308.md`,
+first commit 10:25 UTC).
+Both are bookkeeping only, so they add no source and no information item. Two checks followed from
+them. First, the docket's only stale status sentence said 2306 had no result entry yet; it now names
+the entry, the review and the fact that the review regrades none of the strikes. Second, every id the
+ledger marks struck or merged was collected mechanically (awk over the five-column status field of
+every `I`/`F` table row, 23 ids) and compared with the docket's 41 canonical and alternate ids: the
+intersection is empty, so no docket row rides on a ledger-struck id, and 2308's eight status changes
+(`I2304-2/-3/-6/-9` struck, `I2304-10` merged, `I2305-3/-4` struck, `I2306-SYN` void) name no docket
+row. No test, count or formula was run, and nothing readable appeared because nothing was run.
