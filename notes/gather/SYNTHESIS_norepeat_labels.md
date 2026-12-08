@@ -22,6 +22,15 @@ that no table row carries, and found the single most consequential fact of the w
 (`PR2291-A`: the same glyphs read by five alternative traversals carry 6, 5, 0, 0 and 0 adjacent
 doubles). It added `M34`–`M36`, `C18`, `L19`–`L21` and two ideas, and did not fetch, test or recompute.
 
+A sixth sitting (`date -u` 09:38 UTC, continuation 5, closed 09:47) opened no new source: the order the
+continuation names leads to `~/eyeloop/RESEARCH_STATE.md`, whose "Not yet visited" section records
+that "every territory is read out and no outside corner remains on a named property" and that lane 2's
+next delta sweep is not due before 2026-12-11 05:30 UTC. There is therefore no not-yet-visited item
+for this step to carry; the only remaining named material is the `ORCHESTRATOR.md` sixth-pass review,
+which is not in this clone and which the task quotes. The sitting re-read this note end to end against
+its receipts, confirmed the counts (164 rows, 36 claims, 18 contradictions, 21 limits, 32 tests,
+10 ideas, 75/75 spot checks) and found no row, claim or rank to change.
+
 A fourth sitting (`date -u` 08:50 UTC, closed 09:10) did no new screening and opened no new
 source. It checked what the earlier three sessions asserted about themselves: the row-to-claim
 completeness claim (one row was cited nowhere — `I2240-2`, which is now `L18`, the sharpest
@@ -569,6 +578,8 @@ the receipts and `COUNTS.txt` before and after this sitting.
 ideas; 0 sources and 0 information items credited (synthesis step). The screen covers the Information
 and Ideas tables of the gather notes, not their stage prose, so a claim stated only in a Stage
 section and not promoted to a row would be missed; the sibling 2303 synthesis made the same choice.
+The sixth sitting is bounded the same way: it confirmed from `RESEARCH_STATE.md` that no lane-2 source
+remains unvisited, re-checked the note against its receipts and changed nothing.
 The second pass was widened once, as the task allows, and the 26 rows it added are marked "Second
 pass" in `source_rows.tsv`; the ten rows the third session added come straight from `EYE_FACTS` and
 are marked "Third session". The fifth sitting's fifteen rows come from stage prose, not from the tables, and four of them
