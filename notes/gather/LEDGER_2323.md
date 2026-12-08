@@ -217,3 +217,33 @@ again inapplicable for the same reasons (record step; Outputs fix 0/0/0; `RESEAR
 19:06 UTC reports all three territories read out and no outside corner left, with its "not yet
 visited" list a do-not-page list and no sweep due before 11 December). Nothing was fetched, run,
 fitted or computed; no Eye-derived file was opened.
+
+## Continuation 17, 19:10–19:26 UTC — the one fresh venue check of this step
+
+Resumed at `ab6f7ecff` (working tree clean; `notes/pending/` holding the same two other-lane
+files, untouched). The resumption prompt again appended the generic reading floor ("keep reading
+NEW sources … until 110 minutes past 18:15 UTC"). Unlike continuations 14–16, this sitting did not
+dismiss that floor by calling lane 1's "not yet visited" list a do-not-page list: `~/eyeloop/RESEARCH_STATE.md`
+(19:06 UTC) in fact says "each lane reads one non-English corner" and names lane 1's as Japanese
+note.com / Hatena / 5ch and Chinese Zhihu / NGA / Tieba / Bilibili. So the corner was probed directly,
+site-restricted, and every body that the queries surfaced was checked against the record before any
+was counted:
+
+| venue queried | what the search surfaced | record status |
+| --- | --- | --- |
+| `site:note.com Noita 目 メッセージ 暗号` | `hanrei_7/n93035d1fb04c` (advice memo), `nananora/n654c38b3b779` (Epilogue 2 patch note), `brisk_swan6534/n40289f82de13` (steganography explainer) | first two already held — GATHER_2248 / GATHER_2196; third is generic, no Noita |
+| `Noita 目の洞窟 メッセージ 解読 はてな` + `site:hatenablog.com …` | Japanese wiki article; unrelated Hatena blogs | wiki held since 2211/2245/2254; no Hatena Noita body exists |
+| `site:5ch.net Noita 目 メッセージ`, `"アイメッセージ" Noita` | Part 24, 33, 44, 47, 55 threads; Part 47 has one player learning the eye messages are unsolved | 5ch already screened (2175, 2193, 2196, 2226, 2233); the Part 47 line is reception, not a claim |
+| `site:zhihu.com Noita 眼睛 密码 未解` | one 2021 Steam-sale round-up | no eye body |
+| Bilibili / Zhihu by topic | `BV1UA411C7q4` "眼睛密码已破解？", `jachinshen.github.io` Ghidra write-up, GCORES essays | all held (2157, 2248, 2251, 2254) |
+| `site:tieba.baidu.com …` | zero results | none |
+| NGA | `bbs.nga.cn/read.php?tid=44665773` — runes as spell mechanics only | no eye body |
+
+No address surfaced that is not already in the record, and none was re-read for credit. So this is a
+**venue check, not an accepted reading step**: 0 new sources, 0 new information items, 0 new ideas are
+credited, matching the Outputs' 0/0/0 for the whole step. No readable text appeared and nothing was
+tested. The list is at 613 with `I2237-10` still the only struck row. The two pending files
+(`step2321_IDEAS_ROWS.md`, `step2324_IDEAS_ROWS.md`) were left untouched, unread, unfolded and
+undeleted, as the task requires; the lane-1 fold of `step2321_IDEAS_ROWS.md` remains owed to the next
+lane-1 gathering step, not to this record step. Nothing was fetched into the repository, run, fitted or
+computed; no Eye-derived file was opened.
