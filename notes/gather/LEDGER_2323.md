@@ -1,0 +1,98 @@
+# Ledger 2323 — seven docketed pastes become real rows, two shapes repaired, one strike marked
+
+Lane 1, 2026-12-08, 18:15:50–18:4x UTC under a two-hour wall-clock limit (`date -u`).
+Record step only: nothing was read, fetched, fitted, tested or computed. No Eye-derived file was opened;
+no arithmetic at 83, 1,027, the window lengths or the panel counts was performed.
+
+## Why
+
+`notes/IDEAS.md` is counted by `grep -cE '^\| *I[0-9]'`. Step 2320 (`results/gather_2320_20261208/docket_align.tsv`,
+`orphans.tsv`, `notes/gather/DOCKET_2320.md`) found seven docketed tests present only as pasted lines of the shape
+`| DATE / Tier1 / <id> | hypothesis | prediction | cost |`, invisible to that count and to the 2312 fold gate.
+
+## Positive controls (fixed before the start; all passed)
+
+- (a) id-anchored count **605**.
+- (b) Each of `I2237-4`, `-9`, `-11`, `-15`, `-18`, `I2240-12`, `-16`: **0** id-anchored rows, exactly **1** pasted line.
+- (c) `notes/IDEAS.md:2401` was `I2237-10`'s paste; `~/eyeloop/journal.md` `## Iteration 2237 result` prints the
+  strike with the words "a pooling audit of our own record, not a test of the eyes" (3 occurrences in the journal).
+- (d) `I2237-18` parsed as **8** pipe-separated cells, `I2258-1` as **4** (outer pipes stripped, naive pipe split).
+- (e) `notes/pending/` did not exist (and still does not; no pending file appeared during the step).
+
+## Stage 1 — map (`results/gather_2323_20261208/paste_map.tsv`)
+
+Docket numbers from the read-only `results/gather_2307_20261208/docket.tsv`:
+
+| id | docket row | own gather row | cost kept (printed by that row) |
+| --- | --- | --- | --- |
+| I2237-4 | 14 | GATHER_2237.md:949 | 20–30 min, bookkeeping |
+| I2237-9 | 1 | GATHER_2237.md:954 | 20–30 min plus a shuffled-label null |
+| I2237-10 | 13 | GATHER_2237.md:955 | 30–45 min, bookkeeping only |
+| I2237-11 | 4 | GATHER_2237.md:956 | 15–20 min, no solver |
+| I2237-15 | 37 | GATHER_2237.md:960 | 30 min, no solver |
+| I2237-18 | 28 | GATHER_2237.md:963 | 20–30 min, bookkeeping; no solver, no fit |
+| I2240-12 | 2 | GATHER_2240.md:1262 | 20 min, literature comparison |
+| I2240-16 | 33 | GATHER_2240.md:1266 | 30 min, linear |
+
+Cells are split on `' | '` after stripping the outer pipes, so pipes inside mathematics do not split a cell.
+**None** of the eight pasted hypothesis cells or prediction cells greps verbatim in its own gather row — every one
+is a paraphrase. Per the task they were left exactly as the paste has them and are flagged in `paste_map.tsv`
+(`hypothesis_verbatim_in_gather = no`, `prediction_verbatim_in_gather = no`); nothing was invented and no text was
+rewritten to match the note. The cost cell always names the figure the gather row prints. Two cost wordings moved:
+`I2240-12` (paste "arithmetic on published numbers" → row "literature comparison") and `I2237-18` (paste
+"Rough cost: … Not run." → row figure).
+
+## Stage 2 — conversion (`results/gather_2323_20261208/converted_rows.tsv`)
+
+Each paste became one five-cell row `| <id> | <hyp> | <pred> | <cost> | <status> |`, same file position, nothing
+deleted, no second line. Seven live rows carry
+`unrun; transcribed from the pasted Tier1 block of 2026-12-02 at step 2323`.
+The id-anchored count rose 605 → 613 and every one of the eight ids matches `^\| *<id> *\|` exactly once.
+Only the nine intended lines differ from `HEAD`: a line-by-line comparison of `git show HEAD:notes/IDEAS.md`
+against the working file shows exactly lines 1378, 2013, 2041, 2395, 2400, 2401, 2402, 2407, 2411 changed
+(original numbering), all in the target set. Hypothesis and prediction text is byte-identical except the
+escaped pipes below; `I2258-1` differs only by the appended cell.
+
+## Stage 3 — the strike
+
+`I2237-10` (now `notes/IDEAS.md:2403`) is a real row with status
+`struck at 2237: a pooling audit of our own record, not a test of the eyes`.
+It stays findable by id (one anchored row, `grep -F` finds it once). **The docket cell for `I2237-10` still has to
+be struck by lane 2 from `docket_align.tsv`**; no docket was edited here.
+
+## Stage 4 — repairs
+
+- `I2237-18` (`notes/IDEAS.md:2413`): the four pipes in `|u| = |v| = h` were escaped to `\|u\| = \|v\| = h`, so the
+  row parses as five cells. No other character changed; the cost now carries the gather row's figure in place of
+  the "Rough cost:" label and its "Not run." tail.
+- `I2258-1` (`notes/IDEAS.md:1380`): the missing fifth cell `unrun` was appended; the line otherwise is
+  byte-identical (`old + " unrun |"`).
+
+Old and new lines for both, and for all eight conversions, are in `converted_rows.tsv`.
+
+**Undocketed, left untouched** (same unescaped-pipe breakage, not on the owner's list): `I2240-9`
+(`notes/IDEAS.md:2012`, 10 naive cells), `I2240-14` (`:2041`, 6), `I2240-26` (`:2077`, 6). Their text was not
+edited and they were not given rows.
+
+## Stage 5 — gates (`results/gather_2323_20261208/audit.tsv`, `counts.txt`)
+
+All eight ids match `^\| *<id> *\|` exactly once; each row has five cells under the escape-aware split; the
+id-anchored count is **613**; `I2237-10` reads struck; `grep -F` per id yields one row and not two.
+`git diff --numstat notes/IDEAS.md`: **11 added, 9 removed** — the nine converted/repaired lines one-for-one plus
+the two lines of the required daily-summary paragraph.
+
+## Counts and scope
+
+**0 sources, 0 information items, 0 ideas.** An idea would need two accepted rows read together to force a new
+prediction about the published glyphs; the read-only grep of `notes/IDEAS.md` produced no such pair here, so none is
+claimed. Nothing readable appeared. No docket, pending file, lane-2 note or lane-3 note was written; nothing was
+fetched or run.
+
+## Receipts (paths, blob hashes via `git hash-object`)
+
+- `notes/IDEAS.md` — `83fd9304af168446c2c5c29632c157f7d439c645` (605 → 613 rows; 11 added, 9 removed)
+- `results/gather_2323_20261208/paste_map.tsv` — `155e69f9adbb9820fc56b88ff0b647bcc060e26f`
+- `results/gather_2323_20261208/converted_rows.tsv` — `9bacc4414eb2c7c51f5e96b2ba7ccc5171925138`
+- `results/gather_2323_20261208/audit.tsv` — `06226e807227c62f2babf7594d1fc70646b73a73`
+- `results/gather_2323_20261208/counts.txt` — `43c5cf9d7507a40dffbc3c62f959d360ed724854`
+- `results/gather_2323_20261208/scripts/{build_map.py,convert_rows.py,audit_rows.py}`
