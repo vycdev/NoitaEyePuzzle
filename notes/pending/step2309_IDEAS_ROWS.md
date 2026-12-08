@@ -40,13 +40,16 @@ record the panel two-class test as a new row (proposed id `I2309-TC`) with
 `notes/gather/SPEC_2309_twoclass.md` as its frozen specification; and fix I2230-2's pointer. The
 reason: I2228-3 was struck at 2228 "as already covered by C07", but C07 ran on the c1/body16
 **adjacency** graph (consecutive labels within a body), while I2228-3's predicate is the **246
-cross-window aligned-pair** graph; the strike's stated reason is a category error. I2230-2 was
-struck at 2230 "for the same reason", but its own predicate is a statistical comparison of
-repeated-label positions against count-matched shuffles, not I2228-3's hard uniform-cross
-condition, and its hypothesis speaks of "same type consecutive" (adjacency again). So I2230-2's
-pointer should say: C07 is adjacency, I2228-3 is the 246-pair uniform-cross test, and I2230-2 is a
-third, statistical predicate on the same pair list; none of the three closes another. This file
-does not edit `notes/IDEAS.md`; lane 1 owns the strike.
+cross-window aligned-pair** graph; the strike's stated reason is a category error. The planner's own
+2228 result says so verbatim: "a two-class partition of the 83 labels is the C07 two-colouring test
+in notes/IDEAS.md, whose result was "0 bipartite graphs; odd-cycle lengths [3,3]"". I2230-2 was
+struck at 2230 "for the same reason", and its result calls the row "the C07 two-colouring test
+recorded as I2228-3"; but its own predicate is a statistical comparison of the positions of repeated
+labels inside a window against count-matched shuffles (`GATHER_2230.md` row `I2230-2`), not
+I2228-3's hard uniform-cross condition. So I2230-2's pointer should say: C07 is adjacency, I2228-3
+is the 246-pair uniform-cross test, and I2230-2 is a third, statistical predicate on within-window
+repeated-label positions; none of the three closes another. This file does not edit `notes/IDEAS.md`;
+lane 1 owns the strike.
 
 One further wording fix for the same reinstatement: the IDEAS cell of `I2228-3` says every aligned
 map "preserves" the two classes, while the gather row it was folded from says "sending one class to

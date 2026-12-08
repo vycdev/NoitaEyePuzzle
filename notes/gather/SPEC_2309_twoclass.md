@@ -680,3 +680,104 @@ file edited. The only repository script executed was the mandated artifact-budge
 Close `date -u`: **2026-12-08 12:21 UTC** (77 minutes of the two-hour limit; early close permitted
 and taken, since the specification and the repair were already complete and nothing remained that
 was not padding).
+
+## Fourth session — the strike's own words (record-only)
+
+Clock in `date -u` **2026-12-08 12:13 UTC**. This session read only sources not yet in this note:
+the journal's 2228, 2230, 767–770, 1058 and 1248 result entries (the planner's own record, not the
+2306 audit's paraphrase), fact 43, and the lane's `~/eyeloop/RESEARCH_STATE.md`. No source already
+summarised above was re-opened, nothing was run, no count recomputed, no Eye input opened.
+
+### Sources (0 counted; local record only)
+
+| source | what was read | why it bears on the two-class question |
+|---|---|---|
+| `~/eyeloop/journal.md`, Iteration 2228 result (2026-12-01 20:47) | the strike paragraph for `I2228-3` and `I2228-5` | the strike's own wording, not the audit's |
+| `~/eyeloop/journal.md`, Iteration 2230 result (2026-12-01 21:23) | the strike paragraph for `I2230-2` | the second strike's own wording |
+| `~/eyeloop/journal.md`, Iterations 767, 768, 769, 770 results (2026-10-31) | the closure counts, the restart reading and its withdrawal | fact 9's provenance and the merged-union caveat |
+| `~/eyeloop/journal.md`, Iteration 1058 result (2026-11-05) | the recount (18 maps, 69 raw closures, 7 merged) and the conflicting merged unions | whether a merged closure is a valid relabelling |
+| `~/eyeloop/journal.md`, Iteration 1248 result (2026-11-10) | the no-double control rates and the return-spectrum negative | how weak the pilot's no-double condition is |
+| `notes/EYE_FACTS.md` fact 43 (POSTDIV1272) | the post-divergence same-position agreement counts | the nearest literal-copy measurement on the panel |
+| `notes/gather/GATHER_2230.md` | row `I2230-2` and its sources `F2230-2`, `F2230-7` | I2230-2's own unit and cost |
+| `~/eyeloop/RESEARCH_STATE.md` | the not-yet-visited list and the sweep dates | why no new territory was open to read |
+
+### Information (record observations, not counted items)
+
+24. **The strike rationale is now quoted from the planner, and it is exactly the category error
+    stage 1 names.** Iteration 2228's result says, verbatim: "**I2228-3** is struck as already
+    covered: a two-class partition of the 83 labels is the C07 two-colouring test in notes/IDEAS.md,
+    whose result was "0 bipartite graphs; odd-cycle lengths [3,3]"". Iteration 2230's result says,
+    verbatim: "I2230-2 is struck as already covered: "a two-colour deck predicts a bipartition of
+    the alphabet respected by every aligned window" is the C07 two-colouring test recorded as
+    I2228-3 and struck there for the same reason (0 bipartite graphs, odd-cycle lengths [3,3])".
+    Both sentences equate a **label partition under the 246 copy alignments** with C07's
+    **within-body adjacency** test and cite C07's odd-cycle lengths as the deciding evidence. The
+    verdict in stage 1 therefore rests on the planner's own words; the 2306 audit's paraphrase is
+    corroboration, not the source. No claim changes.
+25. **Fact 9's seven closures are a merge that is itself contested as a relabelling.** Iteration
+    1058 recounts "18 maps, 69 raw closures, 7 merged" and adds that "the three same-offset merged
+    unions (maps 8/9, 10-13, 14-16) have conflicting arrows (2, 5, 2), so merged windows are not
+    valid merged relabellings". Fact 9's triangles and four-cycles are therefore closures of a
+    coordinate merge whose relabelling validity is already doubted — a second reason, besides being
+    on the wrong graph, not to read them as evidence about the 246-pair colouring. The
+    specification's arm A stays on the 246 unique pairs and does not use the merged unions.
+26. **Iterations 767–770 record the same merge question from the restart side.** 770's result keeps
+    `MERGED_UNRESOLVED` and finds that merged windows fail first on most blocks; 1058 says the
+    conflicting unions "echo 767-770 (MERGED_UNRESOLVED, K0 restart edges), not a new
+    plaintext-difference reading". This is the record's own statement that the merged-window object
+    is unresolved; the panel test's S1b must therefore never quote a merged-window cycle as a
+    witness on the 246 graph.
+27. **The pilot's no-double condition is a legality check, not a discriminator.** Iteration 1248
+    found that "plain random moves give zero doubles in 235/4,096 EN and 371/4,096 FI packets (about
+    6-9%) despite a mean of about 11", so a generated window set with no adjacent equal labels is
+    cheap to produce and does not make N1 hard. The discriminating conditions in the pilot are
+    therefore χ* satisfaction and its recovery up to swap, not the no-double condition, which only
+    keeps the plant legal. This is a clarification of N1's wording, not a change to the frozen
+    statistic.
+28. **Fact 43 is the record's nearest post-window copy-agreement measurement, and it does not touch
+    the 246 graph.** POSTDIV1272 counts literal agreements after each pair's shared opening:
+    "H8 **13/288**, H16 **29/576**, H32 **64/1152**, and shorter-end **98/3611** over all36 pairs",
+    with deduplicated **6/40, 12/80, 23/160, 28/473** and primary 12/80, against "Requested1/82 H16
+    expectations are7.024 raw/0.976 dedup". Those are agreements inside post-divergence windows on
+    the 36 pairs, not relabelling edges of the 246-pair panel, so they neither confirm nor refute a
+    two-colouring; they do show that literal copy agreement is measured on a different object, which
+    is why the specification's pass/fail text conditions every verdict on the 246 pairs being
+    genuine copies.
+29. **The card-protocol literature gives the deck-class reading no precedent.** Iteration 2230's
+    result: "no published protocol advances a hidden 83-card deck by one public letter at a time."
+    The two-class **label inventory** (I2228-3's predicate) keeps its published analogue in the
+    isolog's row/column alphabets; the "binary class carried by a deck" reading has none in the
+    protocol literature read at 2230. This supports the specification's statement that a passing
+    uniform-cross colouring is necessary for the inventory reading and not evidence for the deck
+    reading.
+30. **No new territory was open.** `~/eyeloop/RESEARCH_STATE.md` (2026-12-08 11:53 UTC) says "Every
+    territory is read out and no outside corner remains on a named property", with lane 3's next
+    delta sweep not before 2026-12-11 06:58 UTC. That is why this session read the journal and the
+    one remaining named fact rather than opening a new subject.
+31. **I2230-2's own gather row is a third graph, and it says so.** `notes/gather/GATHER_2230.md`
+    row `I2230-2` (sources `F2230-2`, `F2230-7`) reads: "The founding trick distinguishes two cyclic
+    patterns by an adjacency predicate, and every later check is "same type consecutive". If some
+    eye windows are such patterns, the *positions* of the repeated labels inside a window should
+    respect a two-class adjacency rule." Its prediction is the statistical comparison already
+    quoted, and its cost is "About 1–2 hours". So I2230-2's unit is a **position of a repeated label
+    inside one window** under a within-window adjacency predicate — neither C07's pooled body
+    adjacency nor I2228-3's cross-window relabelling edge. The 2230 strike's sentence ("is the C07
+    two-colouring test recorded as I2228-3") collapses three objects; the gather row shows the
+    collapse was in the strike, not in the row.
+
+### Effect on the specification
+
+None of stages 1–3 changes. The direct quotes (item 24) strengthen stage 1 without altering its
+verdict; items 25–26 add a second reason to keep arm A on the 246 unique pairs; item 27 clarifies
+N1's wording without moving a statistic; item 28 states a limit the pass/fail text already carries;
+items 29 and 31 support the deck-class caveat already written and show I2230-2's own unit is a third
+object. Stage 4's repair is unchanged (the synthesis was not touched in this session). Nothing was
+run.
+
+### Close
+
+Whole-step counts stand: **0 sources, 0 counted information items, 2 ideas**. The 31 numbered
+record observations are local-record reading, not counted information items. Nothing readable
+appeared, nothing was fitted, and no Eye input was opened or hashed.
+
+Close `date -u`: **2026-12-08 12:21 UTC**.
