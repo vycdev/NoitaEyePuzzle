@@ -110,3 +110,16 @@
   every named body is read, dated-refused or held and a re-read earns nothing. The rest of the window is this note's
   close-out and the standard checks.
 - 05:52 UTC — checks, commit, push (final).
+- 05:49:10 UTC — continuation eight begins (`date -u`). Read the committed note (576 lines), the receipts, `git log -5`
+  and `~/eyeloop/RESEARCH_STATE.md` ("Lane 1: 2299 reads the Finnish-language corner and the last unread first-party
+  thread; afterwards no unread text body is known for this lane"). The brief's 110-minute checkpoint (05:49) had
+  arrived, so no new reading was owed and no listed source was reopened.
+- 05:50–05:51 UTC — Wayback CDX domain enumeration for `pelit.fi` (30-s timeout, **zero bytes**) and `pelaaja.fi`
+  ("Internet Archive: Temporarily Offline", 11.8 KB). Both refused; logged, no row.
+- 05:51–05:53 UTC — `digi.kansalliskirjasto.fi` (National Library digitised press): `/search?query=noita` serves a
+  4.0-KB Angular shell with no *noita* string; `/api/search`, `/api/v1/search` and `/search/noita` each return the
+  3.6-KB 404 shell. Refused; logged, no row.
+- 05:56 UTC — note edits: the five-line plain summary at the head of "## Summary", session eight in the clock
+  paragraph, and the two new dated refusals in "Refusals and dated negatives". Counts unchanged: 39 sources,
+  28 facts, 0 ideas.
+- 05:58 UTC — pending rows, ledger paragraph sentence, checks, commit, push.

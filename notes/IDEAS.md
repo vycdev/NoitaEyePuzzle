@@ -25,9 +25,12 @@ text surface carries a Finnish-language post — which are entered as informatio
 rows of it and no ideas.
 
 Reading figure and scope for the gather itself: thirty-nine source rows and twenty-eight information rows over about
-eighty-five minutes of source reading in six sessions (`notes/gather/GATHER_2299.md`, receipts in
+eighty-five minutes of source reading in six reading sessions (`notes/gather/GATHER_2299.md`, receipts in
 `results/gather_2299_20261208/`); twenty-two Finnish-language bodies read for credit and no idea, because no Finnish
-body or maker post predicts anything about the published glyphs.
+body or maker post predicts anything about the published glyphs. Its last two continuations (05:45 and 05:49–05:58)
+read no body: both closed alternative routes instead, and the final one's six requests — a Wayback CDX enumeration of
+`pelit.fi` and `pelaaja.fi`, and four URLs at the National Library's digitised press — all refused between 05:50 and
+05:53 UTC and are dated in that note's refusal log.
 
 ## Step 2299 fold — the 2294 and 2295 review rows, kept and struck
 Folded by lane 1 at step 2299 from `notes/gather/GATHER_2294.md`'s Ideas table (the pending file held prose, not

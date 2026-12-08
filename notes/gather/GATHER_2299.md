@@ -34,7 +34,13 @@ brief's 110-minute reading budget left when it opened and read **no new source**
 this folder's receipts, `git log -3` and `~/eyeloop/RESEARCH_STATE.md`, confirmed the 2294/2295 folds and the 2296
 deletion were already in the ledger, and confirmed that every body the six earlier sessions left unread is either
 read, refused with a date, or held — so the remaining minutes went to this note's close-out, not to a re-read, which
-by the brief's rule earns nothing. Reading figure by
+by the brief's rule earns nothing. Session eight (continuation **05:49–05:58 UTC**) reached the brief's 110-minute
+checkpoint (05:49) with nothing unread, so it read no new body either: it re-read the committed note, `git log -5` and
+`~/eyeloop/RESEARCH_STATE.md`, then tried the only two route families six sessions had left untouched — a Wayback CDX
+enumeration for the two Finnish outlets that actually publish Noita bodies (`pelit.fi`, `pelaaja.fi`) and the National
+Library's digitised-press archive (`digi.kansalliskirjasto.fi`) — and every request refused (Refusals), so no
+source row was added; the window went to this five-line summary, the receipts, the pending rows, the ledger and the
+checks. Reading figure by
 `date -u`: **about 85 minutes of source reading across the six sessions** (about 40 in the first, about 15 of body and
 archive reading in the second, eleven in the third, four of route work in the fourth, about seven in the fifth, about
 eight in the sixth), under the brief's
@@ -550,8 +556,30 @@ the eyes' own label behaviour is what distinguishes those families, and nothing 
   returns a 552-KB Next.js shell whose only *noita* string is the query echo. None yielded a body.
 - **The YouTube handle, 2026-12-08, within 05:09–05:20 UTC:** `@NollaGames` serves a feed titled "SnoopSniper" with zero entries; this
   is not a route refusal but a wrong target, and the studio's feed is read by channel id (F2299-24).
+- **Two route families left until session eight, 2026-12-08 05:50–05:53 UTC, all refused:** (a) a Wayback CDX domain
+  enumeration for the two Finnish outlets that do publish Noita bodies — `pelit.fi` with the `noita` filter timed out
+  after thirty seconds with **zero bytes**, and `pelaaja.fi` answered with the "Internet Archive services are
+  temporarily offline" page (11.8 KB); (b) the National Library's digitised-press archive — `digi.kansalliskirjasto.fi`
+  `/search?query=noita` returns a 4.0-KB Angular shell with **no** *noita* string in the served HTML, and the three
+  anonymous data routes tried (`/api/search`, `/api/v1/search`, `/search/noita`) each return the same 3.6-KB 404
+  shell. None is a negative about coverage: the outlet archives and the digitised press may well hold a body that
+  cannot be addressed from here, and no body is claimed from either.
 
 ## Summary
+
+**Five-line plain summary.**
+
+1. Read: twenty-two Finnish-language texts the record did not hold — a Pelaaja.fi review and six news notes, one Pelit
+   article, six Muropaketti pieces, three Gamereactor Suomi pieces, three V2.fi pieces, the Finnish game industry's
+   award page and the game's Steam page in the Finnish locale — plus four Finnish-language statuses by one maker, and
+   the maker's 2023-12-19 diary-cipher post with its thread.
+2. Answer: not one of them names the first glyph (label 66), the splits at 2, 5, 9, 20 and 24, the 83-label set, the
+   no-repeat rule or the East/West sets, and none describes how the game's writing was designed, hidden or made.
+3. The thread the lane still owed does not exist to read: the reply's metadata reports **zero** replies, and the post
+   it answers is deleted past recovery on every public route tried.
+4. Nothing readable appeared and nothing was tested.
+5. What is left is a record-shape result: the Finnish corner is read out at thirty-nine sources and twenty-eight
+   facts, with no idea and every refusal carrying a date.
 
 The Finnish corner of this puzzle's record is now read out: twenty-two Finnish-language texts the record did not hold
 — Pelaaja.fi's review and six news notes, Pelit's 2017 reveal note, six Muropaketti pieces, three Gamereactor Suomi

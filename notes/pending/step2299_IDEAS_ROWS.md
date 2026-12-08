@@ -66,6 +66,18 @@ open, and spent the remaining window on the close-out. Counts stand at **thirty-
 information rows and no ideas**; reading figure about 85 minutes across seven sessions, with twenty-two
 Finnish-language bodies read for credit.
 
+## Continuation eight (2026-12-08 05:49–05:58 UTC) — no change to the rows
+
+The brief's 110-minute checkpoint had arrived when this session opened, and no unread named body remained, so it read
+no new source. It tried the only two route families six sessions had left untouched — a Wayback CDX enumeration for
+the two Finnish outlets that publish Noita bodies (`pelit.fi` timed out with zero bytes; `pelaaja.fi` served the
+"Temporarily Offline" page) and the National Library's digitised-press archive (`digi.kansalliskirjasto.fi` serves an
+Angular shell with no *noita* string, and three anonymous data routes return the 404 shell). All four refused, are
+logged in the note's Refusals and in `results/gather_2299_20261208/refusals.md`, and earn nothing. The window went to
+the note's five-line plain summary and the checks. Final counts stand at **thirty-nine source rows, twenty-eight
+information rows, no ideas**; reading figure about 85 minutes across the step, with twenty-two Finnish-language
+bodies read for credit.
+
 ## Idea rows
 **None.** This is a zero-row file. The nine candidates considered and the reason each fails are listed under "Ideas"
 in `notes/gather/GATHER_2299.md`; in short, they predict either placement (already held by the console trace and the

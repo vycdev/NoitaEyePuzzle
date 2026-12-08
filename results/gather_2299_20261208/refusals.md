@@ -59,3 +59,11 @@ year listings, the devlog's front page and pages 2–3). Its only negative is a 
 language screen of the two maker text surfaces (F2299-28) — and both surfaces are held works, so it earns ○ rows.
 The devlog's one five-bit string is the held `BACKGROUND` line and not a new find; IDEAS A59 already tested that
 convention against the eyes (600 readings, best 10.714, p = .855, NOTHING).
+
+Session eight (05:50–05:53), the two route families the first six sessions left untouched, both refused:
+- Wayback CDX domain enumeration, 05:50–05:51: `pelit.fi` with the `noita` filter timed out after 30 s with 0 bytes;
+  `pelaaja.fi` answered with the "Internet Archive services are temporarily offline" page (11,832 B). Same service
+  degradation as 04:06–04:40; not a coverage negative.
+- National Library digitised press, 05:51–05:53: `digi.kansalliskirjasto.fi/search?query=noita` serves a 4,041-B
+  Angular shell with no *noita* string; `/api/search`, `/api/v1/search` and `/search/noita` each return the same
+  3,597-B 404 shell. No body addressable anonymously; not a coverage negative.
