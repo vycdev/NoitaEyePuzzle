@@ -276,7 +276,9 @@ five in the eleventh, nine lab rows in the twelfth): `F2242-14`, `F2291-1`, `F22
 `I2280-7`, `I2281-1`, `I2281-2`, `I2281-5`, `I2281-10`, `I2281-11`, `I2281-12`, `I2281-13`, `I2256-15`,
 `I2288-8`, in the seventh pass `I2288-2`, in the eighth `fact23`, `fact34`, `fact60`, `fact69`, and in the ninth `fact31`, `fact38`, `fact43`,
 `fact46`, `fact57`, in the tenth `fact14`, `fact21`, in the eleventh `F2291-9`, `F2294-3`, `-7`, `-9`, `-10`, the twelve lab rows `F2291-2`, `-4`, `-5`, `-6`, `-10`, `-11`, `-12`,
-`-15`, `-25`, and in the thirteenth pass `F2297-15`.
+`-15`, `-25`, and in the thirteenth pass `F2297-15`. (Three names in this re-read list — `I2300-4`,
+`I2291-6`, `I2237-1` — were struck at their own reviews; the list records what the 2303 sitting re-read
+before those strikes, not acceptance, and all three are marked struck in the step-2306 corrections.)
 All match on id, step and claim
 (`spotcheck.tsv`). Defects found and corrected: `F2300-3` sits at line 363 of its note, not 367 (that
 line is `F2300-7`); `F2251-20` also prints bin-width values 0.533/0.456/0.511, which the merge row had
@@ -462,3 +464,10 @@ here. Receipts: `results/gather_2306_20261208/` (`acceptance.tsv`, `counts_units
    claimed and did not match. `I2302-1` has no support site (its two mentions are prose, one in stage 1
    and one in stage 2's denominator sentence); the register's `prose=` flag should carry both, and does
    not yet — a receipt nit, not a site.
+13. **Three struck names in the re-read list (sixth sitting).** The seventy-five-row provenance sentence
+   in the closing section lists `I2300-4`, `I2291-6` and `I2237-1` among the rows re-read against their
+   sources. All three are struck (2300, 2291 and 2237 reviews; items 1–2 and 5). The sentence records what
+   the 2303 sitting re-read before those strikes, so it is provenance rather than support and no site
+   moves, but the three are now marked struck in place so the list is not mistaken for an accepted-row
+   inventory. The register's `where_cited` for these ids carries only their support sites, not this
+   mention.
