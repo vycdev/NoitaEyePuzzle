@@ -29,7 +29,12 @@ and settled what "the blog" in the record actually is (F2299-27); its one bid fo
 domain query for the largest regional daily, timed out with no bytes (Refusals). Session six (continuation
 **05:37–05:45 UTC**) asked Stage 4's language question of the two maker text surfaces nobody had screened for
 language — the personal blog and the live devlog — and found no Finnish on either (F2299-28); both are held works, so
-they earn ○ rows and no source credit. Reading figure by
+they earn ○ rows and no source credit. Session seven (continuation **05:45–05:49 UTC**) had four minutes of the
+brief's 110-minute reading budget left when it opened and read **no new source**: it first read the committed note,
+this folder's receipts, `git log -3` and `~/eyeloop/RESEARCH_STATE.md`, confirmed the 2294/2295 folds and the 2296
+deletion were already in the ledger, and confirmed that every body the six earlier sessions left unread is either
+read, refused with a date, or held — so the remaining minutes went to this note's close-out, not to a re-read, which
+by the brief's rule earns nothing. Reading figure by
 `date -u`: **about 85 minutes of source reading across the six sessions** (about 40 in the first, about 15 of body and
 archive reading in the second, eleven in the third, four of route work in the fourth, about seven in the fifth, about
 eight in the sixth), under the brief's
