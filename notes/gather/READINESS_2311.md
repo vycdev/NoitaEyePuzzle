@@ -654,3 +654,34 @@ other pending file, ledger, shortlist, synthesis or another lane's note was touc
 no formula evaluated, no count taken on the eyes. Nothing readable appeared, because nothing was run.
 No scratch existed to delete: no `generated/gather_2311*` directory is present, and this session wrote
 none.
+
+## Continuation 15 (13:34–13:38 UTC, three checks not run before)
+
+Fifteenth session, clock read at 13:34 UTC with the 13:54:47 UTC limit, clean tree at `f1956c4f4`
+(= `origin/main`). The note and all receipts were already complete and pushed by continuations 1–14;
+this session re-ran the committed verifier (`ALL CHECKS PASS`) and then added three checks that no
+earlier session had run, kept only under ignored `generated/gather_2311_20261208/`:
+
+1. **The readiness input strings, not just `inputs.tsv`.** `readiness.tsv` has its own `input`
+   column; all 40 are byte-identical to the docket's `inputs` column (`inputs.tsv` was checked
+   before, `readiness.tsv` was not).
+2. **Tracked, not merely present.** Earlier sessions tested that every `held_at` path exists on
+   disk. At `f1956c4f4` all 16 distinct path tokens are also on `git ls-files`, so they exist *at
+   the commit*, which is the wording stage 5 requires.
+3. **Rate provenance end to end.** All 40 `readiness.tsv` rate cells agree with `rates.tsv` after
+   normalising the `/h` suffix: 27 rows carry a rate and 13 are "not printed", matching the counts
+   printed in continuation 9. Values (e.g. `I2294-2` 24.0, `I2274-20` 3.3, `F2288-26` 16.0) are the
+   ranking tables' own numbers; none was computed here.
+
+The lane's reading queue is still empty: `~/eyeloop/RESEARCH_STATE.md`, read at 13:34 UTC, again
+states all three territories are read out, no lane has work before 11 December, and lane 2's next
+delta sweep is not before 2026-12-11 05:30 UTC. The task body fixes this step at **0 sources**, so
+the continuation template's reading clause still has nothing to open; no page was fetched.
+
+Statuses and counts are unchanged: **30 held, 7 held as a quote only, 3 needs the eyes or an image**
+(`I2288-7` blocked in S3; `I2274-20`, `I2270-4` image-blocked), so 30 + 7 + 1 = 38 runnable; S1, S2,
+S4 and S6 can start today, S3 waits on one cell read and S5 on the no-image rule. No docketed test
+was run, no formula evaluated, no count taken on the eyes. Nothing readable appeared, because
+nothing was run. `notes/pending/step2307_IDEAS_ROWS.md` is still absent (lane duty satisfied);
+`notes/pending/step2311_IDEAS_ROWS.md` still declares zero rows and was left in place. The checker
+script under `generated/` was deleted after the run; nothing over 1 GiB existed to delete.
