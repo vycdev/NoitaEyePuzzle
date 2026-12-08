@@ -560,3 +560,47 @@ note records: the sheet's order and cost cells come from the already-frozen
 `results/gather_2314_20261208/protocols.tsv`, and lane 1's 2318 cost inventory is
 its own file, which this step does not open. The pins a sitter needs therefore
 still hold on the commit that closes the step.
+
+## Continuation 8 — the whole step's footprint, and the docket edit line by line
+
+A ninth session opened at 15:48 UTC (`date -u`). HEAD was still `f3a993fa0` and
+the tree was clean, so no later lane had moved a pin since the seventh session's
+close. It wrote one checker, `verify_scope_2316.py`, and its receipt
+`verify_scope_2316.tsv` (**21 checks, 0 failures**). Two of the three questions
+here are new to the step; the third re-runs the pin and stream checks as a
+control on the checker itself.
+
+1. **Nothing was edited outside this step's own outputs.** Eight earlier sessions
+   each committed separately, and each said what it had touched, but no session
+   had listed the union. Across the **13** commits whose subject begins "Step
+   2316" there are **25** distinct paths. Twenty-three are files under
+   `results/gather_2316_20261208/`. The remaining two are this note and
+   `notes/gather/TEST_DOCKET_20261208.md`. No protocol, receipt, ledger,
+   synthesis or lane file appears anywhere in the history of this step, which is
+   what the brief's "nothing edited outside this step's own outputs except the
+   one docket sentence" requires, and now it is checked rather than asserted.
+2. **The docket edit is one sentence and moves no table cell.** At line
+   granularity the stage-4 commit adds **2** lines and removes **1**, because the
+   sentence was appended inside the paragraph that already ends with "inputs."
+   rather than on a fresh line; a raw line diff therefore reads as a rewrite of
+   one line. **0** added or removed lines begin with `|`, so no table row, id,
+   sitting number or cost cell moved. The added text names "21 tests", names
+   `I2234-1`, and points at `SITTING_PACK_2314.md`; it occurs **once** in the
+   docket at HEAD. Stage 4's disclosure said "append one sentence", which is what
+   happened, but a reader who diffs by line should know to expect 2 added and 1
+   removed rather than a single pure addition.
+3. **Control on the checker.** The same run re-read `manifest.tsv` and re-hashed
+   every present row at HEAD: **22 equal, 0 differ, 1 absent** (the photograph
+   pseudo-file), **23** manifest rows. The stream re-read as **1,027** data rows
+   under the header `message|position|label`, **9** bodies, **0** of them off the
+   printed lengths 98/102/117/101/136/123/118/119/113, and its sha256 still
+   `3699d498c38469f597fe7c413b5bc9e7e3a1a36286ef3e1b7fa3892a1891dc58`, equal to
+   `stream_manifest.json`. A checker that cannot reproduce the earlier numbers is
+   not evidence about the new ones.
+
+Bars held as in the first eight sessions: **0 pairs built, 0 statistics computed,
+0 tests run, 0 network requests, 0 image reads**, no cell of any earlier receipt
+edited, and nothing written outside this step's own output directory and this
+note. Clock at close of the ninth session 15:51 UTC, inside the 17:00:42
+deadline. No new source was opened; see the paragraph above for why the 0/0/0
+count of this step forbids inventing one.

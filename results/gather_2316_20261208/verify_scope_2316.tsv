@@ -1,0 +1,22 @@
+check	observed	expected	verdict
+head_commit	f3a993fa0	any	PASS
+step_commits	13	>=12	PASS
+distinct_paths_touched	25	note + own dir + docket only	PASS
+paths_in_own_output_dir	23	>=23	PASS
+paths_outside_own_dir	notes/gather/MATERIALS_FREEZE_2316.md;notes/gather/TEST_DOCKET_20261208.md	notes/gather/MATERIALS_FREEZE_2316.md;notes/gather/TEST_DOCKET_20261208.md	PASS
+docket_lines_added	2	2	PASS
+docket_lines_removed	1	1	PASS
+docket_table_lines_moved	0	0	PASS
+docket_sentence_names_count	True	True	PASS
+docket_sentence_names_id	True	True	PASS
+docket_sentence_names_pack	True	True	PASS
+docket_sentence_appearances	1	1	PASS
+manifest_rows	23	23	PASS
+pins_equal_at_head	22	22	PASS
+pins_differ_at_head	0	0	PASS
+pins_absent	1	1	PASS
+stream_header	"message	position	label"	"message	position	label"	PASS
+stream_data_rows	1027	1027	PASS
+stream_bodies	9	9	PASS
+bodies_at_printed_length	0 mismatched	0 mismatched	PASS
+stream_sha256_matches_manifest	True	True	PASS
