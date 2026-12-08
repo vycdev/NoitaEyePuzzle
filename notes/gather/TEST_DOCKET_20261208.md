@@ -2,7 +2,7 @@
 
 Lane 2, step 2307. Clock read with `date -u` at 2026-12-08 09:57:14 UTC; the docket first closed at
 10:45, the fourth continuation closed it at 11:05 and later continuations re-audited it, the last
-ending 11:20 UTC, inside the two-hour limit. Consolidation only: no
+ending 11:31 UTC, inside the two-hour limit. Consolidation only: no
 test run, no formula evaluated, no count taken on the eyes,
 no arithmetic at 83, 1,027, the window lengths or the panel counts, no network request, no code.
 Read: `SYNTHESIS_opening` (lane 1, provisional, commit `85c9219b0`), `SYNTHESIS_windows_sets` plus
