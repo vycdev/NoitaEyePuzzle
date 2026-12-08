@@ -121,7 +121,8 @@ only" and whose paragraph says tests 1–20, in fact lists 21 tests and puts
 `I2234-1` (docket test 31) in sitting 1. One sentence was appended after that
 paragraph — the sitting section lists 21 tests, names `I2234-1`, and points at
 `notes/gather/SITTING_PACK_2314.md`. No table cell, id or cost was touched. The
-edit is in commit `f13b16c6d`.
+edit is in commit `121b373b8` (the pre-rebase id `f13b16c6d` was rewritten when this
+branch rebased onto lane 1's 2315 commit; the sentence itself is unchanged).
 
 ## Stage 5 — Per-sitting materials sheet
 
