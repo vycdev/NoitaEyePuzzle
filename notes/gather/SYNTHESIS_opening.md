@@ -568,6 +568,8 @@ therefore enters it at 16/h, fourth overall and first among pass-6 rows.
 
 **Distinctions kept.** M38 asks where agreement sits along the body, which M18 (copy-rate forks) and M31 (one-slot licence) do not; M39 asks whether the two copied openings share one alphabet, which M37 (positions 20/22/24 as plaintext furniture) does not; M40 asks whether header digits predict a body class, which M36 (slot order) does not. None duplicates an earlier claim.
 
+**The early-notes caveat is now checked.** The pass-5 section warned that the I-rows of `GATHER_2161`–`2200` had only been compared by keyword. An id screen of those forty notes for cue terms (first glyph, label 66, shared opening, incipit, split) returned **no uncited row**, so that caveat can be narrowed: the early notes name the property only in rows the table already holds.
+
 **What this pass changes.** The table is a ledger-derived sample too, not a census, and this sitting's yield
 (six rows in one id diff) again shows it: the honest count is 200 live rows, 42 claims, 28 contradictions,
 23 limits and 124 tests. The top three are unchanged, because nothing here asks a cheaper question than four
