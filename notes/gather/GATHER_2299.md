@@ -289,6 +289,10 @@ the eyes' own label behaviour is what distinguishes those families, and nothing 
   exhibition page is reachable and unchanged.
 - **Mastodon anonymous status search** on gamedev.place returns zero statuses (held limitation, unchanged); **Bluesky
   `searchPosts`** was not retried after 2296's 403.
+- **Two more Finnish outlets were tested against the same question, 2026-12-08, and both are negatives rather
+  than new fields:** io-tech's site search returns 100 `noita` hits and **none is the game** (every hit is the ordinary
+  Finnish word), and Mikrobitti no longer exists under its own name — `mikrobitti.fi` now 301-redirects to
+  `iltalehti.fi/bitti`, so its Noita-era archive is unaddressable and unread. Neither is counted as a source.
 - **Paywalls and logins not bypassed:** Helsingin Sanomat (held), Instagram, Facebook, Steam post history (all held).
 
 ## Summary

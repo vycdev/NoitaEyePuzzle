@@ -13,3 +13,5 @@ Vapriikki site search, 05:00: ?s=noita serves the results shell with no Noita re
 Suomen Pelinkehittajat Ry, 04:58: ?s=noita and ?s=nolla both an empty result page of identical size (51,825 B).
 gamedev.place anonymous status search: zero statuses (held limitation, unchanged).
 Not bypassed: Helsingin Sanomat paywall (held), Instagram, Facebook, Steam post history (all held).
+io-tech site search, 2026-12-08: 100 hits for 'noita', none of them the game (all the ordinary Finnish word).
+Mikrobitti, 2026-12-08: mikrobitti.fi 301-redirects to iltalehti.fi/bitti, so its archive is unaddressable.
