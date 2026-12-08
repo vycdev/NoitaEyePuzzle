@@ -218,3 +218,30 @@ count, so the generic "keep reading new sources" clause has nothing to apply to.
 
 No status or count changed. **0 sources, 0 information items, 0 ideas**, no network request, no
 image read, no docketed test run.
+
+## Continuation 5 (record check from a clean tree)
+
+A fifth session read the clock at 12:36 UTC with the hard limit at 13:54:47 UTC, found the step
+already closed and pushed (`HEAD` = `origin/main` = `1edd6b0cd`) with nothing uncommitted, and ran the
+mechanical checks once more against the committed files rather than opening anything new. It did not
+look for `notes/gather/GATHER_2311.md` again (that path does not exist) and read no source: the task
+body fixes this step as a record audit with an explicit 0-source count, so the continuation clause
+about new sources has nothing to apply to here.
+
+- Docket, `inputs.tsv` and `readiness.tsv` each hold the same 40 ids, once each; all 40 `inputs`
+  strings are byte-identical to the docket's `inputs` column; every `readiness.tsv` sitting equals
+  the one `passes.tsv` assigns, and the six sitting rows carry all 21 in-sitting tests with none
+  left over.
+- Statuses re-counted from the file: 30 `held`, 7 `held as a quote only`, 3 `needs the eyes or an
+  image` (`I2288-7` blocked; `I2274-20` and `I2270-4` image-blocked), so 30 + 7 + 1 = 38 runnable.
+- Every path token in `held_at` resolves on disk and all 17 distinct `F…/S…/I…` row ids grep under
+  `notes/`.
+- Both controls re-read against the bytes. `I2237-9`: `GAPS.csv` has the 401-line per-body gap table
+  with the `body,gap,count,exposure,…` header, and `EYE_FACTS.md` prints the first returns
+  (14/82/182/320) and G2/G3/G4=5/9/24. `I2294-2`: `GATHER_2294.md` F2294-8 states the `5, 49` pair
+  at positions 2–3 of the six shared openings, and the raw transcription carries it — with the
+  header symbol in raw column 1, the six openings print `66, 5, 49` at raw columns 2–4, while
+  E1/W1/E2 print `66, 5, 48` there. That is the cell data the test names, so the row stays `held`.
+
+Nothing readable appeared, because nothing was run; **0 sources, 0 information items, 0 ideas**, no
+network request, no image read and no docketed test run in this session either. No scratch was kept.
