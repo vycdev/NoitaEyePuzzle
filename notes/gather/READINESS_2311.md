@@ -744,3 +744,28 @@ Nothing readable appeared: no docketed test was run, no formula evaluated, no co
 no network request, no image read. **0 sources, 0 information items, 0 ideas.** Scratch: none existed;
 the one generated file written this session is the 1 KB receipt above, which is kept because the note
 cites it.
+
+## Continuation 18 (13:44–13:50 UTC, path safety and the bare-filename shorthand)
+
+Eighteenth session; clock read with `date -u` at 13:44:39 UTC (hard limit 13:54:47 UTC), clean tree at
+`6342cd2f1` (= `origin/main`). The reading window set by the continuation prompt (110 min from 11:54)
+closed at 13:44, so nothing new was opened; the session ran two record checks instead and closed.
+
+- **Path safety of the held-at column (new check).** All 59 path-like tokens in `readiness.tsv` were
+  resolved mechanically: **0 absolute paths, 0 tokens containing `..`, 0 tokens under `scratch/` or
+  naming the private fixture**, and 21 distinct committed files. One token — `kalevala_finnish_pg7000.txt`
+  in `F2229-17`'s cell — fails a bare existence test only because that cell prints the English corpus
+  with its directory and the Finnish one as shorthand (`…/kalevala_english_pg5186.txt and
+  kalevala_finnish_pg7000.txt`). The file is present at `data/reference_texts/` (658,382 B) and the same
+  cell's row id `F2229-17` names both corpora in full. **Not a missing input**; recorded so a sitting
+  reading the shorthand literally is not misled.
+- **Lane duty.** `notes/pending/step2307_IDEAS_ROWS.md` does not exist in this clone (`ls` and
+  `git ls-files notes/pending/` both confirm; only 2309, 2311 and 2313 are present), so there was
+  nothing to delete. `notes/pending/step2311_IDEAS_ROWS.md` declares zero rows and stands as written.
+
+No status, count, rate or sitting cell changed: **30 held, 7 held as a quote only, 3 needs the eyes or
+an image** (`I2288-7` blocked in S3; `I2274-20`, `I2270-4` image-blocked), so 30 + 7 + 1 = 38 runnable
+and 2 image-blocked listed separately; S1, S2, S4 and S6 can start today. The committed verifier prints
+`ALL CHECKS PASS` at this commit. Nothing readable appeared: **0 sources, 0 information items,
+0 ideas**; no docketed test run, no formula evaluated, no count on the eyes, no network request, no
+image read. Scratch: none existed; nothing was kept beyond the receipts already cited.
