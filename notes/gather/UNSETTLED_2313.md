@@ -336,6 +336,31 @@ Re-ran the sheet's own checks after the edits: seventeen rows and both `L6` keys
 (6 a, 2 b, 5 c, 4 d), and the seventeen one-hit phrases in `unsettled.tsv`. No category, test, cost or
 count changed.
 
+### Continuation log (same step, sixth session)
+
+Clock at resumption: 2026-12-08 14:12 UTC, one minute after the fifth session's commit. The
+continuation asked for new sources in a fixed order until 110 minutes past 13:10 UTC; every named
+place was already read and `~/eyeloop/RESEARCH_STATE.md` (14:12 UTC) still shows this lane's
+not-yet-visited list empty, with no delta sweep due before 11 December and nothing owed until 2315
+ends. The three territories the seventeen sit on are written out, so order 2 and order 3 of that list
+hold nothing unread, and padding the clock with re-reads would add no source. Closed early under the
+step's own rule ("stop when the sheet and its receipts are committed"), having re-run the checks:
+
+- **Receipts.** `unsettled_audit.tsv` 17 data rows, 17 distinct `key` values, both `L6` spellings
+  (`2303-L6-M15`, `2305-L6`); `proposed_tests.tsv` 6 rows; `docket_overlap.tsv` 27 rows. Entry, kind,
+  source-row **and** why cells `diff` clean against `results/gather_2307_20261208/unsettled.tsv`
+  (17 of 17 in each column). Category tally 6 (a), 2 (b), 5 (c), 4 (d).
+- **Phrases.** All seventeen one-hit phrases still grep exactly once each in the 2307 sheet at their
+  own rows.
+- **Named files and rows.** Every input and pointer the sheet names exists; docket 8 is the East 5
+  two-cell row at 30 min; ranking rows 7–8 are I2292-1a and I2292-6 at 60 min and 4.0/h.
+- **No status change.** 2313 has no result entry, so nothing folded from it, and no journal entry since
+  2310 touches an entry here. `notes/pending/step2313_IDEAS_ROWS.md` still declares zero rows.
+- **Information and ideas.** None: nothing new about the glyphs, no two accepted rows read together
+  forcing a prediction. Counts stay **0 sources, 0 information items, 0 idea rows**.
+
+No category, test, cost or count changed in this session.
+
 ## Limits
 
 This is a docket of designs. No test was run, no null was drawn, no count was taken and no cell was
