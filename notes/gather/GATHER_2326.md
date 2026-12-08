@@ -3,11 +3,11 @@
 Lane 2, step 2326. **Reading only.** Clock read with `date -u`: start **2026-12-08 19:25:09 UTC**;
 stage checkpoints 19:39, 19:50, 20:00, 20:10 UTC; first close **20:15 UTC**. A second session resumed
 at **20:12 UTC** on the orchestrator's continuation and closed at **20:35 UTC**; its new reads are in
-"Continuation, second session" below. A third session ran **20:35–20:45 UTC** on the second
-continuation (the clock was read with `date -u` at its start and again at 20:45; an earlier draft of
-this header and of "Limits" claimed 21:13 and about 108 minutes of reading, which was a mis-tracked
-clock and is corrected here) and its reads are in "Continuation, third session"; that session added
-one source and three facts. Correction to an earlier
+"Continuation, second session" below. A third session ran **20:35–21:00 UTC** on the second
+continuation (clock read with `date -u` at 20:34:55, 20:45, 20:48, 20:50 and 20:53; an earlier draft
+of this header and of "Limits" claimed 21:13 and 108 minutes, which was a mis-tracked clock, and a
+later draft said 20:45, which was another premature guess; both are corrected here) and its reads are
+in "Continuation, third session"; that session added one source and three facts. Correction to an earlier
 draft of this header: it carried times about two hours ahead because `ls` prints local time here
 (UTC+2); the `date -u` readings above are the real ones. No program, no test, no formula, no
 arithmetic at 83, 1,027, the window lengths or the panel counts, no Eye input read or hashed, no
@@ -41,7 +41,7 @@ body; both bodies counted here grep zero by title — PASS. (d) `grep -il mathne
 
 Russian, German and Japanese technical writing does describe the structures the eye messages show, but most of it is textbook material the record already holds in English, and Chinese sources added nothing at all.
 The usable facts came from a recovered medieval key with a row of null signs, a German thesis that measured when homophone attacks stop working, two constructions whose homophone pools are either class-based or deliberately overlapping, and a Japanese course that names an alphabet smaller than the letter set and a rotor attack that reads differences instead of symbols.
-Japanese academic indexes carry almost nothing on homophonic substitution as a technique, and the openly reachable Chinese sources are course slides and encyclopedia copies, so China yielded no facts; the continuation read eight more bodies — a German university script, a Russian railway-history article with primary ciphers, a Japanese lecture deck, a Habr chapter, three Cipherbrain posts and a Japanese taxonomy page — and struck all eight as textbook or held; the third session read six more and only an East German terminology dictionary fed anything.
+Japanese academic indexes carry almost nothing on homophonic substitution as a technique, and the openly reachable Chinese sources are course slides and encyclopedia copies, so China yielded no facts; the continuation read eight more bodies — a German university script, a Russian railway-history article with primary ciphers, a Japanese lecture deck, a Habr chapter, three Cipherbrain posts and a Japanese taxonomy page — and struck all eight as textbook or held; the third session read eighteen more bodies and only an East German terminology dictionary fed anything.
 No readable text appeared, nothing was fitted or tested, and eighteen facts were accepted, so the corner is not closed.
 The one construction that came closest to forcing a prediction needs a check on whether the label count is square, which is arithmetic at the label count and stays unevaluated; the third session's East German glossary supplies the formal definition of an interrupted parallel passage and of the two opposite senses of "isomorph", but the classification it enables is a record check, so the step still adds no idea.
 
@@ -94,7 +94,7 @@ ciphers.
 | F2326-14 | S2326-4, §6.3.4–6.4 | 2026-12-08 | «Jedoch war bemerkbar, dass der Hillclimbing Algorithmus an stellen, an denen der Schlüssel nicht durch das getestete Wort festgelegt war, den Klartext der Sprachstatistik anpasste. Dies ist möglich, da sich durch die Vielzahl der verwendeten Homophone an vielen Stellen im Text häufig in der natürlichen Sprache vorkommende Tri- und Tetragramme erzeugen lassen ohne an anderen Stellen sehr unwahrscheinliche Textabschnitte entstehen zu lassen. So war auffällig, dass das Wort the sehr häufig in den gefundene Klartexten vorkam.» [stored across line breaks as "ver-/wendeten" and "h¨auﬁg"; the fragments "Vielzahl" and "Wort the sehr h" grep] — "But it was noticeable that, wherever the key was not fixed by the tested word, the hillclimbing algorithm adapted the plaintext to the language statistics. This is possible because the abundance of homophones used lets common trigrams and tetragrams be generated in many places without creating very improbable passages elsewhere. It was striking that the word 'the' occurred very often in the recovered plaintexts." Fixing the phrase and running 10,000 restarts gave "no clearly better results". | Documents a failure mode in which a large homophone inventory lets a fit *manufacture* plausible language, so a high score is not evidence of a correct reading, and a known crib does not rescue it. It is the strongest statement met in this corner against trusting any high-scoring homophone reading. |
 | F2326-15 | S2326-16 | 2026-12-08 | «Die Analyse basiert auf der Beobachtung, dass zwar die Häufigkeit der Schlüsseltextzeichen gleich ist, dass aber aus der Betrachtung von Paaren von Schlüsseltextzeichen sehr wohl Informationen gewonnen werden kann.» Then the worked case: «…dass nur bestimmte Schlüsseltextzeichen als unmittelbare Nachfolger von 28 in Frage kommen. Das sind für C gleich 01, 07, 24, 23 also die Schlüsseltextäquivalente der Buchstaben H und K. Damit weiß man bereits, welche Zeichen dem Buchstaben H und K entsprechen.» — "The analysis rests on the observation that although the frequencies of the ciphertext symbols are equal, information can very well be gained from looking at pairs of ciphertext symbols… only certain ciphertext symbols can be the immediate successors of 28; for C these are 01, 07, 24, 23, the ciphertext equivalents of the letters H and K. So one already knows which symbols correspond to H and K." | A ciphertext-only handle that identifies **groups** of labels from their follower sets without knowing any letter: the follower set of a symbol is the union of the pools of the letters that can follow its letter. It is the mechanism by which a flat homophone bank is still attackable, stated with a worked example rather than as a principle. |
 | F2326-16 | S2326-17, entry "unterbrochene Parallelstelle" | 2026-12-08 | «Eine unterbrochene Parallelstelle liegt vorm wenn die charakteristische Polygramme von zwei oder mehr Parallelstellen aufeinanderfolgen, die unter sich durch eine gleiche Anzahl nicht übereinstimmender Elemente getrennt sind. Die Parallelstellen die die unerbrochene Parallelstelle bilden, sind deren Komponenten… Eine unterbrochene Parallelstelle hat also bei n Komponenten n-1 Distanzen. Man spricht von isomorphen Parallelstellen, wenn es eine Zuordnung ihrer Elemente gibt, die die charakteristischen Polygramme eindeutig ineinander überführt.» [the source reads "liegt vorm wenn", a typo for "liegt vor, wenn"; "unerbrochene" for "ununterbrochene"; the page stores umlauts as character references, hyphenates at line ends and breaks lines inside sentences, so the quote is given after entity decoding, de-hyphenation and collapsing of line breaks to spaces] — "An interrupted parallel passage is present when the characteristic polygrams of two or more parallel passages follow one another, separated from each other by an equal number of non-matching elements. The passages that form the interrupted passage are its components… An interrupted parallel passage with n components has n−1 distances. One speaks of isomorphic parallel passages when there is a correspondence of their elements that maps the characteristic polygrams uniquely into one another." | Gives a published *operational* definition of the repeated-polygram object the eyes' relabelled windows would be: a parallel passage is a repeated polygram with a multiplicity; a *corresponding* one needs an element map, and an *interrupted* one has components separated by equal counts of non-matching elements. It separates two things the record's word "isomorph" runs together — a repeated pattern in one text, and the same plaintext under two keys (F2326-17) — and states the equal-separation condition a single repeating mechanism must meet. |
-| F2326-17 | S2326-17, entries "isomorphe Geheimtexte", "Homophon", "homomorphe Substitution", "isomorphe Substitution" | 2026-12-08 | «Zwei Geheimtexte sind isomorph, wenn sie aus einem Klartext durch Verwendung verschiedener Schlüssel entstanden sind.» — "Two ciphertexts are isomorphic if they arose from one plaintext by the use of different keys." «Homophon: Geheimeinheit, der verschiedene Klareinheiten zugeordnet sind.» — "Homophone: a cipher unit to which several plaintext units are assigned." «homomorphe Substitution: Substitution, in der mindestens einer Ausgangseinheit mehr als eine Ersatzeinheit zugeordnet ist.» — "homomorphic substitution: a substitution in which at least one source unit has more than one substitute assigned." «isomorphe Substitution: Eineindeutige Substitution, wobei jeder Ausgangseinheit genau eine Ersatzeinheit entspricht und umgekehrt.» — "isomorphic substitution: a one-to-one substitution, in which exactly one substitute corresponds to each source unit and vice versa." [same page, same decoding caveat as F2326-16; line breaks collapsed] | Fixes the direction of every term: in this tradition the eyes' one-of-many mapping is *homomorphe Substitution*, while *Homophon* names the opposite (one cipher unit, several plaintext units), and *isomorph* names same-plaintext/different-key ciphers, not pattern words. German-language material on the eyes' structure is therefore filed under "homomorphe Substitution", not "Homophon", which is why the homophone query in this corner returned so little; it also confirms the record's use of "isomorph" for the 246 window pairs is the same-plaintext sense. |
+| F2326-17 | S2326-17, entries "isomorphe Geheimtexte", "Homophon", "homomorphe Substitution", "isomorphe Substitution" | 2026-12-08 | «Zwei Geheimtexte sind isomorph, wenn sie aus einem Klartext durch Verwendung verschiedener Schlüssel entstanden sind.» — "Two ciphertexts are isomorphic if they arose from one plaintext by the use of different keys." «Homophon: Geheimeinheit, der verschiedene Klareinheiten zugeordnet sind.» — "Homophone: a cipher unit to which several plaintext units are assigned." «Polyphone: Verschiedene Geheimeinheiten, denen die gleiche Klareinheit [zuge-ordnet] ist, z. B. bei Mehrfachbelegung.» [the body hyphenates "zuge-ordnet" across a line; the bracketed join is the de-hyphenated reading] — "Polyphones: different cipher units to which the same plaintext unit is assigned, e.g. under multiple occupancy (Mehrfachbelegung)." «homomorphe Substitution: Substitution, in der mindestens einer Ausgangseinheit mehr als eine Ersatzeinheit zugeordnet ist.» — "homomorphic substitution: a substitution in which at least one source unit has more than one substitute assigned." «isomorphe Substitution: Eineindeutige Substitution, wobei jeder Ausgangseinheit genau eine Ersatzeinheit entspricht und umgekehrt.» — "isomorphic substitution: a one-to-one substitution, in which exactly one substitute corresponds to each source unit and vice versa." [same page, same decoding caveat as F2326-16; line breaks collapsed] | Fixes the direction of every term: in this tradition the eyes' one-of-many mapping is *homomorphe Substitution* and **Polyphonie / Mehrfachbelegung**, while *Homophon* names the opposite (one cipher unit, several plaintext units), and *isomorph* names same-plaintext/different-key ciphers, not pattern words. So a German or Russian-into-German text describing the eyes' mapping would call it polyphonic or multiply-occupied, never homophonic. German-language material on the eyes' structure is therefore filed under "homomorphe Substitution", not "Homophon", which is why the homophone query in this corner returned so little; it also confirms the record's use of "isomorph" for the 246 window pairs is the same-plaintext sense. |
 | F2326-18 | S2326-17, entries "Kontaktzahl", "Plus-Buchstabe" | 2026-12-08 | «Die Kontaktzahl gibt die Anzahl der voneinander verschiedenen Elemente an, die einem bestimmten Element unmittelbar vorangehen und folgen. In jeder Sprache ist bei kurzen Texten die Zahl der voneinander verschiedenen Buchstaben, die einem Buchstaben vorangehen oder nachfolgen können, für die einzelnen Buchstaben verschieden. Ein Buchstabe, für den die Differenz Frequenz minus Kontaktzahl positiv ist, wird als Plus-Buchstabe, einer, für den sie negativ ist, als Minus-Buchstabe bezeichnet.» [same decoding caveat as F2326-16] — "The contact number gives the number of different elements that immediately precede and follow a given element. In every language, for short texts, the number of distinct letters that can precede or follow a letter differs from letter to letter. A letter for which the difference frequency minus contact number is positive is called a plus-letter, one for which it is negative a minus-letter." | A published ciphertext-only classifier built on **distinct neighbours** and explicitly calibrated for **short texts** — the opposite regime from the long-text thresholds in F2326-6. Its construction also carries a limit: it compares frequency with contact number, so a text whose symbol counts are flat (what a homophone bank aims at) drives the difference negative for every symbol and leaves the classifier with no split. That is a stated reason this whole family of neighbour statistics cannot see a well-flattened homophonic text, and it is the only such self-limiting statement met in this corner. |
 
 Struck or merged, with the reason: S2326-1's disjoint-pool definition and its bigram-fitness search are
@@ -260,7 +260,7 @@ lists «14.5. Метод изоморфов» inside a chapter whose other secti
 statement should read "no *independent* Russian isomorph literature": the vocabulary is Bauer's, and no
 Russian paper on the method was found.
 
-## Continuation, third session (20:35–20:45 UTC)
+## Continuation, third session (20:35–21:00 UTC)
 
 The second continuation's clock (110 minutes from 19:24 = 21:14 UTC) still stood, so this session
 spent its remaining time on the named places with no body in the note and on one reference met while
@@ -271,7 +271,9 @@ searching. One body fed facts (the GDR glossary); five were struck; four venues 
   (1957, 1971 and the 1989 draft, cited to Bundesarchiv holdings), reproduced with a foreword. Its
   entries define the full vocabulary of repeated polygrams and of the two kinds of isomorphism, the
   substitution triad, and a short-text neighbour classifier (Kontaktzahl, plus/minus letters); the three
-  facts above are taken from it. What it does **not** contain: any no-doubles rule (its only
+  facts above are taken from it. Its *Belegung* entry (Einfach-/Mehrfachbelegung; homogene vs
+  inhomogene Belegung) names the same equal-versus-varying pool-size distinction the proportional route
+  already carries and was struck as terminology. What it does **not** contain: any no-doubles rule (its only
   "Doppel" entries are the double-cube transposition and the prohibition on reusing a key), any
   homophone *attack* recipe, or any treatment of a symbol inventory smaller than the alphabet.
 - **Humboldt-Universität Berlin, *Einführung in die Kryptologie*, classical-cipher slides (SS 2022, de)** —
@@ -298,6 +300,54 @@ searching. One body fed facts (the GDR glossary); five were struck; four venues 
   analysis and modern ciphers, no homophone section). **A German negative worth one line:** `de.wikipedia` has **no** article "Homophone Substitution" and
   **no** article "Isomorph (Kryptographie)"; the API search for "Isomorphie Kryptographie" returns five
   algebraic hits (elliptic curves, Galois). The German encyclopedic layer is silent on both structures.
+- **C. Ertel, *Kryptobuch* lecture slides (de, 432 slides)** —
+  <http://hs-weingarten.de/~ertel/kryptobuch/kryptobuch-ertel-folien.pdf>, §3.5: «Homophone Chiffren
+  sind solche, bei denen im Geheimtext jedes Zeichen (in etwa) gleich häufig vorkommt… Als Nachfolger
+  der Geheimtextzeichen von c sind z.B. die zu h und k gehörenden Geheimtextzeichen besonders häufig.
+  ⇒ homophone Chiffren sind schwerer zu knacken als monoalphabetische Chiffren; für die statistische
+  Analyse von Paaren werden mehr Daten benötigt.» — "…for the statistical analysis of pairs more data
+  are needed." **Struck:** the pair attack and the "more data" remark are F2326-15 and the qualitative
+  form of F2326-6; no measurement, no new structure.
+- **«Введение в криптосистемы с открытым ключом», §1.5.1 «Гомофонические шифры» (ru, 2005 textbook
+  sample on techlibrary.ru)** — <http://techlibrary.ru/b2/2u1p1m1e1p1c2g1o_2v.2h.,_2u1p1m1e1p1c2g1o_2h.2h._2j1c1f1e1f1o1j1f_1c_1l1r1j1q1t1p1s1j1s1t1f1n2c_1s_1p1t1l1r2c1t2c1n_1l1m2f1y1p1n._2005.pdf>.
+  The section defines the proportional scheme by two conditions — «никакая пара подмножеств не
+  содержит одинаковых элементов» ("no pair of subsets contains identical elements") and «количество
+  различных знаков в подмножестве Ψi равно (или пропорционально) fi» ("the number of distinct symbols
+  in Ψi equals or is proportional to fi") — with random choice inside the pool, and concludes that the
+  scheme «требует использования f1 + f2 + … + fL знаков в выходном алфавите» ("requires f1+…+fL
+  symbols in the output alphabet"). **Struck:** proportional allocation is F2326-1/`I2295-1`; the
+  inventory sum is its corollary, and it is not evaluated at any eye quantity.
+- **kryptografie.de, "Homophone" (de reference page, finally reachable over https without www)** —
+  <https://kryptografie.de/kryptografie/homophone.htm>. «Anderseits erzwingt die Verwendung von
+  Homophonen auch dass das Ersetzungsalphabet größer ist als das Klartextalphabet.» — "On the other
+  hand, the use of homophones also forces the substitution alphabet to be larger than the plaintext
+  alphabet." It gives a 00–99 table for German with pools sized by frequency and dates the earliest
+  homophones to Simeone de Crema, 1401. **Struck:** the inventory-size rule is F2326-2 and the
+  proportional table F2326-1; the 1401 attribution decides nothing about the eyes.
+- **M. Stohr, *Unterricht in Kryptologie*, dissertation, LMU München 2007 (de)** —
+  <https://edoc.ub.uni-muenchen.de/8456/1/Stohr_Monika.pdf>. Its homophone lesson states the concrete
+  rule «dem Buchstaben E mit einer Auftrittswahrscheinlichkeit von 17,40 % insgesamt 17 Geheimtextzeichen
+  zuzuordnen» ("to assign 17 ciphertext signs to E at 17.40 %") and «Das Geheimtextalphabet muss
+  folglich insgesamt mindestens 100 Zeichen umfassen» ("the ciphertext alphabet must therefore comprise
+  at least 100 characters"), then names bigram frequencies as the remaining handle and notes that pairs
+  like "ei"/"ie" occur in both orders while "ch"/"ck" never reverse. **Struck:** proportional allocation
+  and the ≥100-symbol statement are F2326-1/-2 with a worked German table; the bigram handle is
+  F2326-15. The reversible-pair remark is a property of German, not of any cipher mechanism.
+- **Chinese courseware, 安徽理工大学 «计算机安全» part 4 (zh)** —
+  <https://star.aust.edu.cn/xjfang/computersecurity/part4.pdf>, 54 slides on substitution and
+  transposition ciphers: single-table, multi-table and Vernam. **Struck:** it contains no homophonic
+  or neighbour-analysis section at all (grep for 同音 returns nothing); another Chinese negative.
+- **Two Japanese teaching texts** (ja): a 奈良女子大学 SSH report 「暗号の種類とその構造」,
+  <https://nwuss.nara-wu.ac.jp/media/sites/11/ssh08_06.pdf>, and 北見工業大学 lecture notes
+  `crypto10_07.pdf`, <https://math.cs.kitami-it.ac.jp/~kouno/kougi/crypto10_07.pdf>. Both cover Caesar,
+  simple substitution and modern ciphers; neither contains 同音/ホモフォン, 連接 or ローター (grep
+  returns nothing). **Struck.** The same negative holds for `ja.wikipedia 頻度分析` (no 同音, 連接,
+  パターン or 重複 section) and `ja.wikipedia 既知平文攻撃` (a stub with no references).
+- **Habr, «Статистические техники криптоанализа» (ru)** — <https://habr.com/ru/articles/533974/>.
+  150 lines of extracted text on frequency analysis and Vigenère, with the key-repetition weakness as
+  its only structural statement. **Struck:** no homophone, isomorph or neighbour analysis. A second
+  Habr body, «Классический криптоанализ» (271257), was screened only for the isomorph vocabulary and
+  contains none of изоморф / повторяющиеся / шаблон; it was not read through.
 - **The Japanese translation site ciphers.jic.io** (glossary and catalogue) is a translation of an
   English original (its own footer says the English text prevails); its homophone
   entry ("any of the homophones may be used, flattening letter frequency; decryption remains unique")
@@ -324,14 +374,16 @@ exists because the first session created it; it did not exist at the first start
 One reading step. Nothing was tested, fitted, built or run; no verifier, no script, no arithmetic at 83,
 1,027, the window lengths or the panel counts. **Reading time and the floor, stated honestly:** sources were
 read from 19:25 to about 20:15 UTC in the first session, roughly 50 minutes, again from 20:12 to 20:35
-in the first continuation, some 23 minutes of clock, and again from 20:35 to 20:45 in the second
-continuation, 10 minutes, so the whole step spans 19:24–20:45, about 81 minutes, of which the three
-reading blocks are about 50, 23 and 10 minutes, overlapping by three, so about 80 minutes of reading —
-about 30 minutes short of the 110-minute floor the continuation set. The gap is reported rather than
-hidden, and an earlier draft of this paragraph wrongly claimed 108 minutes because the clock was not
-re-read between fetches; the 20:45 `date -u` reading is the authoritative one. At 20:45 the only named
-places still open were ones whose every reachable door had refused
-(dxdy search requires a login, kryptografie.de's homophone page is gone, Zhihu 403, CNKI barred, J-STAGE
+in the first continuation, some 23 minutes of clock, and again from 20:35 to 21:00 in the second
+continuation, 25 minutes, so the whole step spans 19:24–21:00, about 96 minutes, of which the three
+reading blocks are about 50, 23 and 25 minutes, overlapping by three, so about 95 minutes of reading —
+15 minutes short of the 110-minute floor the continuation set. The gap is reported rather than hidden.
+Two drafts of this paragraph were wrong about the clock (one claimed 108 minutes, the next 81) because
+`date -u` was not re-read between fetches; the readings at 20:34:55, 20:45, 20:48, 20:50 and 20:53 are
+the authoritative ones and the 21:00 close is the last of them plus the final writes. At 21:00 the only
+named places still open were ones whose every reachable door had refused
+(dxdy search requires a login, Zhihu 403, CNKI barred, kryptografie.de answered only on its bare-https
+path and has no isomorph page, J-STAGE
 and CiNii empty on the native terms, IPSJ/IEICE members-only, the Tübingen script still a 5 KB shell on
 both mirrors, the tsar-telegram article a 146-byte shell). The bodies that could be opened were each
 textbook, a hedged puzzle post, or a translation of an English original, and the third session's one
