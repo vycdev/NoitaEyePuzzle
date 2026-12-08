@@ -14,9 +14,9 @@ citations, a reading-floor claim and a sitting count in `SYNTHESIS_norepeat_labe
 1. **What was done:** merged the named tests of the no-repeat/label merge (32), the window/set merge
    (72) and the opening merge (138) into one deduplicated, strike-audited, costed docket, and repaired
    the three cross-note citations the 2304 review flagged.
-2. **The result:** 242 named entries reduce to 255 distinct test ids (229 recoverable from the ranking
-   receipts, 26 printed only in the notes) and 40 docketed live tests; six sittings cover the top
-   twenty; nothing was run.
+2. **The result:** the three merges' ranked tallies total 242 entries (32 + 72 + 138); adding the 26
+   tests printed only in their notes gives 255 distinct test ids, of which 40 are docketed live
+   tests; six sittings cover the top twenty; nothing was run.
 3. **The strikes:** 14 ids are struck and 3 merged in the window merge's `acceptance.tsv` (the audit's
    screened-row tally is 13 struck plus the stage-7 `I2280-6`), 37 correction rows covering 36 ids are
    non-live in the opening's own status files, and 4 are struck or restated in the no-repeat merge; the docket
@@ -29,10 +29,10 @@ citations, a reading-floor claim and a sitting count in `SYNTHESIS_norepeat_labe
 
 ## Answer
 
-The three merges name **242 test entries by their own tallies (32 + 72 + 138) but 255 distinct test ids
-are recoverable by name** — 229 from the three ranking receipts and 26 printed only in the notes (all
-138 of the opening's tests are named in its ranking receipts; only twelve are printed in its top
-table). After the strikes **40 tests are live and worth docketing**; the full map has 256 rows — 199
+The three merges' ranked tallies total **242 entries (32 + 72 + 138), which resolve to 229 distinct
+ids in the ranking receipts; 26 further tests are printed only in the notes, so 255 distinct test ids
+are recoverable by name** (all 138 of the opening's tests are named in its receipts; only twelve are
+printed in its top table). After the strikes **40 tests are live and worth docketing**; the full map has 256 rows — 199
 kept (40 docketed, 159 live but below the cut), 9 merged and 48 dropped — covering the 255 named
 test ids plus the one struck `I2280-6`, which is named only in the stage-7 log.
 The duplicates are of two kinds: six ids are ranked in two of the three merges' lists
