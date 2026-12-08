@@ -1,11 +1,45 @@
 # Gathering shortlist · December 8, 2026
 
-## Step 2302 refresh — the 2297 and 2298 folds (December 8, 2026) — **current**
+## Step 2305 refresh — the 2301 fold and the opening synthesis (December 8, 2026) — **current**
+
+Refreshed by lane 1 at the 2305 synthesis. Fourteen 2301 rows enter the ledger and are eligible; six 2301 rows and
+**I2302-1** are struck (**I2302-1 dropped below**). Nothing here is run and none is a plan.
+
+The 2305 synthesis of the first glyph (label 66), the splits at 2, 5, 9, 20, 24 and the makers' habits ranked 29
+named tests by plausibility per hour. It changes this shortlist in one way: the split and head rows now have
+concrete cheap tests behind them. Entering near the top: **I2294-2** (four cells decide whether positions 2–3 are a
+header field, 10 min), **I2301-20** (adjacent equalities at the splits, 30 min), **I2301-9** (successor dependence
+of label 66 against a within-body shuffle, 1 h, the sharpest form of I2292-1), **I2298-8** (edge-pair mutual
+information at the splits, 1 h) and **I2301-2** (the same with the recurrence embargo). **I2302-1** does not
+return: it is struck.
+
+Waiting in the tail from the 2301 fold, one line each on why:
+
+- **I2301-3** — count window families, not occurrences: needed before any split count is treated as independent
+  evidence, but it is a counting convention until a split claim exists.
+- **I2301-4** — build the marginal-preserving surrogate: the sharpest family test in the layer, but it is a
+  build (1–2 h) before it is a test.
+- **I2301-5** — nominate the held-out body first: cheap, but it needs a family rule to hold out against.
+- **I2301-6** — label 66 as two populations (first row versus other rows): costs a row split and a published
+  analogue, and I2292-1a prices it first.
+- **I2301-7** — grade the pairs on recurrence of correspondences: a window-property test, not a head test.
+- **I2301-8** — boundary-score transfer: needs a score definition before it is cheap.
+- **I2301-12** — recover a withheld value: a gate for a reading, and there is no reading.
+- **I2301-13** — per-item replication of class claims: waits on a class claim.
+- **I2301-14** — the windows as excerpts: strong, but it belongs to the window synthesis (2303).
+- **I2301-16** — the ink-gap audit: image work, deferred.
+- **I2301-18** — the within-panel reset control: a necessary control, cheap once the lengths are fixed.
+- **I2301-19** — rarity across bodies, not match length: overlaps I2301-3 and I2301-14.
+
+**Tail:** unchanged from 2302 apart from the struck rows above.
+
+## Step 2302 refresh — the 2297 and 2298 folds (December 8, 2026) — superseded at 2305
 
 Refreshed by lane 1 at step 2302 on the 2297 and 2298 folds: thirteen rows are kept and eligible, four enter the
 twenty, nine wait in the tail, and four rows leave the twenty for the tail. Nothing here is run and none is a plan.
-Step 2302's own row, I2302-1, is unrun and does not enter the twenty because it is a genre inference from one 2019
-sentence, not a direct test of the published panels; it stays available below the line.
+Step 2302's own row, I2302-1, was unrun and did not enter the twenty because it is a genre inference from one 2019
+sentence, not a direct test of the published panels; it has since been struck at the 2302 result entry and at the
+2305 fold.
 
 Entering the twenty: **I2298-4** (the 246 aligned pairs as a phase system: one falsifying pair kills a rule family
 with no plaintext, and the phase count is a free upper bound on its states), **I2298-8** (edge-pair mutual
@@ -39,10 +73,9 @@ The other nine kept rows wait in the tail, one line each on why:
 - **I2297-5** — the 42 orbits under merged-trie exit classes: needs a reading and 200 relabellings, and the 42-orbit
   cost is the largest of the fold.
 
-**Step 2302's own row:** **I2302-1** (unrun) — a label or short formula recurs at the terminal cell of all nine
-panels if the wall is a monument rather than a diary, with a shuffled-panel null and the start-of-panel labels as
-control (30 min, position-only). It waits because it is an inference from Teikari's GDC plan, not a direct
-prediction from the panels.
+**Step 2302's own row, I2302-1, is dropped:** struck at the 2302 result entry and again at the 2305 fold; it was
+a genre inference from Teikari's GDC plan rather than a prediction from the panels, and the record's terminal
+behaviour already answers it. It stays in `GATHER_2302` and in the ledger as a struck row.
 
 **Tail at 2302:** the 2299 tail (I2258-1, I2292-3, I2292-8, I2281-10, I2278-1) plus the four displaced rows
 (I2285-1, I2292-9, I2285-2, I2281-5), the nine kept rows listed above, and the three kept 2300 rows, which wait

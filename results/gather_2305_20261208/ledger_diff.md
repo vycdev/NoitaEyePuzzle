@@ -1,0 +1,37 @@
+# Ledger diff — step 2305 (lane 1)
+
+Scope: `notes/IDEAS.md`, `notes/GATHER_SHORTLIST.md`, `notes/pending/`.
+
+## Folded: step 2301 (14 kept, 6 struck)
+
+Kept, now in `notes/IDEAS.md` under "Step 2301 fold": I2301-2, -3, -4, -5, -6, -7, -8, -9, -12, -13, -14, -16,
+-18, -19. All unrun.
+
+Struck with a pointer to the 2301 result entry:
+- I2301-1 — premise wrong (one key maps labels wherever they occur; a label's absence from one panel is unconstrained).
+- I2301-10 — merged into I2301-3 (the family-count question).
+- I2301-11 — imports a numeral-closure relation the eyes do not have.
+- I2301-15 — predicts an uncertain-transcription stratum the derived transcription already lacks.
+- I2301-17 — merged into I2301-3.
+- I2301-20 — the split form of I2298-6 and I2295-4 (retained in `ranking.tsv` as a named test, since the test is
+  still a live question even though the row is not an idea).
+
+`notes/pending/step2301_IDEAS_ROWS.md` deleted.
+
+## Struck: step 2302's I2302-1
+
+- `notes/IDEAS.md`: the step-2302 table row is marked **struck** with a pointer to the 2302 result entry; a short
+  "Step 2302 strike" section records that the row was folded early at `3f60daf11`, before any journal entry, and
+  that this corrects it.
+- `notes/GATHER_SHORTLIST.md`: I2302-1 removed from the 2302 refresh and from the tail; the 2305 refresh says it
+  does not return.
+- `notes/pending/step2302_IDEAS_ROWS.md` deleted.
+
+## Not folded
+
+`notes/pending/step2303_IDEAS_ROWS.md` and `notes/pending/step2304_IDEAS_ROWS.md` are untouched: their steps have
+no journal entry yet. This step's own rows are in `notes/pending/step2305_IDEAS_ROWS.md` (two rows).
+
+## Shortlist
+
+New "Step 2305 refresh" section at the top; the 2302 refresh is marked superseded. No other section edited.
