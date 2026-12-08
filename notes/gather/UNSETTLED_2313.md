@@ -46,7 +46,9 @@ are not counted as ideas or information.
 One row per entry, verbatim from `unsettled.tsv`, in its own order. Entry, kind and source rows are
 copied unchanged; the two `L6` entries are labelled by their source note and never merged.
 `unsettled_audit.tsv` carries the same rows with the full `why_no_live_test` cell; `diff` against
-`cut -f3,4,6` of the 2307 receipt is clean for all seventeen entry, source-row and why cells.
+the 2307 receipt's own entry, source-row and why columns (`cut -f1,3,4`) is clean for all seventeen.
+(A first draft of this line named `cut -f3,4,6`; the 2307 sheet has four columns, so the corrected
+command is the one above and the comparison was re-run under it.)
 
 | # | entry | kind | source row(s) | why there is no live test (abridged; full text in the receipt) |
 |---|---|---|---|---|
@@ -223,6 +225,20 @@ direction — none of them a reading, a key or a plaintext.
 - **One status change since 2307** is confirmed and recorded as a pointer, not a claim: 2309 wrote
   the two-class specification, so M15/L6 leaves the unsettled list. The 2309 result's own cost for
   running it, if the owner chooses, is 2–4 h on one worker; nothing in this step runs it.
+
+### Continuation re-audit (same step, second session)
+
+The sheet was already committed when the earlier session ended; this session re-checked it and
+changed no category, test or count. Re-run: the seventeen entry/source-row/why cells `diff` clean
+against `results/gather_2307_20261208/unsettled.tsv`; all sixteen distinctive phrases still grep
+exactly once in that file at their own rows; `data/derived/messages.json` still carries five
+`orientation_labels` and a `row_delimiter`, supporting C6's (c); docket 8 still prints "East/West
+pairing (2303 L5) and the side split" in its settles cell, supporting L5's (d); `data/derived/` still
+holds both files named as test inputs; and facts 107–108 still record the ENDFIELD and ENDFIELD2
+closing-field measurements, supporting L19's (d). `notes/gather/SPEC_2309_twoclass.md` exists and is
+still the M15/L6 pointer. No source outside the earlier session's list was read, because the list
+already covered every named place and this step carries no reading floor. Counts stay **0 sources,
+0 information items, 0 idea rows**.
 
 ## Limits
 
