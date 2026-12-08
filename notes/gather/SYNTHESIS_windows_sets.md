@@ -15,8 +15,9 @@ No scratch was created; the temporary additions files under `generated/gather230
 
 ## Answer
 
-The record holds this property more densely than any other single one: 173 accepted rows name it and they
-merge into twenty claims. But it has named the property four different ways — a community 28-window
+The record holds this property more densely than any other single one: 157 accepted rows name it and they
+merge into twenty claims (173 rows were screened; sixteen of them are struck or merged by the journal, and
+those sixteen account for 29 citation sites — see the step-2306 corrections at the end). But it has named the property four different ways — a community 28-window
 diagonal scan, a seven-context chord system, the research lab's thirteen fixed windows plus its separate
 four-wall 28-triangle passage, and our eighteen windows with 246 repaired pairs — and has carried
 five different "copy equality" counts (378, 404, 365, 269, 246) with no crosswalk, so most apparent
@@ -37,8 +38,8 @@ density calibration is) but it is first by how many published results depend on 
 
 1. **What was done:** screened the Information and Ideas tables of `GATHER_2161`–`GATHER_2302`, plus
    `EYE_FACTS.md`, `IDEAS.md` and `DEV_STATEMENTS.md`, for every row that quantifies over the
-   eighteen-window panel or the East/West partition; 173 rows survive a rule that excludes rows merely
-   *using* isomorphs, and they merge into twenty claims.
+   eighteen-window panel or the East/West partition; 173 rows were screened and 157 survive the
+   acceptance audit of step 2306 (sixteen are struck or merged), merging into twenty claims.
 2. **What the record says:** our panel is 18 windows of 25–34 glyphs carrying 246 unique aligned pairs
    after the 2013 repair, is *not* a set of literal copies (three pairwise incompatibilities on record),
    has ten signed post-fork offsets and no equal-clock comparison, and forces 78 glyphs into one role
@@ -76,9 +77,10 @@ pairing-versus-values arithmetic; `GATHER_2302` contributed one negative row (no
 non-English press names the property) and one row that looks adjacent but is not (the wall as monument);
 synonyms not used in the first pass (crosswalk, span, excerpt, wrap, recurrence, jaccard, `336`, `404`,
 `365`, `269`, `378`, `281`, `246`) added the remaining rows, including the maximality re-decision on the
-same pairs (`I2240-10`), the gap census outside the copy cells (`I2237-1`) and the mirror lemma that makes
+same pairs (`I2240-10`), the gap census outside the copy cells (`I2237-1`, struck at 2237) and the mirror lemma that makes
 every reflection a relabelling (`I2251-11`); the fourth pass added the two-colour bipartition row
-(`I2230-2`), which states M15's algebra a second time and is merged there; and the fifth added the three
+(`I2230-2`), which states M15's algebra a second time and was struck at 2230 for the same reason as
+I2228-3; and the fifth added the three
 published bipartite forms (`F2228-10`), the density measurement itself (`F2240-29`) and the maximality
 defect (`F2240-28`). After all five passes the
 table is 102 window, 34 East-West, 5 both, 1 neither.
@@ -102,7 +104,8 @@ incompatibility (facts 14 and 21), for 167 rows. An eleventh pass over the lab r
 Two negative results worth recording. `DEV_STATEMENTS.md` contains **nothing** on this property — no
 developer statement mentions a window, isomorphism, alignment or repeat; every row is our own measurement
 or a community/lab claim quoted in a gather note. And the non-English press row (`I2302-1`'s neighbour,
-`F2302-1`/`-2`) is about how the game's writing was delivered, not about any repeat.
+`F2302-1`/`-2`) is about how the game's writing was delivered, not about any repeat; `I2302-1` itself is
+struck at 2302 and is listed here only as the excluded row it was screened to be.
 
 ## Stage 2 — the merged claims (full table in `merged_claims.tsv`)
 
@@ -114,57 +117,63 @@ or a community/lab claim quoted in a gather note. And the non-English press row 
 | M4 | ~22.2 of the 246 are expected false at the parent detector's measured precision; the 23 dropped pairs went for a different reason | F2239-2, F2242-14, I2242-7 |
 | M5 | The panel's geometry: ten signed post-fork offsets, no equal-clock pair, 131 pairs touching a 2027 cut cell | fact176, fact169 |
 | M6 | What it forces under its own premise: 78 glyphs one role, no fixed space class, no move-size bracket, and 651 free equality classes under S3 (540 under U) | fact170, fact171, fact172, fact186, fact46 |
-| M7 | Its statistical status is contested four ways | I2228-1, I2240-3, I2240-12, I2234-3/-7/-14, fact33, F2301-4 |
+| M7 | Its statistical status is contested four ways | I2228-1, I2240-21, I2240-12, I2234-7, I2234-14, fact33, F2301-4 |
 | M8 | The adjacent-geometry status moved from 18/0/3 to "injection artifact" | F2297-2, F2300-9 |
 | M9 | The lab's thirteen windows are a different object with their own coordinates and findings | F2291-1/-2/-4…-13/-25, F2294-1, F2300-3, F2300-9 |
 | M10 | Four registries are in play (28, seven contexts, 13 plus the 28-triangle passage, 18); the community's four 28-windows cannot share the same 28 inputs under ordinary fixed-output GAK | F2229-12, F2297-2, F2291-1, F2294-1, F2251-32, fact6/7 |
 | M11 | East and West pair, with one unresolved swap, and the pairing is corroborated by the first-symbol digit chain, the body-distance table (E1/W1 8, E4/W4 8, E4/E5 9) and the at-most-four-panel shared-key limit; no ordering evidence separates reset from continuation | F2205-19, F2291-18, F2291-19, F2291-23, F2294-3, F2294-9, F2294-10, F2297-15 |
 | M12 | At cell level the sides barely differ: two disjoint cells, and a ladder from 0.069 to 0.478 to 0.544/0.567 | F2251-19, F2251-20, I2251-2, I2251-4 |
 | M13 | The community closed East/West parity by argument, not by count; our reflection, overlay and half-text screens all returned NOTHING | F2251-38, F2208-116, A82, A28, A49, G08 |
-| M14 | Side-specific structure exists: East 3's partner change, the East/West-only offset excluded, the 19/18-glyph stretches, openings longer than any in-game pair, plus six named side-specific rows (band order, Waite third wall, Korean East 1, odd-East first-glyph counts, the East 4/5 stereo pair, space-side parity) | F2288-25, F2288-30, fact108, I2300-4, F2291-6, I2288-6, I2288-7, I2288-9, I2248-1, I2294-5, I2140-1, I2135-1 |
-| M15 | A two-class split is a finite algebraic test over the 246 pairs | I2228-3, fact16 |
+| M14 | Side-specific structure exists: East 3's partner change, the East/West-only offset excluded, the 19/18-glyph stretches, openings longer than any in-game pair (**unsupported**: its only row, I2300-4, was struck at 2300 as a method note; a fact row stating the same comparison would restore it), plus six named side-specific rows (band order, Waite third wall, Korean East 1, odd-East first-glyph counts, the East 4/5 stereo pair, space-side parity) | F2288-25, F2288-30, fact108, I2300-4 (struck at 2300), F2291-6, I2288-6, I2288-7, I2288-9, I2248-1, I2294-5, I2140-1, I2135-1 |
+| M15 | A two-class split is a finite algebraic test over the 246 pairs — **but both supporting rows are struck**: I2228-3 was struck at 2228 as already covered by the C07 two-colouring (which ran on the c1/body16 transition graph, not on the 246 pairs), and I2230-2 was struck at 2230 for the same reason. The question therefore has no accepted test row; it is neither run nor answered for the 246 pairs | I2228-3 (struck at 2228), I2230-2 (struck at 2230), fact16 |
 | M16 | The property cannot supply values: the bank demands consequences and beyond-panel predictions; the lab's reading leaves 570 ambiguities | F2301-2, F2301-4, F2301-20, F2291-25 |
-| M17 | The counting unit is undecided: occurrences or families, pairs or windows, windows or once-written excerpts | I2301-3, I2301-5, I2301-10, I2301-14, I2237-4, I2132-5, I2158-1 |
-| M18 | The pair set licenses a pairing, not values — every structural certificate here is value-free by construction | I2301-7, F2301-31, I2231-3, I2240-26, I2240-27, I2255-6 |
+| M17 | The counting unit is undecided: occurrences or families, pairs or windows, windows or once-written excerpts | I2301-3, I2301-5, I2301-10 (struck at 2301, merged into I2301-3), I2301-14, I2237-4, I2132-5, I2158-1 |
+| M18 | The pair set licenses a pairing, not values — every structural certificate here is value-free by construction (the partial-word/hole-budget form is **unsupported**: I2255-6 was struck at 2255 as a Fine–Wilf application to a constraint system) | I2301-7, F2301-31, I2231-3, I2240-26, I2240-27, I2255-6 (struck at 2255) |
 | M19 | The positions where an aligned pair differs are a provenance test bed: eight named copy-practice signatures | I2281-1, I2281-2, I2281-5, I2281-10, I2281-11, I2281-12, I2281-13, I2256-15 |
 | M20 | Placement and direction are testable on published positions: subset relation, no repeat in the common 24, split by preferred side, partial resync at the seven divergence points, opposite reciprocal paths, straddling the cuts | I2280-7, I2284-4, I2285-10, I2288-2, I2288-8, I2289-7 |
 
 M14 is the claim the widened screen changed most: its seven additions are all *tests* or *unverified
 external strings*, not measurements, so they extend the finding without strengthening it.
 
-Of the 173 rows, 114 feed a merged claim; the other 58 are named tests or limits, mapped in
-`ranking.tsv` and `limits.tsv` rather than restated as claims. M19 and M20 are the sixth pass's addition. Both are families of *tests*, not measurements: they were
+Of the 173 screened rows, 114 feed a merged claim; the other 58 are named tests or limits, mapped in
+`ranking.tsv` and `limits.tsv` rather than restated as claims (both figures are the 2303 counts and are
+not re-derived here; the audited total is 157, see the corrections). M19 and M20 are the sixth pass's addition. Both are families of *tests*, not measurements: they were
 missed because every one of them speaks about copies or placement rather than about windows, and the
 first five passes had screened on window vocabulary. They do not change any measured claim; they enlarge
-the runnable list and they expose C13.
+the runnable list and they expose C13. The 2306 audit moves five more claims: M7, M14, M17 and M18 lose a
+struck or merged citation (each keeps the same point through the kept row named there), and M15 loses
+both of its supporting rows.
 
 ## Stage 3 — the contradictions (full table in `contradictions.tsv`)
 
 Thirteen, none smoothed. Four change conclusions:
 
 - **C2, the panel's statistical status.** `I2228-1` says eighteen windows of 25–34 glyphs cannot be
-  chance repeats and may be treated as alignments. `I2240-3` says the correct null is the Bell-number
-  relabelling sum, which is strongly length-dependent, `I2240-12` says the observed density is
-  ordinary for duplicated code at threshold 30, and `I2234-3/-7/-14` say the panel's significance is
-  inflated by an alignment-field trial factor and by winner's curse. All five are our own accepted
-  rows; no row reconciles them. What would settle it: the one missing count — the expected number of
-  relabelled repeats at each length, with the alignment field enumerated.
+  chance repeats and may be treated as alignments. `I2240-21` (which absorbed `I2240-3`) supplies the
+  Bell-number relabelling null, which is strongly length-dependent, `I2240-12` says the observed
+  density is ordinary for duplicated code at threshold 30, and `I2234-7` and `I2234-14` say the panel's
+  significance is inflated by an alignment-field trial factor and by winner's curse (`I2234-3` was
+  merged into `I2234-7`). All are accepted rows; no row reconciles them. What would settle it: the one
+  missing count — the expected number of relabelled repeats at each length, with the alignment field
+  enumerated.
 - **C1/C8/C9, the registries and the counts.** The lab's thirteen (`F2291-1`, 239 interior equalities,
   lengths including 6 and 9) against our eighteen (`fact6`, `fact7`); the community's twenty-eight
   (`F2229-12`, sixteen new); our own five equality counts (`F2239-10`, `F2242-14`, and the ledger's own
   crosswalk table, `OVL-1`); and `fact187`'s 336 aligned pairs beside `fact176`'s 281 occurrences and
   246 unique pairs. None of these contradicts the glyphs; they are three naming and definition
   problems. What would settle each: a coordinate table with both conventions, and a unit table saying
-  what 336, 281 and 246 each count.
+  what 336, 281 and 246 each count. Step 2306 built both registers (`results/gather_2306_20261208/counts_units.tsv`
+  and `registries.tsv`): the counts now have a stated unit and source row each, and no registry states a
+  crosswalk to another.
 - **C11, East 3's change point.** `I2288-6` asserts one continuous plaintext over raw 63–108 whose
   partner walls change at 91; its own parent `F2288-25` leaves seventeen endpoint choices at three
   boundaries and never fixes 91. Both are in the record and neither is withdrawn. Settle it by joining
   the crib's 91 to the seventeen qualifying endpoints — both receipts exist and no glyph read beyond
   the published join table is needed.
 - **C12, what the eighteen are a count of.** M1 quotes eighteen windows as the evidence count and every
-  246-dependent bound treats them so; `I2301-14` and `I2301-10` say the pair set may be excerpts and the
-  trial count must be the number of window families. This is a disagreement about evidence weight, not
-  about glyphs, and the containment test decides it without a key.
+  246-dependent bound treats them so; `I2301-14` and `I2301-3` (which absorbed the struck `I2301-10`) say
+  the pair set may be excerpts and the trial count must be the number of window families. This is a
+  disagreement about evidence weight, not about glyphs, and the containment test decides it without a key.
 
 The remaining seven: **C4** the 18-literal-copies claim against the three pairwise incompatibilities
 (settled in favour of the incompatibilities — the 246 repair is the record's answer); **C5** the
@@ -185,12 +194,14 @@ hidden text (L2, `fact4`, `fact33`: sixteen matched parents reject identically);
 the space convention (L3, `fact170`, `fact171`: the exclusion needs all 246 copied positions and
 collapses under 31 pair drops); not a move size, family or deck law (L4, `fact176`, `fact172`,
 `fact186`); not which East pairs with which West (L5, `F2291-18`, `F2291-19`, `F2297-15`); not whether a two-class
-split exists at all (L6, `I2228-3`, unrun); not the number of independent trials (L7, `I2301-10`,
-`I2234-3`, `fact12`); not whether the panel is significant or ordinary (L8); not whether our panel is
+split exists at all (L6, `I2228-3` — struck at 2228, so the limit now rests on a struck row: C07's
+two-colouring ran on the c1/body16 graph, not on the 246 pairs, and the panel-level question is unowned);
+not the number of independent trials (L7, `I2301-3`, `I2234-7`, `fact12`); not whether the panel is
+significant or ordinary (L8); not whether our panel is
 the maker's panel (L9, `F2291-13`: an equality pattern is not identical letters); not a reading
 direction (L10, `fact187`, `F2297-stage4`, `I2298-5`); not whether East 4 and East 5 are separate texts
 or one image (L11, `I2140-1` against `F2291-18`, `F2291-6`); not how many independent passages the pair
-set holds (L12, `I2301-14`, `I2301-10`); not where East 3's partner change sits (L13, `I2288-6`,
+set holds (L12, `I2301-14`, `I2301-3`); not where East 3's partner change sits (L13, `I2288-6`,
 `F2288-25`); not whether the East/West split survives independence weighting (L14, `I2267-2`, unrun);
 and not whether any side-specific external string is a transcription at all (L15, `I2248-1`,
 `I2288-9`, `I2294-5`), nor whether copying has a direction or a donor side (L16, `I2281-2` against
@@ -202,7 +213,9 @@ maximal subsets (L18, `fact9`, `fact34`).
 
 Seventy-two named tests target this property (ours and the lab's as quoted). The table orders them by
 plausibility per hour (plausibility 1–5, cost in minutes), with the row's own cost where it states one
-and an estimate where it does not (marked in the receipt). Top three, with reasons:
+and an estimate where it does not (marked in the receipt). Thirteen of the ranked ids are struck or
+merged by the journal (ranks 17, 18, 19, 31, 39, 43, 48, 51, 55, 63, 65, 67, 70): the test table is
+kept intact for provenance and the delta is in `results/gather_2306_20261208/ranking_delta.tsv`. Top three, with reasons:
 
 1. **`I2240-12` — calibrate the panel's density against published duplicated-code densities
    (20 min).** It re-prices the one sentence the whole property is quoted for ("eighteen long
@@ -228,10 +241,11 @@ added one 4.8 row at rank 6 (`I2281-1`, the devise head,
 25 min) and five 4.0 rows (`I2281-5`, `I2281-11`, `I2281-13`, `I2284-4`, `I2288-8`), then `I2256-15`,
 `I2288-2` and `I2289-7` at 3.0 and the 2.7/2.0 provenance block (`I2280-7`, `I2285-10`, `I2281-2`, `-10`,
 `-12`); none enters the top three, whose reasons are unchanged. Later: `I2239-2` (reader sites forced
-by the ties), `I2240-3` (the
-Bell-number null), `I2240-1` (exhaustive panel enumeration), the cheaper structural checks
-(`I2234-8`, `I2234-14`, `I2228-1`, `I2234-3`, `I2234-7`) and the lab's (`I2291-1`, `I2291-3`,
-`I2291-5`, `I2291-6`, `I2291-7`). The most decisive item on the list is `I2298-4` (the phase system:
+by the ties), `I2240-21` (the triangulation that absorbed the struck `I2240-3`),
+`I2240-1` (exhaustive panel enumeration), the cheaper structural checks
+(`I2234-14`, `I2228-1`, `I2234-7`; `I2234-8` and `I2234-3` are struck or merged at 2234) and the lab's
+(`I2291-1`, `I2291-3`, `I2291-5`, `I2291-6`, `I2291-7` — all struck at 2291; no lab idea on this
+property stands). The most decisive item on the list is `I2298-4` (the phase system:
 satisfiable, falsified by one pair, or partial), and it has no stated cost, so it cannot be scheduled
 as it stands — the one place where the record's own idea is stronger than its paperwork.
 
@@ -291,8 +305,8 @@ fetched and no source was re-read that the first session had already listed.
    pairing that passes 20/20 only with direction known (13/20 free) and still recovers 1–2.5 of 10
    values — "certifies the pairing, not the values" (`F2301-31`, `I2301-7`).
 2. The same note supplies the containment reading of repeats (`I2301-14`), the family-count and
-   left-out-body forms (`I2301-3`, `I2301-5`, `I2301-10`), which together make the unit of counting
-   the property's live ambiguity (M17, C12).
+   left-out-body forms (`I2301-3`, `I2301-5`; `I2301-10` was struck and merged into `I2301-3`), which
+   together make the unit of counting the property's live ambiguity (M17, C12).
 3. `GATHER_2302` closes the non-English press for this property: not one of the Japanese, Chinese,
    Russian, German, Polish, Spanish or Portuguese bodies names the wall, its labels, its no-repeat rule
    or its East/West sets.
@@ -366,3 +380,41 @@ Final counts for the whole step stand: **173 rows, 20 merged claims, 13 contradi
 Nothing readable appeared and nothing was run. The one sentence worth carrying: the property's
 apparent instability is mostly bookkeeping — four registries, five counts, twenty claims and one
 real statistical disagreement, and that one has a missing count rather than a missing argument.
+
+## Corrections (step 2306, 2026-12-08)
+
+Start `date -u` 09:05:12 UTC; audit-only (no fetch, no test, no formula, no research code, no Eye input).
+The acceptance verdicts come from the journal's own strike and merge lists, not from a row's presence
+here. Receipts: `results/gather_2306_20261208/` (`acceptance.tsv`, `counts_units.tsv`, `registries.tsv`,
+`ranking_delta.tsv`).
+
+1. **The row count.** 173 screened rows become **157 accepted rows**. Sixteen are struck or merged:
+   I2228-3, I2228-5 (2228 result, 2026-12-01 20:47 UTC), I2230-2 (2230, 21:23), I2234-3 and I2234-8
+   (2234, 23:16), I2237-1 (2237, 2026-12-02 01:39), I2240-3 (2240, 03:36), I2255-6 (2255, 13:48),
+   I2291-1, -3, -5, -6, -7 (2291, 2026-12-08 00:08), I2300-4 (2300, 07:06), I2301-10 (2301, 07:56) and
+   I2302-1 (2302, 08:11). Thirteen are struck and three are merged (I2234-3 into I2234-7, I2240-3 into
+   I2240-21, I2301-10 into I2301-3). They account for **29 citation sites** across the claims, the
+   contradictions, the limits and the ranking. The task brief named two of them (I2300-4, I2301-10); the
+   other fourteen were found by checking every cited id against the journal.
+2. **M15 has no accepted support.** Both its rows (I2228-3, I2230-2) were struck as already covered by
+   the C07 two-colouring. C07's tested object, however, is the c1/body16 transition graph
+   (`notes/IDEAS.md` line 23626), not the 246 aligned pairs, so the panel-level two-colouring question is
+   unowned rather than answered. Restoring it needs one fresh accepted row naming the 246 pairs.
+3. **M14 and M18 each lose one sub-point.** M14's "openings longer than any in-game pair" rested only on
+   I2300-4 (struck at 2300 as a method note); M18's partial-word/hole-budget clause rested only on
+   I2255-6 (struck at 2255). Both are marked unsupported; a measured fact row would restore them, a rule
+   would not.
+4. **Citation repairs with the same point preserved.** M7 and C2: I2240-3 -> I2240-21, I2234-3 ->
+   I2234-7. M17 and C12: I2301-10 -> I2301-3. L7: I2301-10, I2234-3 -> I2301-3, I2234-7. L8: I2240-3
+   -> I2240-21. L12: I2301-10 -> I2301-3. L6 is left standing on I2228-3 with the strike marked, because
+   nothing kept carries the two-colouring point.
+5. **No claim deleted and no measured number changed.** Every glyph count, window length, offset and
+   panel count is as printed; only row counts, citations and the two unsupported sub-points changed.
+6. **The two registers C1/C8/C9 asked for now exist** (`counts_units.tsv`, `registries.tsv`). Eighteen
+   counts (plus 250, found in fact 46 and not reconciled with 246) each have a unit and a source row;
+   three have a stated conversion (281->246; 378->269->246; 5/9/26->dedup variants). No registry states a
+   crosswalk to another. C1, C3, C8, C9, C11 and C12 are naming/count/coordinate problems; C2, C4, C5,
+   C6, C7, C10 and C13 survive a crosswalk as disagreements about the glyphs (C4 and C7 already settled).
+7. **Receipt defect, noted not fixed:** `merged_claims.tsv` holds 20 rows but repeats M2 and M10 and
+   omits M4 and M12, which the table above carries. The claim count of twenty is therefore a count of
+   table rows, not of receipt rows.
