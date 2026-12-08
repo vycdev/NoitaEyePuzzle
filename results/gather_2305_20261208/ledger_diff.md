@@ -78,12 +78,17 @@ the task said their steps had "no journal entry yet". By this sitting both journ
 lane 1's fold, and `RESEARCH_STATE.md`'s "Lane 1 owes" line lists both folds. The premise was therefore false and
 the task's own success rule ("no pending file remains for a step with a journal entry") was met by folding.
 
-- `notes/IDEAS.md`: added `## Step 2303 fold — four rows kept, SYN withheld, none run` (I2303-1…-4 kept;
-  I2303-SYN withheld, not struck, because the state file says to strike it *after* 2306 marks it and 2306 has not
-  run) and `## Step 2304 fold — ten rows kept, none run` (I2304-1…-10 kept; no SYN row existed). The top block
+- `notes/IDEAS.md`: added `## Step 2303 fold — four rows kept, SYN struck, none run` (I2303-1…-4 kept;
+  I2303-SYN struck with the 2303 result-entry pointer plus 2306's 09:46 record check, which marked it before this
+  fold; 2306's audit also revises 2303's accepted-row count from 173 to 157, carried as provenance) and `## Step 2304 fold — ten rows kept, none run` (I2304-1…-10 kept; no SYN row existed). The top block
   comment and the five-sentence daily summary now record both folds and the eighth sitting.
 - Deleted `notes/pending/step2303_IDEAS_ROWS.md` and `step2304_IDEAS_ROWS.md`. Only this step's own
   `step2305_IDEAS_ROWS.md` remains, which the next lane-1 step folds.
 - `notes/GATHER_SHORTLIST.md`: new current section "Step 2305 refresh, part 2" adds the fourteen folded rows as
   eligible, states that none enters the opening-property twenty (their properties are 2303's and 2304's), lists
   the ten pass-8 rows in the tail with costs, and corrects the stale "117" test count to 128 then 138.
+
+- A `step2306_IDEAS_ROWS.md` arrived at 09:46 UTC (one row, I2306-SYN, a record-defect row already marked
+  repaired). It is **left in place**: 2306's result entry is not yet in `RESEARCH_STATE.md` (which still lists
+  2306 as in flight) and lane 3 may still append to it, so folding it now would risk dropping rows. The next
+  lane-1 fold takes it together with this step's own file.

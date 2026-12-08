@@ -714,8 +714,10 @@ head was borrowed from, not about the head.
 that their steps had no journal entry yet. Both notes exist in this clone, both pending files say they await lane
 1's fold, and `RESEARCH_STATE.md` lists both folds as owed to lane 1, so the premise was false and the task's own
 success rule — no pending file remains for a step with a journal entry — was met by folding: 2303's four rows kept
-and its SYN row withheld until 2306 marks it, all ten 2304 rows kept, both files deleted, the shortlist refreshed
-(`ledger_diff.md`).
+and its SYN row struck (2306's own record check had marked it at 09:46, before this fold), all ten 2304 rows kept,
+both files deleted, the shortlist refreshed (`ledger_diff.md`). One further pending file, `step2306_IDEAS_ROWS.md`,
+arrived at 09:46 and is left in place: 2306's result entry is not yet in `RESEARCH_STATE.md` and lane 3 may still
+append to it, so the next lane-1 fold takes it.
 
 **Spot check.** Ten more rows re-read against their sources (`correctness_check_pass8.tsv`): `I2256-1`, `I2256-10`,
 `I2259-1`, `I2259-2`, `I2259-15` (maker), `I2304-4`, `I2303-2`, and the struck `I2301-1`, `I2302-1` and `I2271-2`.

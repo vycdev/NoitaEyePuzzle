@@ -4,7 +4,7 @@ no test, score, fit, formula or measurement was run and nothing was opened at 83
 or the panel counts; no research code (two no-op prints issued by mistake across sittings, computing nothing),
 no Eye input, no image read. This block folds 2301's fourteen kept rows and
 strikes six with pointers to the 2301 result entry, marks I2302-1 struck with a pointer to the 2302 result
-entry, folds 2303's four kept rows (its SYN row withheld until 2306 marks it) and all ten 2304 rows, deletes
+entry, folds 2303's four kept rows and strikes its SYN row with 2306's mark, folds all ten 2304 rows, deletes
 all three pending files, and refreshes the shortlist. The task said to leave 2303 and 2304 alone because
 their steps had "no journal entry yet"; that premise was false by this sitting, and the fold was done because
 RESEARCH_STATE.md lists both as owed to lane 1. An eighth sitting of the opening synthesis screened the one
