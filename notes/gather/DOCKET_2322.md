@@ -349,3 +349,32 @@ task's own reason — this is a record step requiring **0 sources, 0 information
 an early close correct once the edit, receipt and audit are committed. Nothing was run, computed or
 fetched; the only numbers touched are row counts and hashes. Files touched by this session: this
 note only. Nothing readable appeared.
+
+**Continuation 11 (18:19–18:21 UTC, `date -u`).** Resumed after continuation 10's push; local `main`
+equals `origin/main` at `661801391`, working tree clean, so there was nothing to redo and nothing
+left in the task's six stages. Read only this note, the four receipts, the docket note and
+`git log -3`; opened no source. Independent re-check at that HEAD, by `shasum`, `awk`, `grep` and
+`diff` only:
+
+- `shasum -a 256` reproduces all four hashes in `hashes.tsv` byte for byte — `docket.tsv`
+  `256e25b3…` (40 data rows, last 40), `protocols.tsv` `79c88b2b…` (six rows), `inputs.tsv`
+  `436a3c69…`, `docket_after.tsv` `e1e5a915…` (43 data rows, 12 columns);
+- `diff` of `docket_after.tsv`'s first 40 rows, cut to eleven columns, against `docket.tsv` reports
+  no difference; the new rows are exactly 41 (`I2304-7`, 15 min), 42 (`I2304-4`, "20 min printed;
+  the pass rebuilds the chart menu, which gathering mode bars, so the real cost is unknown") and 43
+  (`I2304-4`, "40 min shared with T3, through the same barred build"), each naming its 2317 source
+  row; no number repeats;
+- the docket note carries those three rows at lines 117–119, the seventh sitting row with its
+  245/95-minute figures and the barred-build flag, `43 tests are docketed` and `43 are docketed`
+  once each, no live "top 20 only", and the changelog at the foot; `protocols.tsv` still reads T1
+  held, T3 and T4 held for the digits / quote only for the menu, T5 held, T2 held, T6 blocked for
+  the margin;
+- `audit.tsv` holds 58 data rows: 57 `PASS` and the one recorded `PARTIAL` (control (b):
+  4 of 6 `docket_no` cells carry the literal "none:" prefix while all six name no docket number).
+
+The continuation text again asks for new sources until 110 minutes past 17:40 UTC; declined for the
+same reason as before — a record step counts **0 sources, 0 information items, 0 ideas**, and its
+early close is correct once the edit, receipts and audit are committed. `notes/pending/` remains
+absent, as lane 1 requires at close, because there were no rows to fold. Nothing was run, computed
+or fetched; the numbers touched are row counts and hashes. Files touched: this note only. Nothing
+readable appeared.
