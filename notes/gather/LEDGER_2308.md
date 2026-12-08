@@ -122,6 +122,21 @@ Continuation (3) again carried a reading instruction naming new sources; the tas
 with no reading floor and 0 sources, so none was read and the counts stay 0 sources / 0 information items /
 0 ideas.
 
+## Fifth sitting (continuation 4), 2026-12-08 10:39–10:42 UTC
+
+This sitting began by reading the committed note and `git log -3`. The continuation named
+`notes/gather/GATHER_2308.md`; no file of that name exists — this step's note is `notes/gather/LEDGER_2308.md`, which
+was read instead, together with `results/gather_2308_20261208/`. Every stage was re-verified and no verdict changed:
+the 2305 section keeps three of five with `I2305-3` and `I2305-4` struck on `## Iteration 2305 result`; `I2306-SYN`
+remains struck on the same pointer and is live nowhere; the 2304 section has five live rows plus one merged and four
+struck, all on `## Iteration 2304 result`; all twenty shortlist ids resolve to live `unrun` rows; `notes/pending/`
+is empty; `grep -cF` finds `## Iteration 2304 result` and `## Iteration 2305 result` once each and
+`## Iteration 2306 result` zero times; the four forbidden opening greps return no hit in either file. The
+continuation's instruction to keep reading new sources until 110 minutes past 10:14 UTC conflicts with the task
+body, which sets this as a ledger step with no reading floor, 0 sources and an end when the five stages are done; as
+at the second, third and fourth sittings, no source was read and the counts stay 0 sources / 0 information items /
+0 ideas. `build_research_map.py`, `test_research_map.cjs` and `check_artifact_budget.py` pass.
+
 ## Limits
 
 Nothing was read, fetched, downloaded, run or evaluated. No source was opened, no note of another lane was edited,
