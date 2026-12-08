@@ -5,9 +5,10 @@
 Refreshed by lane 1 at the 2305 synthesis. Fourteen 2301 rows enter the ledger and are eligible; six 2301 rows and
 **I2302-1** are struck (**I2302-1 dropped below**). Nothing here is run and none is a plan.
 
-The 2305 synthesis of the first glyph (label 66), the splits at 2, 5, 9, 20, 24 and the makers' habits ranked 117
+The 2305 synthesis of the first glyph (label 66), the splits at 2, 5, 9, 20, 24 and the makers' habits ranked 128
 named tests by plausibility per hour (29 in pass 1, 32 in pass 2, 29 added and four struck rows removed in pass
-3, three added on apparatus and stemmatic terms in pass 4, 29 added by a pass-5 completeness diff and second triage). It changes this shortlist in one way: the split and head rows now have concrete cheap tests behind them.
+3, three added on apparatus and stemmatic terms in pass 4, 29 added by a pass-5 completeness diff and second triage,
+and five by the shortlist screen; the eighth sitting adds ten, for 138). It changes this shortlist in one way: the split and head rows now have concrete cheap tests behind them.
 Entering near the top: **I2294-2** (four cells decide whether positions 2–3 are a header field, 10 min), **I2278-5**
 (are the cells after the head the most variable, as a greeting's relation slot is, 25 min), **I2278-3** (does type
 diversity jump at the first split, 30 min), **I2301-20** (adjacent equalities at the splits, 30 min), **I2301-9**
@@ -37,6 +38,28 @@ Waiting in the tail from the 2301 fold, one line each on why:
 - **I2301-19** — rarity across bodies, not match length: overlaps I2301-3 and I2301-14.
 
 **Tail:** unchanged from 2302 apart from the struck rows above.
+
+## Step 2305 refresh, part 2 — the 2303 and 2304 folds, and the eighth sitting (December 8, 2026) — **current**
+
+Refreshed by lane 1 in the same step, after the 2305 session's first refresh. Fourteen more rows enter the
+ledger and are eligible: **I2303-1…-4** (the window and East/West synthesis; I2303-SYN is withheld until 2306
+marks it) and **I2304-1…-10** (the no-repeat and 83-label synthesis). Nothing here is run and none is a plan.
+Of the fourteen, none enters the opening-property twenty: three 2303 rows are window-property tests and the
+fourth (I2303-4) is a containment arm, and the 2304 rows are bookkeeping on the no-repeat rule and the label
+inventory, which is 2304's property rather than this one. Each keeps its own note's cost and stands where its
+own synthesis ranked it.
+
+The eighth sitting of the opening synthesis screened the one id range no earlier pass had compared row by row
+(`GATHER_2256`–`GATHER_2259`) and added ten rows, two claims and two contradictions. Entering the tail:
+**I2256-10** (the degradation test: a late mark tradition would give few types with heavy repetition, 20 min,
+3/h — the cheapest of the ten), **I2256-1** (shape frequency as a system fingerprint, a mark pool privileges a
+few types where a script stays flat, 45 min, 2/h), **I2259-8** (these makers avoid inventing languages, so a
+crib would be a sentence, 30 min, 2/h), **I2259-3** (placement-hiding and substitution-hiding fail differently,
+45 min, 1.3/h), then **I2259-19** (the only glyph-level modifier is a shown overlay, 45 min, 1/h), **I2256-11**
+(slot grammar before any shape claim, 1–2 h, 0.7/h), **I2256-16** (bounded-inventory calendar census, 1 h,
+1/h), **I2259-1** (an ESA-style reading predicts a crib exists, 1–2 h, 0.7/h), **I2259-2** (a font predicts a
+bounded punctuation-bearing inventory matching a natural alphabet, 1–2 h, 0.7/h) and **I2259-15** (the key
+lives in the environment, not in text, 1–2 h, 0.7/h). None displaces the top three. The test count is now 138.
 
 ## Step 2302 refresh — the 2297 and 2298 folds (December 8, 2026) — superseded at 2305
 

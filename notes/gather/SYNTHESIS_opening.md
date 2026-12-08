@@ -1,6 +1,6 @@
 # Synthesis: the first glyph (label 66), the five splits, and the makers' hiding habits
 
-Lane 1, step 2305. **Synthesis of our own accepted record.** Seven sittings. The first began `date -u`
+Lane 1, step 2305. **Synthesis of our own accepted record.** Eight sittings. The first began `date -u`
 **2026-12-08 08:15:45 UTC** and committed pass 1 at 08:25 (72 rows, 12 claims, 11 contradictions, 29 tests); the
 second began 08:26 and ran a second pass, stopping once the widened terms stopped yielding new live rows (the
 runner's 110-minute reading floor was not padded, per the task's no-padding rule): pass 2 re-screened with a wider
@@ -23,7 +23,7 @@ every I-row in `GATHER_2260`–`GATHER_2302` was compared with `source_rows.tsv`
 name the head, the splits or a maker habit were read. It found **31 live rows** the earlier screens had missed (the whole second half of the 2274 index family,
 plus 2266, 2267, 2275, 2276, 2277, 2284, 2288 rows), of which two came from a sweep of `GATHER_2140`–`GATHER_2255`
 (`I2140-2`, `I2256-15`). Three claims (M35, M36, M37), three contradictions (C23–C25) and 29 ranked tests follow.
-The table is now **210 rows** and the ranked list **128 tests** after seven sittings; a sixth sitting screened the one place the task names that the earlier screens had not used as a list, `notes/GATHER_SHORTLIST.md`, and added twenty rows (six idea rows and fourteen fact rows), five claims, four contradictions, two limits and seven tests. `~/eyeloop/RESEARCH_STATE.md` records that every territory is read out and no outside corner remains,
+The table is now **222 rows** and the ranked list **138 tests** after eight sittings; a sixth sitting screened the one place the task names that the earlier screens had not used as a list, `notes/GATHER_SHORTLIST.md`, and added twenty rows (six idea rows and fourteen fact rows), five claims, four contradictions, two limits and seven tests. `~/eyeloop/RESEARCH_STATE.md` records that every territory is read out and no outside corner remains,
 so the continuation's "sources not yet in the note" cannot exist; no new source was opened. No network fetch, no test, no
 formula evaluated, no arithmetic at 83, 1,027, the window lengths or the panel counts, no Eye input read or
 hashed, no image read. No research code was written or run: two no-op `print` statements earlier in the step and a
@@ -31,7 +31,20 @@ handful of plain text substitutions and text-matching commands (one `perl -pi`, 
 to list and dedupe ids and row lines) were issued, none of which computed a statistic or read an input. `ORCHESTRATOR.md` is not in this clone, so the sixth-pass
 review is used only as the brief quotes it; the album-ring rows and the maker records are used as already quoted
 in `GATHER_2262`, `GATHER_2265`, `GATHER_2268`, `GATHER_2287`, `GATHER_2296`, `GATHER_2299` and `GATHER_2302`,
-not re-read at source. Receipts: `results/gather_2305_20261208/` (twenty-two files). No scratch was created.
+not re-read at source. Receipts: `results/gather_2305_20261208/` (twenty-four files). No scratch was created.
+
+**Eighth sitting (continuation, 09:44–10:10 UTC).** The earlier session ended early; this sitting did not re-read
+any source already in the table. It screened the one id range no earlier pass had compared row by row — every
+I-row of `GATHER_2256`–`GATHER_2259`, the mark-tradition and invented-script notes, of which the pass-2 maker
+terms had met only four rows — and then the F-rows of the same four notes. That found **ten live I-rows and two
+F-rows** (four head, eight maker), two claims (M43, M44) and two contradictions (C30, C31), and it produced the
+one finding that changes the answer's emphasis: the record's own flat histogram is a point *against* the mark,
+emblem and monogram families that most of the fixed-entry readings borrow from. It also folded 2303's and 2304's
+pending rows (fourteen kept; 2303's SYN row withheld until 2306 marks it), deleted all three pending files and
+refreshed the shortlist, which the earlier session had left because the task's stated premise was false.
+`~/eyeloop/RESEARCH_STATE.md` still says every territory is read out, so no network source was opened and none
+exists to open; the remainder of the continuation's reading time went to the id diff, not to held re-reads.
+Counts after this sitting: **222 live rows, 44 claims, 31 contradictions, 24 limits, 138 ranked tests.**
 Runner counts: **0 sources, 0 information items, 0 tests**; five ideas, each new reasoning from named rows
 (I2305-1…-5 in `notes/pending/step2305_IDEAS_ROWS.md`).
 
@@ -61,25 +74,38 @@ two sharpest rows in the whole table: readings that the recorded identity of the
 which leave the distinct c0 as the only cell where a per-panel mark can sit. Nothing readable
 appeared and nothing was run.
 
+**What the eighth sitting adds to the answer.** The head's majority reading (a fixed non-text entry) is drawn
+almost entirely from mark, emblem, initial-letter and monogram analogies, and those analogies carry an inventory
+prediction that the record itself contradicts: a mark pool or an initials stage gives a few dominant types with
+heavy repetition, while the eyes' labels are near-flat and unprivileged (I2256-1, I2256-10 against M25 and
+I2256-9; **C30**). So the fixed-entry reading keeps its best single test (successor dependence, I2301-9) but loses
+the support it was borrowing from the mark tradition. On the maker side the habit now has a documented archetype
+rather than an inference: the makers' own crib is one bilingual sentence with a pop-culture source (F2259-2), which
+sharpens the "a crib would be a sentence" prediction (M44) and simultaneously exposes its weakness — a font
+substitution would give a small complete punctuation-bearing inventory matching an alphabet, which 83 flat labels
+with no settled punctuation class do not (C31). The habit therefore still prices the *form* of a plaintext and not
+its existence.
+
 ## Five-line summary
 
 1. **What was done:** screened the Information and Ideas tables of `GATHER_2161`–`GATHER_2302`, plus `EYE_FACTS`,
    `IDEAS`, `DEV_STATEMENTS`, the ranked shortlist, the orchestrator's journal and the research-state file, for
    every row that names the head, label 66, the splits at 2, 5, 9, 20 and 24, or
-   a maker's hiding habit; 210 live rows survive, merge into 42 claims and yield 29 contradictions, and 36 struck
+   a maker's hiding habit; 222 live rows survive, merge into 44 claims and yield 31 contradictions, and 36 struck
    or answered rows met by the same terms are listed separately.
 2. **What the record says:** one shared glyph, label 66, then forks at 2, 5, 9, 20, 24; the head is either a fixed
    entry or pooled text; the splits are either maker edges or furniture; and no row measures either.
 3. **Where it disagrees with itself:** the fixed-entry and pooled readings are both live (the state file tilts
    to the fixed entry without measuring it), a published table puts two identical cells where the correction puts one, I2301-9 sharpens rather
    than repeats I2292-1, a layout label (I2274-20) competes with both, the 2–3 pair competes with the fork at 2,
-   and the 2271 "66-glyph run" reading was struck on 2026-12-07 and must not return.
-4. **What the makers add:** a keyed, 1:1, short-text habit (album rings, altar runes, ESA stands) that predicts a
-   readable sentence with a source, and a total public silence on the panels that leaves that prediction unchecked;
-   the analogy stops at the eyes' 83 labels and no adjacent repeats.
-5. **What comes next:** one hundred and twenty-eight distinct named tests ranked by plausibility per hour; the top three are unchanged at
-   I2294-2 (10 min), I2278-5 (25 min) and I2278-3 (30 min), with I2301-20 fourth, and
-   I2301-9 still first by consequence. Four tests pass 2 ranked are struck rows and have been removed. Nothing
+   and the 2271 "66-glyph run" reading was struck on 2026-12-07 and must not return; the eighth sitting adds that
+   the mark family's own inventory prediction (few dominant types) is contradicted by the flat histogram.
+4. **What the makers add:** a keyed, 1:1, short-text habit with one documented bilingual crib (album rings, altar
+   runes, ESA stands, one Muppet line) that predicts a readable sentence with a source, and a total public silence
+   on the panels that leaves that prediction unchecked; the analogy stops at the eyes' 83 flat labels and no adjacent repeats.
+5. **What comes next:** one hundred and thirty-eight distinct named tests ranked by plausibility per hour; the top three are unchanged at
+   I2294-2 (10 min), I2278-5 (25 min) and I2278-3 (30 min), with I2301-20 fourth, the cheapest new row I2256-10
+   (20 min) at about thirtieth, and I2301-9 still first by consequence. Nothing
    readable appeared.
 
 ## Stage 1 — what the screen covered
@@ -202,6 +228,15 @@ absent from the bodies (L10, I2292-1 unrun); whether 2–3 is a field (L11, I229
 copy evidence (L13, I2291-7 against I2301-3); which documentary genre the head belongs to (L14, M13 against M14
 against M15); whether the head is one glyph or one slot (L15, I2301-9 against I2275-14); and maker intent
 (L12, F2296-17).
+
+Pass 8 adds two limits and they are the ones the new rows exist to enforce. L27: the inventory's shape does not
+decide whether the head is a mark, an indicator or ordinary text — it only discounts the mark family's own
+prediction (I2256-1). L28: the makers' habit supplies no plaintext, alphabet or key, and its size clause fails at
+the record's inventory, so it bounds the form of a crib and nothing more (I2259-2, C31).
+
+No new idea row came out of pass 8, and the reason is worth recording: the two candidate pairings (I2256-1 with
+I2301-9, and I2259-19 with I2294-2) restate C30 and the overlay consequence of M2 rather than adding a test, and
+the restatement rule in Stage 6 forbids entering them.
 
 The maker habits add one thing and fail to add another. They add a *concrete* prediction: where these makers
 publish invented writing it is keyed, read 1:1, and says a short thing with a source (M9/M10), so an authored eye
@@ -576,7 +611,7 @@ therefore enters it at 16/h, fourth overall and first among pass-6 rows.
 **What this pass changes.** The table is a ledger-derived sample too, not a census, and this sitting's yield
 (six rows in one id diff) again shows it: the honest count is 200 live rows, 42 claims, 28 contradictions,
 23 limits and 124 tests at the close of this pass; the journal and state-file screen (Pass 7) brings the final
-tally to 210 rows, 42 claims, 29 contradictions, 24 distinct limits and 128 tests. The top three are unchanged, because nothing here asks a cheaper question than four
+tally to 210 rows, 42 claims, 29 contradictions, 24 distinct limits and 128 tests, and Pass 8 to 222 rows, 44 claims, 31 contradictions, 24 limits and 138 tests. The top three are unchanged, because nothing here asks a cheaper question than four
 cells at positions 2–3.
 
 ## Pass 7 — the journal and the state file, the two named ledgers not yet screened (seventh sitting, 09:40–10:05 UTC)
@@ -634,6 +669,57 @@ journal edit verified), `I2271-2` and `I2271-12` (struck), `I2262-3` and `I2268-
 
 **Ranking: unchanged at 128.** The journal names no test on the property; its one property instruction is the
 ledger fix, which is verified rather than ranked (`ranking_pass7.tsv` records the null result).
+
+## Pass 8 — the id range nobody had compared (eighth sitting, continuation, 09:44–10:10 UTC)
+
+The earlier session had ended by recording that its screen was a sample and that "the I-rows of
+`GATHER_2161`–`2200` were compared only by keyword, not as rows". Comparing the id columns properly showed a
+real gap the earlier passes had walked past: **`GATHER_2256`–`GATHER_2259`** — the house-mark, progressive-cipher,
+trigram-shape and invented-script notes — had been screened by term only, and the pass-2 maker terms (`ring`,
+`album`, `ESA`, `diary`, `rune`, `font`, `substitution`, `crib`) had met four of their rows. Fifty-seven ids from
+those four notes were not in the table; reading them row by row left ten that name one of the three parts, plus
+two F-rows from the same notes. Nothing was fetched; `RESEARCH_STATE.md` says every named territory is read out,
+so the continuation's "new sources" are internal rows, not outside material.
+
+**The ten rows, split four and six.** Head: `I2256-1` (shape frequency as a system fingerprint: a mark pool
+privileges a few types, a script stays flat), `I2256-10` (degradation test — a late mark stage would look like
+initials), `I2256-11` (state a slot grammar before claiming a resemblance) and `I2256-16` (a calendar staff binds
+one sign per slot). Maker: `I2259-1` (an ESA-style reading predicts a bilingual passage or labelled key),
+`I2259-2` (a font gives a small complete punctuation-bearing inventory matching an alphabet), `I2259-3`
+(placement-hiding and substitution-hiding fail differently), `I2259-8` (these makers avoid inventing languages, so a
+crib would be a sentence), `I2259-15` (key material lives in the environment) and `I2259-19` (the only glyph-level
+modifier these makers ship is a shown overlay). The two F-rows are the archetype the habit had been missing:
+`F2259-2`, the makers' own crib is **one bilingual sentence with a pop-culture source** (prior credit F2213-21), and
+`F2259-1`, the community calls ESA's script a made-up *language*, not a font, and carries no table.
+
+**Two claims.** M43: the inventory's own shape is the cheapest test of the head's family — mark pool, calendar or
+script predict different frequency profiles, and the record describes a large flat set. M44: the makers' habit has
+a size and completeness clause (font over a bounded punctuation-bearing alphabet, no invented language without a
+crib), so an authored eye text would be a sentence with a crib, not a table.
+
+**Two contradictions, neither smoothed.** **C30** sets `I2256-1`/`I2256-10` (few dominant types) against M25 and
+`I2256-9` (an initial-letter or one-owner-signature channel needs a privileged recurring type): the flat histogram
+is a point against the mark family, which is where most of M2's analogue rows come from, and no row measures it on
+the panels. **C31** sets the habit's alphabet clause (`I2259-2`, `I2259-8`) against the record's 83 flat labels with
+no settled punctuation class; this is why the habit prices the *form* of a crib and not its existence, and it is
+the sharpest statement of where the maker analogy stops being evidence.
+
+**Ranking.** Ten tests enter (`ranking_pass8.tsv`); none displaces the top three, and the cheapest, `I2256-10` at
+20 min and about 3/h, sits near thirtieth because the histogram already answers most of its question. `I2256-1`
+(the row that makes C30 measurable) and `I2259-8` (the maker-form prediction with no Eye evidence to test it
+against) tie at 2/h. Every pass-8 test is discounted for the same reason: it asks a question about the *family* the
+head was borrowed from, not about the head.
+
+**Lane duty, done here.** The earlier session left 2303's and 2304's pending files on the task's stated premise
+that their steps had no journal entry yet. Both notes exist in this clone, both pending files say they await lane
+1's fold, and `RESEARCH_STATE.md` lists both folds as owed to lane 1, so the premise was false and the task's own
+success rule — no pending file remains for a step with a journal entry — was met by folding: 2303's four rows kept
+and its SYN row withheld until 2306 marks it, all ten 2304 rows kept, both files deleted, the shortlist refreshed
+(`ledger_diff.md`).
+
+**Spot check.** Ten more rows re-read against their sources (`correctness_check_pass8.tsv`): `I2256-1`, `I2256-10`,
+`I2259-1`, `I2259-2`, `I2259-15` (maker), `I2304-4`, `I2303-2`, and the struck `I2301-1`, `I2302-1` and `I2271-2`.
+All ten match id, step and claim; the step's total is 76. No code was written or run.
 
 ## Stage 9 — limits of this synthesis
 

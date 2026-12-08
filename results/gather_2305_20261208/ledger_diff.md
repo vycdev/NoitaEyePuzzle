@@ -69,3 +69,21 @@ New "Step 2305 refresh" section at the top; the 2302 refresh is marked supersede
   (I2271-1 reworded, four rows struck with the pointer) and in notes/GATHER_SHORTLIST.md (only the notice line).
 - No line of notes/IDEAS.md was otherwise edited this sitting except the daily-summary count and the header
   comment's stale-premise clause.
+
+## Continuation (eighth sitting, 09:44-10:10 UTC): the 2303 and 2304 folds
+
+The earlier session left `notes/pending/step2303_IDEAS_ROWS.md` and `step2304_IDEAS_ROWS.md` in place because
+the task said their steps had "no journal entry yet". By this sitting both journal notes exist in the clone
+(`SYNTHESIS_windows_sets.md`, `SYNTHESIS_norepeat_labels.md`), both pending files' first lines say they await
+lane 1's fold, and `RESEARCH_STATE.md`'s "Lane 1 owes" line lists both folds. The premise was therefore false and
+the task's own success rule ("no pending file remains for a step with a journal entry") was met by folding.
+
+- `notes/IDEAS.md`: added `## Step 2303 fold — four rows kept, SYN withheld, none run` (I2303-1…-4 kept;
+  I2303-SYN withheld, not struck, because the state file says to strike it *after* 2306 marks it and 2306 has not
+  run) and `## Step 2304 fold — ten rows kept, none run` (I2304-1…-10 kept; no SYN row existed). The top block
+  comment and the five-sentence daily summary now record both folds and the eighth sitting.
+- Deleted `notes/pending/step2303_IDEAS_ROWS.md` and `step2304_IDEAS_ROWS.md`. Only this step's own
+  `step2305_IDEAS_ROWS.md` remains, which the next lane-1 step folds.
+- `notes/GATHER_SHORTLIST.md`: new current section "Step 2305 refresh, part 2" adds the fourteen folded rows as
+  eligible, states that none enters the opening-property twenty (their properties are 2303's and 2304's), lists
+  the ten pass-8 rows in the tail with costs, and corrects the stale "117" test count to 128 then 138.
