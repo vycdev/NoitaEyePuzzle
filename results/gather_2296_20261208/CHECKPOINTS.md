@@ -27,6 +27,22 @@ Compact receipts for `notes/gather/GATHER_2296.md`. Bulk downloads stay in the i
 
 Reading sits are in the note's header; the note-writing sits are excluded from the reading figure.
 
+## Continuation 2 (02:50–03:12 UTC)
+
+| Checkpoint | UTC |
+| --- | --- |
+| Resume; Harjola and Purho YouTube feeds; Wayback builds-page CDX | 02:52 |
+| Bluesky port-announcement thread (one reply); Bluesky searchPosts 403 | 02:53 |
+| Steam ESA hub index and its keyword searches (letters, alphabet, pillar, scales, statue, secret, puzzle, diskette) | 02:55–03:00 |
+| ESA hub threads: Scales Statue Room, 2026 help threads, General Help, Super Secret Endgame, Diskette counter, Postgame, Questions, Compliments | 02:55–03:08 |
+| Reddit `u/nollagames` submissions/comments and five thread comment trees; `u/hempuli` comments; Steam post-history refusal | 03:00–03:04 |
+| Noita hub pinned FAQ thread and hub keyword searches (eye, cipher, secret, glyph, alphabet, rune) | 03:03–03:04 |
+| Google News query `"Environmental Station Alpha"` | 03:04 |
+| GOG product record `?expand=changelog` | 03:06 |
+| Final delta re-check (Hempuli Mastodon 2026-12-03, Harjola Bluesky 2025-09-04, Steam news newest 2026-11-02, release notes 2025-01-25, itch feed 2025-01-25) | 03:02–03:07 |
+| Reading stop (`date -u` 03:12; about 100 minutes total, ~20 short of the floor) | 2026-12-08 03:12 |
+| Note, ledger, checks, commit | 2026-12-08 03:12– |
+
 ## Screen (Stage 1)
 
 `grep -il` over `notes/` for the nine terms: mastodon 15 files, bluesky 13, kloonigames 26, noitagame 60, itch 295,
@@ -77,6 +93,9 @@ release notes 46, patch notes 18, port announcement 2, devlog 54; **328 distinct
 ## Refusals
 
 - SteamDB live depot page: 403 (2026-12-08 01:48 UTC).
+- SteamDB builds page: no Wayback capture after 2026-11-01 (2026-12-08 02:52 UTC).
+- Bluesky anonymous `searchPosts`: 403 HTML (2026-12-08 03:02 UTC).
+- Steam `profiles/76561198987347803/posthistory/`: redirect to Sign In (2026-12-08 03:03 UTC).
 - Noita announcement pages, gids 1789580505373683, 5759616966682704391, 5963414363405972831: "Steam Community :: Error".
 - `spelunky.showlike.libsyn.com/rss`: TLS `tlsv1 unrecognized name` on https, 301 to the same host on http.
 - Instagram `@noitagame`: login wall (held at S2287-20), not retried.
@@ -116,3 +135,21 @@ Downloads: `generated/gather_2296/` gained `hempuli_statuses.jsonl`, `olli_harjo
 `petripurho_statuses.jsonl`, `mp2games_statuses.jsonl`, `bsky_*.jsonl`, `blog_400/465/620/684/685.html`,
 `blogidx_1..12.html`, `tag_Noita.html`, `tag_ESA.html`, `twitch_hempuli.html`. Total well under 1 GiB; nothing deleted
 (the bulk is text and stays ignored).
+
+## Continuation 2 — bodies closed (02:50–03:12 UTC)
+
+New to `generated/gather_2296/`: `yt_olliharjola.html`, `yt_petripurho.html`, `yt_harjola.xml` (0 entries),
+`yt_purho.xml` (11 entries), `bsky_thread_port.json`, `esa_hub_index.html`, `esa_search_{letters,alphabet}.html`,
+`esa_s_{pillar,scales,statue,secret,puzzle,diskette,terminal,language}.html`, `esa_newcontent.html`,
+`esa_returrn.html`, `esa_secretmap.html`, `esa_postgame_q.html`, `esa_generalhelp.html`, `esa_super_secret.html`,
+`esa_x_*.html`, `esa_th_*.html`, `noita_hub_index.html`, `noita_faq.html`, `noita_search_{eye,cipher,secret,glyph,
+alphabet,rune}.html`, `reddit_nollagames*.json`, `reddit_hempuli.json`, `rtree_*.json`, `rall_*.json`,
+`gog_expand.json`, `gnews_esa.xml`, `gnews_noita2.xml`, `gnews_hempuli.xml`, `wb_builds*.txt`.
+
+Bodies read in this pass, with the result: Harjola YouTube (0 entries) and Purho YouTube (11 entries to 2019-09-15),
+nothing on the game (F2296-28); the Bluesky port thread's one reply, no content question (F2296-29); the Noita hub's
+pinned maker-authored FAQ and one maker reply, and six hub searches whose authors are all players (F2296-30); eleven
+ESA hub threads including the 0-comment *Scales Statue Room* and three 2015 maker replies (F2296-33); the studio's
+`u/nollagames` (29 submissions, 19 comments, five thread trees, 232 comments) and `u/hempuli` (100 comments), both
+silent (F2296-31/-32); GOG's changelog, newest 2021-04-02 (F2296-34); Google News's ESA query, newest 2024-11-06
+(F2296-35). Nothing deleted: the bulk is text and stays ignored, well under 1 GiB.

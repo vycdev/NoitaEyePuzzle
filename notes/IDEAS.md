@@ -8,23 +8,25 @@ maker and game surface the record already holds — the Steam news register and 
 page, both storefront build lists, the archived build database, the three makers' and the studio's social accounts,
 the maker's blog, the itch devlog and all its posts, the video channels and two news indexes — and found nothing new
 since the last check five hours earlier, with the newest official note and build still 25 January 2025 and the newest
-maker post still 7 December. I then read the comment threads nobody had opened: the 103 comments under the 2024 port
+maker post still 7 December. I then read the comment threads nobody had opened — the 103 comments under the 2024 port
 announcement, the 13 under the 2026 "Version 1.C3" note, the 27 under the whole itch devlog, the 86 on the Noita itch
-page, and the two lead-up Steam threads from 2023 and 2024, and found that the 2024 blog post has no comment section
-at all. Not one comment in any of them mentions the added letters, the pillars, the circles, new content, the eyes, a
-glyph or a cipher; the makers do reply on itch, but only twice in the entire record and only about fan art and a save
-bug, and in the port's lead-up threads the maker answers technical questions while a player's request for "more
-secrets and more endgame content" goes unanswered. I also swept the game's whole official record, 28 release-note
-entries and 58 maker announcements, and read the makers' whole posting archives rather than their newest pages —
-1,288 posts on four Mastodon accounts back to 2022, 788 items on five Bluesky feeds back to 2023, the 677
-descriptions the makers wrote for their own pictures, the two 2026 posts about the older games that fed the stations
-game and its sequel, and a hundred and three of the maker's own development posts about that game — and none of it
-writes "eye", "glyph", "cipher" or "alphabet": the official vocabulary for hidden content is secret, hidden area and
-puzzle room, the only text fix concerns tablets and books, the only cipher any maker mentions is his own diary, and
-the maker who shipped an invented script never wrote about it in three years of weekly posts, and his whole blog
-across seventeen years never uses the word glyph, alphabet or cipher. So the record gains no maker-side statement about the first glyph (label
-66), its splits, the 83-label set or the East/West sets, nothing readable appeared, and the next useful step in this
-lane is to run this same short delta again once new material exists rather than open a new field here.
+page, and the two lead-up Steam threads from 2023 and 2024 — and found that not one comment in any of them mentions
+the added letters, the pillars, the circles, new content, the eyes, a glyph or a cipher, that the 2024 blog post has
+no comment section at all, and that the makers reply on itch only twice in the entire record, about fan art and a save
+bug. I also swept the game's whole official record of 28 release-note entries and 58 maker announcements and read the
+makers' whole posting archives rather than their newest pages — 1,288 posts on four Mastodon accounts back to 2022,
+788 items on five Bluesky feeds back to 2023, the 677 descriptions they wrote for their own pictures, the two 2026
+posts about the older games that fed the stations game, and 103 of the maker's own development posts about it — and
+none of it writes "eye", "glyph", "cipher" or "alphabet", the only cipher any maker mentions is his own diary, and the
+maker who shipped an invented script never wrote about it in three years of weekly posts or anywhere in his blog. A
+final pass closed the bodies that are neither newest pages nor archives — both remaining personal video feeds (one
+empty, one eleven tool demos ending in 2019), the Noita forum's pinned maker-written technical FAQ and the forums'
+own threads (where the maker answers mechanics and a plain December 2024 question about the lettered pillars got no
+reply at all), the studio's and the maker's other Reddit accounts with their update threads and comments, and the
+GOG changelog, which stops in April 2021 — and they are silent on the same points. So the record gains no maker-side
+statement about the first glyph (label 66), its splits, the 83-label set or the East/West sets, nothing readable
+appeared, and the next useful step in this lane is to run this same short delta again once new material exists rather
+than open a new field here.
 
 ## Folded from step 2292 (lane 2) — six rows kept, three struck, none run
 
