@@ -95,6 +95,8 @@ fetched or run.
 - `results/gather_2323_20261208/converted_rows.tsv` — `9bacc4414eb2c7c51f5e96b2ba7ccc5171925138`
 - `results/gather_2323_20261208/audit.tsv` — `06226e807227c62f2babf7594d1fc70646b73a73`
 - `results/gather_2323_20261208/counts.txt` — `43c5cf9d7507a40dffbc3c62f959d360ed724854`
+- `results/gather_2323_20261208/verify_continuation.tsv` — `2e7f9783ea6974017c9d16ee24f0c8a2791f85c4`
+- `results/gather_2323_20261208/verify_continuation_2.tsv` — `ff2133a16f614ad6ba59d610ed66c143aa1caa5c`
 - `results/gather_2323_20261208/scripts/{build_map.py,convert_rows.py,audit_rows.py}`
 
 ## Continuation — independent re-verification, 2026-12-08 18:22–18:2x UTC
@@ -122,3 +124,21 @@ fetched; no Eye-derived file is opened", and "an early close is correct once the
 are committed". Adding reading would have contradicted the mandated counts, so the body was followed: no new
 source was opened, and the remaining time is not charged to the reading floor. Nothing was run, fitted or
 computed at 83, 1,027, the window lengths or the panel counts.
+
+## Continuation 2 — fresh audit of the committed state, 2026-12-08 18:26–18:28 UTC
+
+A further resumed sitting re-ran the fixed positive controls against the pre-edit parent (`6ad7007fc^`) and all
+Stage-5 gates against the committed file: **54 checks, all pass**, recorded in
+`results/gather_2323_20261208/verify_continuation_2.tsv`. The parent really had 605 id-anchored rows, each of the
+seven ids had 0 rows and 1 paste, line 2401 was `I2237-10`'s paste, `I2237-18` split into 8 cells and `I2258-1`
+into 4. At the committed state the count is 613, all eight ids (the seven plus `I2237-10`) have exactly one
+id-anchored five-cell row, the seven live statuses and the strike read as specified, `I2258-1` carries `unrun`, and
+`I2240-9`/`-14`/`-26` are byte-identical to the parent at 10/6/6 naive cells. The commit touches only `notes/IDEAS.md`,
+this note and the receipts (no docket, pending, lane-2 or lane-3 file); `git diff --numstat` is still 11 added,
+9 removed. No ledger byte was changed by this sitting.
+
+The generic reading-floor appendage to the continuation was again not followed, for the same reason: this step's
+fixed output is **0 sources, 0 information items, 0 ideas**, it forbids opening any Eye-derived file and says an
+early close is correct once the edit, receipts and audit are committed. `~/eyeloop/RESEARCH_STATE.md` confirms every
+territory is read out and lane 1's next delta sweep is not due before 2026-12-11 03:30 UTC. Nothing was fetched,
+run, fitted or computed, and no arithmetic was performed at 83, 1,027, the window lengths or the panel counts.
