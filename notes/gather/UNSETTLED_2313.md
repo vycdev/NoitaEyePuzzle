@@ -497,6 +497,47 @@ Closed under the step's own rule ("stop when the sheet and its receipts are comm
 continuation's reading order is exhausted and no source exists to read. No category, test, cost or
 count changed in this session.
 
+### Continuation log (same step, eleventh session)
+
+Clock at resumption: 2026-12-08 14:50 UTC, with the continuation's reading window closing at 15:00
+UTC. The three live documents were unchanged since the tenth session: `~/eyeloop/journal.md` (14:11
+UTC) still ends at `## Iteration 2315 plan` with `## Iteration 2312 result` as its last result entry,
+so 2313, 2314 and 2315 still have no result entry and are named by number only; `~/eyeloop/RESEARCH_STATE.md`
+(14:12 UTC) still shows this lane's "Not yet visited" list empty, all three territories read out, and
+the next delta sweep not due before 2026-12-11 06:58 UTC; `~/eyeloop/STATUS.md` (14:13 UTC) is the run
+log already read. Orders 1–3 of the continuation's reading list therefore held no unread source, and
+this session added none.
+
+Two cells the sheet leans on were read for the first time at their own row, as a check rather than a
+new source, and both say what the sheet says they say: docket 8 (`I2251-4`) is the East 5 two-cell
+row, 30 min, its settles cell reading "East/West pairing (2303 L5) and the side split"; and docket 36
+(`I2274-19`) is the quotability row at 30 min (the IDEAS kept-row table says 45), which is the half of
+L21 the sheet leaves to the docket while the null reading waits on a text start. Neither check moves a
+category.
+
+Checks re-run on the committed receipts:
+
+- `unsettled_audit.tsv`: 17 data rows, 17 distinct `key` values, both `L6` spellings present and
+  distinct (`2303-L6-M15`, `2305-L6`); entry, kind, source-row and why cells compared cell-for-cell
+  against `results/gather_2307_20261208/unsettled.tsv` — identical for 17 of 17 in all four columns
+  (this session's first attempt used the wrong column numbers and printed a spurious mismatch; the
+  audit sheet carries `key` first, so entry/kind/source-row/why are columns 2, 3, 5 and 6, and the
+  comparison was re-run under that reading).
+- Seventeen one-hit phrases, one per entry, re-grepped in the 2307 sheet: "432 numberings", "six-member
+  enum", "is documentary, not a test", "0-84", "unobservable", "practice-deck control", "2-colouring
+  check", "two surviving assignments", "registry question", "unit choice", "relabelling premise",
+  "drop rule", "four-way traversal", "lost both of its cheap tests", "one population or two", "terminal
+  census", "content-free test" — exactly one hit each, 17 of 17.
+- Category tally 6 (a), 2 (b), 5 (c), 4 (d). `proposed_tests.tsv` 6 data rows (T5, T3, T4, T2, T6 in
+  receipt order plus T1); `docket_overlap.tsv` 27 data rows; `notes/pending/step2313_IDEAS_ROWS.md`
+  still declares zero rows and records its two refused candidate pairs with their greps.
+- **Information.** None about the glyphs: the two docket cells read here are the docket's own
+  bookkeeping, which the sheet had already screened by id. **Ideas.** None admitted; counts stay
+  **0 sources, 0 information items, 0 idea rows**.
+
+Closed under the step's own rule ("stop when the sheet and its receipts are committed"), the reading
+order being exhausted. No category, test, cost or count changed in this session or any other.
+
 ## Limits
 
 This is a docket of designs. No test was run, no null was drawn, no count was taken and no cell was
