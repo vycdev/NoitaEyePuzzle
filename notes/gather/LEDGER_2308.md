@@ -333,6 +333,27 @@ entry, so it is listed and not folded; the four forbidden opening phrasings retu
 a case-insensitive `the 66`; `check_artifact_budget.py`, `build_research_map.py` (332 nodes, PASS) and
 `test_research_map.cjs` (0 fail) pass. No verdict, status, pointer or shortlist row changed at this sitting.
 
+## Sixteenth sitting (continuation 20), 2026-12-08 11:17–11:22 UTC
+
+Start 11:17 UTC by `date -u`. Read the committed note, the six receipts, both repaired ledger sections, the
+current shortlist section and `git log -5`; the working tree was clean before and after. Nothing in the chain
+changed since the fifteenth sitting: `~/eyeloop/journal.md` still carries `## Iteration 2303 result`,
+`## Iteration 2304 result` and `## Iteration 2305 result` once each (`grep -cF`), `## Iteration 2306 result`
+once (the entry added at 11:02 UTC, which this step neither reviews nor applies), and `## Iteration 2307 result`
+zero times, so `notes/pending/step2307_IDEAS_ROWS.md` remains permitted and unfolded. Re-ran the stage-5 checks
+mechanically this sitting: the 2305 section keeps three of five (`I2305-3` and `I2305-4` struck on
+`## Iteration 2305 result`); `I2306-SYN` remains struck on the same pointer and is live nowhere; the 2304 section
+has five kept, one merged (`I2304-10` into `I2304-1`) and four struck, all on `## Iteration 2304 result`;
+each of the twenty current shortlist ids matches exactly one row in `notes/IDEAS.md` with no Struck or Merged
+marker; all four forbidden opening phrasings, case-insensitively for `the 66`, return zero hits in both files.
+No verdict, status, pointer, receipt cell or shortlist row changed at this sitting; only this record paragraph
+and the closing line of `COUNTS.txt` are new. Continuation (20) again directed a reading pass with new sources
+until 110 minutes past 10:14 UTC, naming `~/eyeloop/RESEARCH_STATE.md`; the task body sets this as a ledger step
+with a 90-minute limit, no reading floor, 0 sources / 0 information items / 0 ideas, forbids proposing an idea and
+network fetch, and says to end when the five stages are done rather than sit out a clock, so no source was read and
+nothing was invented. `check_artifact_budget.py`, `build_research_map.py` (332 nodes, PASS) and
+`test_research_map.cjs` (0 fail) pass; the repair is closed.
+
 ## Limits
 
 Nothing was read, fetched, downloaded, run or evaluated. No source was opened, no note of another lane was edited,
