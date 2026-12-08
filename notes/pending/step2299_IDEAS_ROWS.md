@@ -25,8 +25,17 @@ channel so video surfaces must be looked up by channel id (**F2299-24**), and th
 references all being inside the record (**F2299-25**). The count of Finnish bodies read for credit is **twenty-two**,
 and the note corrects its own earlier "twenty-three" and the ledger's first-draft "eighteen" to that figure.
 
-## Idea rows
+## Continuation four (2026-12-08 05:22–05:45 UTC) — no change to the rows either
 
+The fourth session read no new text body and adds no source body: it closed the last three index families (the
+Finnish scholarly-journal federation `journal.fi`, the thesis repository `theseus.fi` with Finna, and `is.fi`'s
+search) and produced one clean phrase-level zero — no article in the federation's metadata carries the phrase
+"Nolla Games" or "Environmental Station Alpha" (S2299-36, logged in the note's Refusals) — and three bot walls.
+The note's counts stand at thirty-five source rows, twenty-five information rows and no ideas; the reading figure is
+about seventy minutes across the four sessions, short of the 120-minute floor for the reason the note gives: no
+unread body exists and re-reads earn nothing.
+
+## Idea rows
 **None.** This is a zero-row file. The nine candidates considered and the reason each fails are listed under "Ideas"
 in `notes/gather/GATHER_2299.md`; in short, they predict either placement (already held by the console trace and the
 island record), critics' coverage, or a maker habit that shows up in no observable property of the labels. Recording

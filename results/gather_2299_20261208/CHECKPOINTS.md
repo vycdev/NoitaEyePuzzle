@@ -52,3 +52,19 @@
 - 05:21 onwards UTC — counts corrected (twenty-two bodies, twenty-five information rows, sixty-six reading minutes);
   note, receipts, ledger, checks, commit. Reading stopped at 05:20 with every named route closed, by the brief's
   own rule that re-reads and refusals earn nothing.
+- 05:22 UTC — continuation four begins (`date -u`); reads the committed note, the receipts, `git log -3`, and
+  `~/eyeloop/RESEARCH_STATE.md` (lane 1's not-yet-visited line reads "afterwards no unread text body is known").
+- 05:29–05:31 UTC — Finnish scholarly-journal federation `journal.fi` search (`/index/search`): the phrase
+  `"Nolla Games"` returns zero articles ("Hakua vastaavia artikkeleita ei löytynyt"), the phrase
+  `"Environmental Station Alpha"` likewise zero; the multi-word queries `Noita Purho` (80) and `Noita Hempuli` (36)
+  are OR-matched and return folklore, archaeology and shamanism articles only (S2299-36).
+- 05:31–05:44 UTC — three more repository/press index routes, all shells or bot walls: `theseus.fi` (the Finnish
+  university-of-applied-sciences thesis repository) serves an Angular shell to `simple-search` and its DSpace REST
+  endpoint returns a Cloudflare challenge (403, "Just a moment..."); `api.finna.fi` and `finna.fi` likewise 403 at
+  the same challenge; `is.fi/haku/?query=noita` returns a 552-KB Next.js shell whose only *noita* string is the
+  query echo, so its results are client-fetched and unreadable anonymously (refusals).
+- 05:45 UTC — reading closed. The 110-minute checkpoint (05:49) was again not reached and for the same reason: no
+  unread text body exists in the named corner; the fourth session's only new material was one index family's clean
+  phrase-level negative and three bot walls. No new information row (the count stays 25, its cap); the negative is
+  logged in Refusals with its link, as the brief's rule requires.
+- 05:46 UTC — note, receipts, ledger note, checks, commit, push.

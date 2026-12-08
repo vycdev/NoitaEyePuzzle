@@ -20,9 +20,11 @@ Iltalehti), the Pelimuseo/Vapriikki search, the industry body's own award featur
 archives queried for Noita joined with *silmä* and *salaisuus*, the Finnish Wikipedia's citation list, the studio press
 kit, and the two removed museum event pages recovered from the archive. Because the shell's clock gave the session's
 whole span as eleven minutes, this note gives one range for the session rather than per-minute times it cannot
-support. Reading figure by
-`date -u`: **about 66 minutes of source reading across the three sessions** (about 40 in the first, about 15 of body and
-archive reading in the second, eleven in the third), under the brief's
+support. Session four (continuation **05:22–05:45 UTC**) read no body either: it closed three index families the
+third session had left — the Finnish scholarly-journal federation, the Finnish thesis repository and Finna, and the
+largest Finnish daily's search — and found one clean phrase-level negative and three bot walls. Reading figure by
+`date -u`: **about 70 minutes of source reading across the four sessions** (about 40 in the first, about 15 of body and
+archive reading in the second, eleven in the third, four of route work in the fourth), under the brief's
 120-minute floor, and the shortfall is a finding rather than an
 omission — the continuation's 110-minute checkpoint (05:49) was not reached because no unread text body remained:
 every one in the named outlets was read out by 04:38, Yle refused six routes and its
@@ -252,8 +254,25 @@ archived text is the event programme only — the 13–15 interview that Kultima
 Purho, a 15–16 speedrun demonstration, and a badge-making workshop — with no sentence about the panels, the writing
 or the exhibition's content. Same event as the held Noita Day programme (S2299-32), so it is ○ and not counted.
 
-## Stage 4 — Finnish-language maker posts (gate: Stage 3 done)
+**The Finnish academic and repository record, and three walls (session four, 05:29–05:45).** The named corners were
+all closed by 05:20, so the fourth session went only to the families a Finnish-language text body could still hide
+in. (a) **The scholarly-journal federation.** `journal.fi` hosts most Finnish open-access journals, game studies
+among them; its search form posts to `/index/search`. The phrase query `"Nolla Games"` returns **zero articles**
+("Hakua vastaavia artikkeleita ei löytynyt") and so does `"Environmental Station Alpha"`. The unquoted queries
+`Noita Purho` (80 articles) and `Noita Hempuli` (36) are **OR**-matched and return nothing but folklore, archaeology
+and shamanism — *Singing of incantations in Nordic tradition*, *Osteological Analysis of a Medieval Shaman Burial*,
+*Horned Anthropomorphic Figures in Finnish Rock-paintings* — the ordinary word *noita* and the surname *Purho*
+(Häme's *Ankkapurho*). So **no Finnish scholarly article carries the studio's name in its metadata**; the limit is
+that this is a metadata search, not a full-text scan of every Finnish journal. (b) **The thesis repository.**
+`theseus.fi` (the universities of applied sciences) now serves an Angular shell for `simple-search` and `discover`,
+and its DSpace REST endpoint `/server/api/discover/search/objects` returns a Cloudflare challenge (403, "Just a
+moment..."), as does `oai/request` with a 404 shell; nothing readable anonymously. (c) **Finna**, the national
+library and museum index, answers `finna.fi` and `api.finna.fi` with the same challenge. (d) **The largest daily's
+search.** `is.fi/haku/?query=noita` returns a 552-KB Next.js shell in which the only *noita* string is the query
+echo, so its result list is fetched by script and cannot be read anonymously. Three walls and one clean
+phrase-level zero: the zero is logged in Refusals with its link, and none of the four is a new source body.
 
+## Stage 4 — Finnish-language maker posts (gate: Stage 3 done)
 The makers' own accounts were screened by language tag rather than by eye, which is exact where the tag exists:
 
 | Account | Items with a language field | Finnish |
@@ -340,6 +359,7 @@ held values are all by id (F2299-24).
 | S2299-33 | The third session's route set: Aamulehti, Turun Sanomat, Kaleva and Iltalehti search pages; `vapriikki.fi/search/noita/` and the Pelimuseo front page; Neogames `?s=nolla+games` and its FGA 2021 feature; Bing (three queries), Mojeek and searx.be; the Pelaaja/Muropaketti WordPress search API with `noita silmä` and `noita salaisuus`; the Finnish Wikipedia article's own reference list | 2026-12-08, within 05:09–05:20 UTC |
 | S2299-35 | Wayback CDX domain listing for `vapriikki.fi` (300 rows, *noita* filter) and the two museum Noita Day captures of 2021-11-02 and 2021-12-05, both 404 live | 2026-12-08, within 05:09–05:20 UTC |
 | S2299-34 | Steam `ISteamNews` app 881100, newest twenty-five items; the itch devlog RSS; Nolla's YouTube feed by channel id; Hempuli's account object — re-read as the Stage 5 second pass | 2026-12-08, within 05:09–05:20 UTC |
+| S2299-36 | `journal.fi` federated search (`/index/search`) used as an index: the phrase queries `"Nolla Games"` and `"Environmental Station Alpha"` (both zero articles) and the OR-matched `Noita Purho` / `Noita Hempuli` (80 / 36, all folklore and archaeology) | 2026-12-08, 05:29–05:31 UTC |
 
 ## Information
 
@@ -442,6 +462,12 @@ the eyes' own label behaviour is what distinguishes those families, and nothing 
 - **The WordPress archives as a join, 2026-12-08, within 05:09–05:20 UTC:** `noita silmä` and `noita salaisuus` on Pelaaja.fi and
   Muropaketti return twenty recent unrelated posts each and no Noita URL, because the API matches either term and
   sorts by date; the query cannot answer whether a Noita body uses those words, so it is recorded as unusable.
+- **The Finnish academic and repository record, session four (2026-12-08, 05:29–05:45 UTC), one clean zero and three
+  walls:** the `journal.fi` federation's phrase query `"Nolla Games"` returns zero articles and so does
+  `"Environmental Station Alpha"` (S2299-36) — a metadata-level negative, not a full-text scan; `theseus.fi`
+  (`simple-search`, `discover`, the DSpace REST endpoint and `oai/request`) answers only an Angular shell or a
+  Cloudflare 403 challenge; `finna.fi` and `api.finna.fi` are 403 at the same challenge; `is.fi/haku/?query=noita`
+  returns a 552-KB Next.js shell whose only *noita* string is the query echo. None yielded a body.
 - **The YouTube handle, 2026-12-08, within 05:09–05:20 UTC:** `@NollaGames` serves a feed titled "SnoopSniper" with zero entries; this
   is not a route refusal but a wrong target, and the studio's feed is read by channel id (F2299-24).
 
@@ -467,4 +493,4 @@ length is audio that this step may not read. Nothing readable appeared, nothing 
 are about the record's shape: which Finnish bodies exist, that they are silent on all five named properties, that the
 one thread the lane still owed was empty, and that the two accounts it had not been shown to include — Harjola's
 Bluesky and the reply side of both Mastodon archives — hold nothing new either. Twenty-five information rows and no ideas
-is the whole of it. The third session added only three: the six-hour silence (F2299-23), the handle caution (F2299-24) and the encyclopedia's closed reference list (F2299-25); its other routes were refusals or re-reads and earn nothing.
+is the whole of it. The third session added only three: the six-hour silence (F2299-23), the handle caution (F2299-24) and the encyclopedia's closed reference list (F2299-25); its other routes were refusals or re-reads and earn nothing. A fourth session closed the last three index families — the Finnish scholarly-journal federation, the thesis repository and Finna, and the largest Finnish daily's search — and found one clean phrase-level zero (no article in the federation's metadata carries the studio's name) and three bot walls, so the record stands at thirty-five source rows, twenty-five information rows and no ideas, and the Finnish corner is read out.

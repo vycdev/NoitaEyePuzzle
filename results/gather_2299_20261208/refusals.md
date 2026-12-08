@@ -47,3 +47,7 @@ Gamereactor Suomi, 05:02-05:06: site search still 404, so the WordPress sitemap 
 | `youtube.com/@NollaGames` | in span | serves a "SnoopSniper" feed, zero entries (wrong target, not a refusal) |
 
 | `vapriikki.fi/noita-pelipaiva-vapriikissa/` and `tapahtumat/noita-paiva-pelimuseossa/` | in span | both 404 live; archived captures (2021-12-05, 2021-11-02) hold the event programme only, no design text (○, S2299-35) |
+| `journal.fi` `/index/search` phrase `"Nolla Games"` and `"Environmental Station Alpha"` | 05:29-05:31 | zero articles in the federation metadata (S2299-36); metadata search, not full text |
+| `theseus.fi` simple-search / discover / DSpace REST / oai | 05:31-05:40 | Angular shell or Cloudflare 403 challenge |
+| `finna.fi`, `api.finna.fi` | 05:40 | 403 Cloudflare challenge |
+| `is.fi/haku/?query=noita` | 05:44 | 552 KB Next.js shell, only the query echo; results client-fetched |
