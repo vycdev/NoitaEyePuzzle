@@ -1,14 +1,14 @@
 # Step 2301 — Tier 1 rows for lane 1 to fold into notes/IDEAS.md
 
 Gathering only; nothing was run. Full note: `notes/gather/GATHER_2301.md`; receipts:
-`results/gather_2301_20261208/`. Counts: 49 counted sources (50 rows, one a policy page noted-not-counted) /
-53 information items / 10 ideas (none tested). No readable text appeared and nothing in the step is a finding
+`results/gather_2301_20261208/`. Counts after the third sitting: 63 counted sources (64 rows, two noted-not-counted) / 68 information items /
+14 ideas (none tested). No readable text appeared and nothing in the step is a finding
 about the eyes.
 
-**Summary (two sentences, plain English).** Two sittings read the material the previous step found but did not
+**Summary (two sentences, plain English).** Three sittings read the material the previous step found but did not
 open: an outside party's acceptance pages for unsolved ciphers and scripts, a reproduction harness's papers and
-cases, four 2026 decipherment programmes' grading, audit and execution records, and the unread sections of three
-2026 papers. No readable text appeared; the useful result is a precise picture of what a "two passages share a
+cases, four 2026 decipherment programmes' grading, audit and execution records, the unread sections of three
+2026 papers, and then three further target pages and eleven experiment folders of one of those programmes. No readable text appeared; the useful result is a precise picture of what a "two passages share a
 key or a text" claim must show, and of the gates that have to be passed *before* such a claim is scored —
 expressibility of the answer in the supply, demonstration on known answers, a measured minimum detectable
 effect, and honest handling of near-copies and duplicate units.
@@ -25,9 +25,16 @@ effect, and honest handling of near-copies and duplicate units.
 | I2301-8 | Editorial splits must fail a boundary-transfer test | If the split marks are a transcriber's furniture, a boundary score trained on one body's splits will not transfer to another body's splits. Prediction: transfer at chance; a homologous corpus gives 0.510 on withheld parallel material. | NOTHING (Tier 1 test, unrun) | Bar shape: ≥3 lines or ≥15 signs with ≤10 % mismatches, target unnamed in the record, shuffled-line null |
 | I2301-9 | A one-glyph header has no successor dependence | If the first glyph (label 66) is a fixed formula entry, its successor distribution equals its marginal; opener→closer structure appears only through the adjacent-sign chain. Test: MI(first, second) against a within-body label-preserving shuffle. | NOTHING (Tier 1 test, unrun) | Published analogue: "no opener–closer dependency beyond the adjacent-sign chain" (slot_novelty T3) |
 | I2301-10 | The trial count is the number of window families | In small corpora, repeated impressions of one object were counted as independent units until merged (12 "hits" from one seal; 41 of 138 "new" texts counted twice). Test: merge aligned pairs by shared window and count families. | NOTHING (Tier 1 test, unrun) | Published attrition: a cross-group rho 0.474 falls to 0.27 when shared text families are dropped |
+| I2301-11 | A two-account claim is graded by exact closures | If two panels are two accounts of one total, one global rule must close both; the Linear A gate fixes integers, forbids per-record values, fits leave-one-record-out, and counts sections that close *exactly* against the best published baseline. | NOTHING (Tier 1 test, unrun) | Published analogue: ≥2 more sections closed than the baseline, no new failures, exact permutation distribution printed because N is small |
+| I2301-12 | A value is a free parameter until a withheld one is recovered | Any reading that asserts values should recover a value withheld and named beforehand, confirmed on independent re-occurrences (Khitan p1 form). | NOTHING (Tier 1 test, unrun) | Published analogue: one value withheld, recovered from training clusters, ≥3 held-out confirmations, permutation p<0.01; claim capped at "candidate value" |
+| I2301-13 | Class claims replicate per item, not pooled | A class defined on one body and pooled over the rest hides non-replicating members (detached signs: 3 of 5 replicate, all on the last line). | NOTHING (Tier 1 test, unrun) | Published shape: held-out 5 of 17 tokens against 0.09 expected (p=8e-9) at class level, M93 0/2 and M326 0/6 per sign |
+| I2301-14 | The windows may be excerpts, not parallel passages | Containment of one occurrence in order inside the other's run separates abridgement from alignment; the null swaps the short text's core signs for others of the same frequency. | NOTHING (Tier 1 test, unrun) | Published shape: 51 % contained against 35.5 % null (95th pct 37.8 %), p=0.001; long repeats elsewhere "exist only as re-attestations" |
 
-Notes for the fold: all ten are unrun and earn no SIGNAL. Several further results from this step are method
+Notes for the fold: all fourteen are unrun and earn no SIGNAL. Several further results from this step are method
 notes, not ideas, and should not be promoted as rows: the expressibility audit before thresholds are set; the
 admissibility rule that a channel must recover known answers before it may be scored; the requirement to print a
 minimum detectable effect before calling a failure an exclusion; the "no power" versus "null" distinction; and
-the rule that near-copies and repeated units be merged before a count is treated as independent trials.
+the rule that near-copies and repeated units be merged before a count is treated as independent trials; a
+pairing null's attainable minimum p at the realised k (0.083 at k ≤ 4 with one shared unit); a key having to be
+worse on a generator's output than on the real text; a list-dependent p called a fragility when the effect size
+holds; and a count gate's removals stated as "the association was never computed".

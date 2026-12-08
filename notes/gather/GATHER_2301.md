@@ -6,8 +6,15 @@ input file was opened, hashed or searched; no image or audio was read; no reposi
 executed. Every number below is one a source prints, a date, or a count of what I read. Fetching was
 raw-file, one at a time, about 2 s apart, with a generic client name.
 
-**Counts: 49 counted sources (50 rows, one of them a policy page noted-not-counted) covering about seventy
-bodies / 53 information items / 10 ideas (none tested).** The first session (05:34–06:11) wrote 23 / 19 / 6;
+**Counts: 65 counted sources (66 rows; one ○ re-read and one policy page noted-not-counted) covering about ninety
+bodies / 70 information items / 14 ideas (none tested).** A third sitting (06:53–07:14) added sixteen rows
+(S2301-51…66) on bodies the first two sittings had not opened: three further bank target pages (Linear A KU-RO
+arithmetic, the Voynich plaintext moonshot, Khitan small script) and thirteen `open-indus` experiment folders
+outside the earlier selection (bilingual count gate, coin cross-read, pair/numeral/long-text, genre slot
+alignment, detached signs, tablet picture×text, sign-list robustness, space-and-sealing, substitution, structure,
+internal phonetics, logograms, closer ownership, sign mapping). It added seventeen information items
+(F2301-54…70, one of them amending F2301-60) and four ideas (I2301-11…14). The first session (05:34–06:11) wrote
+23 / 19 / 6;
 the continuation added twenty-six rows (S2301-25…50) covering the same layer's unread remainder,
 thirty-four information items (F2301-20…53) and four ideas (I2301-7…10). The step's "about 25 items" guide was exceeded because the material was there and each
 item is a distinct gate or null rather than a restatement; nothing below repeats an item already in the note,
@@ -393,6 +400,202 @@ beats all of them on LZW and KT1, and CTM-BDM gives nominal lower-tail p = 0.029
    disclosure that "the frozen null's variance 5th percentile equals the observed variance exactly" — a null
    whose tail coincides with the observation by construction cannot be read as evidence either way.
 
+## Stage 6 — third sitting: three bank pages and eleven `open-indus` folders (read after Stage 5)
+
+This session read nine bodies. Three are bank target pages that no earlier row covers: **Linear A KU-RO
+arithmetic** (the one target in the bank whose object is literally *two accounts that must close to the same
+total*), the **Voynich plaintext moonshot** (not the held-out-fingerprints page read in Stage 1), and **Khitan
+small script** (a partly-read inventory whose gate is a single withheld value). Six are `open-indus` folders
+outside the earlier selection; four of the six *stop at a gate before computing anything*, which is the same
+pattern the second sitting found, and two print the reference bands that a paired claim would have to reach.
+
+### S-1. Two accounts that must agree: the Linear A closure gate
+
+The target is fraction-sign values on Linear A tablets where "some KU-RO totals do not equal the sum of the
+listed items; only the fraction-dependent mismatches are in scope". The gate is worth quoting because it is the
+only published criterion found that grades a *two-record agreement* by **exact closures against a fitted
+baseline** rather than by a score: "(3) the new global fraction values or accounting rule (no per-tablet values,
+and integer readings may not be altered) is fitted leave-one-tablet-out. It must close at least 2 more
+fraction-dependent sections exactly than the baseline and open no new failures. (4) the exact permutation
+distribution over all same-size assignments from the pre-declared candidate value family gives p < 0.01; report
+the full distribution, given the small N." The baseline is "the best closure count over both H/A assignments of
+Corazza et al. 2021"; partial win p1 is a *transcription disagreement* that explains a non-closure, "verified on
+the GORILA image", i.e. a correction of the record rather than a fit. The page also prints the power warning in
+its own words: "lineara.xyz has only 37 'KU-RO' and 2 'PO-TO-KU-RO' tokens, many damaged."
+
+### S-2. The one gate in the bank that rejects a generator, not a shuffle: the Voynich plaintext moonshot
+
+Criterion (3) is an MDL check — "key description length plus plaintext entropy is less than the entropy of the
+Voynich text under its best compressor (an MDL check against key overfitting)" — and criterion (5) is a
+**gibberish-generator discrimination**: the frozen key applied to "(a) Naibbe-cipher output encrypting a
+different language and (b) an arXiv 2604.19762-style slot-generator output must give per-character perplexity at
+least 1.0 bits/char worse than on the held-out Voynich folios. A key that 'decrypts' generated gibberish equally
+well is rejected." Detection is "at least 1.5 bits/char better than the same key applied to glyph-shuffled
+versions of those folios" on "at least 10 held-out folios chosen by the verifier", the key "is frozen before
+testing" with "bounded ambiguity of at most 2 readings per token". This is the first criterion met anywhere in
+this sweep that a *shuffle null alone cannot satisfy*: the eyes' own page asks only for "no readable text" on
+"symbol-shuffled messages" (F2301-2), so a claim at the eyes that passes a shuffle and fails a
+slot-generator control would pass the bank's page and fail this one.
+
+### S-3. A single withheld value as the calibration: Khitan small script
+
+Partial win p1 is the cleanest single-label hold-out met: "the frozen constraint solver, run with one grapheme
+value that was published after Kane 2009 withheld (the value and its source named beforehand), recovers that
+value from training clusters alone and confirms it on at least 3 held-out clusters with Liao-period Chinese
+matches, random value permutation p < 0.01." The full gate adds "training and held-out clusters are listed with
+source inscription and line before solving; the Liao-period northern Chinese reconstruction is fixed
+beforehand", and caps the claim: "Claim only as 'candidate value, novelty not cleared against the
+Chinese-language literature' unless a Chinese-language search … is documented."
+
+### S-4. Four `open-indus` folders that stop before a statistic
+
+- **`bilingual_behaviour`, count gate FAIL (2026-11-25).** A picture↔sign pairing over 1,651 eligible ICIT seals:
+  "0 usable pairs (minimum 3) and 0 usable sign-units (minimum 3). No pair sign reaches 5 seal occurrences". The
+  reason is printed before any test: "The pairing-permutation null could not reach p ≤ 0.05 in any case (k ≤ 4
+  with a shared sign gives p_min 0.083)." The paired signs are "essentially copper-tablet-only signs", and the
+  reopen condition is a corpus "in which the reverse signs occur (none is known), or a sign-to-ICIT
+  transcription that maps C4/C2/A11/C5 onto commoner seal signs. The second must be argued from the drawings,
+  not chosen to pass the gate."
+- **`crossread_coins`, stopped at the count gate (sealed 2026-11-25).** A two-legend (bilingual coin) cross-read
+  with a sealed rule of 30 names: transcriber A found 28 distinct names with a usable pair (26 BIGR, 2 Wikipedia),
+  "the comparison can only remove names … at most 28 names can pass", and the sealed decision is "If fewer than
+  30 names pass the table protocol, the study does not run. No smaller K0 replaces it." The comparer was written
+  and hashed before any table B existed and "was never run"; and the page states its own limit: "It cannot say
+  whether the rule transports across scripts. That was not tested." Twelve of 27 pinned Wikipedia pages "give a
+  passage with both legends"; licence blocks three of the four reopen routes.
+- **`tablet_pic_text`, STOP (prereg sealed 2026-11-24).** "The real association between tablet text and picture
+  was never computed." A blind-rater label gate ("κ = 0.43 against a bar of 0.6") removed one of the two test
+  classes, leaving "21 of 61 rows (34 %)" against a band needing "≥50 % of rows", and the sizing run "confirmed
+  the STOP". The misses ran one way — "the raters never saw a figure that ICIT lacks" — and were read as possible
+  rater misses, but "the frozen rule was applied regardless".
+- **`signlist_robustness` (108 ledger rows, 12 alternative sign lists).** "No ranked finding collapses": five
+  findings keep their direction in 13/13 lists (order beats permutations; object-type registers; name cores of
+  1–2 word signs; parse beats shuffle; the fish lexical class), while one is **fragile**: "Ticked fish to the
+  final slot: SENSITIVE on types, FRAGILE on tokens" — "the effect size never changes: 0.54–0.63 final vs
+  0.06–0.15 for plain fish, in every list", yet "the p-value misses 0.05 in three places". So a list-dependent
+  p is reported as a fragility, not as absence.
+
+### S-5. The reference bands a paired or slot claim must reach
+
+- **Two inventories, calibrated on real systems** (`pair_numeral_long`, 2026-11-14). A polarisation test for
+  "first" versus "second" sign sets returns +0.075 (95 % CI −0.05 to +0.21; orientation-null p = 0.11) against
+  references at the same size: "Chinese clan + given 0.85, Ur III 0.74, Sanskrit 0.60 (5th percentiles 0.71 /
+  0.61 / 0.36)", with pair-order accuracy 0.585 against "0.83–0.95 in the two-inventory references". The same
+  report's long-text leg is a template test: held-out texts of 10+ signs "parse in full 67 % of the time" against
+  "concatenated short texts 21 %" and "shuffles 17 % (p = 0.001)", with 8 of 12 pre-registered clauses passing —
+  and two failing **in the opposite direction**: long texts show "fewer reversed and novel sign pairs than label
+  lists (reversed 0.022 vs 0.064; novel 0.39 vs 0.54)".
+- **Slot transfer between cultures, and its calibration** (`genre_alignment`, undated). "At Indus size, Ur III to
+  OB matches 53 % of slots correctly (random 11 %). Ur III to the small Old Akkadian + Old Assyrian pool matches
+  85 %. Only OWNER, FATHER, KIN and SERV transfer reliably (0.89–1.00). TITLE, EPITHET (0.33) and LORD (0.00) do
+  not"; with blind-induced slots the recovery falls to "28–35 % of classes", so "the real bottleneck is the
+  quality of the Indus slots, not the alignment". Its one supported mapping is stated with the right hedge: the
+  connective is distributed like `dumu` but "any relator word (e.g. 'of', 'and') would give the same
+  fingerprint". And an exploratory control that cuts against a reading: "In Mesopotamian seals, relators (dumu,
+  arad) never appear on legends of one or two slots: 0 % in both Ur III and OB. The Indus closer appears on 53 %
+  of 1-2-slot Indus seals."
+- **A class defined on one split and replicated item by item** (`detached_signs`, 2026-11-14). The detached class
+  was "defined on dev only (BH q < 0.05 over 112 signs)" giving five signs, then tested on held-out families:
+  "5 of 17 class tokens are detached, against 0.09 expected (p = 8e-9)" at class level, but per sign "replicate:
+  M374 2/2, M393 2/2, M242 1/4; do not replicate: M93 0/2, M326 0/6", with "the firm core is M242, M374 and
+  M393". A post-hoc finding: "Every detached core token sits on the last line: M242 9/9, M374 7/7, M393 4/4",
+  and inline M242 "is the last sign in 11 of 14 single-line texts" against "1.86 (p = 6e-8)" for
+  frequency-matched signs — a *closing-slot* habit rather than a separate field, and the covariate test itself is
+  "INCONCLUSIVE, because of low power".
+
+### S-6. An abbreviation null, and its own failed replication
+
+`space_and_sealing` (2026-11-14, 25 ledger rows) tests whether short seal texts are cut-down long ones, and its
+containment null is the shape a "window is an excerpt" claim would need: "51 % of 1-3 sign texts (144 of 283)
+appear, in order, inside a longer attested seal text. A null that swaps their core signs for others of the same
+frequency gives 35.5 % (95th percentile 37.8 %), p = 0.001." The longer versions "mostly add connectives (1.69
+times their share), openers (1.51), post-closers (2.65) and ticked fish (1.75)" and "seldom add the jar (0.41) or
+other closers (0.39)". Its pre-registered replication **fails**: the drop-to-keep order "agrees between the two
+family halves at rho = 0.60 (p = 0.08)" and between the catalogue and the metrically measured sites "at only rho =
+0.31 (p = 0.25)", so the order "is a result for the 1930s … measurements, not a replicated finding". Power is
+printed in the units of the effect (MDE "0.005-0.019 share per doubling"), and one class is self-contradictory
+across two of the study's own tests (post-closers "kept" by area but "added" by longer versions).
+
+### S-7. A bounded negative, and the known-script control that fails the same test
+
+`substitution` (2026-11-14) looks for logogram ↔ 2–3-sign spelling alternation: "55 equations reach q<0.05, and
+11 of them pass the system-consistency filter", against planted no-alternation corpora at "12.5 ± 7.3 SCEs" and a
+detection threshold of "26.1"; held-out replicates "0 of 11" against a pre-registered minimum of 3, and the one
+recurring "system" is the fixed pair M336 M89 standing in for several *different* fish signs, read as a slot
+filler, not a syllabary. The item that matters most for any negative result here is its own control: "Ur III
+Sumerian/Akkadian seal legends are genuinely logo-syllabic. Cut to 2,300 texts, the same pipeline gives about 450
+significant equations per sample, and **0 of them are phonetic** … So a zero at Indus size says little about
+whether the script was phonetic." The upper bound is stated in tokens, not in p: alternation "covering ≥ about
+20 % of word tokens" is unlikely, while "alternation on ≤ 10 % of logograms (8 % of tokens; P = 0.33) **cannot**
+be excluded".
+
+### S-8. Three positional classes, and repeats that are re-attestations
+
+`structure` (2026-11-14) prints the corpus facts a boundary claim would rest on: observed inventory "about 400
+distinct signs" with an estimated true inventory of "about **550 (Chao2 565, 95 % CI 508-658)**" and a coverage
+curve "incompatible with an alphabet or a pure syllabary"; only "**three** positional classes are reproducible"
+(K = 3 bootstrap ARI 0.67, 0.40–0.53 at K ≥ 5), though "82 of 124 signs … have a positional preference beyond a
+within-text shuffle (BH q<0.05)" and the classes hold on held-out texts (87.5 % against 47 % chance) and on a
+second transcription (92 % of bridged signs). Segmentation is short — "1.4 signs on average" — and its lexicon
+"predicts **worse than a sign bigram** (6.19 vs 5.83 bits/sign)", with the planted control showing "this ranking
+also happens in a real language with real words", so it is "not evidence against words". Order is strict: "67 % of
+texts fit `opener* core closer*` vs 25 % after shuffling", "97 % of sign multisets that recur on 3 or more objects
+always appear in one order", and — the line that bears on the eyes' windows — "**Repeats longer than 5 signs (up
+to 10) exist only as re-attestations of the same text, not as reused phrases.**"
+
+### S-9. An edge-pair claim with a power table per mechanism
+
+`internal_phonetics` (2026-11-14) tests four mechanisms that would leave a trace at sign *edges*, and prints power
+and false positives for each: phonetic complements "4/10 corpora meet the rule (9/10)" at strong strength with
+"0/10" false positives; homophone transitivity "8/80 planted pairs (23/80)" with "0.6 slot-paradigm pairs per
+corpus"; ligature decomposition "3/50 planted triples (16/50)" with "2.9 (5.0) spurious triples"; silent
+determinatives "2/10 (7/10)". The complement leg is the closest published analogue of an edge-pair claim and it
+fails on a count, not a score: "25 host-specific optional signs, but only 1 is transparent: M242, a text-final
+post-closer, so slot-optional. 1 < 3", and held out "0 significant of 14 tested … The formula collocations are not
+complements". Its own limit: "held-out cannot check them: the family split leaves only 31 multi-filler frames in
+held-out", and the verdict language is graded — "not detected", "inconclusive", "undecidable" — never "refuted".
+
+### S-10. One coincidence is not a decipherment, and the trial count is the legend
+
+`logograms` (undated in the file, builds on `context`): "Every candidate equation 'sign S = picture P' rests on
+**one** independent legend type. Most rest on one or two physical objects … One coincidence is not a decipherment,
+so none of the meanings below is better than *low* confidence." What survives is structural: on copper tablets the
+picture face can instead carry one large sign, "0 of 36 sign-face tablets also have a picture", and "8 of 8
+legends with two or more sign-face tablets always show the same sign family (null mean 0.9, p=1e-4)". The reading
+is refused where it would be convenient: the horned-U sign "replaces two different pictures", its "horned head"
+class reading is "3/3 … against a base rate of 0.79, p = 0.49", and of ten pre-registered sign/picture pairs "all
+are null (all p ≥ 0.26, all q = 1)" with an 835-test exploratory scan surviving nothing after correction.
+
+### S-11. A mapping withdrawn when the analysis's own slot definitions are replaced
+
+`closer_ownership` (2026-11-15) is a red team of the "connective = *son of*" match reported by
+`genre_alignment`, and it withdraws it under its own test: "It replicates when the grammar's own slots are used:
+M99/M123 lands on dumu in 100 % of bootstraps. It disappears when slots come from distributional clustering of
+the signs instead. M99 never forms a slot of its own … That group's nearest Mesopotamian slot is never dumu (0 of
+48 runs) and its distance to dumu is at least 1.14, well over the 0.80 bar." What survives is a positional fact —
+"M99 is frequent, sits mid-text, is almost never first (4 %) or last (1 %), and almost never appears on texts of
+1-2 signs (1 %, against 12 % of all texts). Any linking word fits that. It is not evidence for 'son of'." Its
+control fails in the way a control should be allowed to: "Take one Mesopotamian culture, hide its words and line
+it up against another. The procedure should then sort 'seal of' (kišib) from 'servant of' (arad). It does not:
+25 % correct with real slot labels (gate 0.75) and 50 % in the blind version." And the reading it was testing
+loses its premise: relators *do* stand beside a bare name once both sides are cut the same way — "35 % of Old
+Akkadian and 32 % of Ur III legends … against the 0.05 limit".
+
+### S-12. Input integrity: the figure repeats its own images
+
+`signmap` (prereg sealed 2026-11-24) is a two-blind-agent sign mapping whose most transferable finding is about
+its *input*: "Both agents noticed that img4-6 repeat img1-3 byte for byte, and img7 equals img8. The extracted
+inline images may not match the paper's intended series one to one. The three claimed signs (img1-3) are
+unaffected." Mapper agreement on first choices is "8/9 items"; where they disagree the pair is not counted — "There
+is no claimant drawing or number, and the two blind mappers disagree on the fig sign. No fig sign can be fixed, so
+the pair cannot be counted."
+
+**What this sitting does not do.** No number here was computed; every figure is printed by the body it is
+attributed to. Nothing touches an eye parameter. The kuro page's "37 KU-RO tokens" is the script's count, not
+ours.
+
+
+
 ## Stage 5 — close
 
 Every reference met that states a two-passage or boundary null: Moustier p1 (share a key or plaintext, shuffle
@@ -403,6 +606,19 @@ LP2 (rule family must also reproduce a solved section); Spanish Strip 3 (repeat-
 sequences); Beale and D'Agapeyeff (search-matched permutation nulls); Tamam Shud (expected-match rate per
 passage combination); 2610's interior-shift, divider and duplicate-family tests; 2608's edge-composition null;
 2604's boundary/within-unit split. No new field was opened.
+
+**Added by the third sitting (Stage 6).** Two further two-passage or boundary nulls, neither a new field:
+
+- **Closure against a fitted baseline** (V3R1T4S, Linear A KU-RO): two records that must agree are graded by
+  *exact closures* — integers fixed, no per-record values, leave-one-record-out, ≥2 more closed sections than the
+  best published table, no new failures, and an exact permutation distribution with the full distribution printed
+  because N is small. This is the only criterion met in the sweep where agreement is counted rather than scored.
+- **A withheld value as the whole calibration** (V3R1T4S, Khitan p1): one value published after a stated cutoff
+  is withheld, its source named beforehand, and recovery is required from training clusters alone plus ≥3
+  independent held-out confirmations; the claim that comes out is capped at "candidate value, novelty not
+  cleared". With **`tablet_pic_text`'s** stopped design beside it (κ 0.43 removed a class; 34 % against a ≥50 %
+  band; association never computed), this is the clearest published statement that a two-record test can be
+  *arithmetically* impossible before any data are looked at.
 
 **Added by the continuation (Stage 5b).** Further two-passage or boundary nulls met on the second pass, none of
 them a new field:
@@ -497,6 +713,22 @@ them a new field:
 | S2301-48 | `glossa-lab`, `specs/101-eteocypriot-next-claim/claims.md`; `specs/102-meroitic-fresh-affiliation-test/spec.md` §5–§6 (the power and outcome-meaning section) | each in full / the sections named | 2026-11-26…27; read 2026-12-08 | ▲ |
 | S2301-49 | `open-indus`, `experiments/redteam_uniformity/RESULTS.md` | in full | prereg 2026-11-21; read 2026-12-08 | ▲ |
 | S2301-50 | `open-indus`, `experiments/bangle_oval/RESULTS.md` (with `glossa-lab` spec 105 read and noted, not counted: a sandbox framework registration that decides no glyph property) | in full | prereg undated (read 2026-12-08) | ▲ |
+| S2301-51 | `V3R1T4S`, `known-unknowns/undeciphered-scripts/linear-a-kuro-arithmetic.md` | page in full | bank page 2026-10-03; read 2026-12-08 | ▲ |
+| S2301-52 | `V3R1T4S`, `known-unknowns/undeciphered-scripts/voynich-plaintext.md` | page in full | bank page 2026-10-03; read 2026-12-08 | ▲ |
+| S2301-53 | `V3R1T4S`, `known-unknowns/undeciphered-scripts/khitan-small-unread-graphemes.md` | page in full | bank page 2026-10-03; read 2026-12-08 | ▲ |
+| S2301-54 | `open-indus`, `experiments/bilingual_behaviour/count_gate.md` (with `MINIMUM.txt`'s hash as the page prints it) | in full | rules frozen 2026-11-25 19:22 UTC; read 2026-12-08 | ▲ |
+| S2301-55 | `open-indus`, `experiments/crossread_coins/RESULTS.md` | in full | prereg sealed 2026-11-25; read 2026-12-08 | ▲ |
+| S2301-56 | `open-indus`, `experiments/pair_numeral_long/RESULTS.md` | the findings, the twelve preregistered clauses and the caveats | 2026-11-14; read 2026-12-08 | ▲ |
+| S2301-57 | `open-indus`, `experiments/genre_alignment/RESULTS.md` | the conclusion, the data table and the first half of the method | undated; read 2026-12-08 | ▲ |
+| S2301-58 | `open-indus`, `experiments/detached_signs/RESULTS.md` | the findings and the class/covariate sections | 2026-11-14; read 2026-12-08 | ▲ |
+| S2301-59 | `open-indus`, `experiments/tablet_pic_text/RESULTS.md`; `experiments/signlist_robustness/RESULTS.md` | both in full | tablet_pic_text sealed 2026-11-24, signlist undated; read 2026-12-08 | ▲ (signlist overlaps F2301-29; counted for the fragility vocabulary only) |
+| S2301-60 | `open-indus`, `experiments/space_and_sealing/RESULTS.md` | the findings and the containment null | 2026-11-14; read 2026-12-08 | ▲ |
+| S2301-61 | `open-indus`, `experiments/substitution/RESULTS.md` | the conclusion, the verdict and the power paragraphs | 2026-11-14; read 2026-12-08 | ▲ |
+| S2301-62 | `open-indus`, `experiments/structure/RESULTS.md` | the five conclusion blocks | 2026-11-14; read 2026-12-08 | ▲ |
+| S2301-63 | `open-indus`, `experiments/internal_phonetics/RESULTS.md` | the conclusion, the power table and the verdict notes | 2026-11-14; read 2026-12-08 | ▲ |
+| S2301-64 | `open-indus`, `experiments/logograms/RESULTS.md` | the conclusion blocks | undated; read 2026-12-08 | ▲ |
+| S2301-65 | `open-indus`, `experiments/closer_ownership/RESULTS.md` | the findings blocks (Tasks A and B) | 2026-11-15; read 2026-12-08 | ▲ |
+| S2301-66 | `open-indus`, `experiments/signmap/RESULTS.md` | the mapping and count-gate sections | prereg sealed 2026-11-24; read 2026-12-08 | ▲ |
 | ○ | `V3R1T4S/known-unknowns/unbroken-ciphers/noita-eye-messages.md` (its `success_criterion`) | re-read | — | ○ |
 
 Not counted (noted, decides no eye property): `V3R1T4S/AGENTS.md`'s contract lines 1–10 beyond S2301-15's use;
@@ -559,6 +791,23 @@ Not counted (noted, decides no eye property): `V3R1T4S/AGENTS.md`'s contract lin
 | F2301-50 | **A failure becomes an exclusion only through a measured minimum detectable effect, and a structure claim can be made to recur across editions.** The affiliation design states its MDE at 80 % power (θ ≈ 0.43 / 0.57 / 0.85 at detection 1.0 / 0.75 / 0.5 for N = 12), its expanded-size bars (N = 30/40/50 → S ≥ 10/12/14, power 0.52/0.68/0.78 at the measured chance rate 0.1255) and, in advance, what a failure will mean: if the gate is met, "the failure excludes θ above … at or below θ ≈ 0.30 at d = 0.75 — a moderate affiliation would then be excluded, not merely undetected", with UNDECIDABLE available only if the executed null falsifies the design's own power statement. The companion claims derive a recurring-ending candidate from one edition (ICS 196) and require it to recur in a *different* re-edition (Perna 2019) at registered positions and occurrence floors. | S2301-48 |
 | F2301-51 | **A two-group similarity claim is inflated by proper names and by counting the same owners twice, and a time pair is not a place pair.** A cross-city uniformity index of 0.55 sits at the edge of chance; the reference gaps that made it look strong (0.885 and 0.807) "lean on city names, gods' names and the same owners' seals counted many times" and fall to 0.71 (Umma vs Girsu) and 0.58 (Puzriš-Dagan vs Nippur) once those are removed. Vocabulary size is not the explanation (cutting to 400 classes does not lower them), proto-cuneiform is a *time* pair whose signal is partly editors' period-specific variant labels, and one site pair is not uniform (Chanhu-daro vs Harappa 0.67 against a null 95th percentile of 0.63). Power: a local stock covering 10 % of tokens is detected 40–83 % of the time, 15 % or more 100 %. | S2301-49 |
 | F2301-52 | **A "the plaintext is a language" claim needs a real-minus-surrogate differential through identical pipelines, calibrated on a known cipher.** For each synthetic cipher the ciphertext is rebuilt with five seeds and an order-3 surrogate is fitted to it; both go through the identical pipeline (BPE, Brown merge to 22 classes, mapping search with eight restarts); the statistic is the language-match differential of the real text minus its own surrogate, scored against both the right-language and a wrong-language model. A seeded reproduction of the archived single run recovers 0.544 − 0.151 = +0.393 exactly, and a two-homophone cipher gives +0.21 on the right language; a genuine cipher thus shows a positive differential while an unread corpus shows ≈0. | S2301-26 |
+| F2301-54 | **The one published criterion that grades two records by exact closure-against-baseline, not by a score.** Linear A fraction values: "no per-tablet values, and integer readings may not be altered", fitted leave-one-tablet-out, "must close at least 2 more fraction-dependent sections exactly than the baseline and open no new failures", with "the exact permutation distribution over all same-size assignments … p < 0.01; report the full distribution, given the small N"; the baseline is "the best closure count over both H/A assignments of Corazza et al. 2021". A partial win is a transcription disagreement "verified on the GORILA image" — a record correction, not a fit. The page's own power line: "lineara.xyz has only 37 'KU-RO' and 2 'PO-TO-KU-RO' tokens, many damaged." | S2301-51 |
+| F2301-55 | **A key must be worse on structured gibberish than on the real text, and its description length must pay for itself.** Voynich plaintext moonshot: MDL check — "key description length plus plaintext entropy is less than the entropy of the Voynich text under its best compressor"; and the frozen key on Naibbe output of a different language and on "an arXiv 2604.19762-style slot-generator output must give per-character perplexity at least 1.0 bits/char worse" than on held-out folios, because "a key that 'decrypts' generated gibberish equally well is rejected". Detection itself is ≥1.5 bits/char better than on glyph-shuffled folios, on ≥10 verifier-chosen folios, key frozen with ≤2 readings per token. | S2301-52 |
+| F2301-56 | **A single withheld value is an admissible calibration, and the claim it licenses is capped.** Khitan p1: run the frozen solver "with one grapheme value that was published after Kane 2009 withheld (the value and its source named beforehand)", require recovery "from training clusters alone" and confirmation on "at least 3 held-out clusters" against a "fixed beforehand" period reconstruction, random permutation p < 0.01; clusters "listed with source inscription and line before solving"; and the claim is only "candidate value, novelty not cleared against the Chinese-language literature" absent a documented CNKI search. | S2301-53 |
+| F2301-57 | **A pairing null cannot reach significance at small k, and the arithmetic is printed before the data.** `bilingual_behaviour`: 0 usable pairs at a minimum of 3 and 0 usable sign-units; "the pairing-permutation null could not reach p ≤ 0.05 in any case (k ≤ 4 with a shared sign gives p_min 0.083)"; the paired signs are copper-tablet-only; reopening requires a corpus where the reverse signs occur or a transcription "argued from the drawings, not chosen to pass the gate". | S2301-54 |
+| F2301-58 | **A sealed count gate with no fallback stops a two-legend cross-read before transcriber B runs.** `crossread_coins`: sealed rule 30 names; A found 28 (26 BIGR, 2 Wikipedia); "the comparison can only remove names … at most 28 names can pass"; "No smaller K0 replaces it"; the comparer was hashed before any table B existed and never run; and the page's limit — "It cannot say whether the rule transports across scripts. That was not tested." Licence blocks three reopen routes; 12 of 27 pinned pages carry both legends. | S2301-55 |
+| F2301-59 | **A two-inventory claim is calibrated against real systems, and the long-text leg fails in the opposite direction.** Indus polarisation +0.075 (CI −0.05…+0.21, p = 0.11) against Chinese 0.85, Ur III 0.74, Sanskrit 0.60 (5th pct 0.71/0.61/0.36); order accuracy 0.585 against 0.83–0.95. Long texts of 10+ signs parse 67 % against 21 % for concatenations and 17 % for shuffles (p = 0.001), but show *fewer* reversed (0.022 vs 0.064) and novel (0.39 vs 0.54) pairs than label lists; 8 of 12 preregistered clauses pass. | S2301-56 |
+| F2301-60 | **Slot transfer between known cultures works for four of eight slots, and the bottleneck is annotation, not alignment.** Ur III→OB 53 % correct (random 11 %), Ur III→small pool 85 %; only OWNER, FATHER, KIN, SERV transfer at 0.89–1.00; TITLE 0.33, LORD 0.00; blind-induced slots 28–35 %. Exploratory control against a reading: Mesopotamian relators "never appear on legends of one or two slots: 0 % in both Ur III and OB", while the Indus closer appears on 53 % of 1–2-slot seals. **Superseded in part** by the same programme's later red team (F2301-69): the "connective = *son of*" match is 100 % under the grammar's slots and 0 of 48 under model-free clustering, and the 0 %-relator premise fails at 35 %/32 % once both sides are cut alike. | S2301-57, S2301-65 |
+| F2301-61 | **A class defined on one split replicates per item, and a closing-slot habit can masquerade as a field.** `detached_signs`: class frozen on dev only (BH q < 0.05 over 112 signs) gives five signs; held-out 5 of 17 tokens detached against 0.09 expected (p = 8e-9), but per sign M374 2/2, M393 2/2, M242 1/4 replicate and M93 0/2, M326 0/6 do not. Post hoc: every detached core token "sits on the last line" (9/9, 7/7, 4/4) and inline M242 is last in 11/14 single-line texts against 1.86 expected (p = 6e-8); the non-textual covariate test is INCONCLUSIVE by power. | S2301-58 |
+| F2301-62 | **An inter-rater label gate can remove a class and make a design infeasible before any association is computed.** `tablet_pic_text`: κ = 0.43 against 0.6 moved one of two classes to "rest", leaving 21 of 61 rows (34 %) against a band needing ≥50 %, so "the real association between tablet text and picture was never computed"; the misses ran one way and were read as possible rater misses, but "the frozen rule was applied regardless", and the sizing run confirmed the STOP. | S2301-59 |
+| F2301-63 | **A list-dependent p-value is a fragility, not an absence, and the effect size is reported beside it.** Across 12 alternative sign lists five findings keep direction 13/13; one is "SENSITIVE on types, FRAGILE on tokens" with "the effect size never changes: 0.54–0.63 final vs 0.06–0.15 for plain fish, in every list" while "the p-value misses 0.05 in three places" (lumping, and ICIT on tokens). | S2301-59 |
+| F2301-64 | **An abbreviation claim needs a containment null, and its order can fail to replicate.** 51 % of 1–3-sign seal texts appear in order inside a longer attested text against 35.5 % under a core-swap frequency-matched null (95th pct 37.8 %, p = 0.001); longer versions add connectives 1.69×, openers 1.51×, post-closers 2.65× and ticked fish 1.75×, and seldom add jar 0.41×; the drop-to-keep order replicates at rho 0.60 (p = 0.08) within halves but only 0.31 (p = 0.25) across catalogues, so it is "not a replicated finding", and one class is both "kept" and "added" across two of the study's own tests. | S2301-60 |
+| F2301-65 | **A negative on a test that a known-phonetic script also fails is bounded, and the bound is stated in tokens.** Indus logogram↔spelling alternation: 55 equations at q<0.05, 11 pass consistency against a planted threshold of 26.1, and 0 of 11 replicate held out; "Ur III … the same pipeline gives about 450 significant equations per sample, and 0 of them are phonetic", so "a zero at Indus size says little"; alternation over ≥20 % of tokens is unlikely, ≤10 % of logograms "cannot be excluded". | S2301-61 |
+| F2301-67 | **An edge-pair claim can be powered per mechanism, and the complement leg fails on a count of transparent cases.** Four mechanisms with power at realistic (strong) strength and false positives when absent: complements 4/10 (9/10) with 0/10; homophone transitivity 8/80 (23/80) with 0.6 pairs; ligature decomposition 3/50 (16/50) with 2.9 (5.0) triples; silent determinatives 2/10 (7/10) with 0/10. Indus: complements give "25 host-specific optional signs, but only 1 is transparent … 1 < 3", held out 0 of 14; only the fish paradigm alternates (M65\|M72 etc., look-alikes), which is allograph or paradigm, not homophony; and the family split leaves "only 31 multi-filler frames in held-out", so the held-out cannot decide. | S2301-63 |
+| F2301-68 | **The trial count for a meaning claim is the number of independent legend types, and one is not a decipherment.** Every "sign S = picture P" equation rests on one independent legend type and mostly one or two objects; structural facts survive instead — "0 of 36 sign-face tablets also have a picture", "8 of 8 legends … always show the same sign family (null mean 0.9, p = 1e-4)". Reads are refused where convenient: the horned-U sign "replaces two different pictures", its class reading is 3/3 "against a base rate of 0.79, p = 0.49", ten preregistered pairs are null (p ≥ 0.26, q = 1) and an 835-test exploratory scan survives nothing. | S2301-64 |
+| F2301-69 | **A slot-mapping claim is a property of the slot definitions until it survives model-free clustering, and the reference control can fail.** The "connective = *son of*" match: 100 % under the grammar's own slots, "never dumu (0 of 48 runs)" under distributional clustering, distance ≥1.14 against a 0.80 bar; what is left is positional (mid-text, 4 % first, 1 % last, 1 % on 1–2-sign texts against 12 %). Its control sorted kišib from arad "25 % correct with real slot labels (gate 0.75) and 50 % in the blind version"; and the premise "relators never stand next to a bare name" fails at 35 %/32 % once both sides are cut the same way. | S2301-65 |
+| F2301-70 | **An input can repeat its own images, and a pair whose sign cannot be fixed is not counted.** In a two-blind-agent mapping of 417 signs, "img4-6 repeat img1-3 byte for byte, and img7 equals img8", so the extracted series may not match the paper one to one; first-choice agreement 8/9, and where the mappers disagree the pair is dropped rather than resolved ("No fig sign can be fixed, so the pair cannot be counted"). | S2301-66 |
+| F2301-66 | **Three positional classes are reproducible; the rest is not; and long repeats are re-attestations.** Inventory ~400 observed, true ~550 (Chao2 565, CI 508–658), curve "incompatible with an alphabet or a pure syllabary"; K = 3 positional classes (ARI 0.67) degrade to 0.40–0.53 at K ≥ 5 although 82 of 124 signs prefer a position beyond shuffle; segment lexicon beats a unigram but loses to a sign bigram (6.19 vs 5.83 bits/sign), and planted controls show that ranking in real languages too; order: 67 % fit `opener* core closer*` vs 25 % shuffled, 97 % of recurring multisets keep one order, and "repeats longer than 5 signs … exist only as re-attestations of the same text, not as reused phrases". | S2301-62 |
 | F2301-53 | **A lead found on a corpus cannot be confirmed on the same corpus, and the independent sample can be zero.** A shape lead discovered on 41 bangle texts turns out to have no independent sample anywhere reachable: every published inscribed bangle traced is already one of the 50 catalogue rows the lead was found on, later volumes add only doubtful ornaments, "eligible new bangle texts: n = 0 confirmed, at most 1 doubtful", and the frozen minimum is 10 — so the confirmatory test is UNTESTABLE and stays frozen for the next sample, with its power stated anyway (null rate 0.0106). | S2301-50 |
 
 ## Ideas (I2301-n, none tested)
@@ -575,12 +824,18 @@ Not counted (noted, decides no eye property): `V3R1T4S/AGENTS.md`'s contract lin
 | I2301-8 | **If the splits are editorial, a boundary score trained on them must fail to transfer to the other splits.** Printed boundaries move while every sign stays fixed (2 of 10 boundaries in one edition check), and blind measurement of boundary positions fell below its reliability bar, so the split marks are the least trustworthy feature of the transcription. | F2301-30, F2301-33 | Train a boundary score on the split positions of one body and test it on the splits of another body (and on the body's own other splits, held out). Prediction: transfer is at chance, matching the homologous corpus's 0.510 on withheld parallel tablets; if transfer exceeds the matched-length null, the splits carry maker information rather than transcriber furniture. | 2 |
 | I2301-9 | **A one-glyph header predicts no successor dependence.** If the first glyph (label 66) is a fixed formula entry rather than a letter in a stream, its successor distribution should equal its own marginal, and opener→closer structure should appear only through the adjacent-sign chain. | F2301-20; S2301-31 (slot_novelty's T3) | Compute, per body, the mutual information between the first glyph (label 66) and the second, against a within-body shuffle that keeps the label inventory. Prediction: the observed value sits inside the shuffle envelope, as the homologous corpus's opener–closer test did ("no opener-closer dependency beyond the adjacent-sign chain"); an excess would mean the header participates in a two-glyph formula and the "fixed entry" reading needs restating. | 1 |
 | I2301-10 | **The trial count is the number of window families, not of aligned pairs.** In a small corpus, twelve impressions of one seal were twelve "units" until they were merged and the effective n fell to one; the same failure appears as 41 of 138 "new" texts being a corpus counted twice. | F2301-37 | Merge the aligned pairs by shared window (and by any pair that differs from another only by a relabelling the pair itself licenses), then count families. Prediction: the number of independent families is far below the number of pairs, so any pairing p-value computed on the pair count is optimistic; if the families are nearly as numerous as the pairs, the repetition is genuine and the pair count stands. | 2 |
+| I2301-11 | **A two-account claim is graded by exact closures, not by agreement, and the form is falsifiable on label support alone.** The Linear A gate fixes integers, forbids per-tablet values, and counts *exactly closed* sections against a fitted baseline, so agreement in the loose sense earns nothing. | F2301-54, F2301-57; the eyes' panel structure | Per body, list the labels that occur in both panels and count how many carry a fixed count relation across the two panels under one global rule. Prediction: for most bodies the shared set is large but the exactly-closing subset is tiny (the Linear A shape: a handful of sections close out of dozens), and any claim that needs a per-panel rule has already lost its two-passage status at the report stage; if instead every shared label closes, the panels are one account written twice and the "two accounts" reading is refuted in the other direction. | 2 |
+| I2301-12 | **Any proposed value for a label is a free parameter until the method has recovered a withheld one.** Khitan's p1 makes the withhold a *published-value* withhold, named beforehand, with confirmation on independent clusters. | F2301-56, F2301-7 | Take each label whose value a candidate reading asserts, mask every occurrence of that label, and require the frozen method to name it back from the rest of the corpus plus at least three independent re-occurrences. Prediction: at this label count only one or two labels pass (the published identifiability study's shape — one discriminated, most undecidable at power), so a reading that asserts values for most labels is asserting parameters, not recovering them; a value recovered this way is the only kind that may be counted as evidence. | 2 |
+| I2301-13 | **A class claim about splits, closers or headers must be split into "defined on one body" and "replicated item by item", and the pooled excess is the trap.** The detached-sign study defines its class on dev over 112 signs, then finds 3 of 5 members replicate and 2 do not, with every member sitting on the last line — a closing slot, not a field. | F2301-61, F2301-59, F2301-60 | For each body take the final glyph of each row and ask, per label, whether it is over-represented in final position against its own frequency-matched expectation. Prediction: the final-position excess is carried by a small recurring set (2–4 labels across all nine bodies) while several labels that look enriched pooled do not replicate per body; and if the set moves with row width it is a layout habit, not a maker unit, matching the reference corpora's 0 % relator rate on one- and two-slot legends. | 2 |
+| I2301-14 | **The matched windows may be excerpts, not parallel passages, and the two readings are separable by containment.** An abridgement claim is tested by asking whether the shorter text appears *in order* inside a longer attested one, against a null that swaps its core signs for others of the same frequency — not by an alignment score between the two. | F2301-64, F2301-66; the eighteen windows | For each window pair, test containment of one occurrence inside the other's surrounding run, in order, and report the frequency-matched core-swap null. Prediction: if the windows are re-attestations (the reference corpus's finding that long repeats "exist only as re-attestations of the same text"), a large share of pairs is contained in one direction rather than aligned symmetrically, and the pair set should therefore be counted as a much smaller number of once-written passages; if containment is at the null rate in both directions, the pairs are genuinely parallel texts and the two-passage framing survives. | 2 |
 
-Ten ideas, none tested. Three of them (I2301-1, -5, -6) are falsifiers that need no plaintext and no score;
+Fourteen ideas, none tested. Three of them (I2301-1, -5, -6) are falsifiers that need no plaintext and no score;
 two (I2301-2, -3) are ablations whose published attrition is now known in numbers; one (I2301-4) is a
-surrogate that decides whether any positional claim can be credited at all; and four from the continuation
-(I2301-7, -8, -9, -10) are the pairing-level, split-level, header-level and trial-count predictions the second
-pass made possible. All ten predict something about the published glyphs or their making; none was run.
+surrogate that decides whether any positional claim can be credited at all; four from the second sitting
+(I2301-7, -8, -9, -10) are the pairing-level, split-level, header-level and trial-count predictions; and four
+from the third (I2301-11…14) are the closure test, the single-withhold admissibility test, the per-item
+replication of a class, and containment-versus-alignment for the matched windows. All fourteen predict something
+about the published glyphs or their making; none was run.
 
 **Not counted as ideas (method notes, as the step requires).** Rules for judging a future *reading* rather than
 predictions about the glyphs: (a) name the family and count the scans before reporting a p (2610's families turn
@@ -592,28 +847,39 @@ before unsealing; (e) run the expressibility audit before setting a threshold (F
 power of the null copy test at the real corpus size, not at a synthetic one (F2301-27); (g) disclose a null whose
 tail coincides with the observation (F2301-35); (h) re-derive the transcription from the primary description
 rather than adopting published values (F2301-20), and check the boundary column separately from the sign column
-(F2301-33).
+(F2301-33); (i) print a pairing null's attainable minimum p at the realised k before the data are examined —
+at k ≤ 4 with one shared unit it is 0.083, so the test cannot reach 0.05 in any outcome (F2301-57); (j) require a
+key to be *worse* on structured gibberish (a generator output, not a shuffle) than on the held-out text, and make
+its description length pay (F2301-55); (k) report a class claim per item as well as pooled, and name the items
+that do not replicate (F2301-61); (l) when an alternative edition or list changes a p but not the effect size,
+report both and call it fragility (F2301-63); (m) state which cases a count gate has removed *before* computing
+the association, and that the association was therefore never computed (F2301-62); (n) print power and
+false-positive rate per mechanism before reporting a joint negative, and grade the outcome "not detected",
+"inconclusive", "undecidable" rather than "refuted" (F2301-67); (o) count independent legend types, not matched
+pairs, when a meaning claim is at issue (F2301-68).
 
 ## Five-line summary
 
-The unread layer behind 2298 was read properly in two sittings: the bank's cipher and script pages, the harness's
-case files and two papers, the four decipherment programmes' grading, audit and execution records, and the
-sections of the three 2026 papers that 2298 had not opened. No readable text appeared and nothing here is a
-finding about the eyes; what changed is what a two-passage, no-repeat or edge-pairing claim would have to
-satisfy, and the second sitting showed that most of the real gates sit *before* the test rather than in it.
-The strongest new material is a cross-message standard (one key, two messages of the same date), a quantified
-near-copy leak (37.3 % of test texts still have a near-copy after dedup), an identifiability study at 65–71 signs
-that identifies one sign and cannot test 46, and four null constructions quoted closely enough to be adopted
-unchanged. Above those sit the pre-test gates and the pairing arithmetic: expressibility audited before
-thresholds are set, admissibility demonstrated on known answers, a real seal→tablet quoting system that reaches
-only 30.5 % power at Indus scale and is therefore filed untestable, a 15-pair cross-read that passes only with
-direction known and certifies the pairing rather than the values, and a duplicate-family ablation that halves a
-cross-group correlation. The single sharpest number for this lane is a crib attack measured at the real text
-counts: at nine texts power is 0.00–0.30 and the true key sits below the noise 95th percentile in ≥95 % of runs,
-first working at n ≥ 41 with a ~27-spelling list. The bank's page for the eyes itself has no two-passage tier, so the criteria that bear
-on this lane come from other targets — Moustier's shared-key p1, Rongorongo's parallel passage with a
-local-repetition-preserving shuffle, and DeBosnys's held-out document — which is still the single most useful
-thing the sweep produced.
+The unread layer behind 2298 was read properly in three sittings: the bank's cipher and script pages, the
+harness's case files and two papers, the four decipherment programmes' grading, audit and execution records, and
+the sections of the three 2026 papers that 2298 had not opened. The third sitting added fourteen rows of its own
+on three more bank target pages (two-account closure arithmetic, a plaintext gate that rejects generators, a
+single-withheld-value calibration) and eleven `open-indus` folders, four of which stop at a gate before computing
+anything. No readable text appeared and nothing here is a finding about the eyes; what changed is what a
+two-passage, no-repeat or edge-pairing claim would have to satisfy, and the strongest result of the whole step is
+that most of the real gates sit *before* the test rather than in it. The material that is new to the record: a
+cross-message standard (one key, two messages of the same date), a quantified near-copy leak (37.3 % of test texts
+still have a near-copy after dedup), an identifiability study at 65–71 signs that identifies one sign and cannot
+test 46, four null constructions quoted closely enough to be adopted unchanged, and from this sitting a gate that
+requires a key to be worse on structured gibberish than on the real text (MDL plus generator discrimination) and
+a pairing null that could not reach 0.05 at its own k. Above those sit the pre-test gates and the pairing
+arithmetic: expressibility audited before thresholds are set, admissibility demonstrated on known answers, a real
+seal→tablet quoting system that reaches only 30.5 % power at Indus scale and is therefore filed untestable, a
+15-pair cross-read that passes only with direction known and certifies the pairing rather than the values, and a
+duplicate-family ablation that halves a cross-group correlation. The sharpest number for this lane remains the
+crib attack measured at the real text counts — at nine texts power is 0.00–0.30 and the true key sits below the
+noise 95th percentile in ≥95 % of runs, first working at n ≥ 41 — and the bank's page for the eyes itself still
+has no two-passage tier, so the criteria that bear on this lane come from other targets.
 
 ## Clock and limits
 
@@ -634,20 +900,28 @@ thing the sweep produced.
 | open-indus reading/calibration/label experiments; two bank pages | 06:37–06:45 |
 | glossa-lab execution, audit, threshold and calibration records | 06:45–06:50 |
 | note extended in place, quotes re-checked against the fetched files | 06:49–06:51 |
+| **third sitting start** | **06:53:09** |
+| three unread bank pages (KU-RO arithmetic, Voynich plaintext, Khitan) | 06:53–06:58 |
+| `open-indus` two-passage and gate folders (bilingual, coins, pairs, genre, detached, tablet×text, signlists) | 06:58–07:01 |
+| `open-indus` corpus facts (space/sealing, substitution, structure, internal phonetics, logograms) | 07:01–07:05 |
+| `open-indus` closer ownership red team and sign mapping | 07:05–07:14 |
 
 **The 120-minute reading floor was not reached, and the receipts show it.** Measured reading time is
-**≈ 53 minutes**: 05:34:25–05:53:30 (the first session's own "reading done" checkpoint) and 06:14:54–06:49 (this
-session's last raw-file read, with `date -u` taken at the start, at four mid-points and at the end). The rest of
-each session was writing, quote verification against the fetched files, and checks. That is short of the 120 the
-step sets and of the continuation's 110-minute target, and I am recording it as a shortfall rather than
-estimating it upward. The reason is not a missing source: every *named* place in the task was read — Stage 1's
+**≈ 70 minutes**: 05:34:25–05:53:30 (the first session's own "reading done" checkpoint), 06:14:54–06:49 (the
+second sitting), and 06:53:09–07:14 (the third, clocked at the start and at each block boundary — the `date -u`
+rows above are observed, not reconstructed). The rest of each session was writing, quote verification against the
+fetched files, and checks. That is short of the 120 the step sets and of the continuation's 110-minute wall-clock
+target, and I record it as a shortfall rather than estimating it upward. The reason is not a missing source:
+every *named* place in the task was read — Stage 1's
 seven target pages, the bank's remaining cipher and script pages, cipher-lab's two `docs/` papers and its four
 cases, the four programmes' grading, audit and execution records, and the three papers' unread sections — and
 the extra bodies after that were per-experiment folders beyond the named scope, where the gates repeat the seven
 patterns already counted. I did not pad the total by re-reading held bodies (a ○ read earns nothing), and fetch
 latency is excluded. Material left unread at close: 2610 §5.2–5.4, 2608 App. A.2–A.4, about a hundred
-`open-indus` experiment folders, `glossa-lab`'s specs 100, 105, 108, 111, 113, 118's execution, 122 and 124–127,
-and `cipher-lab`'s `SCIENTIFIC_LIMITATIONS` beyond its first section. Nothing was run; no eye parameter was
+`open-indus` experiment folders (the third sitting read thirteen more of them; the two that would have borne on
+maker identity, `carver_text` and `local_hands`, carry no `RESULTS.md` and are named unread rather than refused),
+`glossa-lab`'s specs 100, 105, 108, 111, 113, 118's execution, 122 and 124–127, and `cipher-lab`'s
+`SCIENTIFIC_LIMITATIONS` beyond its first section. Nothing was run; no eye parameter was
 touched; no image or audio was read.
 
 Own ignored scratch, measured at close: `generated/gather_2301/` — the bank JSON (6.4 MB), 35 bank target
