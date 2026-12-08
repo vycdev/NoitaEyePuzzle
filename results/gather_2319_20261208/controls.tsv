@@ -1,0 +1,16 @@
+case	expected	observed	verdict	detail
+P1	12 exact pairs from expected_p1.tsv	count=12	PASS	count=12 pairs=12 expected=12
+P2	11 exact pairs; named pair (10,13) absent	count=11	PASS	count=11 pairs=11 expected=11 named_absent=True
+P3a	exit 2 naming entry 1, window 1, pair [0,2,1,5], not present	exit=2	PASS	REPLAY ERROR: entry 1 kind='not-present probe' window=1 pair=[0, 2, 1, 5] is not present in that window; entry_json={"kind":"not-present probe","lost_unique_pairs":[],"removed_occurrences":[{"pairs":[[0,2,1,5]],"window":
+P3b	exit 2 at entry 1, window 2, pair [0,10,1,13]	exit=2	PASS	REPLAY ERROR: entry 1 kind='mis-grouped duplicate-pair injection' window=2 pair=[0, 10, 1, 13] is not present in that window; entry_json={"kind":"mis-grouped duplicate-pair injection","lost_unique_pairs":[[0,10,1,13]],"r
+P4	0 pairs, exit 0	exit=0 count=0	PASS	
+C1	two runs byte-identical	same=True	PASS	
+C2	extend: pair added then removed, count 12	count=12	PASS	count=12 pairs=12 expected=12
+C3	exit 2, body mismatch quoted	exit=2	PASS	REPLAY ERROR: entry 1 kind='body-mismatch probe' lists pair [0, 2, 2, 5] under window 1 whose bodies are 0 and 1; entry_json={"kind":"body-mismatch probe","lost_unique_pairs":[],"removed_occurrences":[{"pairs":[[0,2,2,5]
+C4	exit 2, declared-loss mismatch quoted	exit=2	PASS	REPLAY ERROR: entry 1 kind='undeclared-loss probe' declared lost_unique_pairs do not match the pairs actually lost (declared-but-still-unique=[], lost-but-undeclared=[(0, 10, 1, 13)]); entry_json={"kind":"undeclared-loss
+C5	exit 2, second listing absent	exit=2	PASS	REPLAY ERROR: entry 1 kind='duplicate-listing probe' window=1 pair=[0, 10, 1, 13] is not present in that window; entry_json={"kind":"duplicate-listing probe","lost_unique_pairs":[[0,10,1,13]],"removed_occurrences":[{"pai
+C6	exit 2, positive-width error	exit=2	PASS	REPLAY ERROR: window 1: width must be positive, got 0
+C7	12 coordinate pairs, every label pair differs	count=12 equal_labels=0	PASS	
+C8	exit 2, out-of-body coordinate	exit=2	PASS	REPLAY ERROR: window 1: coordinate [0, 31, 1, 31] is outside body 0 (length 30)
+R0	real receipt geometry, invented labels, given mode: exit 2 at entry 1	exit=2	PASS	REPLAY ERROR: entry 1 kind='same-alignment injectivity' window=14 pair=[6, 101, 7, 104] is not present in that window; entry_json={"conflict":{"alignment":[6,7,3],"conflict_left_clocks":[78,101],"pairs":32},"kind":"same-
+R1	real receipt geometry, invented labels, extend mode: 246 pairs	exit=0 count=246	PASS	
