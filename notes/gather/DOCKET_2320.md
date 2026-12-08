@@ -620,6 +620,19 @@ cell, and touched no lane-2 or lane-3 file; it adds three receipt tables, two sc
 - The shortlist/ledger comparison is a figure comparison; the four prose ledger cells named above are
   normalised by the shortlist and the normalisation is not a source claim.
 
+### New check W — control (b) recomputed from the receipt, and what it reads after the repair
+
+The 3 / 25 / 12 split was taken from `results/gather_2318_20261208/docket_costs.tsv`'s own verdict
+column, not from 2318's prose: 40 data rows, **3 `agree (identical)`, 25 `differ (wording or figure)`,
+12 `no ledger row`**. The three identical pairs are string-equal in both cost cells — `I2288-9` and
+`I2248-1` at `45 min`, `I2234-1` at `30 min` — and one of them (`I2248-1`) is identical to a figure its
+own note does not print (check L). Re-running the same comparison by hand after this step's fold moves
+exactly one id: `I2242-7` gains a canonical row whose cost cell is `0.5 h: both receipts exist; no eye
+input` against the docket's `0.5 h`, so it joins the "differ" class. **After the repair the same three
+classes read 3 / 26 / 11**: the fold reduced the orphan class by one, and the seven ids that are
+findable only through pasted blocks still have no id-anchored row, which is the Stage 0 finding restated
+as a count.
+
 ### Close of the fourth session
 
 `date -u` at close: **17:16 UTC**. Session length about seven minutes of wall clock behind the stage
