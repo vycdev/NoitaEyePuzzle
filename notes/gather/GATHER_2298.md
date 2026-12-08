@@ -9,9 +9,9 @@ Clock (`date -u`): start **2026-12-08 03:35:40 UTC**. Floor 120 minutes of readi
 measured span is in [§Clock](#clock-and-limits). Delta window fixed at **after 2026-12-07 23:10 UTC** — the
 close of [GATHER_2289](GATHER_2289.md). The window is therefore only 4 h 25 min wide at start.
 
-**Counts: 44 sources / 48 information items / 8 ideas (none tested).**
+**Counts: 47 sources / 51 information items / 8 ideas (none tested).**
 
-**The paper window itself is empty; the repository window is not.** Nothing dated after 2026-12-07 23:10 UTC on any paper index bears on a named property, and the two in-window cipher deposits are solved-cipher editions, not new methods. But the first two sessions' "repository surface empty" claim was scoped to the *identification* vocabulary (Stage 2 searched `homophonic cipher`, `cipher identification`, `unknown cipher`, `classical cipher`); the third session searched the *decipherment* vocabulary and found five record-absent projects pushed inside the window, four of them substantive (**[§Third session](#continuation-third-session-04450501)**; S2298-34, -36, -37, -38). **Territory current as of 2026-12-08** for the paper and community surfaces; the repository surface is current through 05:07 UTC, when two further re-checks returned nothing new. The fourth session added three record-absent bodies from the same 2026 handles: two more target pages in the V3R1T4S bank and, from their citations, a Voynich unit-edge statistics paper and a Voynich direction paper (§[Fourth session](#continuation-fourth-session-05020525)).
+**The paper window itself is empty; the repository window is not.** Nothing dated after 2026-12-07 23:10 UTC on any paper index bears on a named property, and the two in-window cipher deposits are solved-cipher editions, not new methods. But the first two sessions' "repository surface empty" claim was scoped to the *identification* vocabulary (Stage 2 searched `homophonic cipher`, `cipher identification`, `unknown cipher`, `classical cipher`); the third session searched the *decipherment* vocabulary and found five record-absent projects pushed inside the window, four of them substantive (**[§Third session](#continuation-third-session-04450501)**; S2298-34, -36, -37, -38). **Territory current as of 2026-12-08** for the paper and community surfaces; the repository surface is current through 05:07 UTC, when two further re-checks returned nothing new. The fourth session added three record-absent bodies from the same 2026 handles: two more target pages in the V3R1T4S bank and, from their citations, a Voynich unit-edge statistics paper and a Voynich direction paper (§[Fourth session](#continuation-fourth-session-05020525)). A fifth session re-checked the paper indexes at 05:19 (still empty) and read the three cipher repositories that had been pushed between 04:54 and 05:09 without being seen: a 96.9 % reading of a 1557 French letter with its four holes kept in the denominator, a line-organised Voynich claim whose measurements include a *line-level* no-repeat rule, and a 2026 project page that states the field's solve metric in its own words (§[Fifth session](#continuation-fifth-session-05170525)).
 
 ## Answer in short (five lines)
 
@@ -415,6 +415,69 @@ revision date. For 2608.17096 it read 2026-12-08T05:06:07Z — the query time �
 shows only `[v1] Mon, 17 Aug 2026`. A delta sweep that read "updated after the cut" off that field alone would
 report a false in-window paper; the abs page's submission history is the check.
 
+## Continuation, fifth session (05:17–05:25)
+
+This session was the last eight minutes before the continuation's 110-minute mark. The delta window had widened to
+**6 h 9 min** (23:10 → 05:19), so the fast indexes were re-read once and the repository search re-run, which is where
+the two new bodies came from.
+
+**1. The window is still empty on every paper index (05:19).** ePrint `/complete/` still ends at **2026/3184, last
+updated 2026-12-03**; arXiv `cs.CR`'s newest submission is still **2026-12-06T14:50:14Z** (next four 14:18:34Z,
+13:28:12Z, 13:13:06Z, 12:37:41Z); DataCite's newest `cipher` deposit is still **2026-12-08T03:42:58Z** (the AEAD
+cryptanalysis paper, off-handle); crypto.SE's newest question is still 2026-12-07 (epoch 1796650717); and
+`Frostbyrne/short-cipher-ledger`'s newest commit is still **2026-12-07T16:08:23Z**. Nothing in-window appeared on
+those surfaces in the 70 minutes since the fourth pass's close.
+
+**2. A second solved-cipher edition inside the window, by the same director, and it prints a denominator rule
+(S2298-45, F2298-49).** `CraigVG/danzay-1557-cipher`, pushed **2026-12-08T04:54:46Z** (5 h 44 min after the cut,
+record-absent), is a fuller reading of Charles de Danzay's letter to the Cardinal of Lorraine of 27 January 1557
+(BnF fr. 20140, ff. 35r–36r): **125 of 129 cipher words, 96.9 %**. It is explicitly "a fuller reading of a letter
+already partly deciphered, not a first decipherment", built on Tomokiyo's 1557 table (reconstructed from three
+deciphered sister letters) and Ryan Turner's partial mechanical decipherment, with the new signs tested against
+contemporary marginal decipherments in the same volume (the capital D supplies *est*, a dotted oval *argent*, three
+barred uprights *Roy*). What matters for this lane is the accounting, not the French: the four holes stay in the
+denominator and are listed by kind (a sign read as *le* where *Il* is wanted, a supplied *à*, a supplied vowel, an
+unexplained initial *e*), the repeated hooked mark is "treated as a probable filler rather than an independently
+certain value", clear French words and the five clear-hand *Et* are excluded from the cipher-word count, and "no
+historical key sheet is asserted". It is the same director as S2298-1/-2, which makes F2298-3's "pipeline" concrete:
+one person, three editions in a week, and a house convention that a reading reports its own unfilled positions.
+
+**3. An independent line-level constraint, and an independent count of the boundary coupling (S2298-46,
+F2298-50).** `epilectrik/voynich`, pushed **2026-12-08T05:09:07Z** (record-absent; self-published, so the numbers are
+the author's), restates a "Tier-0 conclusion" signed off 2026-12-07: on Currier B (23,243 tokens, 83 folios, H
+transcription) "word forms depend on position in the line, a word's final glyph constrains the next word's first
+glyph, and **consecutive lines avoid beginning with the same glyph**". Its measurement table gives the boundary link
+at **0.23 bits beyond a within-line shuffle** (0.24 on the ZL transcription, 0.215 at definite spaces alone), line-zone
+vocabulary dependence **0.17 bits**, adjacent identical words at the chance rate the line's own word mix predicts, and
+a previous-word predictive gain of only **0.040 bits/token** — "below the average of every Naibbe encryption of real
+text we tested". Its rival table excludes Naibbe on **all 64 variants** (2 code versions × 4 plaintexts × 2 layouts ×
+2 spacing × 2 noise settings) because B has boundary coupling, chance-level repetition and line-position vocabulary
+that Naibbe lacks, and excludes the Timm–Schinner self-citation generator and one-token-per-word natural language.
+The rule "consecutive lines avoid beginning with the same glyph" is a *line-anchored* suppression, which is the
+second independent instance of the shape I2298-6 asks about — and unlike the Moustier pair it is stated as a
+constraint on a corpus of 83 folios, not argued from a re-casting.
+
+**4. A 2026 project states the field's success criterion in the shape the owner gate uses (S2298-47, F2298-51).**
+`NoAutopilot/cipher-lab` (created 2026-09-19, pushed **2026-12-08T05:08:18Z**, record-absent) is a working area for
+unsolved historical ciphers; its README restates "the metric" as **the number of unique solves**, where a unique
+solve is "a reading a separate verifier has classed N3 or better and graded depth D2 or better — at least one passage
+that says something, not isolated letters or words". It adds the division of labour that shaped this step's
+repository route: "the public DECODE catalogue is already worked daily by dbourdeau/cyphersolver", so the project
+works "the catalogues DECODE does not cover" — TNA Discovery, BL Archives and Manuscripts, Gallica inventories, NRS,
+county offices (493 items on 23 September 2026) — and it treats an unread letter whose key sits in the same file as
+"the cheapest unique solve there is", provided no printed text is reproduced. This is a judging standard, not a
+prediction about the glyphs, so it earns a source and an information item and no idea.
+
+**Screened by title, no item.** `dbourdeau/cyphersolver` (push 05:14:52Z) is the catalogue whose entry 2746 is the
+Danzay manuscript page and whose PR #1463 the fourth pass already screened; a push inside the window is not a new
+method. `isaoooo/voynich-cryptanalysis-and-structure` (push 04:38:46Z) has an empty description and no stated claim
+to screen. `Overbaker/loulan-ad268` (05:12:01Z) is Loulan archaeology with an unstated "6-field" model — no
+inventory, alignment or window claim in its description.
+
+**Index close at 05:19; reading stopped at 05:24**, eight minutes short of the continuation's 110-minute mark
+because the pool was dry and the next thing to read would have been a held body. Nothing in this session changed a
+named-property fact.
+
 ## Sources (S2298-n)
 
 ▲ = read this step and counted; ○ = re-read of a held body (earns nothing); R = route refusal (earns nothing).
@@ -475,6 +538,9 @@ report a false in-window paper; the abs page's submission history is the check.
 | S2298-43 | *Falsification-First Decipherment: A Decontaminated Inference Framework for Testing Undeciphered-Script Claims*, Zenodo `10.5281/zenodo.21119212` | abstract in full (OpenAlex) | deposited 2026-07-02; read 05:13 | ▲ |
 | S2298-44 | `mickenordin/linear-a-collective` — README (9.1 KB) of a 2026 multi-agent Linear A programme, sibling of the Voynich and Rongorongo collectives | README in full; repository metadata | created 2026-10-30T18:32Z, last push 18:43Z; read 05:14–05:15 | ▲ |
 | ○ S2298-24 | Tamburini, *On Automatic Decipherment … Coupled Simulated Annealing*, Frontiers in AI `10.3389/frai.2025.1581129` — named by S2298-40 as CSA_OptMatcher | title match only; the body is held as S2158-24 | 2025-05-30; matched 05:12 | ○ (earns nothing) |
+| S2298-45 | `CraigVG/danzay-1557-cipher` — *Charles de Danzay to the Cardinal of Lorraine, Copenhagen, 27 January 1557* | README in full (4,286 B): the count, the holes, the filler treatment, the credit and the AI disclosure | repo pushed 2026-12-08T04:54:46Z; read 05:20 | ▲ |
+| S2298-46 | `epilectrik/voynich` — *Voynich Manuscript Computational Analysis*, Currier B | README in full (9,095 B): the Tier-0 statement, the measurement table and the rival table | repo pushed 2026-12-08T05:09:07Z; read 05:20 | ▲ |
+| S2298-47 | `NoAutopilot/cipher-lab` — README (6,697 B): the unique-solve metric, the N3/D2 grading, the catalogue division of labour | head (first ~1,200 B) and metadata | created 2026-09-19, pushed 2026-12-08T05:08:18Z; read 05:21 | ▲ (screened already; the criterion read) |
 
 **Read or screened, not counted.** *Keys with nomenclatures in the early modern Europe* (Cryptologia 2022, `10.1080/01611194.2022.2113185`) is the journal version of the study 2295 read as a HistoCrypt 2022 paper (S2295-38), so it is a ○ re-read and earns nothing; its one line — over 1,600 keys from ten countries, with the nomenclature as the growing part — changes nothing I2298-3 does not already assume. *An artificial neural network approach to finding the key length of the Vigenère cipher* (2024) compares an ANN with the index of coincidence and twist algorithms for a known cipher family, which is not the eyes' situation: there the family is given and only the period is unknown. The Naibbe rebuttal is title-only (no abstract served). Screened by title with no item: `Celesteisscool/CipherFlow` (a dCode/CyberChef node-graph mirror), `JoeBoll/session-witness-prior-art` (TLS ciphertext logging), `nitsuah/kryptos` (dependency bump only), `agntn/ciphers` (cipher library), `bumpper/GemaCrypt` (gematria toolkit), `dbourdeau/cyphersolver` #1463 (a specific sign table), the 2022–2023 *Cryptologia* machine and SIGINT history and its reviews, the music-cipher and Ottoman-diplomacy papers, and *A rongorongo-inscribed artifact collected by Pascal Boucher* (an artifact description with no inventory numbers in its abstract).
 
@@ -536,6 +602,9 @@ repository, whose bitstreams are unreachable from here.
 | F2298-46 | **A direction claim has two levels and they can point opposite ways.** In the Voynich grapheme sequences one 2026 study reports a character-level *right-to-left* optimisation inside words and a *left-to-right* dependency at word boundaries, "a directional dissociation not observed in any of our four comparison languages (English, French, Hebrew, Arabic)", and evaluates a slot-based generator and a Cardan grille against a four-signature joint criterion: neither reproduces all four across its full tested parameter space, with the author's explicit scope that untested generator classes are not excluded. The transfer is the design: a single pooled direction statistic can cancel a real dissociation between within-unit and boundary transitions, and a joint signature set is the published form of a direction claim. | S2298-42 |
 | F2298-47 | **A judging instrument can be calibrated, and its published verdicts include "no power" as a distinct outcome.** The falsification-first framework for undeciphered scripts (a methods paper that asserts no decipherment) combines a fabricated-language negative-control family, multiple-comparison deflation, a literature index separating published from not-indexed signs, and pre-registration with a mechanically graded gate; on a tested null the gate's false-graduation rate is **0.6 % (3/500)**, and "the identical morphology test finding no power on Linear A recovers Mycenaean (Linear B) inflection (9/16 affixes above the bigram floor)" — i.e. the same instrument was shown to have power on a known-answer sibling before its Linear A null was reported. Across probes it returns five differentiated outcomes: null, no-power, supported-structural, circular, contamination-sensitive. Its conclusion is the one that bears on this lane: "identifiability, rather than corpus size, is the more fundamental present constraint." | S2298-43 |
 | F2298-48 | **A 2026 programme at a script of the eyes' size separates "what system is this" from "what language does it encode", and its corpus count has the same edition spread as F2298-45.** The Linear A collective (created 2026-10-30, scaffold only, no corpus imported) states that Linear A "starts from a meaningfully more advanced position" because many signs share forms with Linear B, so the central open question is "**not** 'what kind of system is this' (it is accepted as a syllabary closely related to Linear B) but 'what language does it encode'" — with the corpus "several hundred to roughly 1,400 inscriptions depending on counting convention" and the borrowed values themselves uncertain for Linear-A-only signs. Its promotion standard requires explicit alternatives, a predeclared failure condition, reproducible evidence, sensitivity checks and independent adversarial review, and its skeptic role is aimed at "superficially plausible word-matches to almost any target language". For this lane the transfer is the separation: a claim that the eyes' labels are *readable* (a system claim) is a different claim from one that they encode Finnish or English (a language claim), and only the second is what a reading requires. | S2298-44 |
+| F2298-49 | **The window's second solved-cipher edition is a *partial* reading that keeps its holes in the denominator, and it states the convention.** The 1557 Danzay letter is read at 125 of 129 cipher words (96.9 %), published as "a fuller reading … not a first decipherment" on top of Tomokiyo's table and Turner's partial mechanical work, with new signs valued from contemporary marginal decipherments in the same manuscript volume. Four holes remain and each is named by kind; a repeated hooked mark is "a probable filler rather than an independently certain value"; clear plaintext words and five clear-hand instances of *Et* are excluded from the cipher-word count; "no historical key sheet is asserted"; the edition is a candidate for independent review with no priority claim; and the AI disclosure says the transcript was produced in independent passes and has not been checked word by word by a human specialist. The single most transferable convention: the unfilled positions are counted, not omitted, so 96.9 % is a rate over the real denominator. | S2298-45 |
+| F2298-50 | **An independent 2026 corpus states a line-level no-repeat rule and re-measures the boundary coupling.** On Currier B the Tier-0 claim (signed off 2026-12-07) is that "word forms depend on position in the line, a word's final glyph constrains the next word's first glyph, and consecutive lines avoid beginning with the same glyph", with measurements of 0.23 bits of boundary coupling beyond a within-line shuffle (0.24 on a second transcription, 0.215 at definite spaces), 0.17 bits of line-zone vocabulary dependence, adjacent identical words at the chance rate the line's own mix predicts, and only 0.040 bits/token from the previous word. Its Naibbe exclusion runs all 64 variants (2 × 4 × 2 × 2 × 2) and rests on exactly the properties F2298-44 found: boundary coupling, chance-level repetition and line-position vocabulary. For this lane two things transfer: the boundary-coupling figure is a second, independent count in the same 0.2-bit band, and a *line-anchored* no-repeat constraint is now published as a live hypothesis about a real corpus, which is the anchor I2298-6 says separates a per-line rule from a stream rule. | S2298-46 |
+| F2298-51 | **A second 2026 project states the same success shape the owner gate uses, in its own words.** `NoAutopilot/cipher-lab` measures a project by "the number of unique solves", a unique solve being "a reading a separate verifier has classed N3 or better … and graded depth D2 or better — at least one passage that says something, not isolated letters or words", with the owner's own line that "nothing else is sacred: language, period, holder and historical weight only matter as far as they change how many such readings the project produces". It also partitions the labour by catalogue (DECODE/cyphersolver daily; TNA, BL, Gallica, NRS and county offices for the rest, 493 items) and rates a letter whose key sits in the same file as the cheapest available solve — provided no printed text is reproduced. Nothing here predicts a glyph property; what it corroborates is that "one passage that says something" is the field's working bar, which is why the eyes' 83 labels cannot be credited by a statistic. | S2298-47 |
 
 ## Ideas (I2298-n, none tested)
 
@@ -585,11 +654,17 @@ and the field's published test for whether two labels are one sign is a recurren
 merge null — so "83 labels" is an edition fact until a merge test says otherwise, and I2298-7's bands inherit that
 caveat. (d) A null at the eyes on a short corpus is reported as **no power**, not as a negative, per F2298-47's
 outcome classes: the instrument must first recover a known-answer sibling (the owner gate's planted cases are exactly
-that) before its failure on the eyes counts as evidence against a family.
+that) before its failure on the eyes counts as evidence against a family. (e) I2298-6's anchor question gained a
+second, independent precedent in the fifth session: F2298-50 reports a line-anchored constraint ("consecutive lines
+avoid beginning with the same glyph") on an 83-folio corpus, so a per-line maker rule is no longer only the Moustier
+inference; and I2298-2's boundary statistic gained a second independent estimate of edge coupling in the same 0.2-bit
+band. Neither added a ninth idea: F2298-49's contribution is an accounting convention for reporting a reading (holes
+in the denominator), which is a rule for judging an output, not a prediction about the glyphs, and the step does not
+count those.
 
 ## Five-line summary
 
-The five and a half hours after the last sweep contained no new paper on any paper index this lane can reach and no
+The six hours after the last sweep contained no new paper on any paper index this lane can reach and no
 new question on either Stack Exchange site, so nothing readable and no new claim about the eyes appeared; the paper
 window is empty. What the window did contain was two solved-cipher deposits made within five hours of the sweep — a
 1659 letter and a WWI transposition key — both published as key, transcription and reading, and, once the third
@@ -607,6 +682,11 @@ a Voynich paper reporting opposite reading directions inside words and at word b
 real script whose inventory is 88–112 in one 2025 edition against 57–70 in the record's edition. Seven recorded ideas turn the alignment, positional, residual-class, phase, direction and mixed-pool
 questions into tests with stated nulls or an exact outcome, which is the one thing the accepted 2295 items were
 missing; the eighth, added in the fourth pass, turns the split points into an edge-pairing claim with a marginal-preserving null.
+A last eight-minute pass re-read the indexes at 05:19 (still nothing after the cut) and picked up two repositories
+pushed between 04:54 and 05:09 that no earlier session had seen: a 96.9 % reading of a 1557 French letter that keeps
+its four unfilled words in the denominator, and a line-organised Voynich claim that states a *line-level* no-repeat
+rule and independently measures the word-boundary coupling at 0.23 bits, which sharpens two accepted ideas without
+adding a ninth.
 
 ## Clock and limits
 
@@ -661,13 +741,20 @@ missing; the eighth, added in the fourth pass, turns the split points into an ed
 | Zenodo PDF for S2298-43: files path redirects to `/login/` (R2298-9, not attempted) | 05:16 |
 | commit amended and pushed | 05:16:26 |
 | commit and push | 05:15:27 |
+| fifth session starts; note, pending rows, receipts and `git log -3` read | 05:17:20 |
+| index re-check: ePrint 2026/3184 (2026-12-03); arXiv `cs.CR` 2026-12-06T14:50:14Z; DataCite 03:42:58Z; crypto.SE 2026-12-07; Frostbyrne 16:08:23Z | 05:19 |
+| GitHub `decipher` repository search re-run; `danzay-1557-cipher` and `epilectrik/voynich` found | 05:19 |
+| Danzay 1557 README (4,286 B) read in full | 05:19 |
+| `epilectrik/voynich` README (9,095 B) read in full; `NoAutopilot/cipher-lab` head (via the Danzay page's citation) | 05:20–05:21 |
+| reading stops (pool dry); note amended, pending rows updated | 05:22 |
 
 **Reading span, measured by the clock: 03:35:40 → 04:16 in the first session (41 min), 04:15:37 → 04:52 in the
-second (37 min, overlapping the first by a minute), 04:45:22 → 05:01 in the third (16 min) and 05:02:46 → 05:15 in
-the fourth (12 min), for about 104 minutes of reading and recording across the step.** The 120-minute floor and the
-continuation's 110-minute target were still not reached, and that is recorded rather than smoothed over. The reason
-changed with the third session: after the first two the pool looked dry because the repository search had used the
-wrong vocabulary; the third session's vocabularies produced four substantive record-absent bodies in ten minutes,
-and the fourth, following the reference trail the step names, produced four more in fifteen. Padding with closed
+second (37 min, overlapping the first by a minute), 04:45:22 → 05:01 in the third (16 min), 05:02:46 → 05:15 in
+the fourth (12 min) and 05:17:20 → 05:22 in the fifth (5 min), for about 111 minutes of reading and recording across
+the step.** Summed spans overstate overlap; measured from the first start to the last read the step ran **107
+minutes**, and 110 was the continuation's target. The 120-minute floor is not claimed. The reason the pool empties is recorded rather than smoothed over: after the first two
+sessions it looked dry because the repository search had used the wrong vocabulary; the third session's
+vocabularies produced four substantive record-absent bodies in ten minutes, the fourth, following the reference
+trail the step names, produced four more in fifteen, and the fifth produced three in five. Padding with closed
 fields is what the count rule forbids, so the sweep stopped when the pool was dry rather than at the clock. The
 180-minute hard stop was never approached. Nothing was run; no file outside this repository was written.

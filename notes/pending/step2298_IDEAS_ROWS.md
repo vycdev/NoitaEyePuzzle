@@ -2,9 +2,10 @@
 
 **Eight rows offered, none tested.** The step read a delta that began 4 h 25 min wide (after 2026-12-07 23:10 UTC,
 the close of GATHER_2289) on this lane's paper, tool, repository and community surfaces, then the record-absent
-2026 bodies those surfaces turned up. Two continuations kept reading: the second took the delta to 04:52, the third
+2026 bodies those surfaces turned up. Four continuations kept reading: the second took the delta to 04:52, the third
 re-ran the repository search on the *decipherment* vocabulary and found four record-absent decipherment programmes
-pushed inside the window. Nothing readable appeared and no named-property fact changed; what changed is what a test
+pushed inside the window, the fourth followed the reference trail into four more bodies, and the fifth re-read the
+indexes at 05:19 (still empty) and added three record-absent in-window repositories. Nothing readable appeared and no named-property fact changed; what changed is what a test
 of those properties must satisfy, which is what the seven rows below carry. Full argument, sources, information
 items and clock: `notes/gather/GATHER_2298.md`.
 
@@ -19,11 +20,11 @@ items and clock: `notes/gather/GATHER_2298.md`.
 | I2298-6 | The no-repeat rule's anchor (a displayed line or the absolute stream) is separable by re-casting the line width, using the 19th-century Moustier altar pair where a maker's per-line suppression was argued from exactly that count (7 lines with a repeat, 11 when re-cast at 7 characters, 9 at 6). | Repeat counts and their offsets relative to row starts are invariant under re-casting if the rule is stream-anchored, and move if it is line-anchored; a third outcome (anchored on a page or panel) looks invariant and must then be argued from the panels. | Positions only: repeat count and offset distribution at the published width and at least two re-castings. | not run | — |
 | I2298-5 | Reading direction is testable without plaintext from line-margin alignment plus an initial-to-terminal entropy gradient, and the two panels per body make it a four-way test. | Exactly one of the four panel arrangements shows a consistent margin alignment and a monotone entropy gradient across all nine bodies; the split offsets carry an initial-entropy excess if I2298-1's positional story holds. | Margin agreement and initial/terminal entropy per arrangement per body; no key, no search. | not run | — |
 | I2298-7 | The 83 labels may be mixed at the level of value (letter-valued and element-valued labels together), which is visible as two populations of successor diversity and of positional freedom. | A bimodal per-label distinct-successor count, with the low-diversity class confined to one position class (at the splits or a panel boundary); a unimodal count with no confined label if the pool is letter-valued throughout; or counts too small to separate the shapes, leaving I2295-2 open. | Per-label distinct-successor histogram, a positional-restriction table, and comparison against the published Indus bands (34 % single-sign cores, 80 % stand-alone, syllabic ≤14 %/11 %) instead of an invented cut. | not run | — |
-| I2298-8 | The split points are an *edge-pairing* claim: the last label before a split and the first label after it (66) share mutual information above what their two marginals allow. | Edge-pair MI at the published splits exceeds an edge-composition null that keeps both edge marginals and breaks only their pairing, and the excess is confined to split-adjacent pairs (baseline at splits shifted by one, nothing under permuted pairing); uniform coupling or one-body coupling are the other two outcomes. | Two numbers per body: split-adjacent MI and within-unit MI, against shifted-split and permuted-pairing controls. | not run | — |
+| I2298-8 | The split points are an *edge-pairing* claim, not a positional or a count claim: the last label before a split and the first label after it (66) share mutual information above what their two marginals allow. | Edge-pair MI at the published splits exceeds an edge-composition null that keeps both edge marginals and breaks only their pairing, and the excess is confined to split-adjacent pairs (baseline at splits shifted by one; nothing under permuted pairing); uniform coupling or one-body coupling are the other two outcomes. | Two numbers per body: split-adjacent MI and within-unit MI, against shifted-split and permuted-pairing controls. | not run | — |
 
 ## Two-sentence summary for the ledger
 
-The five and a half hours after the last sweep held no new paper on any reachable index and no new question on
+The six hours after the last sweep held no new paper on any reachable index and no new question on
 either Stack Exchange site, but the window was not empty: it held two solved-cipher deposits, and once the
 repository search used the decipherment vocabulary instead of the identification vocabulary it held four
 record-absent decipherment programmes pushed inside the window. The record-absent material those surfaces turned
@@ -35,8 +36,10 @@ pass sharpen the standard again: a Voynich unit paper in which the recoverable o
 between the last glyph of one token and the first of the next (with the marginal-preserving null that tests it), a
 Voynich direction paper in which within-word and boundary directions differ, a target page for a real script whose
 inventory is 88–112 in one edition against 57–70 in the record's, and a methods gate whose false-graduation rate is
-0.6 % on 500 nulls and which reports "no power" as its own verdict. No named-property fact changed, nothing readable
-appeared, and nothing was tested.
+0.6 % on 500 nulls and which reports "no power" as its own verdict; and a last pass found a 96.9 % reading of a 1557
+letter that keeps its four holes in the denominator plus a line-organised Voynich claim that states a *line-level*
+no-repeat rule and independently measures word-boundary coupling at 0.23 bits. No named-property fact changed,
+nothing readable appeared, and nothing was tested.
 
 ## Record corrections (not ideas)
 
