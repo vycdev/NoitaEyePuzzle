@@ -417,7 +417,7 @@ saying so. Both are now recorded in `docket_align.tsv` for the lane that owns th
 
 ## Third session of the same step (same 2-hour limit)
 
-**Clock.** Start **17:00:46 UTC**, close **17:10 UTC**; the step's three sessions total about 53
+**Clock.** Start **17:00:46 UTC**, close **17:08 UTC**; the step's three sessions total about 51
 minutes of the 120-minute cap. Sessions one and two (16:17:01–16:35:35, 16:36:32–16:59) had already
 closed every stage and committed `fd6de37a6` and `f5fb5cf66`; this session added no ledger edit and
 no new repair, only four verification checks that the earlier sessions asserted in prose and the
