@@ -1,0 +1,27 @@
+# Step 2294 — candidate Tier 1 rows (lane 3, gathering only)
+
+Two-sentence summary for the ledger: The unread remainder 2291 left behind is smaller than it said —
+sixteen of its 58 slugs had already been read in full at step 2288 and three more through the lab's
+evidence files, so only about 39 reports had never been read, and they are the lab's solver-development
+history rather than its window, order or label work. Nine new bodies were read in full and ten
+statements accepted, the strongest being that two walls alone re-find the 28-triangle passage with a
+single deciding flank cell, that fixing East 4's proposed reading costs eight to twelve edits and would
+print two short word fragments, and that every panel admits a per-panel *Turba* reading — so the ledger
+line can be closed for the properties this loop tracks.
+
+| # | Idea | Test | Expected | Result |
+|---|---|---|---|---|
+| 2294-1 | The nine fitted *Turba* source offsets are monotone under some panel order if one book was scanned once | Rank the nine offsets (92,962 / 42,793 / 179,032 / 222,785 / 157,294 / 75,529 / 188,005 / 27,900 / 66,185) and count ascending runs against all orderings | Some permutation gives a plausible forward scan; if none does, a single scan is out | not run (gathering step) |
+| 2294-2 | Positions 2–3 carry a family signature, not text | Read the four cells on every panel and compare the six shared-opening walls with E3, W2, W3 | The six share `5, 49`; the three others share a different fixed pair | not run |
+| 2294-3 | The 28-window's left flank is a designed edge | Read the cell before each window (E4 67, W4 70, E5 68, E3 62) against the window's repeated labels | The pre-window cell is never a repeat member; the post-window cell may be | not run |
+| 2294-4 | A correct reading must avoid *wt* at the five two-letter returns | Apply to any candidate reading at W2 22, E3 28, W3 27/77/95 | A reading that puts *wt* there is wrong at that cell | not run |
+
+Record corrections that belong in IDEAS (not ideas). (a) **"58 unread" is a receipts artefact:** 16 of
+the 58 were full bodies at 2288 (S2288-27…-39) and 3 more were read through the lab's evidence files at
+2140 and 2148, so the never-read set is 42 by slug and about 39 in substance. (b) **E1/W1's exact
+ordinary-GAK body distance is 8**, not the aligned bound of 6, because the top already showing before
+the first shared move is related too (E4/W4 8, E4/E5 9; +1 with primers). (c) **The "7–12" aligned
+bound and the "6" indel bound are different columns**: the six-row summary mixes them, so quote the
+per-pair matrix (E1/W1 7 aligned, 6 indel). (d) The lab's "one three-way agreement" recount and its
+"zero three-way returns" trio feature are consistent with the planted-lineup result recorded at
+`GATHER_2291.md:140`; no change to F2288-7 is needed.
