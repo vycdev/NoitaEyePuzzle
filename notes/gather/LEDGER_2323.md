@@ -105,6 +105,8 @@ fetched or run.
 - `results/gather_2323_20261208/verify_continuation_6.tsv` — `065891df631f539eba18372c1151025a01785243`
 - `results/gather_2323_20261208/scripts/{build_map.py,convert_rows.py,audit_rows.py}`
 - `results/gather_2323_20261208/scripts/verify_head.py` — `71e0b73812aea39ffdcca0a4d73139a8dae6ef7e`
+- `results/gather_2323_20261208/verify_continuation_7.tsv` — `92f888ea2f930423aa4309a6d815e3bb755a20ce`
+- `results/gather_2323_20261208/scripts/verify_head_c7.py` — `b2cafa00fea450e608280a010f921f0168103f98`
 
 ## Continuation — independent re-verification, 2026-12-08 18:22–18:2x UTC
 
@@ -265,3 +267,35 @@ calls an early close correct once the edit, receipts and audit are committed. `~
 **2026-12-11 03:30 UTC**, so there was no admissible new source. Nothing was fetched, run, fitted or computed;
 no ledger byte changed in this sitting; no arithmetic at 83, 1,027, the window lengths or the panel counts was
 performed.
+
+## Continuation 8 — continuation-10 replay at the later tip, 2026-12-08 18:50–18:5x UTC
+
+The ninth sitting (prompt continuation 10) began at 18:50:24 UTC, read this note plus `git log -3`, and found the
+body already complete at a clean tree whose `HEAD` equals `origin/main` (`2b2123abe`). The prompt names a
+`notes/gather/GATHER_2323.md`; **no such file was ever written** — the step's note is this `LEDGER_2323.md`, and
+the receipts are under `results/gather_2323_20261208/`, all as the task's Outputs section specifies. Six commits
+after the conversion belong to other lanes (2321 session 7, the pending-file restore, and this step's own earlier
+notes); none touched `notes/IDEAS.md`, which still hashes `a7976e687aa872c535fbf5ac0aa8a3b20214f624` and still
+counts **613**.
+
+Instead of redoing anything, it replayed the full fixed-control and Stage-5 audit at the later tip with the
+committed verifier: `results/gather_2323_20261208/scripts/verify_head_c7.py` produced
+`results/gather_2323_20261208/verify_continuation_7.tsv` (84 lines, blob `92f888ea2f930423aa4309a6d815e3bb755a20ce`),
+**83 checks, 0 fails**. Parent `6ad7007fc^`: 605 id-anchored rows, 0 rows and 1 paste per id, line 2401
+`I2237-10`, `I2237-18` at 8 naive cells, `I2258-1` at 4. At the tip: 613; each of the eight ids exactly one
+anchored five-cell row, each line still byte-equal to its `converted_rows.tsv` record; the seven live statuses and
+the `I2237-10` strike verbatim; every cost cell verbatim equal to the last cell of its own gather row; `I2237-18`
+carrying the escaped `\|u\| = \|v\| = \|h` clause and `I2258-1` still equal to its old line plus ` unrun |`;
+`I2240-9`/`-14`/`-26` byte-identical to the parent at 10/6/6 naive cells; the three docket/orphan files unchanged
+since the parent, so **lane 2 still owes the `I2237-10` docket strike** from `docket_align.tsv`; no docket,
+lane-2 or lane-3 file written. `notes/pending/step2321_IDEAS_ROWS.md` is present (lane 3's running step) and was
+not read, folded or deleted, per this task's rule; consequently nothing was folded from `notes/pending/` in this
+run, and the lane-1 housekeeping fold is deferred to the step that ends 2321.
+
+The reading-floor appendage again had no admissible target. This step's body says "no reading floor applies", fixes
+the output at **0 sources / 0 information / 0 ideas**, forbids opening any Eye-derived file, and calls an early
+close correct once edit, receipts and audit are committed. `~/eyeloop/RESEARCH_STATE.md` (lines 50–62) reports
+every territory read out, no outside corner left on a named property, and lane 1's next delta sweep not due before
+**2026-12-11 03:30 UTC**; the remaining "not yet visited" notes are explicitly a do-not-page list. Nothing was
+fetched, run, fitted or computed; no ledger byte changed in this sitting; no arithmetic at 83, 1,027, the window
+lengths or the panel counts was performed. Nothing remains open on this step's body.
