@@ -9,11 +9,13 @@ nothing that predicts a new property of the published glyphs. Full argument, sou
 
 ## Two-sentence summary for the ledger
 
-Every maker and game surface the record already holds was unchanged five hours after the 2287 cut, and the comment
+Every maker and game surface the record already holds was unchanged five hours after the 2287 cut, the comment
 threads nobody had opened contain no maker reply about content at all — the only maker posts in the whole itch
-record answer fan art and a save bug, and the 2024-10-23 blog post has no comment facility. The territory is
-therefore current as of 2026-12-08, nothing readable appeared and nothing was tested; the lane's next move is to run
-this same short delta again when new material exists, not to open a new field.
+record answer fan art and a save bug, and the 2024-10-23 blog post has no comment facility — and a second pass through
+the makers' whole posting archives (1,288 Mastodon posts, 788 Bluesky items, 677 image descriptions) found the same
+silence, its only cipher being the maker's own diary. The territory is therefore current as of 2026-12-08, nothing
+readable appeared and nothing was tested; the lane's next move is to run this same short delta again when new
+material exists, not to open a new field.
 
 ## Why no row
 
@@ -21,5 +23,11 @@ this same short delta again when new material exists, not to open a new field.
   key.* Predicts a maker's silence, not a glyph property; its only reading-side form is the held "no plaintext-level
   structure" null family. A prior, not an idea.
 - *Because every other feature of the 2024 port is listed in its announcement and the added letters are not, an
-  added-text feature should be datable by its absence from every note.* The absence is already held at 2293 and the
-  inference tests nothing on the glyphs themselves. A route note, not an idea.
+  added-text feature should be datable by its absence from every note.* The absence is already held at 2293, and the
+  2296 second pass only strengthens it (the ESA register's 20 bodies, the 1.C3 note included, never write letter,
+  pillar or circle, and the maker does list "a version number in the main menu"); the inference tests nothing on the
+  glyphs themselves. A route note, not an idea.
+- *The maker's lore is always prose in a device or a note, so the panels would be a label or an instruction and the
+  shared head a formula.* Read in the 2026 "Below the Surface" posts ("lore text scattered about", terminals carried
+  into ESA 2), but it is the fixed-table-entry prediction of I2292-1 with a delivery habit attached, and it adds no
+  test of its own. Restatement, not an idea.

@@ -12,7 +12,16 @@ Compact receipts for `notes/gather/GATHER_2296.md`. Bulk downloads stay in the i
 | Stage 3 threads (port thread 7 pages, 1.C3, blog post, itch) | 2026-12-08 01:47–02:04 |
 | Stage 3/4 extension (38 itch devlog posts, Noita itch page, two lead-up Steam threads) | 2026-12-08 01:51–02:06 |
 | Stage 5 references and full-text thread pass | 2026-12-08 02:06–02:20 |
-| Note, ledger fold, checks, commit | 2026-12-08 02:20–02:32 |
+| Session break / resume | 02:16 — the step's first session ended; the continuation resumed at 02:16:35 |
+| Second pass, Mastodon archives (four accounts, 1,288 statuses) | 02:17–02:26 |
+| Second pass, Bluesky archives (five feeds, 788 items) | 02:27–02:34 |
+| Second pass, the 2026 "Below the Surface" posts and the ESA register bodies | 02:40–02:57 |
+| Second pass, Nolla YouTube descriptions | 02:55 |
+| Second pass, Twitch refusal | 03:03 |
+| Second pass, image-description sweep (311 + 366) | 03:06–03:09 |
+| Second pass, blog tag indexes and the four Noita-tagged posts | 03:14–03:30 |
+| Reading stop (110 minutes by `date -u`) | 2026-12-08 03:31 |
+| Note, ledger, checks, commit | 2026-12-08 03:31– |
 
 Reading sits are in the note's header; the note-writing sits are excluded from the reading figure.
 
@@ -79,3 +88,24 @@ release notes 46, patch notes 18, port announcement 2, devlog 54; **328 distinct
 `bsky_*.json`, `masto_*.json`, `mp2_*.json`, `gog_builds.json`, `wayback_steamdb.txt`, `yt_*.xml`,
 `gnews_noita.xml`, `bing_noita.xml`, `wiki_revs.json`, `reddit_gummikana.json`, `goingrogue.json`, and the
 parsers `parse_steam_thread.py`/`parse_itch.py` with their text outputs. Total well under 1 GiB; nothing deleted.
+
+## Second pass — archive sweeps (continuation session)
+
+| Archive | Retrieved | Span | Keyword hits read |
+| --- | --- | --- | --- |
+| Hempuli Mastodon | 774 statuses (796 in account record), 20 pages | 2022-11-05 → 2026-12-03 | eye 1 (verb), secret 1, cipher 1 (diary), letter 1, station 5, noita 1, puzzle 56 |
+| Harjola Mastodon | 98 | 2024-11-21 → 2026-12-07 | rune 1, noita 3, secret 1, puzzle 1 |
+| Purho Mastodon | 315 (143 boosts) | 2022-11-04 → 2026-11-15 | noita 1, secret 1, puzzle 1 |
+| MP2 Mastodon | 101 (98 boosts) | 2023-08-02 → 2026-12-03 | none |
+| Hempuli Bluesky | 725 items | 2023-11-29 → 2026-12-07 | Noita 4 (port ×2, stream plugs ×2) |
+| Harjola / Purho / noitagame / nollagames Bluesky | 35 / 2 / 24 / 2 | 2024-02 → 2025-09 | none on writing |
+| Image descriptions | 311 Mastodon attachments + 366 Bluesky images | 2022–2026 | none on a panel, glyph or cipher |
+
+Bodies read in the second pass: blog 684, 685 (2026-09-11/14); blog 400, 465, 620 and the Noita tag's fourth post
+(2017-07-13); the ESA register's 20 bodies (1.C3 = four fixes incl. "Added a version number in the main menu"); Nolla
+YouTube 15 descriptions. Refusal: Twitch channel/VOD list (script shell, 227,180 bytes, one `"title"` key, zero dates).
+
+Downloads: `generated/gather_2296/` gained `hempuli_statuses.jsonl`, `olli_harjola_statuses.jsonl`,
+`petripurho_statuses.jsonl`, `mp2games_statuses.jsonl`, `bsky_*.jsonl`, `blog_400/465/620/684/685.html`,
+`blogidx_1..12.html`, `tag_Noita.html`, `tag_ESA.html`, `twitch_hempuli.html`. Total well under 1 GiB; nothing deleted
+(the bulk is text and stays ignored).

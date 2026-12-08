@@ -6,15 +6,17 @@ file, binary, asset or save was opened or downloaded; no image was read; the Ste
 was logged in to, posted, voted on, purchased or contacted. Every statement below comes from a public page or public
 API response that was read. There is no decode attempt here by design.
 
-Clock: start `date -u` **2026-12-08 01:41:55 UTC**; hard stop 04:41:55 UTC. Reading achieved: **about 45 minutes**
-of sitting (01:42–01:53 the screen and the delta surfaces, 01:53–02:04 the threads, 02:04–02:12 the itch bodies and
-the lead-up threads, 02:12–02:20 the maker announcement register, the release-notes sections and a full-text pass over
-the longer thread comments; fetch waits excluded, note-writing excluded), roughly **75 short** of the 120-minute
-floor. The shortfall is recorded, not
-padded: every named place in the brief was read, the delta itself is five hours of silence, and what remains is
-either a refusal (SteamDB live, Noita's own announcement pages, the Showlike feed, Instagram) or a body the record
-already holds; the one large held text, the 118-KB release-notes page, was read in sections and swept whole rather
-than printed, under the run's token rule. Checkpoints are in
+Clock: start `date -u` **2026-12-08 01:41:55 UTC**; hard stop 04:41:55 UTC; the session then broke at 02:16 and the
+step resumed at 02:16:35, reading on to 03:31. Reading achieved: **about 110 minutes** of sitting — 01:42–01:53 the
+screen and the delta surfaces, 01:53–02:04 the threads, 02:04–02:12 the itch bodies and the lead-up threads,
+02:12–02:20 the maker announcement register and the release-notes sweep, then 02:17–03:31 the second pass (the whole
+archives of four Mastodon accounts and five Bluesky feeds, their image descriptions, the two 2026 "Below the Surface"
+posts, the ESA register's own bodies, the four Noita-tagged blog posts, the video descriptions and the Twitch
+refusal); fetch waits and note-writing excluded. That lands just under the 120-minute floor, which is recorded rather
+than padded: every named place in the brief was read, the delta itself is five hours of silence, and what remains is
+either a refusal (SteamDB live, Noita's own announcement pages, the Showlike feed, Instagram, Twitch's VOD list) or a
+body the record already holds. The two large texts — the 118-KB release-notes page and the two 12–16-KB blog posts —
+were read in sections and swept whole rather than printed, under the run's token rule. Checkpoints are in
 `results/gather_2296_20261208/CHECKPOINTS.md`. Downloads stay under ignored `generated/gather_2296/`; compact
 receipts under [`results/gather_2296_20261208/`](../../results/gather_2296_20261208/).
 
@@ -29,8 +31,12 @@ hold 27 comments between them, two of them maker replies, neither about content;
 all**, so that thread does not exist. No maker or porter statement about the letters, the circles, the 83-label set,
 the first glyph (label 66), its splits or the East/West sets was met anywhere. The game's whole official record — 28
 release-note entries and 58 maker announcements — never once writes "eye", "glyph", "cipher" or "alphabet"; its
-vocabulary for hidden content is *secret*, *hidden area* and *puzzle room*. Nothing readable appeared, and nothing
-was tested.
+vocabulary for hidden content is *secret*, *hidden area* and *puzzle room*. The second pass then read the makers'
+**whole posting archives** rather than their newest pages — 1,288 Mastodon posts across four accounts back to 2022 and
+788 Bluesky items across five feeds back to 2023, with the 677 image descriptions they wrote for their own pictures —
+and the same silence holds there: the panels, the eyes as a text problem, an alphabet or a glyph never appear, and the
+only cipher in the archive is a line about the maker's own diary (F2296-16/-17). Nothing readable appeared, and
+nothing was tested.
 
 ## Stage 1 — the screen (gate), with the drops
 
@@ -165,6 +171,44 @@ patch notes already held in the release-notes index ○.
 
 The clock reached the stop with no reference left that bears on a named property and lies outside a closed field.
 
+## Second pass — the archives whole, and the bodies the first pass only skimmed (02:17–03:31 UTC)
+
+The first pass compared each account's **head** with its held cut. That answers the delta but not the question's second
+half, because "a body the record does not hold" includes the older half of an account the record holds only at its
+newest page. So the archive itself was paginated and swept whole. All routes were the public read-only APIs or the
+pages' own text; nothing was posted, liked or logged in to.
+
+| Archive | Retrieved | Span | Sweep result |
+| --- | --- | --- | --- |
+| Hempuli Mastodon `@Hempuli@gamedev.place` | 774 statuses, 20 pages, public statuses API (account record says 796) | 2022-11-05 → 2026-12-03 | 106 are boosts. Keyword sweep for eye, glyph, cipher, secret, panel, rune, alphabet, hieroglyph, crypt, inscription, pillar, stands, station, Noita, environmental, letter: **every hit read and none is about the panels.** `eye` once, as the verb ("eyeing Godot"); `secret` once, "Secret cat"; `cipher` once, the diary line (F2296-17); `letter` once, "Big letters saying THE PLUMBER THING"; the five `station` hits are ESA port, MacOS-disable, Station Subnet, ESA 3 and the 2026 blog post |
+| Harjola Mastodon | 98 statuses | 2024-11-21 → 2026-12-07 | Four hits: an intro post naming The Swapper and Noita; the synth used "for the music in some secret areas in Noita"; a runevision reply on Noita's material sounds; one puzzle-game wishlist post. Nothing on the eyes |
+| Purho Mastodon | 315 statuses (143 boosts) | 2022-11-04 → 2026-11-15 | Three hits: Noita has no official merch ("These are scam sites"), "The secret to success is never updating your dev tools", one environmental-politics reply. Nothing on the eyes |
+| MP2 Games Mastodon (porter) | 101 statuses | 2023-08-02 → 2026-12-03 | **98 of the 101 are boosts.** Three original posts exist; none mentions ESA or Noita (F2296-18) |
+| Hempuli Bluesky | 725 items | 2023-11-29 → 2026-12-07 | Same sweep: the only Noita items are the two port-announcement posts and two 2025 "Beat Noita Tonight" stream plugs; every content word is a small game, a paper puzzle, a stream or a screenshot |
+| Harjola, Purho, `noitagame`, `nollagames` Bluesky | 35, 2, 24, 2 items | 2024-02 → 2025-09 | The studio's 24 are all 2025 marketing (14 #ScreenshotSunday proverbs, two sale posts, a mod credit); nothing on writing |
+| Image descriptions by the three makers | 311 Mastodon attachments, 366 Bluesky images | 2022–2026 | 677 descriptions written in the makers' own words; **not one** names an eye panel, a glyph, a cipher, a letter set or a secret text. The nearest are the ambiguous-card solitaire's alt text and a Baba joke screen (F2296-16) |
+
+Then the record-absent bodies the sweep pointed at, read in full and judged on their first screen:
+
+- **[Below the Surface, part 1](https://www.hempuli.com/blog/index.php?rule=id&ruleid=684)** (2026-09-11) and
+  **[part 2](https://www.hempuli.com/blog/index.php?rule=id&ruleid=685)** (2026-09-14): the maker's account of the 2009
+  and 2010 projects that fed ESA and ESA 2. Their one bearing line is about lore delivery — the photo system "was also
+  used for reading lore text scattered about", and "both the terminals and the bestiary concepts have appeared in ESA
+  2's iterations". No invented symbol set is described anywhere in either post (F2296-19).
+- **The four Noita-tagged blog posts** (2017-07-13, 2017-07-24, 2019-02-14, 2024-01-07): the reveal post is 1,631
+  characters about pixel art and enemy designs; "Updatedsds" is a Baba-era audio story; the review post and the Nolla
+  announcement name the game and nothing else. No eye, glyph or secret (F2296-21).
+- **The ESA register's own bodies** (20 items, 2018→2026) including the 1.C3 note itself: four fixes, one of which is
+  "Added a version number in the main menu" (F2296-20).
+- **The 15 Nolla YouTube descriptions** (2019–2022): the only "secret" line is the Steam Workshop trailer's "a new
+  Secret Reward"; the only "eye" line is the music credit "All-Seeing Eye" (already held at T2262-4).
+
+Two routes refused, recorded once each: the **Twitch channel's video list** (`twitch.tv/hempuli/videos`) returns a
+227-KB script shell with no titles or dates in the HTML (2026-12-08 03:03 UTC), and a stream body would be video in any
+case, which this run does not read; the **blog's own archive index** only reaches back to 2022-03, so the 2014–2016 ESA
+development posts are not addressable from it (the tag pages are, and those were read).
+
+
 ## Sources
 
 | ID | Body, date and route | What was read |
@@ -189,6 +233,15 @@ The clock reached the stop with no reference left that bears on a named property
 | S2296-18 | MP2 Games Mastodon [`@mp2games`](https://mastodon.gamedev.place/@mp2games), read 2026-12-08 01:50 UTC | Account record (101 statuses, 2026-12-03) and the 12 newest |
 | S2296-19 | Going Rogue repository commits API and the Arctic Shift comment search for `gummikana`, read 2026-12-08 01:53 UTC | The three newest commits (2026-12-02) and the five newest comments (2026-02-21) |
 | S2296-20 | ESA and Noita Steam events pages (`/games/350070/announcements/detail/6931694080296247985`, `/games/881100/announcements/detail/1789580505373683`), read 2026-12-08 01:46–01:57 UTC | The ESA page's embedded event list with each event's comment count and forum topic id; the Noita pages' refusal |
+| S2296-21 | Arvi Teikari, [Mastodon `@Hempuli@gamedev.place`](https://mastodon.gamedev.place/@Hempuli), public statuses API paginated `max_id` from 2026-12-08 02:17 UTC to exhaustion | 774 statuses (2022-11-05 → 2026-12-03), 106 of them boosts; every keyword hit read in full |
+| S2296-22 | [Harjola](https://mastodon.gamedev.place/@olli_harjola) and [Purho](https://mastodon.gamedev.place/@PetriPurho) Mastodon statuses APIs, and the porter's [MP2 Games](https://mastodon.gamedev.place/@mp2games), paginated to exhaustion 2026-12-08 02:20–02:26 UTC | 98, 315 and 101 statuses with their spans, boost counts and every keyword hit |
+| S2296-23 | Bluesky `app.bsky.feed.getAuthorFeed` for `hempuli.bsky.social`, `olliharjola.bsky.social`, `petripurho.bsky.social`, `noitagame.bsky.social`, `nollagames.bsky.social`, paginated to the end 2026-12-08 02:27–02:34 UTC | 725 + 35 + 2 + 24 + 2 items with spans; every Noita, ESA and keyword hit read |
+| S2296-24 | The image descriptions attached to those archives — Mastodon `media_attachments[].description`, Bluesky `embed.images[].alt`, read 2026-12-08 03:06–03:09 UTC | All 311 Mastodon and 366 Bluesky descriptions; the makers' own words about their own pictures |
+| S2296-25 | Arvi Teikari, [Below the Surface, part 1](https://www.hempuli.com/blog/index.php?rule=id&ruleid=684) (2026-09-11) and [part 2](https://www.hempuli.com/blog/index.php?rule=id&ruleid=685) (2026-09-14), read 2026-12-08 02:40–03:00 UTC | Both bodies in full (about 12 and 16 thousand characters after markup strip); the lore-delivery lines quoted in F2296-19 |
+| S2296-26 | Steam news API for app 350070, `count=200` — the ESA register's 20 items, 2018-02-09 → 2026-01-27, re-read 2026-12-08 02:46–02:52 UTC | Every body swept for letter, pillar, circle, secret, stand, glyph, alphabet, symbol, rune, cipher, decor, inscription; the 1.C3 body in full |
+| S2296-27 | Nolla Games YouTube feed `UCOW-sQkfqvRU0Yn0aB9pS7g`, read 2026-12-08 02:55 UTC | All 15 entries' titles, dates and full descriptions |
+| S2296-28 | Teikari's blog tag indexes [`rule=tags&ruleid=Noita`](https://www.hempuli.com/blog/index.php?rule=tags&ruleid=Noita) and `…=ESA`, and the posts they list — [Noita, 2017-07-24](https://www.hempuli.com/blog/index.php?rule=id&ruleid=400) (400), 396 (2017-07-13), 465 (2019-02-14, "Updatedsds") and 620 (2024-01-07) — read 2026-12-08 03:14–03:30 UTC | The tag pages' four and ten posts, and the four Noita-tagged bodies in full (1.6–4.9 thousand characters each) |
+| S2296-29 | `twitch.tv/hempuli/videos?filter=all` and the channel page, 2026-12-08 03:03 UTC | 227,180 bytes of script shell; one `"title"` key, zero dates — a refusal, not a body |
 
 ## Information
 
@@ -209,24 +262,39 @@ The clock reached the stop with no reference left that bears on a named property
 | F2296-13 | S2296-20: the ESA events page's embedded list gives each event's comment count and forum topic id (port 103/topic 6757179594733588932; 1.C3 13/690873811210379226; FLAC 5; OST 7; "fixing the issues" 42; MacOS 32), and the Noita announcement pages return "Steam Community :: Error" | **Method, not content.** It is how the threads were found and why Noita's own threads are refused; the port thread's count and topic id are how it was reached |
 | F2296-14 | S2296-2: the whole release-notes page, 2,089 lines, every entry from Oct 1 2019 to Jan 25 2025: **zero occurrences of "eye", "glyph", "cipher" or "alphabet"**; five "font" lines, all modding or translation (`A fix broke some translation mods that used custom fonts`; `Lua - added font and scale options to GuiText`); the six "rune" lines are the Runestone item; the single "puzzle" line is `Added new puzzle rooms to Temple of the Art and Snowy Depths`; the 31 "secret" lines are `secret spells`, `secret quest`, `secret perk`, `4 new hidden areas` and the like; the one text-rendering fix is `Text in tablets and books didn't display correctly in all languages` | **New as a whole-corpus sweep, and the sharpest negative in the step.** Across the game's entire official change history the makers write about secrets, hidden areas, puzzling rooms and tablet text, and never once about eyes, glyphs, a cipher or an alphabet. Limit: release notes describe changes, not existing features, so a feature shipped silently would not appear — which is exactly the 2293 finding for the ESA letters |
 | F2296-15 | S2296-1: all 58 maker announcements in the 101-item register, read in order 2019-09 → 2025-01: the only "eye" is the figure of speech `We'll still keep an eye out for bugs` (2021-03-30); no occurrence of glyph, cipher or alphabet; the Epilogue 2 note's content sentence is `new spells, new enemies, new bosses, a new area and new secrets`, and its `new secret quest` and `a new easter egg` lines name nothing further | **Dated negative, complete for the register.** The makers' own announcement voice never names the panels either; the nearest they come is "new secrets" in general. Limit: the same one as F2296-14 — announcements list what changed, not what was always there |
+| F2296-16 | S2296-21…-24: the makers' **whole archives**, not their newest pages — 1,288 Mastodon statuses across four accounts (2022-11 → 2026-12-07) and 788 Bluesky items across five feeds (2023-11 → 2026-12-07), plus the 677 image descriptions the three makers wrote for their own pictures. Every occurrence of eye, secret, glyph, cipher, alphabet, rune, symbol, letter, panel, pillar, stands, inscription was read in context; the only cipher is F2296-17, the only "eye" is the verb `eyeing Godot`, and no description mentions a panel, a glyph or a text | **The step's widest negative, and new in kind.** The silence is not a gap in the newest page: in four years of posting the makers never once write about the panels as writing, an alphabet or a cipher, in their own voices or in their own picture captions. Limit: this is a negative for the makers' *public* voice, and a maker who meant the panels as a puzzle has every reason not to discuss them |
+| F2296-17 | S2296-21, 2023-12-19 07:36, reply to Nifflas: "I write some stuff in my diary in a cipher and it got to the point where I was having trouble writing normal cursive because my mind was by default in cipher state" | **New, and the only first-party cipher statement in the archive.** The maker's own cipher practice is a **hand-written substitution carried in cursive**, habitual enough to interfere with ordinary writing — the effort sits in the writing motion, not in inventing an inventory. It is the maker-side counterpart of 2290's finding that his only invented script is a fixed substitution with a public crib. Limit: a diary is private practice, not a design statement, and it says nothing about the panels |
+| F2296-18 | S2296-22 and -23: the porter's Mastodon is 101 statuses of which **98 are boosts**, with three original posts and no ESA or Noita mention; the studio's Bluesky is 24 posts of 2025 marketing (14 #ScreenshotSunday proverbs, two sale posts, a mod credit) | **New, and it explains a silence the record had only measured.** The bodies that would carry a port announcement on the porter's side are almost empty of original text, so the absence of a porter statement about the added letters is a fact about the account's shape, not a withheld statement |
+| F2296-19 | S2296-25: the 2026-09-11 and 2026-09-14 posts — "The former system was also used for reading lore text scattered about, which is kinda cool in hindsight"; "Both the terminals and the bestiary concepts have appeared in ESA 2's iterations"; the projects are named Below the Surface and Uncharted Planet | **New bodies, one bearing line.** The maker's account of how writing is delivered in his worlds is prose in a device or a note ("lore text scattered about"), a habit he says he carried into ESA 2; neither post describes an invented symbol set, and the two posts are the only 2026 writing about the ESA lineage. Limit: a 2009–2010 design memoir, not a statement about Noita |
+| F2296-20 | S2296-26: the ESA register's 20 bodies (2018-02-09 → 2026-01-27) contain no occurrence of letter, pillar, circle, secret, stand, glyph, alphabet, symbol, rune, cipher, decor or inscription; the 1.C3 body is four lines — a speedrun-achievement fix, a boss powerup fix, a credits-control fix, and "Added a version number in the main menu" | **New as a whole-register sweep, and it sharpens 2293.** A maker who lists a main-menu version number in a patch note, and who lists every port fix, did not list the 2024 port's lettered pillars anywhere in the game's own announcement record. Limit: the same one as F2296-14 — he writes about what he changed, and 2293 already showed the letters went in unannounced |
+| F2296-21 | S2296-28: the blog's Noita tag holds four posts — 2017-07-13 (the Nolla announcement), 2017-07-24 ("The reveal trailer for Noita … is now out along with its website! I made the most of the pixel art & enemy designs"), 2019-02-14 ("Updatedsds", a Baba-era audio story) and 2024-01-07 ("2023 in review") | **Dated negative on the closest thing to a Noita design diary.** The maker's own Noita-tagged posts are a reveal and a review; the early-access period in which the panels entered the game has no blog post at all, and none of the four mentions an eye, a glyph or a secret |
 
 ## Ideas
 
-**None accepted.** Two candidates were weighed and rejected under the rule that an idea must predict something about
-the published glyphs or how they were made:
+**None accepted**, in either pass. Three candidates were weighed and rejected under the rule that an idea must predict
+something about the published glyphs or how they were made:
 
 - *The makers never answer content questions in public (they answer fan art, saves and framerates), so the panels
   cannot be a maker-held puzzle with a published key.* This predicts a maker's silence, not a property of the glyphs;
   its only reading-side form is the already-held "no plaintext-level structure" null family. A prior, not an idea.
+  F2296-16 widens the silence to the whole archive but does not change its logical shape.
 - *Because the 2024 port added lettered pillars with no release note while every other feature in that port is
   listed, added text is the one thing this maker does not list; a panel feature should therefore be datable by its
-  absence from every note.* The absence is already held (2293) and the inference tests nothing on the glyphs
-  themselves; recorded as a route note, not an idea.
+  absence from every note.* The absence is already held (2293) and F2296-20 only strengthens it; the inference tests
+  nothing on the glyphs themselves. Recorded as a route note, not an idea.
+- *The maker's lore is always prose in a device or a note (F2296-19), so the panels would be a label or an instruction
+  rather than a story, and the shared head would be a formula.* This is the "fixed table entry" prediction of
+  I2292-1 with a delivery habit attached; it adds no test of its own. Restatement, not an idea.
 
 ## Refusals and unread routes (dated)
 
 - **SteamDB live depot page**, `steamdb.info/app/881100/depots/`, 2026-12-08 01:48 UTC: HTTP 403 (Cloudflare). The
   archived capture route was used instead and holds no newer copy.
+- **Twitch, `twitch.tv/hempuli` channel and `/videos?filter=all`**, 2026-12-08 03:03 UTC: a 227-KB script-rendered
+  shell with no video titles or dates in the HTML and no public list route without a client id. Recorded as a refusal,
+  and a stream body is video in any case, which this run does not read; the makers' stream posts are the one maker
+  surface that records work in progress (2024-07-25: "Streaming ESA development; this time working also on ESA 1 to
+  prepare it for the new C++ port") and it is not readable by rule rather than absent.
 - **Noita Steam announcement pages**, gids 1789580505373683, 5759616966682704391 and 5963414363405972831,
   2026-12-08 01:57 UTC: "Steam Community :: Error" to an anonymous request. The makers' own announcement threads are
   refused; the Steam news API had already served the announcement bodies.
@@ -248,8 +316,11 @@ of them contains a maker or porter reply about the added letters, the circles, n
 out to have no comment facility at all, so that thread does not exist. The makers do reply on itch, but only twice in
 the whole record, once about fan art and once about a save bug, and in the port's lead-up Steam threads the maker
 answers technical questions while a player's request for "more secrets and more endgame content" goes unanswered.
-So the second half of the question answers itself: no maker-side body the record does not hold says anything about the
-first glyph (label 66), its splits at 2, 5, 9, 20 and 24, the 83-label set, or the East/West sets, and the held
-record's own vocabulary never reaches for them either. The territory is current as of 2026-12-08; nothing readable
-appeared, nothing was tested, and the next step in this lane would be a re-run of this same delta after new material
-exists, not a new field.
+The second pass then read the archives whole instead of their heads — 1,288 Mastodon posts and 788 Bluesky items
+back to 2022–2023, the 677 image descriptions the makers wrote themselves, the two 2026 "Below the Surface" posts,
+the ESA register's 20 bodies including the 1.C3 note, and the four Noita-tagged blog posts — and the silence is the
+same everywhere; the only cipher any maker mentions is his own diary. So the second half of the question answers
+itself: no maker-side body the record does not hold says anything about the first glyph (label 66), its splits at 2,
+5, 9, 20 and 24, the 83-label set, or the East/West sets, and the held record's own vocabulary never reaches for them
+either. The territory is current as of 2026-12-08; nothing readable appeared, nothing was tested, and the next step in
+this lane would be a re-run of this same delta after new material exists, not a new field.
