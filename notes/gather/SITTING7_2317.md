@@ -28,8 +28,9 @@ Start 2026-12-08 15:08:43 UTC; start commit `c35de941d86b0f26a820b1f5d88c3dac58e
 
 ## Stage 1 — the six, carried unchanged
 
-`proposed_tests.tsv` rows T1, T2, T3, T4, T5, T6, copied verbatim; the receipts follow the rows where a
-row disagrees with its own section in `UNSETTLED_2313.md` and record the disagreement (Stage 2).
+`proposed_tests.tsv` rows T1, T2, T3, T4, T5, T6, copied verbatim; each was also read against its own
+T-section in `UNSETTLED_2313.md` and none disagrees on statistic, inputs, control, pass/fail or cost
+(Stage 2), while every row-versus-file disagreement is recorded and left unrepaired.
 
 | test | entry | statistic (verbatim) | inputs (verbatim) | matched control (verbatim) | pass settles / fail settles (verbatim) | cost (verbatim) | cost owner (verbatim) |
 |---|---|---|---|---|---|---|---|
@@ -75,9 +76,11 @@ quote-only, T6 blocked in one of its two statistics.
   straddle pass (T12, "under an hour", cut positions permuted as the null). Its three inputs are
   held, but two of them are **not where the row says**: `messages.json` carries no cut field and no seam
   field (`grep -c cut` = 0), so the cuts are read at `results/rowlayout_1824_20261126/STAGE1.json`
-  key `message_cutoffs` (also quoted verbatim at M6) and the seams at `LAYOUT.json` key `body_seams`
+  key `message_cutoffs` (east1 records 0, the no-fork value; the five fork positions 2, 5, 9, 20, 24 sit at
+  the other eight bodies; also quoted verbatim at M6) and the seams at `LAYOUT.json` key `body_seams`
   (nine occurrences, one per message). The 72 endpoints are held as data in `BOUNDARIES.json`
-  `copy[].bounds[]` — 72 [body, position, distance] rows over the 18 windows — while FACT98 prints only
+  `copy[].bounds[]` — 72 [message, body_cut, distance_to_pair_seam] rows over the 18 windows, the three
+  element names taken from the file's own `copy_columns` — while FACT98 prints only
   the count and the p-values, so control (d) is not engaged.
 - **T6 is blocked in its margin statistic.** `messages.json` has no margin field and states its own
   convention as "row/col zero-based; x2=2*col+(row%2), relative geometry only". The grid is
@@ -86,7 +89,7 @@ quote-only, T6 blocked in one of its two statistics.
   forbids and which is the same read docket 15 needs. The entropy half is held (cells, row ends and
   row order are all in the file) and can run alone, reported as half a test.
 
-**Row-versus-section disagreements, followed as receipts, recorded and not repaired.** (1) T5's input
+**Row-versus-section check, then row-versus-file disagreements, followed as receipts, recorded and not repaired.** No test row disagrees with its own T-section in `UNSETTLED_2313.md` on statistic, inputs, control, pass/fail or cost: the six rows and the six sections read the same. Where a row disagrees with the file it names: (1) T5's input
 cell names `messages.json` for cuts and seams; the file holds neither. (2) T6's input cell names margins
 inside `messages.json`; no such field exists. (3) T2's overlap cell spells I2292-1a, while
 `GATHER_2292.md` holds I2292-1; the ranking's spelling and the row's parent are both recorded. (4) T1's
@@ -158,18 +161,20 @@ argument inherits the selection artefact.
 
 ## Stage 5 — pins
 
-`pins.tsv` records all 27 committed paths this sheet relies on, each with its blob at the start commit
+`pins.tsv` records all 28 committed paths this sheet relies on, each with its blob at the start commit
 taken by `git rev-parse <start>:<path>`: the two data files, `PERCENTILES.csv`, the three rowlayout
 receipts, `notes/EYE_FACTS.md`, the eight gather files (`GATHER_2291`, `GATHER_2205`, `GATHER_2245`,
-`GATHER_2226`, `SYNTHESIS_opening`, `GATHER_2292`, `GATHER_2298`, `GATHER_2289`), and the twelve process
-files (2313's three receipts and its note, `docket.tsv`, `SITTING_PACK_2314.md`, 2314's three receipts,
-and 2311's three receipts). No pin
-failed; every path resolved, so no Stage 2 held row is wrong on that ground. `MATERIALS_FREEZE_2316` and
+`GATHER_2226`, `SYNTHESIS_opening`, `GATHER_2292`, `GATHER_2298`, `GATHER_2289`), and the thirteen
+process files (2313's three receipts and its note, `docket.tsv`, `SITTING_PACK_2314.md`, 2314's three
+receipts, 2311's three receipts, and 2304's `source_rows.tsv` for the census quote row). No pin
+failed; every path resolved, so no Stage 2 held row is wrong on that ground. On a second pass the
+`BOUNDARIES.json` element names were taken from the file's own `copy_columns` and `message_cutoffs`'
+east1 0 was marked no-fork; both corrections are in the receipts. `MATERIALS_FREEZE_2316` and
 lane 1's 2315 work were not read or cited; they are named by step number only.
 
 ## Stage 6 — audit
 
-`audit.tsv` lists fifteen checks. All pass or are recorded as required: six tests once; controls (a),
+`audit.tsv` lists sixteen checks. All pass or are recorded as required: six tests once; controls (a),
 (b), (c) and (d) each satisfied; every path present at the start commit and every pin matching; every
 quoted cell grepping at its own row (the two near-duplicate cases are explained — the narrowed 4,320
 phrase and the eye value that appears on both glyph_flatness control rows); no statistic computed; no
