@@ -74,6 +74,31 @@ column; the 40 ids are the docket's 40 ids once each in both tables; every readi
 equals `passes.tsv`; every referenced path exists; every quoted F/S/I/M row id greps in `notes/`;
 statuses are 30 held, 7 held as a quote only, 3 needs the eyes or an image.
 
+A third session (12:21–12:31 UTC) re-ran the whole check set independently and again recovered the
+same numbers, so **no status or count changed**:
+
+- 40/40 docket ids, 40/40 verbatim `inputs` strings, 40/40 docket statuses, 21/21 sitting assignments
+  equal to `passes.tsv`; status totals 30/7/3 (held / quote-only / image); every path segment in
+  `held_at` exists, including both Kalevala files.
+- All 17 distinct `F…/S…/I…` row ids named in `held_at` or `row_id` grep somewhere under `notes/`
+  (F2240-29, F2242-14, F2245-11, F2247-26, F2248-3, F2251-19, F2251-20, F2288-25, F2288-33,
+  F2288-34, F2294-8, F2298-34, F2229-17, I2258-1, I2298-6, S2247-14, S2288-37), each in its own
+  gather note.
+- Both controls re-read: `GATHER_2294.md` F2294-8 and I2294-2 carry "`5, 49` at positions 2–3 of the
+  six shared openings" verbatim; `GAPS.csv` carries the `body,gap,count,exposure,…` rows at 401 lines
+  with body 0 gap 2 present; EYE_FACTS fact 28 (lines 179–245) prints bands 14/70/119/191 and "First
+  returns through / 3/8/20/40 are14/82/182/320", and fact 38 prints raw 5/9/26 with deduplicated
+  5/9/24 (the `G2/G3/G4=5/9/24` string also occurs at line 167).
+- The two record facts hold: `fixsize_2041` STAGE0.json has an 18-entry `windows` list and
+  `unique_pairs=246`; `windowimply_2013` STAGE0.json has `unique_aligned_pairs=246` and 30
+  `extra_removals`. `data/derived/trigrams.csv` has 1,036 rows over 9 messages (99, 103, 118, 102,
+  137, 124, 119, 120, 114), which drop one leading symbol each to 1,027.
+- Sitting sums re-add: 6+5+6+1+2+1 = 21 tests, 15 held + 4 short + 2 blocked (one of the two blocked
+  is the image-blocked `I2274-20` in S5, the other `I2288-7` in S3); every row's three counts equal
+  its `tests_total`.
+- `notes/pending/step2307_IDEAS_ROWS.md` is absent from the tree, so the lane duty is already
+  satisfied; nothing was deleted and no other pending file was touched.
+
 ## The short and blocked inputs, with their rows
 
 | row | id | input | where the record stops | cheapest named way |
