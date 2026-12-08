@@ -5,9 +5,11 @@ digit was opened, no chart or order was measured, and nothing was fitted to the
 eyes. Timings by `date -u`: step began **2026-12-08 17:04 UTC** (orchestrator
 clock); first session 17:05:09 → 17:20; this continuation session started
 **17:23:11**, re-fetched the bodies at 17:24:50, re-read the two Lymm wiki pages
-at **17:39**, and closed at **17:48** — 44 minutes of step wall clock, inside the
-two-hour limit. Reading stopped there because no body left in the task's
-allowlist carries either menu (see the continuation section).
+at **17:39**, and closed at **17:48**; a third session opened **17:50:31** and
+closed at **18:06** without fetching any body. Step wall clock **62 minutes**,
+inside the two-hour limit. Reading stopped because no body left in the task's
+allowlist carries either menu (see the continuation sections), and the lane's
+next delta sweep is not due until 2026-12-11 06:58 UTC.
 
 ## Answer (five lines)
 
@@ -137,12 +139,21 @@ Toboter's script (`if len(s)<=83`) all appear in the cached bodies, allowing the
 declared bold-markup stripping. No misquote was found beyond the "+2" defect
 above.
 
-**One gap the table leaves.** The Korean §4 table prints six traversals with
-adjacent-double counts 0, 6, 5, 0, 0, 0 (standard first). The record's M34 says
-"three orders keep the zero", citing PR2291-A. The record does not say whether
-PR2291-A's six orders are the same six as the Korean table's, so this is a gap,
-not a contradiction: any sitter using "how many orders keep the zero" as a
-discriminator should first establish that the two six-row sets coincide.
+**The six-row gap, closed from the record alone (continuation 2).** The Korean §4
+table prints six traversals with adjacent-double counts 0, 6, 5, 0, 0, 0
+(standard first). M34 says "three orders keep the zero", citing PR2291-A, and the
+first session could not tell whether PR2291-A's six orders were the Korean
+table's six. They are: PR2291-A is the record's id for the prose paragraph at
+`GATHER_2291.md:707`, which restates that table row for row — "the standard
+order gives **0 adjacent doubles and 13 strong isomorphs**, while swapping the
+triangle orientations gives 6 and 3, separating down- from up-triangles gives 5
+and 0, reading each row pair right-to-left gives 0 and 1, reversing row-pair
+order gives 0 and 1, and boustrophedon gives 0 and 0" — and the cached Korean
+body's §4 cells read 표준 0/13, 그룹마다 ▽△ 6/3, ▽ 전부 → △ 전부 5/0,
+오른쪽→왼쪽 0/1, 순서 거꾸로 0/1, 지그재그 0/0. Same six traversals, same order,
+same two columns. So M34 and the Korean table are one source, not two, and a
+sitter may cite either. This is a reconciliation of two held rows, not a new
+fact, and it required no body fetch and no digit read.
 
 ## Stage 4 — menus written only where printed
 
@@ -180,7 +191,8 @@ discriminator should first establish that the two six-row sets coincide.
 
 ## Stage 6 — audit
 
-`audit.tsv` records twenty checks, all passing: 25/25 phrases on their own
+`audit.tsv` records twenty-one checks (eighteen from the first two sessions,
+three from session 3), all passing: 25/25 phrases on their own
 lines; 9/9 transcript rows verbatim after the one correction; all links present;
 the four fixed controls (a)-(d) re-verified; no count, range, frequency or gap
 evaluated; no digit build; no arithmetic at 83, 1,027, the window lengths or the
@@ -217,11 +229,40 @@ list.
   plaintext sought. Nothing readable appeared. No RECOVERY-gate or Tier-2 credit
   is claimed.
 
+## The third session: why it fetched nothing, and what it closed
+
+The continuation instruction was to keep reading new sources until 110 minutes
+had passed. That was blocked twice over, and both blocks are external to this
+step: (i) stage 3's allowlist names four bodies and says "no other body"; all
+four are read, as are the two wiki pages the record holds, so no allowlisted
+place remains; (ii) `~/eyeloop/RESEARCH_STATE.md` (17:38 UTC) records "every
+territory is read out and no outside corner remains on a named property", with
+lane 3's delta sweep "not before 2026-12-11 06:58 UTC" — a sweep today would
+break the 72-hour cadence the gathering mode sets. No new body was fetched; the
+network log for the whole step stays at six URLs.
+
+The session spent its time on the record instead and produced two changes:
+
+1. **The six-row gap is closed** (Stage 3 above): PR2291-A and the Korean §4
+   table are one six-row source, matched cell for cell, so M34's "three orders
+   keep the zero" is not a second, unnamed experiment.
+2. **One audit row was wrong and is corrected.** The continuation-1 audit row
+   "delete of fetched bodies" claimed the cached bodies were deleted; they are
+   kept (seven files, about 222 KB) exactly as the note and `RECEIPTS.sha256`
+   say. Keeping them is what lets the verbatim check be re-run, so the row is
+   now recorded as `kept`, with the reason.
+
+Neither change is a new source, a new fact about the eyes, or an idea: the
+step's count stands at **0 new sources, 1 information item** (the triangle index
+arithmetic from continuation 1) and **0 ideas**. No menu row was added; both
+statuses are unchanged from Stage 5, and the lane-2 docket line gains only the
+six-row coincidence.
+
 ## Receipts
 
 Paths under `results/gather_2321_20261208/`: `held_rows.tsv` (25 rows),
-`verdicts.tsv` (2), `transcripts.tsv` (9), `status.tsv` (3), `audit.tsv` (20),
-`verify_2321.tsv` (33 check rows), `charts4320_spec.md`; SHA-256 in
+`verdicts.tsv` (2), `transcripts.tsv` (9), `status.tsv` (4), `audit.tsv` (21),
+`verify_2321.tsv` (34 check rows), `charts4320_spec.md`; SHA-256 in
 `RECEIPTS.sha256` at close. Checker: `scripts/gather_2321_verify.py`.
 
 The six fetched bodies are **kept** under ignored `generated/gather2321/`
@@ -235,5 +276,8 @@ report the transcript stage as `NO-BODY-CACHE`.
 
 The mandated `notes/pending/step2321_IDEAS_ROWS.md` was written by the first
 session (no Tier 1 rows; two-sentence summary) and cleared upstream by step
-2320's fold while this continuation ran, so it is not in this commit. No other
-pending file was touched.
+2320's fold while this continuation ran; its fold receipt is
+`results/gather_2320_20261208/continuation5/pending_2321.tsv`, which records
+"0 rows, nothing folded". Session 3 re-checked that nothing had changed and
+left the file cleared: it adds no rows, no items and no ideas, so re-creating a
+pending file would be noise. No other pending file was touched.
