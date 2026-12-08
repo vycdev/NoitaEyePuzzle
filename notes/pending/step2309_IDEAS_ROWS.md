@@ -19,15 +19,19 @@ and to fix I2230-2's pointer, because only the planner rules on a strike.
 
 Grep record (`grep -i` over `notes/IDEAS.md` before writing each row):
 
-- I2309-1: `identity pair` appears once, at line 41135, as a supplied-key round-trip control
-  (1,104 identity pairs), not as a census of the 246; `equal-label` appears in the lag/gap rows
-  (I2237-1, line 2372) and in the 661 repeat-map definition (line 17428, "No opening/equal-label
+- I2309-1: `identity pair` appears once, in row `1262b` ("The return instrument and exact law
+  implementation agree"), as a supplied-key round-trip control ("1,104 identity pairs"), not as a
+  census of the 246; `equal-label` appears in `I2237-1` ("count equal-label pairs at lags 1–20
+  outside the recorded copy cells") and in the `661-definition` row ("No opening/equal-label
   edges"), neither of which counts equal labels inside the 246 copy ties. The nearest measurement
-  is fact 43's 13/288 literal agreements, but those are over all 36 pairs' H8 post-divergence
-  windows, not over the 246 copy alignments. No duplicate found.
-- I2309-2: `connected component` appears at line 8463 (the 81-glyph arrow-union component under
-  SHAREDNAME) and line 41150 (RETCOPY whole-event copy-map components), and `component count` has
-  no hit. Neither is the 246-pair relabelling graph. No duplicate found.
+  is fact 43's "13/288" H8 interior agreements, but those are over the 36-pair H8 post-divergence
+  windows, not over the 246 copy alignments. No duplicate found. (Cites by id and phrase, not by
+  line number: `notes/IDEAS.md` grows under other lanes, and the first session's line numbers had
+  already drifted.)
+- I2309-2: `connected component` appears in `1741-G3` ("The 81-glyph connected component exceeds
+  the maximum orbit of 25") and in row `1263` ("RETCOPY: whole-event copy-map connected
+  components"), and `component count` has no hit. Neither is the 246-pair relabelling graph. No
+  duplicate found.
 
 ## Recommendation for lane 1 (not an idea row)
 

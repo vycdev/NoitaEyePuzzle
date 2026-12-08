@@ -632,3 +632,51 @@ Nothing readable appeared; nothing was run.
 
 Close `date -u`: **2026-12-08 12:03 UTC** (59 minutes of the two-hour limit; both the specification
 and the repair complete, no reading floor).
+
+## Third session — verification pass (record-only)
+
+This session did not re-open any source already summarised above. It audited the record against
+itself, fixed two internal inconsistencies and added one corroborating quote. Clock in
+`date -u` **2026-12-08 12:06 UTC**.
+
+### Negatives first
+
+- **The four receipts were checked against the note and two disagreed.** `units_2309.tsv` gave arm C
+  the status `BLOCKED_INPUT` and `spec.tsv` gave `main_armC` the cost `BLOCKED_INPUT`, while the
+  continuation had corrected both to **EXPORT_GATED** (the per-body `copy_indices` clock pairs do
+  exist in `STAGE2.json` for seven bodies; the block is a printing step, not a missing file).
+  Both receipts now read `EXPORT_GATED`; no other field changed, and no count was recomputed.
+- **The pending file still cited `notes/IDEAS.md` by line number**, which the lane's standing rule
+  forbids and which the note itself corrected in two places. The four citations
+  (`1262b`, `I2237-1`, `661-definition`, `1741-G3`, `1263`) are now id plus verbatim phrase; the
+  line numbers had already drifted by two lines since the first session wrote them, which is the
+  reason for the rule.
+
+### One new observation
+
+23. **The synthesis states the verdict itself, in its merged-claims table, not only in its limits.**
+M15, verbatim: "A two-class split is a finite algebraic test over the 246 pairs — **but both of its
+test rows are struck** … The question therefore has no accepted test row; it is neither run nor
+answered for the 246 pairs". This is stronger corroboration than the L6 limits line quoted in the
+continuation: it is the same file's own summary claim, already carrying the caveat, so 2306's
+headline "no accepted support left" was about support rows and the synthesis had said so. Two
+neighbouring merged claims carry their own struck-row repairs of the same kind (M14's I2300-4
+struck at 2300, M18's I2255-6 struck at 2255), both already marked in the table and neither
+touched by this step's stage-4 repair, which is confined to the ranked prose and summary item 5.
+
+### Stage 4 check, third pass
+
+`SYNTHESIS_windows_sets.md` was read at its current commit and is unchanged since `3ae7c04ee`; the
+repair sentence still lists the ten drops and the three redirects with their pointers, and summary
+item 5 still reads as done. `ranking.tsv` and `ranking_delta.tsv` remain unedited. Nothing else in
+the synthesis changed.
+
+### Close
+
+Whole-step counts stand: **0 sources, 0 information items, 2 ideas**. Nothing readable appeared;
+nothing was run; no formula evaluated; no Eye input opened, read or hashed; no network; no lane-1
+file edited. The only repository script executed was the mandated artifact-budget gate.
+
+Close `date -u`: **2026-12-08 12:21 UTC** (77 minutes of the two-hour limit; early close permitted
+and taken, since the specification and the repair were already complete and nothing remained that
+was not padding).

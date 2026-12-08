@@ -17,7 +17,7 @@ N3	alignment shuffle: same labels and window geometry, random pairings of the sa
 pilot	K planted + K shuffled; pass: planted SAT >= K-1, chi* recovered up to swap >= K-1, shuffle UNSAT >= predeclared fraction, N2 identical K/K; suggested K=200 and 19/20 but not fixed here	1-3 hours one worker
 main_armA	run once under R1/S1a and R3/S2; seal before reading	seconds of solve; 30-60 minutes to export and verify the 246 label pairs
 main_armB	one S5 check against the sealed arm-A colouring	minutes
-main_armC	does not run while the 336 pair list is unprinted	BLOCKED_INPUT
+main_armC	does not run while the 336 pair list is unprinted; EXPORT_GATED (per-body copy_indices clock pairs exist for seven bodies in STAGE2.json)	export only, no solve
 stopping_rule	stop at first of both arm-A statistics returned, a predeclared per-arm cap, or pilot failure; a cap is UNKNOWN, not a negative; no re-run after seeing the verdict	-
 pass_S1a_SAT	uniform class-swapping inventory exists; necessary only; no values, key, reading or family evidence; unique only if c(G)=1	-
 fail_S1a_UNSAT	no uniform class-swapping inventory on the panel, conditional on genuine 246 copies and R1; refutes the two-class form only	-
