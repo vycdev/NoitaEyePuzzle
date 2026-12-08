@@ -474,3 +474,26 @@ The owner's sitting decision therefore rests on slightly more than frozen bytes:
 on bytes whose every named cell has been shown to resolve inside them, on a
 stream whose row count and hash are pinned, and on one visible gap — sitting 2's
 246-pair table, which still needs an authorised measurement step to build.
+
+## Continuation 6 — close check at the current HEAD, then stop
+
+A seventh session opened at 15:32 UTC (`date -u`), read this note, every receipt
+under `results/gather_2316_20261208/` and the three-commit log, and ran one
+inline check rather than writing another verifier: re-hash all 22 present
+manifest rows at HEAD with `git hash-object`, re-read the stream's rows and
+lengths, and compare its sha256 with `stream_manifest.json`. Results: **22 of 22
+pins equal their `sha_start` blob, 0 differ, 1 row (the photograph pseudo-file)
+correctly absent**; stream **1,027 data rows**, sha256
+`3699d498c38469f597fe7c413b5bc9e7e3a1a36286ef3e1b7fa3892a1891dc58` equal to the
+manifest, and the nine lengths again **98/102/117/101/136/123/118/119/113**.
+No manifest cell, hash, protocol, receipt, stream row or docket cell was touched.
+
+The lane's not-yet-visited list in `~/eyeloop/RESEARCH_STATE.md` is empty in so
+many words ("every territory is read out and no outside corner remains on a
+named property"), lane 2's next delta sweep is not before **2026-12-11 05:30
+UTC**, and the state file says no lane has anything to do until 11 December.
+Every file this step's protocols name is already read and pinned; there is no new
+source in this lane's remit to open, and opening one would break the counts this
+step must report. With the deliverables, the audit and the one docket sentence
+already committed and pushed, the step closes here, inside the 17:00:42
+deadline, as its instructions permit.
