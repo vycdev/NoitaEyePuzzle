@@ -1,11 +1,32 @@
 # The 246-pair replay, proved on invented bodies
 
 Step 2319, 2026-12-08. Tool only: **0 sources, 0 information items, 0 ideas**.
-Start 16:05:38 UTC. This is a build-and-record step: no reading floor, no fit, no
+Start 16:05:38 UTC; a second pass ran 16:24–16:40 UTC in the same step, reading
+the three named files only for their field schemas and adding the checks in
+"Second pass" below. This is a build-and-record step: no reading floor, no fit, no
 Eye file opened, no count taken on any Eye-derived file. The only real inputs
 read are the two frozen receipts named by `results/gather_2316_20261208/pairs_build_spec.md`
 and their printed targets (`unique_pairs` 246, `unique_aligned_pairs` 246), which
 are quoted here exactly as they stand.
+
+## Sources read
+
+Three real files, no others. All three were already named by the task; the schema
+quotes below are what the continuation pass added.
+
+| file | what was taken |
+|---|---|
+| `results/gather_2316_20261208/pairs_build_spec.md` | the four-step recipe: load the 18 windows, apply the 30 removal entries in order and grouping, compare the count twice with 246, stop and report on any mismatch |
+| `results/fixsize_2041_20261128/STAGE0.json` | top-level `windows` (18 entries; keys `window`, `bodies`, `fork`, `width`, `starts`, `clocks_since_fork`, `clock_offset`; first entry `window 1, bodies [0,2], fork 24, width 17, starts [56,68], clocks_since_fork [32,44], clock_offset 12`), `unique_pairs` 246, `status` `STOP_NO_EQUAL_CLOCK_WINDOWS`, `gate_p` `NOT_RUN` |
+| `results/windowimply_2013_20261128/STAGE0.json` | `layout.windows` (18 five-element `[body_a, start_a, body_b, start_b, width]` entries; first `[0,56,2,68,17]`), `extra_removals` (30 entries: 27 `composed chart injectivity` + 3 `same-alignment injectivity`, keys `kind`, `removed_occurrences`, `lost_unique_pairs`, group key `window`, 90 listed occurrences over window ids 6/9/10/11/12/13/14/16/17, 23 declared lost pairs), `original_audit` / `trimmed_audit` / `four_glyph_audit` widths, `unique_aligned_pairs` 246 |
+
+The two receipts' windows agree pairwise, 18/18, on bodies, starts and width, so
+either can supply the geometry; the authorised command takes `windows` from the
+fixsize receipt and `extra_removals` from the windowimply receipt, as the spec
+says. `layout.n` (the alphabet size) and `layout.lengths` (the nine body lengths)
+are receipt fields; neither is used as a program constant. No new source was
+opened in the second pass: this step's own rule is 0 sources, and the only named
+places still missing from the first pass were these field schemas.
 
 ## What the program does
 
@@ -99,6 +120,79 @@ This is arithmetic on the two receipts, not on the eyes; it is recorded under
 any real body was read. The program is **unproven on real data**: no Eye body
 file, derived stream or trigram table was opened, passed to it or counted.
 
+## Second pass: independent arithmetic, the CSV path, and ledger shapes
+
+Replaying the committed runner at the start of this pass returned all fifteen
+rows unchanged and rewrote `controls.tsv`, `receipt_preflight_2319.tsv` and
+`audit.tsv` byte for byte, so the table above is reproducible rather than a
+one-off transcript.
+
+`receipt_arith_2319.py` is a second implementation that does not import the
+program. It rebuilds the spans from the receipts' own numbers and recounts:
+18/18 reconstructed widths equal the four-glyph widths and equal the
+original widths minus 8, 18/18 widen equally on both bodies, the base union is
+269, the 18 windows carry 371 occurrences over those 269 coordinates — 102
+repeated occurrences on **55 distinct coordinates carried by more than one
+window**, one of them by four — 23 declared losses with **0** entries whose
+actual loss differs from the declared one, and 246 survivors, equal to both
+printed targets. (An early draft of this script reported 281 and "12"; that was
+a post-removal per-window total, not the pre-removal overlap. The corrected
+figures are the ones in `receipt_arith_2319.tsv`.)
+
+That overlap is a semantic fork, so it was tested directly. Under *per-window*
+removal (a listed occurrence leaves only its own window, and a coordinate stays
+unique while another window still carries it) the ledger reproduces 246 with no
+mismatches. Under *global* removal (a listed occurrence leaves every window at
+once) the same ledger loses 33 more coordinates, contradicts 13 entries and ends
+at 213. The receipts therefore pin the per-window reading, and the program
+implements it. **Correction, kept rather than overwritten:** the first draft of
+the independent check used global removal and returned 213; the draft was wrong
+about the semantics, not the program, and it is recorded here because the
+difference is the only direct evidence for the reading.
+
+`run_shapes_2319.py` adds seventeen synthetic cases (`controls_extra_2319.tsv`),
+all PASS:
+
+| case | what it proves | expected → observed |
+|---|---|---|
+| D0 | bodies through the CSV loader with the exact flag set of the authorised command | 12 pairs, same coordinates and labels → 12, identical |
+| D1, D2 | a removal entry naming a window the list does not contain, in `given` and in `extend` | exit 2 quoting entry and window → exit 2 |
+| D3 | an entry declaring a loss it does not cause | exit 2, `declared-but-still-unique` quoted → exit 2 |
+| D4 | **limitation:** a self-consistent ledger with two extra removals | exit 0, count 10 → exit 0, count 10 |
+| D5 | a three-component pair | exit 2 → exit 2 |
+| D6 | the same window id twice | exit 2 → exit 2 |
+| D7 | a window naming a body that is not loaded | exit 2 → exit 2 |
+| D8 | `extend` with a ledger occurrence that widens only one side | exit 2 → exit 2 |
+| D9 | an empty entry as a legal no-op | 12 → 12 |
+| D10 | an interior empty CSV cell | exit 2, not a silently shifted row → exit 2 |
+| D11 | a CSV body shorter than its window | exit 2 → exit 2 |
+| D12 | a pair element that is a string | exit 2 → exit 2 |
+| D13 | the five-element window form the second receipt uses | 12, same coordinates → 12 |
+| D14 | a negative window start | exit 2 → exit 2 |
+| D15 | two windows over the same coordinates, the pair dropped from one | 12 → 12 |
+| D16 | the same pair dropped from both | 11, pair absent → 11 |
+
+D4 is the honest boundary: the program refuses an *inconsistent* ledger, not a
+*consistently wrong* one. A ledger that removes real occurrences and declares
+them shrinks the answer quietly. The two printed targets are the only guard, and
+that is exactly why the authorised run compares both.
+
+Two input corrections from this pass:
+
+1. D11's first CSV had 20 labels, which still covered the window; the planted
+   body was shortened to 12. The stated expectation was unchanged and is met.
+2. `scripts/corpus.py` loads the real CSV with the id in column 0, values from
+   column 2 onward, one header row skipped, and takes names from an in-script
+   table — it never reads column 1. So the command's name column is cosmetic (an
+   empty cell falls back to `body{id}`), while the id and value columns match.
+   The one deliberate divergence: `corpus.py` drops *every* empty cell, the
+   program refuses an *interior* empty one, because dropping would shift every
+   later position. A refusal there on the real file is a stop condition, not
+   something to flag away (D10).
+
+Each check that touches the receipts is arithmetic on their stored numbers; none
+of it reads a body, a label or a stream.
+
 ## The one command the authorised step will run (not run here)
 
 ```sh
@@ -114,13 +208,14 @@ python results/gather_2319_20261208/pairreplay.py \
 Check targets: stdout must print `surviving_pairs 246`, and that number must equal
 both printed receipt targets — `unique_pairs` 246 in
 `results/fixsize_2041_20261128/STAGE0.json` and `unique_aligned_pairs` 246 in
-`results/windowimply_2013_20261128/STAGE0.json`. The CSV loader takes the body id
-from the first column, the name from the second and the values from the third
-onwards, matching the loader already used by `scripts/corpus.py`; it drops only
-trailing empty cells and refuses an interior empty cell. If either number differs,
-the run stops and touches no receipt, protocol or stream. No synthetic body file
-is substituted into this command; the rehearsal below used invented labels only
-to exercise the geometry path and is not the authorised run.
+`results/windowimply_2013_20261128/STAGE0.json`. The CSV flag set is the one case
+D0 exercises end to end: id in column 0, name in column 1 (cosmetic; falls back
+to `body{id}`), values from column 2 onward, one header row skipped. The loader
+drops only trailing empty cells and refuses an interior empty cell, so a refusal
+on the real file (D10) is a stop, not a prompt to relax a flag. If either number
+differs, the run stops and touches no receipt, protocol or stream. No synthetic
+body file is substituted into this command; the rehearsal R1 used invented labels
+only to exercise the geometry path and is not the authorised run.
 
 ## Observed results
 
@@ -167,8 +262,18 @@ trigram table was opened, hashed or passed to the program.
 
 ## Counts and hygiene
 
-0 sources, 0 information items, 0 ideas. Runs: 14 fully synthetic planted runs,
-2 receipt-geometry rehearsals with invented labels, 0 network requests, 0
-statistics about the puzzle. All writes are repository-local; the runner writes
-run outputs under the ignored `results/gather_2319_20261208/generated/` area,
-which was deleted after the run.
+0 sources, 0 information items, 0 ideas. Runs: 14 fully synthetic planted runs
+plus 17 extended synthetic cases (15 replayed later from the committed runner,
+17 new: D0–D16), 2 receipt-geometry rehearsals with invented labels, and 2
+independent arithmetic passes over the two receipts. 0 Eye files opened, 0
+network requests, 0 statistics about the puzzle. The program remains **unproven
+on real data**. All writes are repository-local; run outputs went under the
+ignored `results/gather_2319_20261208/generated/` area, which was deleted after
+the runs.
+
+Files added in this continuation pass, all under
+`results/gather_2319_20261208/`: `run_shapes_2319.py`,
+`receipt_arith_2319.py`, `controls_extra_2319.tsv`, `receipt_arith_2319.tsv`,
+and the planted inputs `bodies_p1.csv`, `bodies_p1_short.csv`,
+`bodies_p1_interior.csv`, `removals_d1/d3/d4/d5/d8/d9/d12/d15/d16.json`,
+`windows_d6/d7/d13/d14/d15.json`.

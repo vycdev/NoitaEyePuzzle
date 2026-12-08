@@ -294,6 +294,29 @@ def main() -> int:
         ("network_requests", "0", "0", ""),
         ("puzzle_statistics", "0", "0", ""),
     ]
+
+    # Extended tables, written by the second and third scripts of this step.
+    extra_table = HERE / "controls_extra_2319.tsv"
+    if extra_table.exists():
+        rows = [line.split("\t") for line in extra_table.read_text(encoding="utf-8").splitlines()[1:] if line]
+        passed = sum(1 for r in rows if len(r) > 3 and r[3] == "PASS")
+        audit_rows.append(("extended_cases_pass", str(len(rows)), str(passed),
+                           "CSV body path and ledger shapes; table in controls_extra_2319.tsv"))
+        audit_rows.append(("csv_bodies_path_exercised",
+                           "yes" if any(r[0] == "D0" and r[3] == "PASS" for r in rows) else "no",
+                           "yes" if any(r[0] == "D0" and r[3] == "PASS" for r in rows) else "no",
+                           "the flag set the authorised command uses"))
+        audit_rows.append(("self_consistent_wrong_ledger_refused", "no", "no",
+                           "D4 exits 0 with a smaller count; only the printed targets catch it"))
+    arith = HERE / "receipt_arith_2319.tsv"
+    if arith.exists():
+        values = dict(line.split("\t") for line in arith.read_text(encoding="utf-8").splitlines()[1:] if "\t" in line)
+        audit_rows.append(("independent_arith_reading_a", str(fix.get("unique_pairs")),
+                           values.get("reading_a_surviving", "missing"),
+                           "second implementation, no import of the program"))
+        audit_rows.append(("independent_arith_reading_b", "not the target",
+                           values.get("reading_b_surviving", "missing"),
+                           "global removal reading contradicted by the receipts"))
     with (HERE / "audit.tsv").open("w", encoding="utf-8", newline="\n") as handle:
         handle.write("check\texpected\tobserved\tdetail\n")
         for row in audit_rows:

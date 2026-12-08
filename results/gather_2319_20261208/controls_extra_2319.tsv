@@ -1,0 +1,18 @@
+case	expected	observed	verdict	detail
+D0	csv bodies, count 12, same coordinates and labels	exit=0 count=12	PASS	
+D1	exit 2, unknown window quoted	exit=2	PASS	REPLAY ERROR: entry 1 kind='unknown-window probe' names window 9, which is not in the window list; entry_json={"kind":"unknown-window probe","lost_unique_pairs":[[0,10,1,13]],"removed_occurrences":[{"pairs":[[0,10,1,13]]
+D2	exit 2, unknown window quoted	exit=2	PASS	REPLAY ERROR: entry 1 kind='unknown-window probe' names window 9, which is not in the window list; entry_json={"kind":"unknown-window probe","lost_unique_pairs":[[0,10,1,13]],"removed_occurrences":[{"pairs":[[0,10,1,13]]
+D3	exit 2, phantom declared loss quoted	exit=2	PASS	REPLAY ERROR: entry 1 kind='phantom-loss probe' declared lost_unique_pairs do not match the pairs actually lost (declared-but-still-unique=[(0, 10, 1, 13)], lost-but-undeclared=[]); entry_json={"kind":"phantom-loss probe
+D4	self-consistent extra removals accepted: count 10 (limitation)	exit=0 count=10	PASS	
+D5	exit 2, short pair refused	exit=2	PASS	REPLAY ERROR: entry 1 group 1 pair must be a list of four integers, got [0, 10, 1]
+D6	exit 2, duplicate window id refused	exit=2	PASS	REPLAY ERROR: window id 1 appears twice
+D7	exit 2, unloaded body id refused	exit=2	PASS	REPLAY ERROR: window 1: coordinate [0, 10, 5, 13] names body 5, which is not loaded
+D8	exit 2, one-sided widening refused	exit=2	PASS	REPLAY ERROR: window 1: ledger occurrences widen the two bodies unequally (spans 14 and 12)
+D9	empty entry is a no-op: count 12	exit=0 count=12	PASS	
+D10	exit 2, interior empty CSV cell refused	exit=2	PASS	REPLAY ERROR: /Users/vycdev/code/NoitaEyePuzzle-lane2/results/gather_2319_20261208/planted/bodies_p1_interior.csv:2: interior empty value cell
+D11	exit 2, short CSV body refused	exit=2	PASS	REPLAY ERROR: window 1: coordinate [0, 12, 1, 15] is outside body 0 (length 12)
+D12	exit 2, string pair element refused	exit=2	PASS	REPLAY ERROR: entry 1 group 1 pair must be an integer, got '13'
+D13	five-element window form: count 12, same coordinates	exit=0 count=12	PASS	
+D14	exit 2, negative start refused	exit=2	PASS	REPLAY ERROR: window 1: starts must be non-negative
+D15	pair dropped from one of two equal windows survives: count 12	exit=0 count=12	PASS	
+D16	pair dropped from both windows is lost: count 11	exit=0 count=11	PASS	
