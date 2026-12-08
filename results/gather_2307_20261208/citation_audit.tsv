@@ -52,3 +52,6 @@ tally	acceptance.tsv	17 of 184 cited ids struck or merged (14 struck, 3 merged);
 tally	status_corrections*.tsv	37 correction rows covering 36 distinct ids (23 + 12 + 2)	results/gather_2305_20261208/	-	37 rows / 36 ids	ok
 tally	shared ids	8 ids appear in two notes material (6 ranked on both sides, 2 ranked on one and cited on the other)	results/gather_2307_20261208/dedupe_map.tsv	-	8	ok
 tally	cheapest three costed tests	I2294-2 10 min; I2274-8 15 min; I2258-1 ~15 min (I2237-11 also 15-20 min)	results/gather_2307_20261208/docket.tsv	-	3	ok
+tally	unsettled entries	17 rows in unsettled.tsv (6 contradiction + 7 limit from 2303 including L6/M15 + 4 limit from 2305); the docket note and this COUNTS said "fifteen" and were corrected to seventeen	this note and results/gather_2307_20261208/unsettled.tsv	-	17	corrected
+tally	sitting coverage	top-20 docket rows 1-20 each appear in exactly one sitting; passes.tsv names one extra row (31 I2234-1) inside sitting 1 because it reads the same stream	results/gather_2307_20261208/passes.tsv	-	20 of 20	ok
+tally	docket cost owners	each of the 40 docket rows fills cost_owner (source row, or "estimate by 2304/2305")	results/gather_2307_20261208/docket.tsv	-	40 of 40	ok

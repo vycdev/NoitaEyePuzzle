@@ -21,7 +21,7 @@ citations, a reading-floor claim and a sitting count in `SYNTHESIS_norepeat_labe
    screened-row tally is 13 struck plus the stage-7 `I2280-6`), 37 correction rows covering 36 ids are
    non-live in the opening's own status files, and 4 are struck or restated in the no-repeat merge; the docket
    contains none of them.
-4. **What cannot be settled:** fifteen accepted contradictions or limits have no live test, including
+4. **What cannot be settled:** seventeen accepted contradictions or limits have no live test, including
    the label count (C5), the orientation enum (C6), provenance (C9), the 0–84 order (C11), ban versus
    filter (C12), flatness (C16) and the window merge's lost two-class test (M15/L6).
 5. **What comes next:** nothing in this docket may be run in gathering mode; the owner's choice of
@@ -123,7 +123,7 @@ inputs.
 
 ## What the tests cannot settle
 
-The full table is `unsettled.tsv`. Fifteen entries:
+The full table is `unsettled.tsv`. Seventeen entries:
 
 - **2304's six:** `C5` (fixed 83 against 82-or-86 and 432 numberings), `C6` (five orientations against a
   six-member enum), `C9` (provenance), `C11` (the 0–82 order against a second 0–84), `C12` (ban against

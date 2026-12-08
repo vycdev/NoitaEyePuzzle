@@ -3,8 +3,10 @@ clock: `date -u` start 2026-12-08 09:57:14 UTC; stage 1 committed 10:03 UTC; doc
   committed 10:11 UTC; a continuation re-audited the receipts and repaired the dedupe map and the
   id tally 10:12-10:19 UTC; this second continuation re-ran the four mechanical checks and corrected
   three receipt tallies, the dedupe coverage (75 omitted live ids added), a stale floor claim in
-  2304's COUNTS and two clock lines 10:17-10:34 UTC; hard limit 11:57 UTC. No reading floor
-  applied; the step ends when the docket is complete.
+  2304's COUNTS and two clock lines 10:17-10:34 UTC; this third continuation (started 10:36 UTC)
+  re-verified the four mechanical checks from scratch, corrected the unsettled tally from fifteen to
+  seventeen in the note and here, and wrote the zero-row IDEAS file, closed 10:45 UTC; hard limit
+  11:57 UTC. No reading floor applied; the step ends when the docket is complete.
 sources: three merges only - SYNTHESIS_norepeat_labels (2304, lane 2), SYNTHESIS_windows_sets (2303,
   lane 3) with AUDIT_2306_counts (2306) and results/gather_2306_20261208/ranking_delta.tsv, and
   SYNTHESIS_opening (2305, lane 1, provisional). Read at commit 85c9219b0.
@@ -25,12 +27,13 @@ live after dedupe and strikes: 40 in the docket; 199 kept (159 live but below th
 docket: 40 rows; 6 sittings cover the top 20; 0 test run; 0 formula evaluated; 0 number taken on the eyes.
 cheapest three: I2294-2 10 min (estimate by 2305), I2274-8 15 min (estimate by 2305), and I2258-1
   ~15 min (row states; I2237-11 is also 15-20 min, estimate by 2304).
-unsettled: 15 entries - 2304's C5, C6, C9, C11, C12, C16; the window merge's lost two-class test
+unsettled: 17 entries - 2304's C5, C6, C9, C11, C12, C16; the window merge's lost two-class test
   (L6/M15); 2303's L2, L3, L5, L9, L10, L18; 2305's L4, L6, L19, L21 (the last two share the tail
   and head-null limits).
 ideas: 0 kept. Three candidates were checked against IDEAS by key noun and each restated an accepted
   row (the 36-order tabulation is I2304-4, the flat null is I2304-7, the per-unit count is C14), so
-  none is written to notes/pending/step2307_IDEAS_ROWS.md.
+  none is a new row; notes/pending/step2307_IDEAS_ROWS.md is written with zero Tier 1 rows and the
+  two-sentence summary.
 sources credited: 0; information items credited: 0; tests run: 0.
 citation audit: 5 cross-note phrase checks (4 resolved, 1 vanished phrase recorded); 40 of 40 docket
   ids found in their own note; 40 of 40 costs name an owner; 0 docket rows cite a struck id as live;
