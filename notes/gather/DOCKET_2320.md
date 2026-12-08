@@ -376,7 +376,9 @@ against all 28 — both are stated here so neither can be quoted as the other.
 ### Verdict — the brief's question, answered
 
 **37 of the 40 docketed ids are findable by `grep -F` in `notes/IDEAS.md`**: 29 canonical rows,
-7 pasted pending-row pointers, and the one row this step folded. The other **3 are deliberately not
+7 pasted pending-row pointers, and the one row this step folded (that decomposition sums to 37 but
+double-counts the folded row and omits the struck paste; corrected in the third session to
+28 + 1 + 7 + 1 — see check O). The other **3 are deliberately not
 there**: `F2229-17` and `F2288-26` are published facts, not ideas, and `I2244-17` was struck at 2244.
 For those three the ledger has nothing to point at, and `docket_align.tsv` carries the pointer and the
 reason for lane 2. Of the 37, **35 carry a price their own note prints** (or for four of them a
@@ -412,3 +414,99 @@ image-blocked)". Both promises are short:
 That is the owner-facing cost of the defect this step repairs: not that a test is missing, but that a
 docketed test can be struck, and a docketed price can be an estimate, without the ledger or the docket
 saying so. Both are now recorded in `docket_align.tsv` for the lane that owns the docket.
+
+## Third session of the same step (same 2-hour limit)
+
+**Clock.** Start **17:00:46 UTC**, close **17:10 UTC**; the step's three sessions total about 53
+minutes of the 120-minute cap. Sessions one and two (16:17:01–16:35:35, 16:36:32–16:59) had already
+closed every stage and committed `fd6de37a6` and `f5fb5cf66`; this session added no ledger edit and
+no new repair, only four verification checks that the earlier sessions asserted in prose and the
+corrections they turned up. Nothing was re-read from a public source and no Eye-derived file was
+opened. **Counts for the whole step remain 0 sources, 0 information items, 0 ideas.**
+
+**What was read.** `git log -5`; `DOCKET_2320.md` in full; every file under
+`results/gather_2320_20261208/` (eight receipts plus `continuation/`); the top of `notes/IDEAS.md`
+(the step's own daily summary) and only the ledger lines this step touched; `~/eyeloop/RESEARCH_STATE.md`
+lines 57, 98 and 103; and the four gather rows named in check Q plus `GATHER_2242.md:295`. Our own
+record only.
+
+**Why the continuation's reading target was not pursued.** `~/eyeloop/RESEARCH_STATE.md:98` is
+explicit: "between sweeps, one synthesis per lane at 0 sources and 0 items. No reading floor applies
+to a synthesis, docket, ledger, readiness, protocol, specification, pack, manifest, freeze or build
+step", and `:57` puts lane 1's next delta sweep "not before 2026-12-11 03:30 UTC". A docket/ledger
+step therefore has no reading floor, and opening public sources now would break the 72-hour sweep
+rule. The reading time was spent on the record instead.
+
+### New check O — findability, counted per id rather than asserted (`continuation2/findability.tsv`)
+
+`findability.py` greps each of the 40 docketed ids once in `notes/IDEAS.md` at HEAD and once in the
+pre-repair file (`fd6de37a6^`), and classifies every hit line as an id-anchored canonical row, a pasted
+pending-row block, or other prose:
+
+| | canonical | pasted | absent | total |
+|---|---|---|---|---|
+| before this step | 28 | 8 | 4 (`F2229-17`, `F2288-26`, `I2244-17`, `I2242-7`) | 40 |
+| after this step | 29 | 8 | 3 (`F2229-17`, `F2288-26`, `I2244-17`) | 40 |
+
+No docketed id has two canonical rows (0 duplicates), so the fold added a row where none existed and
+created no second one. The eight pasted hits are the seven live pointers plus `I2237-10`, whose paste
+reads live although the journal struck it. **The Verdict paragraph's decomposition is therefore
+corrected to 28 + 1 folded + 7 live pasted + 1 struck pasted = 37**, and the audit row is updated;
+the earlier wording added 29 + 7 + 1 = 37 by counting the folded row twice and dropping the struck
+paste. The total was right and the parts were not — the same class as 2318's 46/46 against a 48/46
+numstat.
+
+### New check P — do the 28 canonical cells now carry their note's figure? (`continuation2/cost_verify.tsv`)
+
+`verify_costs.py` reads each canonical id's current fifth field and its `note_printed` cell:
+
+- **17 carry the note's cell verbatim** (including six with a later step's provenance tail after it);
+- **9 carry the same figure in different words**: `I2258-1` (`~15 min including a hand re-count…` vs
+  `15 min`), `I2295-4`, `I2298-6`, `I2295-3`, `I2301-9` (the four bare-number readings, disclosed),
+  `I2281-1` (`published` dropped), `I2274-20` (clause truncated), `I2288-8` (clause truncated),
+  `I2288-9` (the tilde);
+- **2 print no figure and are byte-identical** (`I2294-2`, `I2277-10`);
+- **0 cells now contradict the figure their note prints.**
+
+One wording difference is not a truncation and is worth lane 1's eye: `I2288-7`'s ledger cell reads
+`30 min, needs an image read (forbidden here)` while its note prints `~30 min, no cipher work`. The
+figure agrees; the clause does not. No edit is made — this step changes cost figures, not clauses.
+
+### New check Q — the four figure disagreements, traced to a side (`continuation2/named_four.tsv`)
+
+| id | docket | ledger now | note prints | wrong side |
+|---|---|---|---|---|
+| `I2290-10` | `40 min` | `…; 1 h` | `…; 1 h` (`GATHER_2290.md:644`) | docket (2305 estimate) |
+| `I2281-1` | `25 min`, "row states 25 min" | `45 min, positions and counts only` | `45 min, published positions and counts only` (`:661`) | docket, figure and citation |
+| `I2295-4` | `about 1 h` | `1 h, read off existing gap tables…` | `1 (read off existing gap tables; no key, no search)` (`:1005`) | ledger was (30 min) |
+| `I2247-8` | `bookkeeping` | `30 min, no naming` | `30 min, no naming` (`:955`) | docket (work, not price) |
+
+Three of the four are docket errors and one was a ledger error; the brief's framing ("four
+disagreements on the figure") is right about the pairs and silent about which side moved.
+
+### New check R — the folded row, by column name
+
+`I2242-7`'s three carried cells compare equal to `GATHER_2242.md:295` character for character
+(hypothesis 166, prediction 327, cost 40), its status cell reads `unrun; folded from GATHER_2242.md at
+step 2320`, and the note's `sources` column is not carried because the ledger table has no such
+column. Re-checked, 3/3.
+
+### Where the record stands after the third session
+
+Controls re-run at HEAD: (a) 41 lines = 40 docket rows; (b) 3 / 25 / 12; (c) **605** id-anchored rows
+(604 before the step's one fold); (d) `notes/pending/` absent; (e) `I2298-8` begins `1 h`, `I2298-4`
+begins `2 h`. `docket_align.tsv` has 40 data rows and its actions total 11 update + 23 keep +
+2 unresolved + 2 not-a-ledger-idea + 2 strike = 40. No file outside `notes/IDEAS.md`,
+`notes/GATHER_SHORTLIST.md`, this note and `results/gather_2320_20261208/` is touched by any of the
+step's three commits. No ledger row was added, removed or re-costed in this session.
+
+### Limits (third session)
+
+- Findability is an exact-`grep -F` count. It says an id is reachable, not that a sitter reading the
+  hit lands on the current sentence: five of the pasted pointers are reworded (check M) and one reads
+  live although struck.
+- The figure comparison uses the leading number and unit as strings; it cannot tell a figure that is
+  right for the wrong test, and it treats a bare `1` as the same figure as `1 h` only because the
+  note prints no unit — that reading is the 2315/2318 convention, not a measurement.
+- The `I2288-7` clause conflict and `I2258-1`'s missing status cell are recorded, not repaired; both
+  are status/text edits this step forbids.
