@@ -245,3 +245,35 @@ about new sources has nothing to apply to here.
 
 Nothing readable appeared, because nothing was run; **0 sources, 0 information items, 0 ideas**, no
 network request, no image read and no docketed test run in this session either. No scratch was kept.
+
+## Continuation 6 (independent re-check, 12:39 UTC)
+
+A sixth session read the clock at 12:39 UTC (hard limit 13:54:47 UTC), found the note and all four
+receipts committed and pushed with a clean tree at `e1d830f18`, and re-ran the mechanical check set
+against the bytes rather than opening a source. The task body again dominates the continuation
+template: this step is a record audit with an explicit 0-source count and no reading floor, which is
+why the generic "keep reading new sources" clause is not executed; no page was opened, no docketed
+test was run.
+
+- Docket, `inputs.tsv` and `readiness.tsv` each hold the same 40 ids once; 40/40 `inputs` strings are
+  byte-identical to the docket `inputs` column and 40/40 docket statuses are carried.
+- Status totals re-counted from `readiness.tsv`: 30 `held`, 7 `held as a quote only`, 3 `needs the
+  eyes or an image` (`I2288-7` blocked in sitting 3; `I2274-20` and `I2270-4` image-blocked), so
+  30 + 7 + 1 = 38 runnable plus the 2 image-blocked.
+- All 58 path tokens in `held_at` resolve on disk; all 17 distinct `F…/S…/I…` row ids grep under
+  `notes/`; the 14 rows without a printed rate are marked "not printed" (26 carry one).
+- The printed rates were traced to their source this time: they are copied verbatim from
+  `results/gather_2305_20261208/ranking.tsv` (`rate_per_hour` column), e.g. `I2294-2` 24.0 and
+  `I2274-20` 3.3 in `ranking_pass3.tsv`; no rate was computed.
+- Both controls re-read: `GAPS.csv` is the 401-line `body,gap,count,…` table and `EYE_FACTS.md`
+  lines 202–203 print the first returns 14/82/182/320; `GATHER_2294.md` F2294-8 and I2294-2 print
+  "`5, 49` at positions 2–3 of the six shared openings".
+- The six sitting rows still reconcile: 6+5+6+1+2+1 = 21 in-sitting tests, 15 held + 4 short +
+  1 blocked + 1 image-blocked.
+- `notes/pending/step2307_IDEAS_ROWS.md` remains absent (lane duty satisfied), and
+  `notes/pending/step2311_IDEAS_ROWS.md` carries the required zero-row Tier 1 note. No other pending
+  file was touched.
+
+No status or count changed. **0 sources, 0 information items, 0 ideas**, no network request, no image
+read, no docketed test run. The 2.8 GB under `generated/` belongs to earlier steps and was left
+alone; this step kept no scratch.
