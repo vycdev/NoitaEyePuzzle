@@ -13,7 +13,7 @@ No scratch was created; the temporary additions files under `generated/gather230
 
 ## Answer
 
-The record holds this property more densely than any other single one: 141 accepted rows name it and they
+The record holds this property more densely than any other single one: 142 accepted rows name it and they
 merge into eighteen claims. But it has named the property four different ways — a community 28-window
 diagonal scan, the eye-vibe corpus's seven adjacent contexts plus a four-wall 28-triangle passage, the
 research lab's thirteen fixed windows, and our eighteen windows with 246 repaired pairs — and has carried
@@ -30,7 +30,7 @@ and it decides whether every 246-dependent bound carries about one or about twen
 
 1. **What was done:** screened the Information and Ideas tables of `GATHER_2161`–`GATHER_2302`, plus
    `EYE_FACTS.md`, `IDEAS.md` and `DEV_STATEMENTS.md`, for every row that quantifies over the
-   eighteen-window panel or the East/West partition; 141 rows survive a rule that excludes rows merely
+   eighteen-window panel or the East/West partition; 142 rows survive a rule that excludes rows merely
    *using* isomorphs, and they merge into eighteen claims.
 2. **What the record says:** our panel is 18 windows of 25–34 glyphs carrying 246 unique aligned pairs
    after the 2013 repair, is *not* a set of literal copies (three pairwise incompatibilities on record),
@@ -71,7 +71,7 @@ every reflection a relabelling (`I2251-11`); the fourth pass added the two-colou
 (`I2230-2`), which states M15's algebra a second time and is merged there; and the fifth added the three
 published bipartite forms (`F2228-10`), the density measurement itself (`F2240-29`) and the maximality
 defect (`F2240-28`). After all five passes the
-table is 102 window, 33 East-West, 5 both, 1 neither.
+table is 102 window, 34 East-West, 5 both, 1 neither.
 
 Two negative results worth recording. `DEV_STATEMENTS.md` contains **nothing** on this property — no
 developer statement mentions a window, isomorphism, alignment or repeat; every row is our own measurement
