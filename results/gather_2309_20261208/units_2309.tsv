@@ -1,0 +1,6 @@
+arm	count	unit	source_row	input_file	predicate	status	conversion
+A	246	unique aligned pairs after the 23 endpoint drops	fact 176	results/fixsize_2041_20261128/STAGE0.json	uniform-cross 2-colouring (S1a) and parity signed 2-colouring (S2)	runnable_primary	none; 281 occurrences self-convert to 246 in the same sentence, but that is not this arm's derivation
+B	250	independent equalities added by the selected two-cell repaired copies (651-class derivation)	fact 46	results/eyegeom_1279_20261110/EYE_GEOMETRY.json	same-class constraints; alone trivially satisfiable, jointly an S5 consistency check on arm A	joint_only	none; equalities are not relabelling pairs
+C	336	aligned pairs led by the published traversal (a scoring ledger, not a pair list)	fact 187	results/readorder_2116_20261130/STAGE2.json	no edge set printed; would be a larger aligned-pair arm if the traversal positions are exported	BLOCKED_INPUT	none; the register states no 336-to-246 or 336-to-281 conversion
+note	281	pair occurrences before uniqueness (same fact as 246)	fact 176	results/fixsize_2041_20261128/STAGE0.json	not a separate arm; the same-sentence pre-dedup form	descriptive	281 -> 246 is stated; no other conversion
+note	83	observed label inventory	fact 1	not an arm input; quoted from fact 1	vertex set upper bound	quoted_not_computed	none

@@ -1,0 +1,31 @@
+field	value	cost
+name	TWOCLASS-2309	-
+question	for a frozen arm and edge rule, does there exist chi: V -> {0,1} satisfying the arm's constraints on every edge?	-
+edge_rule_R1	equal-label pairs are non-edges; equal-label count reported by S4	O(|E|)
+edge_rule_R2	equal-label pairs are loops; uniform-cross is then trivially UNSAT if any identity pair exists (diagnostic only)	O(|E|)
+edge_rule_R3	each edge carries the sign of its window's clock offset; S2 uses that sign	O(|E|)
+S1a	uniform-cross satisfiability: SAT( AND_{e={a,b}} (chi(a) != chi(b)) )	encode O(|E|); 2-SAT O(|V|+|E|)
+S1b	uniform-cross witness: shortest odd cycle from a BFS non-tree edge; label list	O(|V|+|E|)
+S2	parity satisfiability: SAT( AND_e (chi(a) XOR chi(b) = parity(e)) ); if the nine bodies do not share a reset face, add body phase variables phi_b and the constraint chi(a) XOR chi(b) XOR phi_b XOR phi_b' = parity(e)	parity DSU O(|E| alpha(|V|)) over labels plus body nodes
+S2w	parity witness: a cycle whose XOR of edge parities is 1; labels and offsets	O(|V|+|E|)
+S3	uniqueness: 2^c(G) colourings; c(G) = component count; unique up to swap iff c(G)=1	O(|V|+|E|)
+S4	identity-pair census: # { e in E : a = b } under R2	O(|E|)
+S5	arm-B consistency: each 250-equality {a,b} must satisfy chi(a)=chi(b) under the arm-A colouring	O(|E_B|)
+N1	planted two-colourable window set: same 18 windows' bodies/starts/widths/offsets, same inventory, same opening tree, planted chi*, no adjacent equal labels	K generations + K solves; generation dominates
+N2	label-permutation invariance: permute the 83 labels only; verdict and witness structure must be identical	one extra solve
+N3	alignment shuffle: same labels and window geometry, random pairings of the same window pair and offset; must be UNSAT in a predeclared fraction	K shuffles + K solves
+pilot	K planted + K shuffled; pass: planted SAT >= K-1, chi* recovered up to swap >= K-1, shuffle UNSAT >= predeclared fraction, N2 identical K/K; suggested K=200 and 19/20 but not fixed here	1-3 hours one worker
+main_armA	run once under R1/S1a and R3/S2; seal before reading	seconds of solve; 30-60 minutes to export and verify the 246 label pairs
+main_armB	one S5 check against the sealed arm-A colouring	minutes
+main_armC	does not run while the 336 pair list is unprinted	BLOCKED_INPUT
+stopping_rule	stop at first of both arm-A statistics returned, a predeclared per-arm cap, or pilot failure; a cap is UNKNOWN, not a negative; no re-run after seeing the verdict	-
+pass_S1a_SAT	uniform class-swapping inventory exists; necessary only; no values, key, reading or family evidence; unique only if c(G)=1	-
+fail_S1a_UNSAT	no uniform class-swapping inventory on the panel, conditional on genuine 246 copies and R1; refutes the two-class form only	-
+pass_S2_SAT	two-face state machine survives the parity constraints	-
+fail_S2_UNSAT	no two-face state machine on the panel under the 246 copy premise; a frustrated signed cycle is the witness	-
+S5_contradiction	the 246 and 250 units cannot be jointly satisfied; a unit finding, not a cipher finding	-
+UNPOWERED	pilot failed the predeclared power bar; nothing about the eyes	-
+input_messages	data/derived/messages.json; SHA-256 b91075cf058a619c1278b83fce58ecc104e37f1cc1649cf203ef0e2f767c7a08 as pinned in scripts/rapid_fire_marathon_2_20261025.py; not re-hashed here	-
+input_coordinates	results/fixsize_2041_20261128/STAGE0.json (fact 176)	-
+input_equalities	results/eyegeom_1279_20261110/EYE_GEOMETRY.json; S3 selected branch only, never combine with U (fact 46)	-
+input_traversal	results/readorder_2116_20261130/STAGE2.json (fact 187); pair list not printed	-

@@ -54,10 +54,12 @@ density calibration is) but it is first by how many published results depend on 
    ambiguous), any move size or family, any glyph role, which East pairs with which West, whether East 4
    and East 5 are separate texts, whether copying has a direction, how many independent trials the panel
    is, or whether it is significant.
-5. **What comes next:** seventy-two named tests ranked by plausibility per hour; the top three are the
-   duplicated-code density calibration (20 min), the false-tie reconciliation (30 min) and the East 5
-   two-cell read (30 min); the false tie is first by consequence even though second by rate. Nothing
-   readable appeared and nothing was run.
+5. **What comes next:** the ranked-table repair is done — ten ranks whose struck row has no kept
+   carrier are dropped (17, 18, 19, 31, 39, 51, 63, 65, 67, 70) and the three merged ranks are
+   redirected to their kept carriers (43 -> 61, 48 -> 57, 55 -> 56), with the deciding entries in
+   Stage 5; the top three remain the duplicated-code density calibration (20 min), the false-tie
+   reconciliation (30 min) and the East 5 two-cell read (30 min), with the false tie first by
+   consequence even though second by rate. Nothing readable appeared and nothing was run.
 
 ## Stage 1 — what the screen covered
 
@@ -214,9 +216,16 @@ maximal subsets (L18, `fact9`, `fact34`).
 
 Seventy-two named tests target this property (ours and the lab's as quoted). The table orders them by
 plausibility per hour (plausibility 1–5, cost in minutes), with the row's own cost where it states one
-and an estimate where it does not (marked in the receipt). Thirteen of the ranked ids are struck or
-merged by the journal (ranks 17, 18, 19, 31, 39, 43, 48, 51, 55, 63, 65, 67, 70): the test table is
-kept intact for provenance and the delta is in `results/gather_2306_20261208/ranking_delta.tsv`. Top three, with reasons:
+and an estimate where it does not (marked in the receipt). The step-2306 delta names thirteen ranks
+as struck or merged; the ranked-table repair (step 2309, read commit
+`a83ee1bac2a96b37e2ff9f74c1f184d3727a780e`) drops the ten whose struck row has no kept carrier —
+rank 17 `I2234-8`, 18 `I2291-5`, 19 `I2291-1`, 31 `I2228-3`, 39 `I2237-1`, 51 `I2228-5`,
+63 `I2291-3`, 65 `I2291-6`, 67 `I2255-6` and 70 `I2291-7` — and redirects the three merged ranks
+to their kept carriers, with the deciding entry in brackets: 43 `I2240-3` -> 61 `I2240-21` [2240
+result, 2026-12-02 03:36], 48 `I2301-10` -> 57 `I2301-3` [2301 result, 2026-12-08 07:56], 55
+`I2234-3` -> 56 `I2234-7` [2234 result, 2026-12-01 23:16]. The test table is kept intact for
+provenance in `ranking.tsv` and the delta is in `results/gather_2306_20261208/ranking_delta.tsv`; the
+repair receipt is `results/gather_2309_20261208/rank_repair.tsv`. Top three, with reasons:
 
 1. **`I2240-12` — calibrate the panel's density against published duplicated-code densities
    (20 min).** It re-prices the one sentence the whole property is quoted for ("eighteen long

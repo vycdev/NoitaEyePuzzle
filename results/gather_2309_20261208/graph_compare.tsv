@@ -1,0 +1,14 @@
+section	item	C07	I2228_3	I2230_2	same
+graph	vertex_set	labels incident to at least one within-body adjacency	the 83 labels	the alphabet	same_set
+graph	edge_rule	consecutive labels within a body, pooled over nine bodies	the two labels at the ends of each of the 246 cross-window copy alignments	repeated-label positions of the 18 windows, compared statistically	different
+graph	unit	adjacency event within one record	aligned pair between two records	repeated-label position	different
+graph	frame	frame 1 and frame 16, one graph each	the 18-window panel, one pair list	the 18 windows	different
+graph	predicate	is the pooled adjacency graph bipartite?	is there chi with chi(a) != chi(b) on every pair?	does any two-class assignment beat count-matched shuffles?	different
+graph	odd_cycle_recorded	[1,66,18,1] frame 1; [8,81,15,8] frame 16	none	none	not_applicable
+oddcycle	fact_9	Same-offset geometric merging reduces 18 windows to 12; coordinate closures reduce 69 to seven (four triangles, three four-cycles).	graph: window-coordinate closure/merge graph (vertices are windows/closures, not labels)	verdict: not the aligned-pair graph	no
+oddcycle	fact_34	identical four-arrow certificate: F(33)=15, G(15)=77, G(33)=19, F(19)=65, F(G(33))=65 != 77=G(F(33))	graph: commuting square of move maps on labels (4-cycle, even)	verdict: noncommutation, not two-colourability	no
+oddcycle	fact_71	The one public Eye measurement gave 9/12 failed/defined squares in 18 retained windows of 7-16 glyphs	graph: commuting squares of move maps (4-cycles, even)	verdict: noncommutation, not two-colourability	no
+oddcycle	fact_16	overlapping clauses 10/11 demand both 38->8 and 62->8 in the same map	graph: functional collision in the partial map; undirected edges form the path 38-8-62	verdict: not an odd cycle	no
+oddcycle	fact_151	240 distinct directed cycles in the two lag-two rails: 2/21/96 and 3/24/94	graph: return cycles of a directed step accumulator	verdict: not the aligned-pair graph	no
+oddcycle	aligned_pair_graph	no accepted row records an odd cycle, a cycle census or a bipartite verdict on the 246-pair label graph	missing: the 246-pair label edge list, the equal-label rule, and a cycle verdict	status: unrun	not_recorded
+verdict	closure	the 2228 strike said "already covered by C07"; C07 tested adjacency, not the 246 pairs	the panel two-class test is open and unrun	2306 caveat correct; headline true only of support rows	DIFFERENT_GRAPHS
