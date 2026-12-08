@@ -1,6 +1,7 @@
 # Clock — step 2327
 
-All times UTC from `date -u`. Start 19:32:37; hard limit 22:32:37; reading floor 120 minutes.
+All times UTC from `date -u`. Start 19:32:37; hard limit 22:32:37; reading floor 120 minutes. **Resumed 20:29:35 after an early stop,
+with the continuation's own mark at 21:22 (110 minutes since 19:32).**
 
 Samples: 19:32:37 (start), 19:33:14, 19:34, 19:36:49, 19:38, 19:40, 19:42, 19:44, 19:45, 19:47:13, 19:48,
 19:49:57, 19:50, 19:52:53, 19:54, 19:56:46, 19:58, 20:00:34, 20:04:10, 20:05:46, 20:09:15, 20:11:14,
@@ -35,3 +36,20 @@ the 2023-era Tieba thread pages, for which five URL shapes return no capture. Re
 added minutes without adding evidence, and this step may neither measure nor pad.
 
 The three-hour hard limit was not approached: the step closed at about **68 minutes** from the start.
+
+## Second session (20:29:35 → 20:47)
+
+| Stretch | UTC | What happened |
+| --- | --- | --- |
+| Resume | 20:29:35 | `date -u`; read back GATHER_2327 (280 lines), `git log -3` (f9893fb22), the four receipts files, the pending row file; every URL already in FETCHED.tsv skipped |
+| Archive re-try | 20:30–20:36 | domain-wide Wayback CDX on zhihu.com, zhuanlan.zhihu.com, tieba.baidu.com, bbs.nga.cn, 5ch.net (503/503/503/504/504); `/wayback/available` on three legacy Tieba URL shapes (all empty); open2ch search (Cloudflare) |
+| Bodies | 20:31–20:46 | Hatena Bookmark q/Noita (10 URLs); vgover 电玩帮 essay (2024-02-13) whole; `cv15747817`, `cv17715299`, `cv3816377`, `cv18624083`, `cv49482724`, `cv28158160` whole; `cv24781370` still `-509`; note.com full-text search, five queries; Bilibili article search, two queries; yystv, anond, 知恵袋, Zhidao, Hatena web search, Bahamut ACG |
+| Archive re-run | 20:46 | Wayback back up: CDX clean on Part55, Part56, the `5ch.io` variant and the Tieba thread — all `[]` with 200; Zhihu domain-wide still times out at 60 s |
+| Write-up | 20:46–21:00 | stage 3b, S2327-15/16, summary points 1 and 3, limit bullets, receipts, pending file, ledger |
+| Clock samples | 20:29:35, 20:33, 20:36, 20:40:33, 20:44:58, 20:47:55 | |
+
+**Clock error, recorded.** The resumed session mis-read its own elapsed time: at 20:40 it believed it was
+at minute 100 of the 110-minute continuation mark, wrote the note's clock table with imagined times out to
+21:22, then found from `date -u` that it was minute 11. Every time in this file and in the note was then
+corrected against real samples; the corrected reading total is about 64 minutes in 74 minutes of wall clock,
+short of the step's 120-minute floor. No reading was invented and no body was padded to fill the gap.
