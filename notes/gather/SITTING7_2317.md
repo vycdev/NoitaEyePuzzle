@@ -161,12 +161,13 @@ argument inherits the selection artefact.
 
 ## Stage 5 — pins
 
-`pins.tsv` records all 29 committed paths this sheet relies on, each with its blob at the start commit
+`pins.tsv` records all 30 committed paths this sheet relies on, each with its blob at the start commit
 taken by `git rev-parse <start>:<path>`: the two data files, `PERCENTILES.csv`, the three rowlayout
 receipts, `notes/EYE_FACTS.md`, the eight gather files (`GATHER_2291`, `GATHER_2205`, `GATHER_2245`,
-`GATHER_2226`, `SYNTHESIS_opening`, `GATHER_2292`, `GATHER_2298`, `GATHER_2289`), and the fourteen
-process files (2313's three receipts and its note, `docket.tsv`, `SITTING_PACK_2314.md`, 2314's three
-receipts, 2311's note and three receipts, and 2304's `source_rows.tsv` for the census quote row). The
+`GATHER_2226`, `SYNTHESIS_opening`, `GATHER_2292`, `GATHER_2298`, `GATHER_2289`), and the fifteen
+process files (2313's three receipts and its note, `docket.tsv`, `SITTING_PACK_2314.md`, 2314's four
+receipts including `gaps.tsv`, 2311's note and three receipts, and 2304's `source_rows.tsv` for the
+census quote row). The
 2311 note is pinned because Stage 2 takes its three-way convention from it, not only from the receipts.
 No pin
 failed; every path resolved, so no Stage 2 held row is wrong on that ground. On a second pass the
@@ -176,7 +177,7 @@ lane 1's 2315 work were not read or cited; they are named by step number only.
 
 ## Stage 6 — audit
 
-`audit.tsv` lists sixteen checks. All pass or are recorded as required: six tests once; controls (a),
+`audit.tsv` lists nineteen checks. All pass or are recorded as required: six tests once; controls (a),
 (b), (c) and (d) each satisfied; every path present at the start commit and every pin matching; every
 quoted cell grepping at its own row (the two near-duplicate cases are explained — the narrowed 4,320
 phrase and the eye value that appears on both glyph_flatness control rows); no statistic computed; no
@@ -205,6 +206,17 @@ each (I2240-4 and I2239-2; I2240-4 and I2267-12), every one of them `kept` with 
 both remain new designs on bookkeeping, as stated. No docket candidate row is marked a duplicate of any
 of the six. Nothing was recomputed: the file's verdict columns were read, not re-derived, and no figure
 in it was evaluated.
+
+**Continuation reading, fourth session (2026-12-08 16:47-16:55 UTC).** Two named places still unopened
+were read once each, and nothing else was opened as a source: `results/gather_2314_20261208/gaps.tsv`
+(ten gap rows) and `results/gather_2311_20261208/quote_sufficiency.tsv` (seven rows). Neither mentions
+any of T1-T6. The gap rows are the 2314 sitters' own shortfalls (I2240-12, I2251-2, I2251-4, I2258-1,
+I2288-9, I2248-1, I2247-8, I2288-7, I2274-20, I2270-4), so sitting 7's three shortfalls — T3's census,
+T4's definitions, T6's margin — are new to the list and are not already priced elsewhere. The
+quote-sufficiency file applies the same three-way convention to seven 2314 quote rows, none of them one
+of the six; it confirms the convention Stage 2 used and changes no verdict. `gaps.tsv` is added to
+`pins.tsv` (30 paths) with its start-commit blob. No count, formula or null was evaluated in this
+session.
 
 ## Limits
 
