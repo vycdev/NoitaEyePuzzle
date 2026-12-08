@@ -612,3 +612,45 @@ no formula evaluated, no count taken on the eyes. No status, no count and no sit
 Nothing readable appeared, because nothing was run. No scratch was written or kept.
 `notes/pending/step2307_IDEAS_ROWS.md` is still absent; `notes/pending/step2311_IDEAS_ROWS.md` still
 declares zero rows and was left in place.
+
+## Continuation 14 (13:31–13:40 UTC, the lane's reading queue checked and empty)
+
+Fourteenth session, clock read at 13:31 UTC with the 13:54:47 UTC limit still in force, clean tree at
+`3d331d376` (= `origin/main`). The continuation brief again names `notes/gather/GATHER_2311.md`;
+that path does not exist, and the committed note for this step is this file. The brief then asks for
+new sources in a fixed order. Each place was checked, and the queue is empty:
+
+- **The places named in the task not yet in the note.** All are already in the note's Method and
+  receipts (`docket.tsv`, `passes.tsv`, `notes/EYE_FACTS.md`, the gather rows, the two Kalevala
+  corpora, the transcription and the 18-window receipts). Nothing is left unmentioned.
+- **This lane's not-yet-visited list.** `~/eyeloop/RESEARCH_STATE.md` (read at 13:32 UTC) states that
+  "all three territories are read out and no outside corner remains on a named eye property", and
+  that after lane 1's owed fold "no lane has anything to do until 11 December"; lane 2's next delta
+  sweep is "not before 2026-12-11 05:30 UTC". So there is no unvisited source for this lane today.
+- **The most promising references met so far** are the seven outside figures already classified in
+  continuation 10. Reading any of them would add a source to a step whose task body fixes the count
+  at **0 sources, 0 information items** and whose own premise is that "a source read without a due
+  sweep earns nothing". So none was opened, and no network request was made.
+
+One useful cross-lane pointer, recorded and **not acted on** (the file belongs to lane 1, which the
+task says not to touch): the state file's "Owed at the next lane-1 step" section says that once 2311
+closes, `I2298-4`'s "unstated" cost should be replaced with its row's 2 h. The docket row for 2311
+does not depend on that repair — `I2298-4` is not one of the 40 docketed ids — so nothing here waits
+on it.
+
+**Re-check.** The committed checker `results/gather_2311_20261208/verify_2311.py` was run again under
+`~/eyeloop/venv/bin/python` and prints `ALL CHECKS PASS`: 40 docket / 40 inputs / 40 readiness /
+6 sitting rows; statuses `held` 30, `held as a quote only` 7, `needs the eyes or an image` 3, so
+30 + 7 + 1 = 38 runnable; 16 distinct `held_at` path tokens, none missing; 17 distinct `F…/S…/I…`
+row ids, none bad; 21 in-sitting tests (21 + 17 unsettled + 2 image = 40); `can_start_today` yes for
+S1, S2, S4, S6 and no for S3 and S5; all sitting assignments equal `passes.tsv`. No status, count,
+rate or sitting cell changed in this session.
+
+`notes/pending/step2307_IDEAS_ROWS.md` is still absent (lane duty satisfied);
+`notes/pending/step2311_IDEAS_ROWS.md` still declares zero Tier 1 rows and was left in place. No
+other pending file, ledger, shortlist, synthesis or another lane's note was touched.
+
+**0 sources, 0 information items, 0 ideas**, no network request, no image read, no docketed test run,
+no formula evaluated, no count taken on the eyes. Nothing readable appeared, because nothing was run.
+No scratch existed to delete: no `generated/gather_2311*` directory is present, and this session wrote
+none.
