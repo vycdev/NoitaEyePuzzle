@@ -1,6 +1,6 @@
 # Gather 2295 — the unread volumes: repeated passages, 80–100-label statistics, and how adjacent repeats are suppressed
 
-Lane 2, step 2295, 2026-12-08 01:23 → 03:5x UTC (clock checkpoints in
+Lane 2, step 2295, 2026-12-08 01:23 → 02:5x UTC (clock checkpoints in
 `results/gather_2295_20261208/CHECKPOINTS.txt`). Mode: **gathering only**. No test, count, formula, fit or
 arithmetic was run at the cipher's own scale; no synthetic packet was generated; nothing was fitted to the
 eyes. Every number below is quoted from its source and used only as the source uses it. Nothing readable
@@ -200,17 +200,16 @@ classification), and the Florence paper in full for its mechanism.
 **A rolling alphabet, documented at first hand (S2295-13).** The 1486 Florentine cipher of Piero Capponi is
 published here with its key (App. A–B): a single cipher row that is a fixed permutation of the alphabet, and a
 rule that re-anchors it after every letter. "Once the single letter is ciphered, the next cipher symbol becomes
-the equivalent of the letter 'a'" — so 'papa' is written **t4li**, and the writer's own example is quoted in
-the 15th-century Italian. Nulls are inserted by rule and are excluded from the count; in the paper's own footnote translation of the
-Italian: "To hide the number of
-letters, I put fake letters between the real letters … The fake letters are not counted and do not follow the
-rule, as if they did not exist." This corrects the record's second-hand gloss (F2292-32), which had the same
+the equivalent of the letter 'a'" — so 'papa' is written **t4li**, and the writer's own example is given
+in the 15th-century Italian. Nulls are inserted by rule and are excluded from the count; in the paper's own
+footnote translation: "To hide the number of letters, I put fake letters between the real letters … The fake
+letters are not counted and do not follow the rule, as if they did not exist." This corrects the record's second-hand gloss (F2292-32), which had the same
 cipher as a set of "four different signs … as if they were homophones": in the primary source it is not
 homophony at all but a position-dependent shift of a fixed substitution row, with uncounted mutes.
 
 **Crib logic is one-sided, and the paper says so (S2295-15).** Crib validation for Playfair works because
-the cipher's rules impose hard constraints — "a plaintext letter can
-only be enciphered to five different cipher text letters" — and the method enumerates consistent keys. Its
+the cipher's rules impose hard constraints — "a plaintext letter can only be enciphered to five different
+cipher text letters" — and the method enumerates consistent keys. Its
 stated conclusion is the asymmetry: an empty key set "proves the crib incorrect", while a non-empty set "shows
 that it is possible … but there is no guarantee that the crib corresponds to the original plaintext". The
 paper also fixes where such methods fail: hill-climbing "works most reliably with long messages".
@@ -460,8 +459,9 @@ no property), and the 2026 layout-baseline deposit (a model deposit with no body
    only 2 of 7 nomenclature entries are ever used (F2295-13). Two cautions attach to the count itself: the
    observed set is a transcription decision (two "symbols" in the Ramanacoil text were later found to be
    variants of existing ones), and it is a *used* set, not the key's inventory.
-2. **Allocation and usage are different quantities.** Allocation is by class or by editing rule (ten/three;
-   a narrow band of 9–12 noticed but not understood), while use follows the plaintext: the two busiest codes
+2. **Allocation and usage are different quantities.** Allocation is by class (ten per vowel, three per
+   consonant) or by measured scale (A 12, C 11, B 10, D 9 in the 1637 key, noted but not understood), while use
+   follows the plaintext: the two busiest codes
    are still 'e' in the 85-code letter, and a 1592 clerk simply never used eight of O's ten homophones. The 1637 count pattern covers only A–D.
 3. **Size is the binding constraint** for automated attack: at 148 or more symbol types and only 1,000 symbols
    of text, four of five ciphers fell below 5 % decrypted-text accuracy (F2295-1); 200-character ciphers are
