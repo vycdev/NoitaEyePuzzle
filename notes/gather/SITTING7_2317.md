@@ -185,6 +185,13 @@ file outside this step's note and receipts touched; `check_artifact_budget.py` c
 changes. Four row-versus-file disagreements are recorded in Stage 2 and left unrepaired. Counts for this
 step: **0 sources, 0 information items, 0 ideas** — a protocol is a design and designs are not counted.
 
+**Continuation close check (2026-12-08 16:29 UTC).** A second session read the three committed passes
+and re-ran the stage-6 checks against the close checkout without opening any new source: six proposed
+rows once; 29/29 pins matching at the start commit and unchanged at the close HEAD `6f6a07514` (drift
+0); every quoted phrase at its named row; controls (a)-(d) intact; nothing touched outside this note
+and its receipts. `results/gather_2317_20261208/verify_close_2317.tsv` holds the lines. No count,
+formula or null was evaluated in this session either.
+
 ## Limits
 
 Nothing here was run. The six protocols are designs, not results, and a sitting that stops early owes a

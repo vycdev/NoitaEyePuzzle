@@ -1,0 +1,13 @@
+check	result	detail
+continuation_start	record	2026-12-08T16:21:44Z by date -u; checkout 6f6a07514162be07efa0e202ef63a6cc82c080fa; prior sitting-7 commits 25755e4a9, e09bd8583, 6f6a07514 read first, no source re-read
+six_tests_once	pass	results/gather_2313_20261208/proposed_tests.tsv holds exactly T1 T5 T3 T4 T2 T6, six data rows; notes/gather/SITTING7_2317.md carries the same six, one row each, no seventh
+pins_at_start_commit	pass	29/29 pins.tsv rows match git rev-parse c35de941d86b0f26a820b1f5d88c3dac58e271fe:<path> in this session; 0 mismatches, 0 missing
+pins_at_close_head	pass	29/29 pins still match git rev-parse 6f6a07514162be07efa0e202ef63a6cc82c080fa:<path>; drift 0, so nothing the sheet names changed between the start commit and the close checkout
+paths_present	pass	all 29 pinned paths resolve at the start commit and at the close HEAD
+quoted_cells_at_own_row	pass	GATHER_2291.md "the first 26 East 1 triangles leave two tied" 1; GATHER_2205.md "Six of 36 schemes fit the up/down statistics" 1; GATHER_2245.md "36 schemes of which six fit best" 1; GATHER_2226.md "recovers the numbers 0-84 exactly" 1; SYNTHESIS_opening.md "arities 2, 3, 2, 3, 3" 1; EYE_FACTS.md "Of 72 untrimmed S3 window starts and ends" 1; PERCENTILES.csv glyph_flatness rows 14-15 read; STAGE1.json message_cutoffs line 9 read; the two known duplicates stay as audit.tsv explains them
+controls_a_b_c_d	pass	A: T1 held on trigrams.csv value plus PERCENTILES.csv rows 14-15; B: T3 and T4 quote only, no committed census or order file found on a check of the 4,320/36 phrases in gather notes; C: T2 kept as I2292-1a/I2292-6 and T5 as the endpoint restriction of I2289-7; D: every held mark names bytes, the only quoted figures are T3's census and T4's orders
+files_outside_own	pass	the three prior commits touch only notes/gather/SITTING7_2317.md and the six files under results/gather_2317_20261208/; this close check adds only verify_close_2317.tsv and a close paragraph in the same note
+no_statistic_no_arithmetic	pass	no flatness, count, rate, share or frequency computed in the continuation; no arithmetic at 83, 1,027, the window lengths or the panel counts; only the printed-minute sum 245 was re-read, not recomputed
+artifact_budget	pass	python scripts/check_artifact_budget.py run on the staged close-check changes; see note
+unread_steps	pass	notes/gather/MATERIALS_FREEZE_2316.md and lane 1's 2315 work and receipts were not read or cited; named by step number only
+counts	pass	0 sources, 0 information items, 0 ideas
