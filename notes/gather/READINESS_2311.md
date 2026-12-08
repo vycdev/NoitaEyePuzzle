@@ -7,22 +7,19 @@ network request, no image read. Receipts: `results/gather_2311_20261208/`.
 
 ## Answer
 
-**Thirty of the 38 runnable tests are fully ready; seven are one input short; one is blocked; the two
-image-blocked tests are separate.** Sitting 1 could start today, and so could sitting 6 (one test,
-the corpus/plant recount); every other sitting is short of at least one named input. The seven short
-tests all fail on a figure that exists in the record only as a quote of an outside page — the
-published duplicated-code densities (row 2), the "missing 42" trigrams (7), the two full-coverage
-cells (8), the binned East/West ladder (20), the Waite sentence's text (23), the Korean ASCII string
-(26) and the Finnish/English doubles rates (34). The one blocked test is `I2288-7`, whose input is an
-independent read of a single East 3 cell: an image or a second transcript. The two image-blocked
-tests are `I2274-20` and `I2270-4`.
+**Thirty of the 38 runnable tests are fully ready; seven are one input short at source; one is
+blocked; the two image-blocked tests are separate.** Four sittings can start today: **S1** (6/6,
+about 4.5 h), **S2** (3 held plus two complete quotations, about 2.8 h), **S4** (one complete
+quotation, 15 min) and **S6** (1/1, 2–3 h). **S3** waits on one fresh cell read and **S5** on the
+no-image rule. Of the seven inputs that exist only as quotations of outside pages, four print the
+whole figure the test names, which is why S2 and S4 are marked "yes (on the recorded quote)"; the
+other three quotes are partial.
 
-*Refined in continuation 10:* four of those seven quotes turn out to print the whole figure the test
-names, so **four sittings can run today — S1, S2, S4 and S6** — and the only true blockers are
-`I2288-7`'s single cell read (S3) and the image rule (S5). See that section; no status or count
-changed. The "seven are one input short" figure is a statement about what the record *holds at
-source*; four of those quotations are complete enough to run on, which is why the sitting sheet
-marks S2 and S4 "yes (on the recorded quote)".
+The seven quote-only inputs are the published duplicated-code densities (row 2), the "missing 42"
+trigrams (7), the two full-coverage cells (8), the binned East/West ladder (20), the Waite sentence's
+text (23), the Korean ASCII string (26) and the Finnish/English doubles rates (34). The one blocked
+test is `I2288-7`, whose input is an independent read of a single East 3 cell: an image or a second
+transcript. The two image-blocked tests are `I2274-20` and `I2270-4`.
 
 ## Method
 
@@ -537,7 +534,7 @@ re-read: `GATHER_2294.md` prints "`5, 49` at positions 2–3 of the six shared o
 occurrences), and `GAPS.csv` is the 401-line `body,gap,count,…` table with `EYE_FACTS.md` line 202
 printing the first returns.
 
-**One prose contradiction fixed, no status or count touched.** The Answer's "refined" note and the
+**One prose contradiction fixed, no status or count touched.** The Answer's lead paragraph and the
 closing paragraph of continuation 9 still said only S1 and S6 could start, which is the pre-quote-
 sufficiency reading. Both now point forward to continuation 10: four sittings can run today (S1, S2,
 S4, S6), and the seven "one input short" statuses remain a statement about source holdings, not about
@@ -552,3 +549,31 @@ no formula evaluated, no count taken on the eyes. Nothing readable appeared, bec
 Scratch kept: none. The top-level `generated/` directory is *not* globally ignored (only named
 subdirectories are), so this session wrote no scratch there; the check was run inline and leaves no
 file behind.
+
+## Continuation 12 (final check and prose consolidation, 13:20–13:27 UTC)
+
+Twelfth session, clock read at 13:20 UTC (limit 13:54:47 UTC), clean tree at `3520b6a5a`
+(= `origin/main`). It opened no source and ran no docketed test: the task body fixes this step as a
+record audit with an explicit 0-source count and no reading floor, so the continuation template's
+"keep reading new sources" clause still has nothing to apply to. It did one final independent
+reconciliation and corrected the Answer's lead prose so that the first paragraph already prints the
+four-sitting result instead of leaving it to a later refinement.
+
+- Docket, `inputs.tsv` and `readiness.tsv` still hold the same 40 ids once each, in docket order;
+  40/40 input strings are byte-identical to the docket; statuses are 30 `held`, 7
+  `held as a quote only`, 3 `needs the eyes or an image` (`I2288-7` blocked in S3; `I2274-20` and
+  `I2270-4` image-blocked), so 30 + 7 + 1 = 38 runnable plus two image-blocked.
+- The six sitting rows still carry all 21 in-sitting tests, with 15 held + 4 short + 1 blocked +
+  1 image-blocked; `can_start_today` reads yes for S1, S2 (on the recorded quote), S4 (on the
+  recorded quote, 15 min) and S6, no for S3 (one cell read) and S5 (image rule).
+- All 19 distinct path tokens in `held_at` exist on disk; all 17 distinct `F…/S…/I…` row ids resolve
+  in the gather note they name. Both controls remain `held`: `GATHER_2294.md` prints the `5, 49`
+  pair at positions 2–3 of the six shared openings, and `GAPS.csv` plus `EYE_FACTS.md` facts 28/38
+  carry the equal-label distance table and the accepted lag counts.
+- The lane's own `notes/pending/step2311_IDEAS_ROWS.md` now also prints the four-sitting result;
+  `notes/pending/step2307_IDEAS_ROWS.md` is still absent, so its lane duty is satisfied. No other
+  pending file, ledger or shared note was touched.
+
+**0 sources, 0 information items, 0 ideas**, no network request, no image read, no docketed test run,
+no formula evaluated, no count taken on the eyes. Nothing readable appeared, because nothing was run.
+No scratch was written or kept.
