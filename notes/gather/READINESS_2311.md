@@ -36,22 +36,50 @@ tests are `I2274-20` and `I2270-4`.
    `notes/gather/GATHER_2294.md` row `F2294-8` (the six shared openings carry `5, 49` at positions
    2–3), and the transcription itself carries those cells at columns 3–4. `I2237-9` resolves **held**
    at `results/retspec_1248_20261110/GAPS.csv` (the per-body equal-label distance table) and
-   `notes/EYE_FACTS.md` 37–39, the accepted lag-count rows (bands 14/70/119/191, first returns
-   14/82/182/320, G2/G3/G4=5/9/24). Five resolved rows were then re-read against the files and agree
-   (`audit.tsv`).
+   `notes/EYE_FACTS.md` 28 (bands 14/70/119/191, first returns 14/82/182/320) and 38
+   (G2/G3/G4=5/9/24), the accepted lag-count rows. Five resolved rows were then re-read against the
+   files and agree (`audit.tsv`).
 4. **Readiness.** `readiness.tsv` gives, per test, id, sitting, input, path, row id, status and — for
    the non-held rows — the cheapest named way to obtain the input. `sittings_ready.tsv` gives the six
    sittings. Reconciliation: **30 held + 7 one input short + 1 blocked = 38**, and the 40-row table
    carries 40 distinct ids once each, with `I2274-20` and `I2270-4` listed separately as image-blocked.
-5. **Audit.** Every path in `readiness.tsv` exists at commit `590cb5d84`; every quoted row id greps
-   verbatim; 40/40 ids covered; the five spot checks in `audit.tsv` match.
+5. **Audit.** Every path in `readiness.tsv` exists at commit `590cb5d84` (the first session's HEAD)
+   and in the resumed session's working tree; every quoted row id greps verbatim; 40/40 ids
+   covered; the five spot checks in `audit.tsv` match.
+
+## Continuation and corrections
+
+The first session ran 11:54:47–12:11:58 UTC and wrote the four receipts; the resumed session re-ran
+the full check set at 12:12 UTC and made printing corrections, none of which changes a status or a
+count:
+
+- `readiness.tsv` row 31 (`I2234-1`) printed sitting `-`; `passes.tsv` places it in sitting 1, as
+  `inputs.tsv` and `sittings_ready.tsv` already did. Corrected to `1`.
+- `F2229-17`'s retraction bands were attributed to the plant script; they are in
+  `notes/gather/GATHER_2229.md` row `F2229-17` (12–26% English, 13–18% Finnish), and the script
+  supplies `plant_clean` and the frozen 64 generic + 64 cycle83 cohorts. Path and row now name both.
+- The lag-count citation read `EYE_FACTS.md 37–39`; facts 37–39 are about the retraction and width,
+  not the bands. The bands and first returns are fact **28**, and G2/G3/G4=5/9/24 is fact **38**.
+  Corrected in `readiness.tsv` rows 10 and 40, `audit.tsv` row 1 and this note.
+- `I2240-12`'s cheapest way called S2240-19 an arXiv preprint; S2240-19 is Baker's STOC 1993 paper
+  (pp. 71–80), the source the gather row actually cites.
+- `I2258-1`'s cheapest way said to recompute the 42 shapes as "125 minus the used 83"; the record
+  does not hold that 125-shape universe, only the ten predicted L-L/D-D absences. The named ways are
+  now the quoted ten (enough to run the test) or Chris Mzz's document for the full list.
+- `sittings_ready.tsv` S5's blocked cell now prints the bare count `1` (the image-blocked id stays in
+  the note and its tests column).
+
+Re-verified after the fixes: 40/40 `inputs.tsv` strings are byte-identical to the docket's `inputs`
+column; the 40 ids are the docket's 40 ids once each in both tables; every readiness row's sitting
+equals `passes.tsv`; every referenced path exists; every quoted F/S/I/M row id greps in `notes/`;
+statuses are 30 held, 7 held as a quote only, 3 needs the eyes or an image.
 
 ## The short and blocked inputs, with their rows
 
 | row | id | input | where the record stops | cheapest named way |
 |---|---|---|---|---|
 | 2 | I2240-12 | the published density figures | quoted only, `GATHER_2240.md` F2240-29 (0.28 and 0.0034 pairs per symbol) | keep the quote labelled, or read S2240-19 later; the row prices 20 min of arithmetic |
-| 7 | I2258-1 | the 42 excluded shapes | quoted only, `GATHER_2258.md` background (b) ("the missing 42") | recompute absent trigrams from the committed transcription; read Chris Mzz's document later |
+| 7 | I2258-1 | the 42 excluded shapes | quoted only, `GATHER_2258.md` background (b) ("the missing 42") | the ten predicted L-L/D-D absences are already quoted in background (b), so the test can run on the quote; the full 42-shape list needs Chris Mzz's document later |
 | 8 | I2251-4 | the two full-coverage disjoint cells | quoted only, `GATHER_2251.md` F2251-19 | read the CptButtocks/NoitaEyes cell map (S2251-8) later, or rebuild the row-pair-8 map |
 | 20 | I2251-2 | the published binned table | quoted only, `GATHER_2251.md` F2251-20 | recompute the ladder from the transcription with F2251-20's bins, or read S2251-8 later |
 | 23 | I2288-9 | the Waite sentence | shape quoted only, `GATHER_2288.md` F2288-34 / S2288-37; the text is not printed | read S2288-37 (6,057 B) or the Hermetic volumes later |
@@ -91,7 +119,10 @@ the six sittings cover 21 tests although the note says the top twenty.
 No docketed test was run and nothing was read off the eyes. The statuses are statements about what
 the committed record holds at commit `590cb5d84`; a sitting may still be longer than its printed cost
 if the reconstruction steps above are slower than they look. **0 sources, 0 information items, 0
-ideas.**
+ideas.** The continuation prompt's generic "keep reading new sources" clause was not executed: the
+task body defines this step as a record audit with no reading floor and an explicit 0-source count,
+and the audit was complete when the resumed session began, so that session re-verified the record
+instead of opening anything new. No network request was made.
 
 ## Five-line summary
 
