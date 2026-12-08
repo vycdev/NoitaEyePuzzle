@@ -18,6 +18,13 @@ cross-panel allocator; the ≤42-fiber cover closure; three `42+41` machines clo
 checksum) and one idea
 (trie-ordered 42 orbits).  Totals for the whole step: 15 sources, 16 information, 5 ideas.
 
+Third session (04:42–04:51 UTC): the last four title-screened bodies read in full — the RNG-salt `+3`
+(a self-demoted asset reading), the Cipher 3 affine-involution closure (practice cipher, sibling of
+F2297-8), the `THAT WHICH` connected-gap GAK compatibility witness (constructive, explicitly not
+evidence), and the corpus's own four-item contribution review, whose header bullet is already
+F2294-13(v).  None counts; the totals stay 15 sources, 16 information, 5 ideas, and the unread layer is
+exhausted on the four properties.
+
 | # | Idea | Test | Expected | Result |
 |---|---|---|---|---|
 | 2297-1 | The marker grid is closed under pairwise addition, each row's pair naming a different panel's field (`50+80≡47`, `76+63≡56`, `77+33≡27`) | Enumerate every row/self assignment over the nine markers and ask whether exactly one assignment per row yields an already-named value | One named value per row; an unnamed one leaves it as arithmetic | not run (gathering step) |

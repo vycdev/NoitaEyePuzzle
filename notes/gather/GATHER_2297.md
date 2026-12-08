@@ -294,6 +294,48 @@ corrects a counted fact, and nothing at all new on band order, direction or the 
 one panel-order item (the zero-overlap, `9!`-order reset result) is about which pairs of panels are
 compared, not about the order the bands are read in.
 
+## Continuation 3 — the last four unread titles read in full (04:42–04:51 UTC)
+
+Four bodies that the earlier sessions had only title-screened were fetched and read in full. **None
+counts**: each either decides no published-glyph property, or restates an item the record already
+holds.
+
+- [`twenty-ninth-rng-salt-instruction-results`](https://raw.githubusercontent.com/mvelzel/eye-vibe/0ba8ca9ed4660d74f68abafa3e4743935222e885/docs/twenty-ninth-rng-salt-instruction-results-2026-07-24.md)
+  (2026-07-24): a WAK chest salt pair reads `509 mod 83 = 11 → '+'`, `683 mod 83 = 19 → '3'`, i.e.
+  `+3`, and the body carries its own 26 July 2026 status correction demoting the whole reading to an
+  unpromoted WAK hypothesis with "no evidence for either asset being an Eye clue". Asset arithmetic;
+  Stage-4 rule. Not counted. (It is the origin of the `+3` closure the note already marks retracted.)
+- [`sixtieth-cipher3-affine-involution-results`](https://raw.githubusercontent.com/mvelzel/eye-vibe/0ba8ca9ed4660d74f68abafa3e4743935222e885/docs/sixtieth-cipher3-affine-involution-results-2026-07-26.md)
+  (2026-07-26): all 83 standard-coordinate affine involutions `x ~ a−x (mod 83)` as a static
+  `83→42` quotient plus one global 42-symbol substitution are closed **on practice Cipher 3**, with a
+  matched plant at 100 % and the real practice corpus at about `−8.67` log units per trigram behind it.
+  This is a practice-cipher exclusion, not the Eyes; it is the sibling of the F2297-8 family (which is
+  on the Eyes and already counted). Left uncounted here by the counting rule; a step working the
+  42-orbit family should know it exists.
+- [`hail-mary-01-connected-gap-gak-results`](https://raw.githubusercontent.com/mvelzel/eye-vibe/0ba8ca9ed4660d74f68abafa3e4743935222e885/docs/hail-mary-01-connected-gap-gak-results-2026-07-31.md)
+  (2026-07-31, the head commit's own subject): the three frozen `THAT WHICH` occurrences are exactly
+  compatible with a seven-action ordinary GAK on 83 cards (123 trigrams replay, independent start
+  decks, `K=7` minimum, 23.5 s solve), and the body itself promotes only the boundary that "finite
+  feasibility is no objection to that crib", explicitly not evidence, with the completed permutations
+  given "no evidential status". A solver-compatibility result on a community crib, no claim about the
+  published glyphs. Not counted.
+- [`community-contribution-review`](https://raw.githubusercontent.com/mvelzel/eye-vibe/0ba8ca9ed4660d74f68abafa3e4743935222e885/docs/community-contribution-review-2026-07-27.md)
+  (2026-07-27, 1,064 bytes): the corpus's own list of its four defensible net-new contributions — the
+  81-character Waite/East-2 crib's five-output top-stabilizer contradiction, the sparse XGAK solver
+  that also replays a pre-frozen wrong next card, the Veska `12+43+9+8` versus `11+44+9+8` partition,
+  and the header-element cross-panel negative ("no source-, target-, or relative-factoradic header
+  element can induce all five nonliteral cross-panel maps … West 4 alone forces a seven-vertex path").
+  **Already covered**: the fourth bullet is F2294-13(v) ("forced paths of seven and four vertices
+  contradict header orders five and two"); the first two are practice-cipher work and the third is the
+  Veska asset lane (F2297's uncounted rows). It is nevertheless a useful confirmation that the corpus's
+  own author regards its header result as a family exclusion, not a key.
+
+**Answer after continuation 3.** The unread layer is exhausted on the four properties. Every remaining
+unfetched body is a freeze, a practice-cipher 3/4 report, a pre-registration whose results are held, or
+an asset/interface/provenance audit; the four titles closed here confirm that pattern rather than
+breaking it. Nothing corrects a counted fact, nothing is new on band order, direction or the East/West
+pairing, and the corpus's value stays a set of negatives.
+
 ## Sources
 
 Links are `https://raw.githubusercontent.com/mvelzel/eye-vibe/0ba8ca9ed4660d74f68abafa3e4743935222e885/docs/<file>`;
@@ -430,7 +472,7 @@ was tested here.
 - `open-leads.md` — the corpus's own lead ledger; read in full for the header, `!Fi`-echo and `BEXIT`
   entries (cited in S2297-1), title-screened elsewhere. `research-log.md` is S2297-14: read end to end
   except its long source list, which is not evidence.
-- The 116 unfetched unread bodies (listed in `unopened.txt` under `generated/gather_2297/`): practice
+- The 112 unfetched unread bodies (listed in `unopened.txt`; four more fetched and read in continuation 3) under `generated/gather_2297/`): practice
   ciphers 3 and 4, pre-registrations whose results are held, the adjacent-geometry solvers, the
   GAK/Waite/That-Which source screens, deliberate-implementation audits and architecture docs.
 - `sixteenth-first-batch-results` and the eleven freezes whose results are held — held or plan only;
@@ -458,13 +500,13 @@ remaining value is a set of hard negatives a correct cipher must satisfy.
 
 ## Counts and limits
 
-- **Screened:** 234 files from a 235-entry index; 29 held by filename, 205 unread; 157 fetched, **51
-  read in full** (44 in the first session plus seven in the continuation), three read section by section
+- **Screened:** 234 files from a 235-entry index; 29 held by filename, 205 unread; 161 fetched, **55
+  read in full** (44 in the first session, seven in the continuation, four in continuation 3), three read section by section
   (the 28.8 KB architecture map, the 242 KB research log, the `42+41` report), two skimmed (Veska
   locale, Veska state selector), 26 screened to title/first paragraph, 81 screened by their opening
   lines. **Accepted sources:** 15 (S2297-1…-7, -15…-18, -20…-23), each carrying a counted item; all read in full
 except S2297-17 (section by section) and S2297-21 (decision sections). **Information:** 16.
-  **Ideas:** 5.
+  **Ideas:** 5. Continuation 3 read four further bodies in full and accepted none.
 - **Not counted:** every promoted header, repeat and label statement already carried by the archived
   snapshot or the archived factoradic/marker/final-row reports; the retracted `+3` closure; the
   retrospective quotient-orbit, self-pointer and class-15 arithmetic; the 31-of-35 multiset statement
