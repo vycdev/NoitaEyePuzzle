@@ -538,6 +538,38 @@ Checks re-run on the committed receipts:
 Closed under the step's own rule ("stop when the sheet and its receipts are committed"), the reading
 order being exhausted. No category, test, cost or count changed in this session or any other.
 
+### Continuation log (same step, twelfth session)
+
+Clock at resumption: 2026-12-08 14:54 UTC, six minutes before the continuation's reading window closes
+at 15:00 UTC. The three live documents were unchanged since the eleventh session: `~/eyeloop/journal.md`
+(14:11 UTC) still ends at `## Iteration 2315 plan`, with `## Iteration 2312 result` as its last result
+entry, so 2313, 2314 and 2315 still have no result entry and are named by number only;
+`~/eyeloop/RESEARCH_STATE.md` (14:12 UTC) still shows this lane's "Not yet visited" section empty, all
+three territories read out, and the next delta sweep not due before 2026-12-11 06:58 UTC; and
+`~/eyeloop/STATUS.md` (14:13 UTC) is the run log already read in the ninth session. Orders 1–3 of the
+continuation's reading list therefore held no unread source, and this session added none rather than
+re-reading the record to fill the last minutes.
+
+Checks re-run on the committed receipts, this session by parsing the TSVs rather than by `cut`:
+
+- `unsettled_audit.tsv`: 17 data rows against the 2307 sheet's 17; entry, kind, source-row and why
+  cells compared column-by-column through the two headers (`entry`, `kind`, `source_row`,
+  `why_no_live_test`) — zero differences in 17 of 17. The audit adds four columns of its own (`key`,
+  `source_note`, `category`, `reason`, `pointer`).
+- Both `L6` spellings present and distinct: `2303-L6-M15` and `2305-L6`; 17 distinct `key` values, no
+  duplicates.
+- Category tally 6 (a), 2 (b), 5 (c), 4 (d).
+- All seventeen one-hit phrases re-grepped in the 2307 sheet, case-insensitive: exactly one hit each,
+  17 of 17.
+- `proposed_tests.tsv` 6 data rows; `docket_overlap.tsv` 27 data rows;
+  `notes/pending/step2313_IDEAS_ROWS.md` still declares zero rows with its two refused candidate pairs.
+- **Information.** None about the glyphs: no document changed since the eleventh session. **Ideas.**
+  None admitted; counts stay **0 sources, 0 information items, 0 idea rows**.
+
+Closed under the step's own rule ("stop when the sheet and its receipts are committed"), the reading
+order being exhausted and the window nearly out. No category, test, cost or count changed in this
+session or any other.
+
 ## Limits
 
 This is a docket of designs. No test was run, no null was drawn, no count was taken and no cell was
