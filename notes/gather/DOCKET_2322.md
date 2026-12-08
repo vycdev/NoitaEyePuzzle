@@ -305,3 +305,24 @@ declined again, for the task's own reason: this is a record step with 0 sources 
 receipt and audit were committed in the first session. Nothing was run, computed or fetched; the only
 numbers touched are the quoted 245 and 95, the row counts and the hashes. Files touched by this session:
 this note only. Nothing readable appeared.
+
+**Continuation 9 (18:15 UTC, `date -u`).** Resumed with the fold already committed and pushed: local
+`main` equals `origin/main` at `286f01d5a`, 0 commits ahead, working tree clean. This session read only
+this note, the receipts under `results/gather_2322_20261208/`, the docket note and `git log -3`; it
+opened no source. Independent re-check at that HEAD, by `awk`, `grep` and `shasum` only:
+
+- the four hashes in `hashes.tsv` verify byte for byte (`256e25b3…` docket.tsv, 40 data rows, last 40;
+  `79c88b2b…` protocols.tsv; `436a3c69…` inputs.tsv; `e1e5a915…` docket_after.tsv, 43 data rows);
+- the docket note carries rows 41 (`I2304-7`, 15 min), 42 (`I2304-4`, "20 min printed; the pass
+  rebuilds the chart menu, which gathering mode bars, so the real cost is unknown") and 43
+  (`I2304-4`, "40 min shared with T3, through the same barred build"), the seventh sitting row, the
+  flag on its 245/95 minutes, one occurrence each of the corrected "43 tests are docketed" and
+  "43 are docketed" sentences, and the changelog at the foot;
+- `results/gather_2307_20261208/docket.tsv` still has 40 data rows and was not touched by this step.
+
+Nothing to redo: the edit, the four receipts and the audit were committed in the first session and the
+audit still holds 58 data rows (57 `PASS`, one `PARTIAL`). The continuation text again asks for new
+sources until 110 minutes past 17:40 UTC; declined for the task's own reason — this is a record step
+requiring **0 sources, 0 information items, 0 ideas**, with an early close correct once the edit,
+receipt and audit are committed. Nothing was run, computed or fetched; the only numbers touched are
+row counts and hashes. Files touched by this session: this note only. Nothing readable appeared.
