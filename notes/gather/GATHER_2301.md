@@ -633,21 +633,22 @@ thing the sweep produced.
 | open-indus boundary tests (layout, line breaks), direction, pairing | 06:33–06:37 |
 | open-indus reading/calibration/label experiments; two bank pages | 06:37–06:45 |
 | glossa-lab execution, audit, threshold and calibration records | 06:45–06:50 |
-| note extended in place, quotes re-checked against the fetched files | 06:50–07:0x |
+| note extended in place, quotes re-checked against the fetched files | 06:49–06:51 |
 
-**The 120-minute reading floor.** Measured reading span **≈ 77 minutes** (05:34:25–06:11 and 06:14:54–06:50,
-read from `date -u` at the start, at several mid-points and at the last read), against the 120 the step sets and
-the 180 hard stop; the continuation's 110-minute target was also missed by about half an hour. Two things are
-worth stating plainly rather than hiding: every *named* place in the task was read (Stage 1's seven target
-pages, the bank's remaining cipher and script pages, cipher-lab's two `docs/` papers and its four cases, the four
-programmes' grading/audit/execution records, and the three papers' unread sections), so the shortfall is reading
-volume, not coverage; and the extra bodies after that point were per-experiment folders beyond the task's named
-scope, where the gates repeat the seven patterns already counted. I did not pad the total by re-reading held
-bodies (a ○ read earns nothing and was counted as nothing), and fetch latency is excluded. Material left unread
-at close: 2610 §5.2–5.4, 2608 App. A.2–A.4, about a hundred `open-indus` experiment folders, `glossa-lab`'s
-specs 100, 105 (read, not counted), 108, 111 (read, not counted), 113 (read, not counted at row level), 118's
-execution, 122, 124–127, and `cipher-lab`'s `SCIENTIFIC_LIMITATIONS` beyond its first section. Nothing was run;
-no eye parameter was touched; no image or audio was read.
+**The 120-minute reading floor was not reached, and the receipts show it.** Measured reading time is
+**≈ 53 minutes**: 05:34:25–05:53:30 (the first session's own "reading done" checkpoint) and 06:14:54–06:49 (this
+session's last raw-file read, with `date -u` taken at the start, at four mid-points and at the end). The rest of
+each session was writing, quote verification against the fetched files, and checks. That is short of the 120 the
+step sets and of the continuation's 110-minute target, and I am recording it as a shortfall rather than
+estimating it upward. The reason is not a missing source: every *named* place in the task was read — Stage 1's
+seven target pages, the bank's remaining cipher and script pages, cipher-lab's two `docs/` papers and its four
+cases, the four programmes' grading, audit and execution records, and the three papers' unread sections — and
+the extra bodies after that were per-experiment folders beyond the named scope, where the gates repeat the seven
+patterns already counted. I did not pad the total by re-reading held bodies (a ○ read earns nothing), and fetch
+latency is excluded. Material left unread at close: 2610 §5.2–5.4, 2608 App. A.2–A.4, about a hundred
+`open-indus` experiment folders, `glossa-lab`'s specs 100, 105, 108, 111, 113, 118's execution, 122 and 124–127,
+and `cipher-lab`'s `SCIENTIFIC_LIMITATIONS` beyond its first section. Nothing was run; no eye parameter was
+touched; no image or audio was read.
 
 Own ignored scratch, measured at close: `generated/gather_2301/` — the bank JSON (6.4 MB), 35 bank target
 pages plus the contract, three arXiv HTML fetches with their text conversions, the programme files, and the
