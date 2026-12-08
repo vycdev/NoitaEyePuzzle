@@ -107,9 +107,9 @@ no item), LAMBDA1, redaction, board game, 1637 letter (read — S2295-3).
 **Syllabic ciphers multiply the inventory, and the count is the binding constraint (S2295-1).** Ten historical
 syllabic ciphers solved or evaluated here carry **101, 109, 113, 123, 134, 148, 156, 156, 178 and 219 distinct
 ciphertext symbols** (the paper's own table, Fig. 2). With the analysed text cut to 1,000 symbols, decrypted-
-text accuracy fell to **<5 % for every cipher with more than 150 symbol types** (and key accuracy with it),
-against 27–86 % on the unrestricted lengths; accuracy is always higher than key accuracy "as lower frequency
-symbol types are often ignored". The solver is a 64-core simulated annealer whose only move is a swap, so
+text accuracy fell below **5 %** in four of the five ciphers carrying 148 or more symbol types (the fifth reached
+35 %), against **35–96 %** text and 18–68 % key accuracy at full length; accuracy is always higher than key
+accuracy "as lower frequency symbol types are often ignored". The solver is a 64-core simulated annealer whose only move is a swap, so
 "the number of symbols allocated to each vocabulary element is constant", and it must be told the maximum
 homophones per vowel and per consonant and the decomposition scheme, because "a wrong selection would often
 prevent the algorithm from converging". n-gram statistics must be built on vocabulary elements, not letters,
@@ -454,10 +454,10 @@ no property), and the 2026 layout-baseline deposit (a model deposit with no body
 2. **Allocation and usage are different quantities.** Allocation is by class or by editing rule (ten/three;
    a narrow band of 9–12 noticed but not understood), while use follows the plaintext: the two busiest codes
    are still 'e' in the 85-code letter, and a 1592 clerk simply never used eight of O's ten homophones.
-3. **Size is the binding constraint** for automated attack: above ~150 symbol types in a 1,000-symbol text,
-   decrypted-text accuracy falls below 5 % (F2295-1); 200-character ciphers are near the floor for language-
-   model decipherment and need higher-order n-grams (F2295-9); at the other end, 676 labels needed 750
-   characters and an 8-gram model (F2295-18).
+3. **Size is the binding constraint** for automated attack: at 148 or more symbol types and only 1,000 symbols
+   of text, four of five ciphers fell below 5 % decrypted-text accuracy (F2295-1); 200-character ciphers are
+   near the floor for language-model decipherment and need higher-order n-grams (F2295-9); at the other end,
+   676 labels needed 750 characters, an 8-gram model and a week (F2295-18).
 4. **Short passages have skewed counts.** A 1700 snippet "did not contain the most common letters of the German
    alphabet" (F2295-8); at 87 symbols, language identification reaches 56 % top-1 and can rank Latin above
    English (F2295-12).
@@ -555,7 +555,7 @@ the ambiguity numbers, which are the paper's own reported results.
 
 | id | source | information |
 |---|---|---|
-| F2295-1 | S2295-1 | **A real syllabic inventory runs 101–219 symbol types, and the count, not the key space, is what defeats the solver.** Ten solved or evaluated ciphers carry 101, 109, 113, 123, 134, 148, 156, 156, 178 and 219 distinct symbols. Cut to 1,000 symbols of text, decrypted-text accuracy is below 5 % for every cipher above 150 types, while the same cases reach 27–86 % at full length; key accuracy is always lower than text accuracy because rare symbols are dropped. The solver's move is a swap, so the number of symbols per vocabulary element is held constant, and it must be given the maximum homophones per vowel and consonant plus the decomposition scheme, since "a wrong selection would often prevent the algorithm from converging". 4-grams are the most effective order and n-grams must be built on vocabulary elements. |
+| F2295-1 | S2295-1 | **A real syllabic inventory runs 101–219 symbol types, and the count, not the key space, is what defeats the solver.** Ten solved or evaluated ciphers carry 101, 109, 113, 123, 134, 148, 156, 156, 178 and 219 distinct symbols. With the text cut to 1,000 symbols, four of the five ciphers with 148 or more symbol types fell below 5 % decrypted-text accuracy (the fifth, at 178 types, to 35 %), while at full length the ten cases reach **35–96 %** text accuracy and **18–68 %** key accuracy; key accuracy is always lower because rare symbols are dropped. [Corrected in this step's second pass: an earlier draft of this row compressed that table to "every cipher above 150 types" and "27–86 %", which the table does not say.] The solver's move is a swap, so the number of symbols per vocabulary element is held constant, and it must be given the maximum homophones per vowel and consonant plus the decomposition scheme, since "a wrong selection would often prevent the algorithm from converging". 4-grams are the most effective order and n-grams must be built on vocabulary elements. |
 | F2295-2 | S2295-1 | **Diacritics multiply the inventory, and irregular marking destroys the algebra.** 17 consonants × 5 vowels needs 85 further CV symbols; the usual construction marks a base code ("if the numerical symbol 36 represents T, 36: could represent TA"), and two marks may give CCV or CVC. Regular sets are exploitable ("if 36: is TA and 46. is CI, then 36. is likely TI"), but in irregular sets "36: means TA, but 46' means CA", or the mark sits on an unrelated code; the authors deliberately did not exploit regularity so as to cover the general case. |
 | F2295-3 | S2295-2, S2295-23 | **The 1592 French digit cipher allocates by class and gives doubled consonants their own codes.** The original table (BnF fr. 3995 fol. 141) has "10 homophones for each vowel … three homophones per consonant, except for X, Y, and Z which have only two", plus "additional groups for nulls and for doubled consonants"; the reconstructed key had already shown "the symbols with a 'o' on top were found to represent doubled consonants, e.g. LL or SS". The writer used only two of O's ten signs. The mechanism has a standard name in the field's own terminology: a **repetition sign** is "an operational code element which indicates that the preceding letter in the revealed plaintext has to be repeated" — so the doubled letter is written once and the sign does the doubling, which is why such a ciphertext has no adjacent repeats; it is a different class from a null, which is "a fake code element that encodes an empty string" (S2295-23). |
 | F2295-4 | S2295-2 | **A plaintext twin and a wrong decomposition prior: how the 1592 letter was actually read.** 742 groups were segmented on the assumption that three-digit groups starting with 1 were nomenclature or nulls; "This assumption … turned out to be only partially correct" — 121, 124, 130 were nulls but 100, 101, 102 were P's homophones — yet it sufficed for Kopal's ciphertext-only solver to give Middle French fragments. The letter is a *duplicata* of one already sent, and its plaintext is transcribed in the paper; the recovered key is "essentially correct, but incomplete" because a short letter only exercises part of a table. |
@@ -637,7 +637,8 @@ constant-shift relabelling (F2295-15) is a variant of the additive Z/83 chart of
    crib but never confirm one.
 3. On 80–100 labels, the volumes give real numbers — 85 homophones for the letters in a 1637 letter with 1–8 per
    letter, 45 codes in use in one 1689 document, ten per vowel and three per consonant in 1592, 101–219 symbol
-   types in ten syllabic ciphers where accuracy collapses below 5 % above 150 types in a 1,000-symbol text —
+   types in ten syllabic ciphers, where at 148+ types and only 1,000 symbols of text four of five fell below
+   5 % accuracy —
    and they show that allocation and usage are different quantities, since the two busiest codes are still 'e'
    under heavy homophony; what the volumes do **not** contain anywhere is a treatment of a pool whose label
    counts are near-uniform, which is the eyes' one statistical handle.
