@@ -29,7 +29,7 @@ re-checks 05:45–05:52, eight headline bodies and the subject greps 05:47–05:
 and two mvelzel documents 05:56–06:02, sixty-one corpus report openings 06:02–06:14, note and receipts
 06:14–06:50 (see `CLOCK2.md`). **Measured reading span about 83 minutes** (51 in session one, about 32
 in session two, by `date -u`), under the 120-minute floor; the shortfall is stated in §Clock. Receipts:
-`results/gather_2300_20261208/` (eleven files). Downloads: ignored `generated/gather_2300/`.
+`results/gather_2300_20261208/` (twelve files). Downloads: ignored `generated/gather_2300/`.
 
 Every surface the stages below name stayed where the first session left it. The second session's live re-checks at
 05:45–06:25 found **zero** wiki.gg edits (05:00–05:50 window), the same GitHub heads (newest push
