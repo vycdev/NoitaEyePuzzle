@@ -712,3 +712,35 @@ runnable; S1, S2, S4 and S6 can start today, S3 waits on one cell read, S5 on th
 Nothing readable appeared, because nothing was run. `notes/pending/step2307_IDEAS_ROWS.md` is still
 absent (lane duty satisfied); `notes/pending/step2311_IDEAS_ROWS.md` still declares zero rows and was
 left in place. No scratch existed to delete.
+
+## Continuation 17 (13:41–13:50 UTC, the controls read at cell level)
+
+Seventeenth session, clock read with `date -u` at 13:41:24 UTC (hard limit 13:54:47 UTC), clean tree at
+`3288d0c4e` (= `origin/main`, continuation 16). The step was already closed, so this session added one
+check that no earlier session had run: it read the two control inputs **at the column level** rather
+than re-grepping the claim rows, to confirm the exact cells a sitting would load
+(`results/gather_2311_20261208/control_cells_2311.tsv`).
+
+- `I2294-2` ("the published first cells of the nine bodies"). `data/raw/ngraham_trigrams.csv` holds
+  nine data rows of 99–137 symbols. Raw column 1 is a **different** symbol on every body
+  (50, 80, 36, 76, 63, 34, 27, 77, 33); the canonical drop of one leading symbol per body removes it,
+  after which **canonical position 1 is 66 on all nine and position 2 is 5 on all nine**, while
+  position 3 is **48 on E1, W1, E2** and **49 on the other six**. So the three cells the test names are
+  all present and aligned in one file, and the 48/49 split is itself data the record carries. This
+  session did **not** evaluate the test: it only confirms the cells exist and are readable without a
+  fetch, an image or a new measurement, which is what the control asks. Status stays **held**.
+  The correction to note: the per-body first symbol (raw column 1) differs by body, so any pass that
+  reads "position 1" must say whether it means raw or canonical; the control row's "positions 2–3"
+  means canonical positions 2–3, i.e. raw columns 3–4.
+- `I2237-9` ("the nine bodies' label stream, positions only"). The stream is the same file's 1,036
+  symbols reduced to the canonical 1,027 by the one-per-body drop, and the lag-2 table is
+  `results/retspec_1248_20261110/GAPS.csv` (401 lines, `body,gap,count,exposure,…`). Status stays
+  **held**; the `EYE_FACTS.md` 28/38 bands and first returns are the accepted lag-count rows.
+
+No status, count, rate or sitting cell changed: **30 held, 7 held as a quote only, 3 needs the eyes or
+an image** (`I2288-7` blocked in S3; `I2274-20`, `I2270-4` image-blocked), so 30 + 7 + 1 = 38
+runnable; S1, S2, S4 and S6 can start today. The committed verifier prints `ALL CHECKS PASS` again.
+Nothing readable appeared: no docketed test was run, no formula evaluated, no count taken on the eyes,
+no network request, no image read. **0 sources, 0 information items, 0 ideas.** Scratch: none existed;
+the one generated file written this session is the 1 KB receipt above, which is kept because the note
+cites it.
