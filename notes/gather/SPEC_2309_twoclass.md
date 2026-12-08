@@ -118,11 +118,21 @@ undirected graph per frame. The receipt's witnesses are `[1,66,18,1]` (frame 1) 
 
 ### I2228-3, quoted
 
-The row (`notes/IDEAS.md` line 2722, folded from the 2228 pending file) says, verbatim:
+The row (`notes/IDEAS.md`, id `I2228-3`, folded from the 2228 pending file) says, verbatim:
 
 > A reciprocal or small-coordinate state alphabet (Porta-type pairing, bipartite coordinates) forces
 > a two-class partition of the 83 labels that every aligned window map preserves, as the worked
 > isolog produced ADFGLNORTX versus BCHKLMPSVZ.
+
+**Wording defect, recorded before using the row.** The IDEAS copy says "preserves"; the gather row
+from which it was folded says "with every aligned window map **sending one class to the other**"
+(`GATHER_2228.md`, row `I2228-3`). The row's own prediction — "No 2-colouring satisfies all 246
+aligned pairs" — is non-vacuous only under the swap reading: if every map *preserves* class, the
+constant colouring satisfies all pairs and the prediction is trivially false. The isolog's two
+alphabets are a row-coordinate class and a column-coordinate class, and a digraph moves one to the
+other, so the swap reading is also the one the source supports. This specification therefore uses
+uniform-cross (swap) as the operative predicate and records the wording defect for lane 1 (see the
+pending recommendation).
 
 > No 2-colouring satisfies all 246 aligned pairs unless the generator has such a pairing; if one
 > exists it is unique up to the swap.
@@ -133,7 +143,7 @@ shuffles."
 
 ### I2230-2, quoted
 
-The second struck row (`notes/IDEAS.md` line 46088) says, verbatim:
+The second struck row (`notes/IDEAS.md`, id `I2230-2`; its own print reads "| I2230-2 · Two-class adjacency |") says, verbatim:
 
 > The founding trick and later checks are "same type consecutive"; a two-colour deck predicts a
 > bipartition of the alphabet respected by every aligned window
@@ -167,9 +177,11 @@ I2228-3, and I2228-3 cannot close I2230-2 either.
 - **fact 9** (steps 767–770, confirmed at 1058): "Same-offset geometric merging reduces 18 windows
   to 12; coordinate closures reduce 69 to seven (four triangles, three four-cycles)." The source note
   spells the object out: "Same-pair/same-offset interval merging yields 12 windows and 7 coordinate
-  closures: 4 triangles and 3 four-cycles." The triangles and four-cycles are in the
-  **window-coordinate closure/merge graph** — vertices are windows or coordinate closures, an edge is
-  a same-offset merge — not the 83 labels.
+  closures: 4 triangles and 3 four-cycles", and the same note prints "18 passages = 12 merged windows
+  + 6 restarts; uncapped closures 69, merged closures 7". A closure is a cycle of coordinate
+  identifications built from same-offset merges; its vertices are merged coordinate classes
+  (positions), not the 83 labels. The four triangles and three four-cycles therefore live on a
+  position/coordinate graph, which is a third object again.
 - **fact 34** and **fact 71**: fact 71's "9/12 failed/defined squares in 18 retained windows" and
   fact 34's four-arrow certificate (`F(33)=15`, `G(15)=77`, `G(33)=19`, `F(19)=65`, so
   `F(G(33))=65 != 77=G(F(33))`) are **squares in the move-map composition diagram**: the arrows are
@@ -183,6 +195,15 @@ I2228-3, and I2228-3 cannot close I2230-2 either.
   three-cycles on the even rail and 3/24/94 on the odd rail." These are **return cycles of a
   directed step accumulator**, not cycles of the aligned-pair graph.
 - **C07** itself: the two length-3 cycles are in the **adjacency graph**, not the pair graph.
+- **step 662** (found in the continuation read): the DICE parity-lock reading
+  (`notes/DICE_PARITY_LOCK_20261030.md`) builds one label graph from a single c1 pass, "each
+  remaining edge joins positions t,t+1 and therefore opposite fixed label parities", after deleting
+  the 11 C11 labels, and reports **24 vertex-disjoint odd cycles** with `label: "LOCK_ABSENT"`
+  (`results/dice_parity_lock_20261030/EYE_RECEIPT.json`: `vertices` 83, `edges` 784, `packing` 24
+  triples, `packing_references`). That is the **adjacency graph** again — the same family as C07,
+  with more cycles — not the 246 copy alignments. Step 699's red team
+  (`notes/DICE_PARITY_LOCK_REDTEAM_20261030.md`) adds that the receipt's cycles are "declared"
+  and the edge set is "INHERITED_NOT_RECOMPUTABLE_FROM_RECEIPT".
 
 No accepted row records an odd cycle, or any cycle census, on the aligned-pair graph. What is
 missing is exactly three things: (i) the 246-pair label edge list (the coordinates exist in
@@ -218,8 +239,10 @@ made; the 250 stay equalities and the 246 stay differences.
 **Arm C: the 336 "aligned pairs"** of fact 187 ("the published traversal led by 336 aligned pairs
 and all 20 matched shuffles abstained"; "supplies direct evidence at 281 additional positions in
 seven bodies"; input `results/readorder_2116_20261130/STAGE2.json`). The 2306 register calls this "a
-scoring ledger, not a pair list". No pair list is printed, so no edge set exists; the arm is
-**BLOCKED_INPUT** until the traversal's aligned positions are exported. Nothing is converted to
+scoring ledger, not a pair list". No pair list is printed in any row, so no edge set exists in the
+record; the arm is **EXPORT_GATED**, not input-blocked: the receipt prints per-body `copy_indices`
+clock pairs for the canonical order, non-empty for seven of the nine bodies and empty for two — the
+same seven-body split fact 187 states (correction recorded below). Nothing is converted to
 246, 281 or anything else.
 
 The three units are not interchangeable. 246 is unique aligned pairs after the 23 endpoint drops;
@@ -290,7 +313,9 @@ No value of any formula is computed here. "Unique up to swap" is true only when 
 - **N3 (alignment shuffle, the negative null):** keep the labels and the window geometry but replace
   the 246 pairings with random position pairs of the same window pair and offset; the graph should
   be UNSAT under S1a in at least a predeclared fraction of draws. This is the power control; without
-  it a SAT result is not interpretable. Cost: `K` shuffles plus `K` solves.
+  it a SAT result is not interpretable. Cost: `K` shuffles plus `K` solves. Because `I2301-3`
+  argues the eighteen windows may be one repeat family rather than eighteen independent trials, N3
+  is a detection-power control only; the panel verdict is SAT/UNSAT, never a p-value.
 
 ### Pilot design (must pass before any main run)
 
@@ -306,7 +331,8 @@ size.
 ### Main run and stopping rule
 
 Run arm A once under R1/S1a and R3/S2, seal the output, then read it. Arm B is one S5 check against
-the sealed arm-A colouring. Arm C does not run while its pair list is unprinted. Stop at the first of:
+the sealed arm-A colouring. Arm C does not run until its pair list is exported from the receipt (the
+coordinates exist for seven bodies, so this is a mechanical export). Stop at the first of:
 both arm-A statistics returned; a predeclared per-arm wall cap; the pilot fails. A cap is UNKNOWN,
 not a negative. No re-run after seeing the arm-A verdict, no tuning on the observed panel, no repair
 loop; an implementation bug returns to the pilot and re-freezes.
@@ -318,7 +344,7 @@ loop; an implementation bug returns to the pilot and re-freezes.
 | `data/derived/messages.json` | the nine label sequences | SHA-256 `b91075cf058a619c1278b83fce58ecc104e37f1cc1649cf203ef0e2f767c7a08`, as pinned in `scripts/rapid_fire_marathon_2_20261025.py`; not re-hashed here |
 | `results/fixsize_2041_20261128/STAGE0.json` | the 18 windows, bodies, starts, widths, forks and the 246 alignment coordinates | fact 176 |
 | `results/eyegeom_1279_20261110/EYE_GEOMETRY.json` | the 250 equalities, S3 selected branch only (never combine with U) | fact 46 |
-| `results/readorder_2116_20261130/STAGE2.json` | the 336 traversal ledger, if a pair list is exported | fact 187 |
+| `results/readorder_2116_20261130/STAGE2.json` | the 336 traversal ledger; per-body `copy_indices` clock pairs exist for seven bodies | fact 187 |
 
 ### Cost of pilot and main
 
@@ -345,7 +371,8 @@ estimates, not arithmetic on any forbidden count.
 - **S5 contradiction:** the 246 and 250 units cannot be jointly satisfied; a unit/bookkeeping
   finding, not a cipher finding.
 - **UNPOWERED:** nothing about the eyes; the test is too weak at this size.
-- **Arm C blocked:** nothing about the eyes; the missing input is named above.
+- **Arm C export-gated:** nothing about the eyes; the coordinates sit in the receipt, unprinted in
+  the record (seven bodies).
 
 ## Stage 4 — the ranked-table repair (in `SYNTHESIS_windows_sets.md` only)
 
@@ -383,19 +410,18 @@ nearest rows are recorded in the pending file. The recommendation is for lane 1 
 planner rules on a strike. It asks lane 1 to reinstate I2228-3's evidence or open the panel test as a
 new row, and to fix I2230-2's pointer, which is wrong twice.
 
-**Check.** Every quoted id was re-read at its own row: C07 at `notes/IDEAS.md` line 23685 and
-`RAPID_FIRE_MARATHON_2_20261025.md` line 47; I2228-3 at line 2722; I2230-2 at line 46088; the 2306
-verdicts at `AUDIT_2306_counts.md` lines 74–89 and 219–220; facts 9, 34, 43, 46, 57, 71, 151, 176
-and 187 at their own entries. The C07 script lines and the STAGE0 header were checked in place. No
-count was recomputed, and no formula was evaluated.
+**Check.** Every quoted id was re-read at its own row: C07 in the 2026-10-25 rapid-fire table (`C07`, "two-sided state machine") and in `RAPID_FIRE_MARATHON_2_20261025.md`; `I2228-3` ("reciprocal or small-coordinate state alphabet"); `I2230-2` ("Two-class adjacency"); the 2306 verdicts (`I2228-3` "two-class test = C07, already run"; `I2230-2` "same C07 test as I2228-3"); facts 9, 34, 43, 46, 57, 71, 151, 176 and 187 at their own entries. The C07 script lines and the STAGE0 header were checked in place. No
+count was recomputed, and no formula was evaluated. (The first session cited `notes/IDEAS.md` by line
+number in two places; the lane's standing rule asks for id plus a verbatim phrase instead, and the
+citations above now follow it — a citation-style correction only, no claim changed.)
 
 ## Five-line close
 
 1. **Graph verdict:** different graphs — C07 is the c1/body16 adjacency graph, I2228-3 is the 246
    aligned-pair relabelling graph, same 83-label vertex set; the closure lapses.
 2. **Unit arms:** 246 unique pairs (runnable, primary), 250 equalities (same-class constraints,
-   jointly informative only), 336 aligned pairs (a scoring ledger with no printed pair list);
-   nothing converted.
+   jointly informative only), 336 aligned pairs (a scoring ledger with no printed pair list, though
+   the receipt's clock pairs exist for seven bodies); nothing converted.
 3. **Specification:** uniform-cross 2-SAT, parity DSU and equality checks, with a planted
    two-colourable pilot, a label-permutation invariance control and a shuffle null; pilot 1–3 h,
    main seconds plus 30–60 min of export, total 2–4 h on one worker.
@@ -407,3 +433,202 @@ count was recomputed, and no formula was evaluated.
 
 Close `date -u`: **2026-12-08 11:31:00 UTC** (26 minutes of the two-hour limit; early close, no
 reading floor).
+
+## Continuation session — sources, information, ideas (record-only)
+
+The first session closed early, as the step's own instruction permits. This session kept reading the
+named places the first pass had not quoted, then the lane's not-yet-visited list and the most
+promising references met so far. Same rules: nothing run, nothing fitted, no count recomputed, no
+Eye input opened or hashed, no network. Everything below is local committed record.
+
+### Sources (0 counted; local record only)
+
+| source | what was read | why it bears on the two-class question |
+|---|---|---|
+| `notes/gather/SYNTHESIS_windows_sets.md` | Stage 3 (C1–C13), Stage 4 (L1–L18; L6 and L18 in full), Stage 6 (I2303-1…-4), the repaired Stage 5 sentence and summary item 5 | L6 is the synthesis's own statement of the unowned panel question; C2 and C7–C10 bound what a two-colouring could and could not settle |
+| `results/gather_2306_20261208/counts_units.tsv` | the four count rows (336, 281, 246, 250) with generation rule and conversion flag | fixes what each unit is and what it is not |
+| `results/gather_2306_20261208/registries.tsv` | the our-18 row; the C3, C7 and C10 verdict rows | says the synthesis prints no coordinate table; separates reconciliation C7 from the IDEAS row C07 |
+| `results/gather_2306_20261208/acceptance.tsv` | rows `I2228-3`, `I2228-5`, `I2228-1`, `I2230-2`, `F2228-10` | the strikes and the kept carriers, with their deciding entries |
+| `notes/IDEAS.md` | C07's full row; `I2228-3`; `I2228-5`; `I2230-2`; `I2136-3`; `I2135-3`; `I2139-3`; `814/U1`; A57, A63, A64; the 41/42 chart and rail rows; the two-class shared-shuffle family rows | every other two-class, two-colour, bipartition and 41+42 row the instruction named |
+| `notes/gather/GATHER_2228.md` | `F2228-6`, `F2228-10`, `F2228-14`, `F2228-15`, and the `I2228-3` idea row | the provenance of the two-class predicate and its "About 1–2 hours" cost |
+| `notes/gather/GATHER_2136.md` | `F2136-18`, `F2136-19`, and the `I2136-3` idea row | the closest existing row: a per-body glyph bipartition under a free cut |
+| `notes/EYE_FACTS.md` | facts 23, 45, 46, 57, 113, 141, 144, 176, 187 | the only 41+42 split exclusion, the cross-clock equalities, the 250's branch dependence, the signed-offset cycle score, the row-bit 41/42 test, the trimmed-pair counts |
+| `results/fixsize_2041_20261128/STAGE0.json` | the 18 window records (bodies, fork, width, starts, clocks_since_fork, clock_offset), `unique_pairs`, `equal_clock_pairs`, `equal_phase_pairs`, `offset_counts` | the arm-A geometry; no glyph labels are printed |
+| `results/readorder_2116_20261130/STAGE2.json` | `supported_order`, the per-body `copy_indices` and `A_indices`, the order board | arm C's coordinates |
+| `results/eyegeom_1279_20261110/EYE_GEOMETRY.json` | the per-selection `windows` (`i`, `j`, `n`, `offset`, `s`, `t`), the 47 map rows, the count fields | arm B's derivation source |
+
+### Information (record observations, not counted items)
+
+1. **The synthesis already says the question is unowned.** L6, verbatim: "not whether a two-class
+   split exists at all (L6, I2228-3 — struck at 2228, so the limit now rests on a struck row: C07's
+   two-colouring ran on the c1/body16 graph, not on the 246 pairs, and the panel-level question is
+   unowned)". So the "no accepted support left" headline and the caveat are not rivals: the same
+   file records the panel question as unowned, in the limits table, in its post-2306 correction.
+2. **The record's only 41+42 split exclusion is conditional and explicitly non-transferable.** Fact
+   23: under the coherent S3 fresh-run copy hypothesis the 1247 arrow union "conditionally
+   excluding a 41+42 invariant split and common cyclic-power moves", but the entry is headed
+   "Historical conditional result, superseded as a live backbone constraint" and states "Do not
+   transfer its 78/rank77 numbers or exclusions after changing the copy premises". It cannot answer
+   the 246-pair question, and the panel test does not inherit its exclusion.
+3. **The other 41/42 is a row split, not a label split.** Fact 141 tested "bit splits 41/42, 70/13
+   and 80/3" as glyph-selected rows; the test was unpowered, the Eye checks stayed closed, and 0
+   accepts / 0 refutations / 160 caps were recorded. Different object from a two-class label
+   inventory; the record keeps them apart and so does this note.
+4. **The only signed-offset cycle statistic on record is mod-83 closure, not parity.** Fact 113
+   counted "mixed-window triangles and squares whose signed offsets sum to zero mod 83". Since 83 is
+   odd, a zero sum mod 83 fixes no parity, so this score cannot witness a frustrated signed cycle;
+   that is exactly the object S2w would look for. The same entry reports the test missed its power
+   bar (0/20 and 2/20 L1249 against 16/20, 0/20 free) and left the Eye score closed.
+5. **Equal labels across clocks are common, so loops are not vacuous.** Fact 45: the public Eyes give
+   "59 cross-clock common glyphs at 46 clocks, 47 at 38 clocks after removing E1 and W1 entirely",
+   with no copy premise. Under the literal reading of an alignment, an equal-label pair is therefore
+   an expected event, which is why edge rule R1 (drop loops, report them by S4) is the primary rule
+   and why S4 is a real measurement rather than a formality.
+6. **The 250 equalities are branch-conditional and move with the repair.** Facts 46 and 57: the 250
+   come from "the selected repaired S3 source branch"; all 940 minimum S3 repairs intersect to "724
+   classes/641 tied pairs" and class membership "depends on the branch at 111 positions". Arm B is
+   therefore a check inside one selected branch, not a branch-free fact — a limitation the spec's S5
+   inherits and states.
+7. **The 246 edges are a mechanical export, not a missing input.** `STAGE0.json` prints, per window,
+   the body pair, the fork, the width, the two starts, the clocks since the fork and the clock
+   offset, plus `unique_pairs`, `equal_clock_pairs: []`, `equal_phase_pairs: 0` and `offset_counts`;
+   it prints no glyph labels. The label edge is read from `data/derived/messages.json` at the printed
+   clocks. The file-level `equal_clock_pairs: []` confirms fact 176's "zero pairs share a clock or a
+   phase modulo 83" without recomputation.
+8. **Arm C is export-gated, not blocked.** `STAGE2.json` prints per-body `copy_indices` as clock
+   pairs for the canonical order, non-empty for seven bodies and empty for two — the same seven-body
+   split fact 187 states ("281 additional positions in seven bodies"). The lists are coordinates,
+   not labels, and no row prints them; exporting them is mechanical, and the 336 ledger remains a
+   different object from the 246 panel.
+9. **Arm B is export-gated the same way.** `EYE_GEOMETRY.json` prints per-selection windows as
+   `i, j, n, offset, s, t` and 47 map rows, with the class counts; it prints no explicit
+   equality-pair list. The 250 is derived from the selected branch's maps, so the equality list is
+   an export, not a missing file.
+10. **I2228-3's predicate is an analogy to a bipartite-table cipher, and the classical tell is a
+    different observable.** `F2228-14`'s worked isolog puts "ADFGLNORTX in the row coordinate
+    position and BCHKLMPSVZ in the column coordinate position"; `F2228-10` lists three bipartite
+    forms and says the sliding-coordinate form's tell is the row and column frequency distributions
+    ("would soon manifest themselves … and simplify the problem greatly"). A 2-colouring of the 246
+    pairs tests a label inventory; the classical diagnostic for the sliding form is a coordinate
+    distribution, which no row measures on the panel.
+11. **A per-body bipartition is already an idea, on a different pair set.** `I2136-3` ("One of two
+    common glyph bipartitions separates every aligned pair in a body under a prepared riffle and
+    cut") is UNTESTED at 3–4 h, from `F2136-19`'s deck-wide classification (heart/spade versus
+    red/black) with the class choice fixed per body under a free cut. Its within-body disjoint pairs
+    are not the 246 cross-window pairs, but its per-body class choice is the same unknown phase
+    `φ_b` the two-face arm needs, so the two rows share a bookkeeping problem, not a test.
+12. **"Two-class" names at least four different objects in this ledger.** A label inventory
+    (`I2228-3`); a deck class carried by cards (`814/U1`, "Specify one finite two-class
+    shared-shuffle family", recorded UNBUILT at 45 min); a within-body pair classification
+    (`I2136-3`); and a row-bit split (fact 141). `A57`, `A63` and `A64` add binary glyph
+    bipartitions carrying Bacon/UTF-8/integer codes. None of these is the panel test, and a verdict
+    on one does not transfer to another.
+13. **Naming hazard: `C7` and `C07` are different records.** This synthesis's contradiction `C7`
+    ("later SAT re-run shows the obstruction is coordinate injection, not chord algebra") differs
+    from the IDEAS row `C07` ("two-sided state machine") only by a leading zero, and the 2306 audit's
+    "two-class test = C07" means the IDEAS row. Any fold should keep the two ids visibly distinct.
+14. **The effective-trial count is contested, which bounds what the panel test may claim.** C2
+    (I2228-1 against I2240-21, I2240-12, I2234-7, I2234-14) and limits L7 and L12 leave the number
+    of independent trials open. That is why the specification's shuffle null must be count-matched
+    and why a SAT/UNSAT verdict is safe to read while a significance claim from the same panel would
+    not be.
+15. **The four counts are printed with their units and no crosswalk.** `counts_units.tsv` gives 336
+    "a scoring ledger, not a pair list", 281 with "yes -> 246 unique alignments, stated in the same
+    sentence", 246 as "target of the stated 281 and 269 conversions", and 250 with "no (250 vs the
+    panel's 246 is not reconciled)". Fact 144 adds 365 raw and 269 trimmed pairs on the same object —
+    a fourth count, outside the three arms and not converted here.
+
+16. **A second odd-cycle record exists, and it is on the adjacency graph too.** Step 662 (the DICE
+    parity lock) read one c1 pass as a single label graph of 83 vertices and 784 edges, "each
+    remaining edge joins positions t,t+1 and therefore opposite fixed label parities", after
+    deleting the 11 C11 labels; it reports U=82, OCT in [24,50] and "an independent packing of 24
+    vertex-disjoint odd cycles", frozen `LOCK_ABSENT`
+    (`notes/DICE_PARITY_LOCK_20261030.md`; `results/dice_parity_lock_20261030/EYE_RECEIPT.json`
+    prints `vertices` 83, `edges` 784, 24 `packing` triples, `packing_references` and
+    `label: "LOCK_ABSENT"`, `exact: false`). As a two-colouring statement it is C07's predicate on
+    a deleted version of the same graph family, with far more cycles than C07's two triangles, and
+    it is still not the 246 copy alignments.
+17. **Even those 24 cycles are inherited declarations, not a rebuildable edge set.** Step 699's
+    red team: the receipt's "24 odd, simple, vertex-disjoint cycle declarations and reference
+    ranges are independently checkable", but "the corresponding position-to-label arrays and full
+    edge set are absent", so each declared edge, U=82 and the full-graph colouring are
+    `INHERITED_NOT_RECOMPUTABLE_FROM_RECEIPT`, and "the graph made from the declared cycles is only
+    a witness subgraph, never the full Eye graph"
+    (`notes/DICE_PARITY_LOCK_REDTEAM_20261030.md`). Any panel odd-cycle claim must carry its own
+    edge list in the same way.
+18. **The record's one parity-style colouring is uniform, not mixed.** Step 662's edges all join t
+    with t+1, so every edge offset is 1 and the uniform-cross and parity predicates coincide there.
+    The parity arm (S2) over fact 176's ten mixed-sign offsets has no precedent anywhere in the
+    record; fact 113's mod-83 signed-closure score (item 4) is the nearest relative and is not a
+    parity product.
+19. **Fixed bipartitions have been tested for readability and came out empty.** The A-row menu
+    tested complete nonconstant glyph bipartitions under fixed codecs with whole-menu nulls: A57
+    (Bacon five-bit) "NOTHING … 1,200 readings x2 corpora, max −7.620519, 146/199 exceedances,
+    p=.735"; A63 (UTF-8 bits) "NOTHING … 960 readings x2 corpora"; A64 (Elias integer codes)
+    "NOTHING … 360 decoders x2 corpora"; A59 (the devlog five-bit alphabet) "NOTHING … 454
+    letters/35 zero UNKNOWN/41 invalid". These bound the *inventory plus codec* reading of a
+    two-class split, not the copy-preservation predicate — a passing panel colouring would still
+    say nothing about readability, which is why the pass/fail text below says so.
+
+20. **I2228-3's two copies disagree on preserve versus swap.** The IDEAS sentence says "every aligned
+    window map preserves"; the gather row says "sending one class to the other". Only the swap
+    reading makes the row's prediction ("No 2-colouring satisfies all 246 aligned pairs") non-vacuous,
+    and only the swap reading matches the isolog's row/column alphabets. Recorded in stage 1 before
+    the predicate is used; lane 1 should fix the wording when the row is reinstated.
+21. **The 78-glyph component is the equality/role graph, not the relabelling graph.** Fact 170:
+    "the 246 repaired aligned pairs force 78 glyphs to share one role"; fact 171: "any property
+    preserved by copying is constant on the 78-glyph component and the five singletons". That
+    decomposition belongs to the literal-copy (equality) reading of the pairs. I2228-3's predicate
+    reads the same 246 pairs as relabelling maps between *different* labels, so its component count
+    is a different quantity; the 78+5 split neither confirms nor refutes I2309-2's connectivity
+    prediction, and it is not used here as if it did.
+
+22. **The trial count is a family count, not an occurrence count.** `I2301-3` ("Repeat families, not
+    occurrences") and limits L7/L12 say the panel's evidence weight is the number of window families,
+    not the number of pairs; the row prints "published shape 145 short repeats against 151 expected
+    and 34 long repeats against 8" as the comparison it wants. That is why the specification's
+    negative null is a power control and the verdict is SAT/UNSAT rather than a significance claim.
+
+### Ideas
+
+No new idea row. The step's cap is two and both are written (`I2309-1`, `I2309-2` in
+`notes/pending/step2309_IDEAS_ROWS.md`). Two observations above came close and are recorded as
+information instead: the sliding-coordinate frequency tell (item 10) is a different observable from
+a 2-colouring and would need its own measurement before it could be a prediction, and the per-body
+phase (item 11) is already inside the specification's two-face arm rather than a separate row.
+
+### Corrections made in this session
+
+- Arm C's status changed from **BLOCKED_INPUT** to **EXPORT_GATED**: the coordinates do exist in
+  `STAGE2.json` (seven bodies), so the arm's block is a printing/export step, not a missing file.
+  Stage 2, stage 3 (inputs table, main run, verdict list) and close item 2 were edited to match.
+- Two `notes/IDEAS.md` citations by line number were replaced by id plus a verbatim phrase, per the
+  lane's standing citation rule; no claim changed.
+
+### Stage 4 check (continuation)
+
+The repair table was re-verified against `acceptance.tsv` column `verdict`: the ten dropped ranks name
+struck rows (`I2234-8`, `I2291-5`, `I2291-1`, `I2228-3`, `I2237-1`, `I2228-5`, `I2291-3`, `I2291-6`,
+`I2255-6`, `I2291-7` — all `struck`), the three merged ones carry their absorbent row
+(`I2240-3` -> `I2240-21`, `I2301-10` -> `I2301-3`, `I2234-3` -> `I2234-7`), and all three targets are
+`kept`. `ranking_delta.tsv` gives rank 57 `I2301-3` the note "now the sole kept carrier of the
+family-count unit question (absorbs I2301-10)"; ranks 56 and 61 carry no unit change. `SYNTHESIS_windows_sets.md`
+was not touched in this session; its Stage 5 sentence and summary item 5 were changed only by the
+first session (commit `3ae7c04`), and this note's stage 4 section is the done record. The 2303
+`ranking.tsv` and 2306 `ranking_delta.tsv` remain unedited.
+
+### Reading close
+
+Reading stopped at `date -u` **2026-12-08 11:58 UTC**. The named places not quoted in the first
+session, the lane's not-yet-visited list (empty: "Every territory is read out and no outside corner
+remains on a named property") and the promising references met so far were all read. The step's own
+rule — "No reading floor applies to this step: stop when the specification and the repair are
+complete" — governs, and the lane's standing rule forbids padding a specification sitting, so the
+continuation's 110-minute mark was not filled by re-opening already-summarised sources. That is the
+same choice step 2306 recorded in its own note.
+
+Counts for the whole step: **0 sources, 0 information items, 2 ideas** (`I2309-1`, `I2309-2`).
+Nothing readable appeared; nothing was run.
+
+Close `date -u`: **2026-12-08 12:00 UTC** (56 minutes of the two-hour limit; both the specification
+and the repair complete, no reading floor).

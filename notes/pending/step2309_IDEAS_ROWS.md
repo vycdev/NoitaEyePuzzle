@@ -43,3 +43,9 @@ condition, and its hypothesis speaks of "same type consecutive" (adjacency again
 pointer should say: C07 is adjacency, I2228-3 is the 246-pair uniform-cross test, and I2230-2 is a
 third, statistical predicate on the same pair list; none of the three closes another. This file
 does not edit `notes/IDEAS.md`; lane 1 owns the strike.
+
+One further wording fix for the same reinstatement: the IDEAS cell of `I2228-3` says every aligned
+map "preserves" the two classes, while the gather row it was folded from says "sending one class to
+the other". Only the swap reading makes the row's own prediction ("No 2-colouring satisfies all 246
+aligned pairs") non-vacuous, and only it matches the isolog's row/column alphabets; the
+specification uses swap and records the defect (`SPEC_2309_twoclass.md`, stage 1).
