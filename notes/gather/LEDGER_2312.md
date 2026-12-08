@@ -7,7 +7,10 @@ inventoried all 601 rows, classified the 121 blind-spot rows against their own j
 `grep -F` finds verbatim, and repaired 46 cells: 16 struck verdicts written where the section strikes and 30 live
 verdicts written where a Result cell had been read as an outcome but the section says the idea stands unrun. Eighteen
 rows stayed ambiguous and were listed, never touched; the ten mis-headed places were mapped, none renamed; the twenty
-on the shortlist were re-certified with the widened check and all twenty still pass. Nothing was read, fetched, run or
+on the shortlist were re-certified with the widened check and all twenty still pass. A continuation re-grep of the
+repaired cells found eleven `I2232` quotes with a period added after the journal's own text and 38 receipt clauses
+that were group-level, shorter or aimed at a sibling id rather than the clause deciding that row; those quote
+strings and clauses were corrected and no verdict changed. Nothing was read, fetched, run or
 evaluated on the eyes, so the counts are 0 sources, 0 information items and 0 ideas, and `notes/pending/` was not
 opened.
 
@@ -65,6 +68,19 @@ each. Two shapes of repair:
 
 No hypothesis, prediction or cost text was altered; no row was deleted; no strike became a keep.
 
+**Continuation re-check (quote hygiene).** The first pass audited the clause column of `result_cells.tsv`, but two
+habits there did not survive a cell-by-cell re-grep. Eleven struck `I2232-*` cells carried a decorated quote whose
+final period had been added after the journal's text — `a branch-name census whose own prediction.` for the journal's
+`a branch-name census whose own prediction is "none"` — so the cell quote itself did not grep. And the per-id clause
+column named the entry's group sentence rather than the clause that decides that id: `Struck 11: I2232-1` stood on
+`I2232-3`, and `I2233-10 is struck` stood on `I2233-1`. The continuation re-grepped every repaired cell against
+`~/eyeloop/journal.md`, replaced the eleven invented periods with the journal's own wording, and rewrote the clause
+column of `result_cells.tsv` and `repairs_2312.tsv` so each row names the clause that decides it (for example
+`near-duplicate of the provenance census` on `I2232-3`, `Eleven stand, each with a prediction and a cost` on the
+eleven standing `I2233-*` rows, and `5 stand (I2232-2, -6, -10, -11, -15)` on the five live ones). All 46 repaired
+cells now contain their quoted clause, every clause greps at least once, and every heading greps exactly once. No
+verdict, count or ledger cell other than the eleven quote strings changed.
+
 **The eighteen ambiguous rows, named and untouched.** `I2210-1`…`-7`: the entry accepts "9 sources, 34 facts and 6
 ideas" while the ledger prints seven, and names none of them. `I2213-4`: "I2213-4 have no row in the note". `I2214-8`,
 `I2214-9`: the entry keeps "2, 4, 5, 6 and 7" and strikes 1 and 3, so 8 and 9 are unmentioned. `I2233-13`…`-18`: six
@@ -120,8 +136,9 @@ Checks: `python scripts/check_artifact_budget.py` on the staged changes, `python
 
 Nothing was read, fetched, run or evaluated. No Eye input was opened, hashed, searched or measured; no test, score,
 fit, formula, statistic or arithmetic at 83, 1,027, the window lengths or the panel counts; no image read, no network
-fetch, no game, login or download. Only `grep`, `sort`, `comm`, `wc` and `awk` were used over files already in the
-clone and the local journal. Counts for this step are 0 sources, 0 information items and 0 ideas: a ledger repair
+fetch, no game, login or download. Only `grep`, `sort`, `comm`, `wc` and `awk` were used for every count, join and
+check over files already in the clone and the local journal; the cell and receipt edits were literal text
+substitutions made with the editor, not a program. Counts for this step are 0 sources, 0 information items and 0 ideas: a ledger repair
 proposes no idea. `notes/pending/` was not touched and neither of its two files was opened. The eighteen ambiguous
 rows are named above and in `result_cells.tsv`, not silently changed; the ten mis-headed places are listed in
 `misheaded.tsv`, none renamed.
