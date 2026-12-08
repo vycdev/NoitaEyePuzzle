@@ -7,13 +7,15 @@ length or a panel count). Every number below is quoted from a source, is a times
 of reports, files and commits that a reader can re-run. No image was read; the reports' image
 findings are recorded as their claims. Nothing was posted, logged in to or contacted.
 
-Clock read with `date -u` at **2026-12-07 22:15:24 UTC**. The index fetch began at **22:16** and
-the last body was read at **23:53**; the note and receipts were written **23:53–23:50** (the note was drafted while reading continued). **Measured
-reading span: about 95 minutes**, which is **short of the 120-minute floor by about 25 minutes**; no
-idle time was inserted to pad it, and the shortfall is recorded here rather than hidden. The
-three-hour limit was met (closeout at about 23:50, limit 01:15). Receipts:
-`results/gather_2291_20261208/` (six compact files). Downloads: ignored `generated/gather_2291/`
-(about 9 MB of reports and index data), kept because the note cites them; nothing was above 1 GiB.
+Clock read with `date -u` at **2026-12-07 22:15:24 UTC**. The index fetch began at **22:16**; the
+first session read until **23:49** (94 minutes) and the continuation read **23:49–00:05**, so the
+**measured reading span is about 110 minutes** (22:15:24–00:05), **ten minutes short of the
+120-minute floor**. The continuation brief set the stop at 110 minutes past 22:15 by the wall clock,
+so the last ten minutes were not spent reading; no idle time was inserted to pad the span, and the
+shortfall is recorded here rather than hidden. The note and receipts were written **00:05–00:35**,
+inside the three-hour limit (01:15). Receipts: `results/gather_2291_20261208/` (eight compact
+files). Downloads: ignored `generated/gather_2291/` (about 20 MB of reports and index data), kept
+because the note cites them; nothing was above 1 GiB.
 
 ## Answer in short
 
@@ -31,6 +33,17 @@ E4 or E5), and the **83-label inventory** (positions alone fix the 1,036 groups;
 triangle picks the chart; 65 defaults for a repeat-avoiding spelling rule; at most 79 symbols under a
 cyclic homophone rule). Four items contradict or sharply qualify statements we hold, and are flagged
 below.
+
+The **continuation session** (23:49–00:05) read nineteen further bodies and added four items. Its
+findings sharpen the same picture: the fork census locates every copied-passage branch (nine
+three-glyph endings, five later ones all inside E1/W1 and E4/E5, none in a third family); the
+pupil-direction reports close the "the gaze tells you the move" route from both ends (a reciprocal
+triangle makes a glyph-only direction rule impossible, and the Fungal Altar and entrance-stone
+scenes teach no pose key); the transcription reports give a hard positional contradiction (the same
+glyph at the same address would read *w* and *b*) and a "how the 3,108 eyes were located" method
+(exempt four corner pixels, get all of them and no extras); and the no-double property gets its
+missing calibration (the best random homophone has an 11.58% chance of zero doubles on English with
+spaces and 0.087% on Finnish). No plaintext, and no reading confirmed.
 
 ## Five-line summary
 
@@ -53,7 +66,11 @@ below.
 5. **Nothing readable appeared**, no reading is confirmed, and three items need care in our record: a
    lab counting correction (only one three-way same-index agreement, at index 20), a different
    definition of "window" (13 vs our 18), and a claim that the whole E4/W4/E5 trio's low repeat score
-   is reproducible with ten edits, which weakens the evidence we use for a shared late text.
+   is reproducible with ten edits, which weakens the evidence we use for a shared late text. The
+   continuation adds four more: every copied-passage branch sits in the two familiar pairs, a
+   reciprocal triangle rules out reading the move off the visible glyph, one glyph at one address
+   would have to spell *w* and *b*, and a Finnish reading makes the no-double property strong while
+   an English one leaves it weak.
 
 ## Stage 0 — the index, dates and duplicate screen
 
@@ -296,6 +313,89 @@ the Korean log's §30–§33 (not re-read, per the task), and the ledger's `rese
 (per-contribution working notes; not read, to keep to bodies that make claims). The tutorial eye
 carving and the `eye.png` Telepathy particle were left as image routes for a later step.
 
+## Stage 6 — continuation: fork boundaries, gaze directions, positional transcription, no-double calibration
+
+The continuation read nineteen further bodies, chosen from the parts of the four named properties the
+first pass had touched only through summaries: the exact branch points of the copies, the
+pupil-direction routes, the address-level transcription, and the calibration of the no-double
+property. Four are new information (F2291-26…-29); the rest are recorded here so a later pass need
+not re-read them.
+
+**Every copied-passage branch is in the two familiar pairs.** A fork is a place where two panels show
+the same three raw glyphs and then different next glyphs. There are **nine distinct three-glyph
+endings** with a fork, four in the shared openings and five later; the five later ones are all inside
+E1/W1 and E4/E5, with **zero** in a third family suitable for an independent test. The later forks
+are at next positions 10 (E4/W4/E5 → 2, E3 → 78), 21 (E4 77 / W4 60 / E5 33), 25 (E1 80 / W1 29 /
+E2 69), 28 (E4 4 / E5 59), 32 (E4 58 / E5 79), 33 (E1 40 / W1 25), 41 (E4 19 / E5 52) and 50 (E1 72
+/ W1 44), plus the six-panel ending at position 6 (49 75 54) continuing 2 on E3/E4/W4/E5, 69 on W2
+and 23 on W3, which alone gives nine pairwise forks. A rule that copies the next glyph succeeds
+**161 of 184** times (87.5%) on this retrospective population and 11 of 16 when the shared run starts
+after the opening; panel-wise relabelling expects 0.00678 aligned and 0.80589 shifted matches, so the
+*absence* of shifted matches carries little diagnostic weight.
+
+**The gaze cannot be read as the move.** All three edges of the triangle **19, 47, 43** are traversed
+in both directions on the walls, so a rule that picks clockwise or anticlockwise from the visible
+glyph alone must issue opposite directions at the two ends of a reciprocal edge; no alternation of
+two signs around a triangle does that. Practice cipher 3 has the same obstruction at **0, 76, 1**. A
+common-period clock needs at least **34** (Eyes) and **55** (practice) in period and 99/170 physically.
+The "change direction at a space" idea is vetoed by the immediate return **12, 21, 12** on West 2
+(practice **41, 52, 41**): under a one-to-one distance alphabet both characters would be spaces, and
+the practice conventions permit no double space; there are five such returns on the Eyes and seven in
+the practice corpus. Two edge states suffice for a relaxed controller, which shows the exclusion is
+about glyph-only rules, not about memory. The two player-facing "direction key" scenes are also
+closed: the five Fungal Altars share **one** four-pointed mark and their encounter logic never reads
+the eye's beam direction, and the entrance stone's two carved pupils both look straight ahead (0 of
+625 pixels change between keyboard and gamepad), though its **RUBEDO** inscription is confirmed
+(nearest rune distances 0,0,0,0,1,0). Pupil routes give a related negative: the longest gaze chain
+visits **13** eyes (East 3, printed row 9 column 24), 1,758 starts end at a straight-ahead pupil, 658
+in a mutual pair, 651 at the edge and 41 in a four-eye loop, and the summed per-wall maximum 81 is
+beaten by 197 of 2,047 triangle-preserving rearrangements.
+
+**At one address, one glyph would have to spell two letters.** The same glyph at the same physical
+spot cannot serve both proposed Hermetic quotations under any address-indexed chart: East 1 and East
+4 both show **glyph 56** at the third band's 20th triangle (raw 71), which the two quotations read
+*w* and *b*; at the second band's 14th triangle (raw 39) both quotations read *t* while the walls
+show **70** and **54**; counting from the opposite corner, glyph **4** at East 1 raw 72 and East 4 raw
+98 must read *h* and *s*. Training one wall's address chart on the other predicts wrongly in every
+case (1 test entry, wrong letter, in one direction; 8 entries, all wrong glyphs, in the other), and
+the cheapest address rule that repairs it is the exact band-and-column chart, whose **8 of 26**
+East-1 shifts fit perfectly — precisely because the two quotations then share no address-and-glyph
+entry. Across all nine walls the 270 printed annotations score **88 right and 7 wrong**, but
+unrelated replacement passages score 89 and 6, so the test does not select the quotations. The
+transcription itself is now well pinned: an exact 11×7 rectangle match misses **all 3,108** authentic
+eyes because the staggered next row puts ink in a corner, and exempting the four corner pixels
+recovers all 3,108 positions and orientations with no extras.
+
+**The no-double property finally has a null.** For 50 sets of real *Kalevala* excerpts at the nine
+wall lengths, the best possible random-homophone key gives a median **11.58%** chance of zero doubles
+on English with spaces (range 1.1–45.7%) and **0.087%** on Finnish (0.0055–0.82%); without spaces the
+medians are 1.34% and 0.0056%. Five walls give 39.71% and 3.07%, one wall 93.99% and 80.20%. The nine
+walls would contain a median 19 (English) or 48.5 (Finnish) adjacent doubles with spaces, 33.5 or 64
+without. The formula is exact per character — `((k−1)/k)^d` multiplied over characters — and matched
+exhaustive allocation on 256 small cases. So the absence of doubles is weak evidence under an English
+reading and strong under a Finnish one.
+
+**Two flexibility results from the same batch.** One key with **30** input symbols and one shared
+starting deck prints all 1,036 glyphs while the four 28-glyph passages use the same 27 internal
+inputs (28 symbols if they may differ); eight symbols occur on all nine walls covering 1,016 (or
+1,014) positions, and 22 (or 20) occur exactly once. Scrambling 529–533 positions while preserving
+inventory, openings and the passage still leaves a 31–33-symbol dictionary, so dictionary size alone
+is not selective. Separately, **219 of 351** distinct spell-tooltip openings fit the 27 moves,
+including the preselected Double Spell `simultaneously casts 2 spel`, with 35- or 42-symbol keys: a
+62.4% base rate for "a real game sentence fits the window". The expanded Hermetic figure is likewise
+weak evidence on its own: of 457 marked cells only 185 are quotation and 272 are copied, 202 of the
+272 return from the link graph with no conflicts and 239 when fragment boundaries are revealed, but
+two invented English sentences of the same lengths fill **all 457** cells and change **392** letters.
+Finally, the practice-puzzle transcription is byte-identical to its creator's post (SHA-256
+`fa8b6fda…bb5a`, 883 bytes), and its two identical `, yet,` groups must receive opposite Morse marks,
+so at least one of the 170 proposed marks cannot come from the group alone. The progressive
+constant-step model needs **at least 80** distinct inputs (at least 292 of 1,036 positions outside
+the top 26; 32 core equalities alone force 39), and one boundary is not enough for the late windows
+(all 31 splits of the 30-letter view and all 30 of the 29-letter view force a collision; **843**
+zero/one/two-change configurations all collide, so at least four regions are needed). One body was
+read but adds nothing new: `late-three-panel-input-fork` restates F2291-6's 5/6 schedules and the
+forced split at 30 with four complete witnesses.
+
 ## Where the ledger and our record collide
 
 Four items deserve a flag rather than a row:
@@ -457,6 +557,25 @@ dates are the first-add commit date of the contribution directory.
 | S2291-131 | `reflection-wheel-midpoints-and-crawford-source` | 2026-11-23 | Midpoint recovery; East 3/West 3 source exclusions |
 | S2291-132 | `testing-the-four-wall-practice-fit-on-unused-siblings` | 2026-12-02 | Six predicted glyphs; 11/16-input sibling bounds |
 | S2291-133 | `Neontree0720/lumencrypt-research` RESEARCH.md sections 0-29 (not 30-33) | 2026-12-07 | Difference tables, position-0 chain, density exclusion, copy tests |
+| S2291-134 | `online-copy-edit-opportunities` | 2026-11-23 | Nine fork endings; five later ones all in E1/W1 and E4/E5; 161/184 copy rate; 0.00678/0.80589 expectation |
+| S2291-135 | `direction-memory-and-raw-edge-clocks` | 2026-11-23 | Reciprocal triangle 19/47/43; periods ≥34 (Eyes), ≥55 (practice); five immediate returns; two-state controller |
+| S2291-136 | `can-the-three-pupils-turn-independently` | 2026-12-02 | Four walls' first-step gazes; pupil-local rule fails at all 27 steps; 10/13/12 states; 3/4 tags; controls 112 and 684 of 1,023 |
+| S2291-137 | `following-the-eye-pupils-to-their-ends` | 2026-12-01 | Longest route 13 eyes; 1,758/658/651/41; per-wall maxima sum 81 vs 197/2,047 |
+| S2291-138 | `five-fungal-altars-and-the-eye-directions` | 2026-12-02 | One mark for five altars; no three collinear marks; beam direction unused; 200/64-unit tests |
+| S2291-139 | `mountain-instruction-stone-and-eye-poses` | 2026-11-23 | Two straight-ahead pupils; 0/625 pixels differ; RUBEDO confirmed (distances 0,0,0,0,1,0) |
+| S2291-140 | `can-a-wall-position-choose-the-reading` | 2026-12-02 | Same glyph/address reads w and b; address-chart cost table; 8/26 shifts; 88/7 vs 89/6 |
+| S2291-141 | `native-rune-six-stroke-boundaries` | 2026-11-05 | 17/24 red rune shapes at ≤6 strokes; seven fail; not Eye glyphs |
+| S2291-142 | `optimal-random-homophone-doubles` | 2026-11-23 | Zero-double medians 11.58% EN / 0.087% FI with spaces; 1.34%/0.0056% without; exact product |
+| S2291-143 | `progressive-plaintext-alphabet-minimum` | 2026-11-17 | ≥80 inputs; 292/1,036 outside top 26; 32 equalities force 39; 518 pairs + 1 merge |
+| S2291-144 | `word-boundary-calibration-and-cyclic-exclusion` | 2026-10-28 | Ragbaby allomorph calibration (74/101); all 31/30 one-boundary splits fail; 61-case pack |
+| S2291-145 | `two-switch-cyclic-exclusion` | 2026-10-29 | 843 zero/one/two-change configurations all force a collision; ≥4 regions |
+| S2291-146 | `small-global-dictionaries-for-nine-walls` | 2026-12-01 | 30-symbol global key; 8 symbols on all nine walls; 28 if passages differ; shuffle controls |
+| S2291-147 | `known-spell-text-in-four-eye-passages` | 2026-12-01 | 219/351 tooltips fit (62.4%); 35- and 42-symbol keys; Double Spell example |
+| S2291-148 | `hermetic-annotations-and-copy-links` | 2026-12-02 | 185 quotation + 272 copied cells; 202 recovered; 239/272; invented control changes 392 |
+| S2291-149 | `wall-steganography-original-word-conflict` | 2026-11-23 | Creator's 883-byte cover; two `, yet,` groups need opposite marks (practice only) |
+| S2291-150 | `late-three-panel-input-fork` | 2026-11-23 | Corroborates F2291-6 (5/6 schedules, split at 30); no new item |
+| S2291-151 | `which-missing-eyes-return-in-new-game-plus` | 2026-12-02 | 8/10 seeds show all murals by NG+8; identities shift with plus count; 81 maps |
+| S2291-152 | `where-else-is-the-whole-eye-stamp` | 2026-12-02 | One sprite (eye.png, Telepathy) shares the outline; 3,108 eyes found with 4 corner pixels exempted |
 
 Two sources are **not** counted as new: `how-selective-are-the-hermetic-passages` and
 `can-the-murals-pick-the-length-of-the-passage` (both already represented in the 2288 rows, the latter
@@ -496,10 +615,14 @@ Only statements our record does not hold and that a reader can check are listed.
 | F2291-23 | **The nine first symbols obey a digit chain that corroborates the canonical panel order.** With position 0 written in base five as abc, the relation a(m) = b(next(m)) + 1 holds for **8 of 9** messages in the canonical order E1 W1 E2 W2 E3 W3 E4 W4 E5 (only W4->E5 fails; E5->E1 holds), p=0.0014 after search correction; the file order reproduces it only through the +5 shift that is the same relation. The digits are E1 200, W1 310, E2 121, W2 301, E3 223, W3 114, E4 102, W4 302, E5 113, and c is equal within five of the East/West pairs (E3/W3 are 3/4). | S2291-133 | 2026-11-30 | A first-glyph and panel-order statement absent from our record. |
 | F2291-24 | **The label set has hard minima: 65 defaults (66 with headers) for a repeat-avoiding spelling rule, with 26 letters costing 287 exceptions (28.2%); 79 symbols for a cyclic homophone order (four compatible label sets only); 38 for a shuffled bag, 6 under a two-count lead; no character 1/3/4 times, glyph 27 twice at W4 35/E5 33, glyph 52 five times; 62 ranks for a shared move-to-front deck; a wheel width in 49–69.** | S2291-36…-41, S2291-50, S2291-51, S2291-52 | 2026-11-23…12-01 | The label-set constraints our record does not hold in this form. |
 | F2291-25 | **The claimed reading's own limits.** All **570** question marks admit more than one letter; only East 3 raw 69–75 (`theeyea`) is forced by the thirteen windows' interiors; the four unknown columns are W1 50/51 and 80/81, E2 55/56 and 90/91, whose visible glyphs repeat one 9 and one 17 places back; two exceptions (a, t) suffice, and a linked East 5 test fails at raw 28; three keys fitting the quotations predict 67, 66 and 49 at East 4 raw 59 where the wall reads 45. | S2291-56…-61 | 2026-12-02 | Turns the outstanding claim into checkable glyph predictions and disagreements; absent from our record. |
+| F2291-26 | **Every copied-passage branch sits in the two familiar pairs.** Nine distinct three-glyph endings fork; four are in the shared openings and the five later ones are all inside E1/W1 and E4/E5 (next positions 10, 21, 25, 28, 32, 33, 41, 50), with zero in a third family. The six-panel ending at position 6 (`49 75 54`) continues 2 on E3/E4/W4/E5, 69 on W2 and 23 on W3, giving nine pairwise forks there. Copying the next glyph succeeds 161 of 184 times (87.5%); panel-wise relabelling expects 0.00678 aligned and 0.80589 shifted matches. | S2291-134 | 2026-11-23 | A coordinate-level fork inventory and its null; our record has copy shapes but not the branch list or the third-family absence. |
+| F2291-27 | **A glyph-only rule cannot choose the direction of a jump.** All three edges 19–47–43 are traversed both ways, so a rule reading clockwise/anticlockwise from the visible glyph must give opposite answers at the two ends of a reciprocal edge; practice 0–76–1 repeats it. A common-period clock needs ≥34 (Eyes) and ≥55 (practice) in period, 99/170 physically. "Change at a space" is vetoed by the immediate return 12–21–12 on West 2 (five such returns on the Eyes; seven in practice). | S2291-135 | 2026-11-23 | A direction property of the published glyphs (and of the four return windows) absent from our facts. |
+| F2291-28 | **One glyph at one address would have to read two letters.** East 1 and East 4 both show glyph 56 at the third band's 20th triangle (raw 71) where the two proposed quotations read *w* and *b*; at the second band's 14th triangle (raw 39) both read *t* while the walls show 70 and 54; from the opposite corner, glyph 4 at raw 72/98 must read *h* and *s*. Address-chart training transfers wrongly in both directions (1 entry wrong; 8 entries all wrong glyphs), the exact band-and-column chart repairs it, and 8 of 26 East-1 shifts fit only because the two quotations then share no entry. All 270 annotations score 88/7, but unrelated replacement passages score 89/6. | S2291-140 | 2026-12-02 | A positional contradiction that constrains any transcription/reading rule; absent from our record. |
+| F2291-29 | **The no-double property's calibration.** For 50 sets of real *Kalevala* excerpts at the nine wall lengths, the best random-homophone key gives a median 11.58% chance of zero doubles on English with spaces (1.1–45.7%) and 0.087% on Finnish (0.0055–0.82%); without spaces 1.34% and 0.0056%; five walls 39.71%/3.07%, one wall 93.99%/80.20%. Median observable doubles would be 19/48.5 with spaces. The product `((k−1)/k)^d` is exact and matched exhaustive allocation on 256 small cases. | S2291-142 | 2026-11-23 | Our record treats "no adjacent equals" as a property; it does not hold this null, which makes it strong only under Finnish. |
 
 ## Ideas
 
-Six candidate rows, each predicting something about the published glyphs or how they were made. They
+Eight candidate rows, each predicting something about the published glyphs or how they were made. They
 are deliberately cheap and testable inside the existing 13/18-window data.
 
 | # | Idea (hypothesis, expected observation, test) | Would follow from |
@@ -510,6 +633,8 @@ are deliberately cheap and testable inside the existing 13/18-window data.
 | I2291-4 | **A candidate common text for the 28-window must have at least nine differences across the four copies (seven with separate decks).** Hypothesis: the fixed-depth limit bounds any shared-text story. Expected observation: the best proposed source needs ≥9 changes, and the placements are constrained to the four intervals. Test: run the compulsory-interval cover on a candidate; a candidate needing eight is impossible under the model. | F2291-8, F2291-10 |
 | I2291-5 | **Any reading that assigns 26 letters must break at least one of the three late 30-glyph alignments.** Hypothesis: the shared 30-position passage excludes a 26-value alphabet. Expected observation: a reading with 26 letters and the alignment both true is impossible; one of the two must yield. Test: for a proposed reading, either count its distinct letters (≥64 if equally spaced) or show which alignment it abandons. | F2291-24, S2291-73 |
 | I2291-6 | **A shifted grid should betray itself by a double before it breaches 82.** Hypothesis: the strongest cheap check on any transcription variant of the windows is an adjacent equal glyph, not the numeric range. Expected observation: every misaligned row-pairing produces at least one double within a short span, while staying under 82. Test: for each candidate re-reading of a window, scan for doubles first; only then check the range. | F2291-23 |
+| I2291-7 | **The five later forks are one copy mechanism, so a third-family junction should fork at the same rate.** Hypothesis: the 23 forks in 184 same-position opportunities (12.5%) come from same-plaintext copying, not from the specific panels. Expected observation: any new three-glyph junction outside the six familiar members forks about one time in eight, and a run of same-glyph continuations longer than about eight would be surprising. Test: on a candidate third-family alignment, count forks at shared three-glyph endings and compare with 161/184; if the new family copies perfectly, the population has changed, not the rule. | F2291-26 |
+| I2291-8 | **A Finnish reading must have roughly 48 adjacent doubles before encoding, so the no-double property cannot be a design accident there.** Hypothesis: the walls' zero doubles are strong evidence only if the plaintext is Finnish-ish; under English with spaces a random alias scheme succeeds one time in nine. Expected observation: any proposed Finnish plaintext carries at least ~33 adjacent equal letters (the median 48.5), and each of those letters must have two aliases; an English plaintext near 19 could pass by chance. Test: take a candidate reading, count its adjacent doubles and the alias budget they imply; fewer than 30 doubles makes the no-double fact non-discriminating, above 48 makes a repair rule nearly mandatory. | F2291-29 |
 
 ## Additional bodies read after the draft (recorded, not counted)
 
@@ -594,22 +719,28 @@ cap; their content is summarised here so a later pass need not re-read them.
 
 ## Counts and limits
 
-- **Sources:** 133 rows; 131 counted as read bodies or pages (two are duplicates/overlaps and marked
-  not counted). **About ninety new report bodies** were read in full, plus four methods pages, the
-  98-record batch and the 13-window data file; the rest of the table's rows are the two overlap
-  checks.
-- **Information:** 25 items (cap about 25); no item is a method note or a control design.
-- **Ideas:** 6, each predicting a glyph-level fact.
-- Not counted: `can-the-murals-pick-the-length-of-the-passage` (first table already F2288-28) and
-  `how-selective-are-the-hermetic-passages` (read at 2288).
+- **Sources:** 152 rows; 149 counted as read bodies or pages (three are duplicates/overlaps and marked
+  not counted). **About one hundred and five new report bodies** were read in full across the two
+  sessions, plus four methods pages, the 98-record batch and the 13-window data file; the rest of the
+  table's rows are overlap checks.
+- **Information:** 29 items — 25 from the first session and four added by the continuation, which was
+  instructed to keep reading and add what it found. The "about 25" cap was applied per pass; no row
+  is padding, and no earlier row was rewritten.
+- **Ideas:** 8, each predicting a glyph-level fact.
+- Not counted: `can-the-murals-pick-the-length-of-the-passage` (first table already F2288-28),
+  `how-selective-are-the-hermetic-passages` (read at 2288) and `late-three-panel-input-fork`
+  (restates F2291-6 with witnesses).
 - Refused: the Korean log §30–§33 (task rule); per-contribution `research-notes.md` working files
   (not bodies that make claims); image inspection (task rule); any arithmetic at the eyes' own
-  parameters.
-- Remaining unread in the ledger: of 207 unread slugs, about **165** were screened by title only and
+  parameters. One route was read and closed rather than refused: the native red-rune stroke test
+  concerns the red runes, not the Eye glyphs, and is recorded without an item.
+- Remaining unread in the ledger: of 207 unread slugs, about **150** were screened by title only and
   not read — the largest untouched groups are the wheel/reflection family (about 20), the
   practice-cipher provenance family (about 15), the affine-chart family (about 12), the homophone and
-  source-library families (about 50) and the placement/game-source family (about 20). Their
-  bibliographies are in `results/gather_2291_20261208/ledger_index.tsv`.
+  source-library families (about 50) and the placement/game-source family (about 20). The
+  continuation exhausted the unread reports that bear directly on the four named properties; what is
+  left is mechanism-family work, not window, order or label material. Bibliographies are in
+  `results/gather_2291_20261208/ledger_index.tsv`.
 
 ## Appendix — the 224 dated report slugs
 
