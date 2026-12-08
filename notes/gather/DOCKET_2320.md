@@ -1193,7 +1193,7 @@ session either.
 
 **Counts for the whole step: 0 sources, 0 information items, 0 ideas.**
 
-**Close.** `date -u` at close: **18:05 UTC**; the step ran 16:17:01–18:05 UTC, about **108 minutes** of
+**Close.** The close clock is **18:04 UTC**, bounded by this session's closing commit `01d112659` (rebased to `9ac17b4ac`), whose `%cI` is 18:03:38 UTC; the step ran 16:17:01–18:04 UTC, about **107 minutes** of
 its 120-minute cap, across eleven sessions. The deliverable (`notes/gather/DOCKET_2320.md` plus the seven
 receipts named in the header, with `continuation8/` carrying the clock and control audits) was committed
 before this session began; this session's commit adds this section and `COUNTS.txt` only. No test was
