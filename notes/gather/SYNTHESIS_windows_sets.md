@@ -94,7 +94,7 @@ window, 34 East-West, 5 both, 1 neither = 160**. A ninth pass added five more `E
 that give the release minima, the gap census, the interior-agreement fractions, the free equality
 classes and the repair intersection (facts 31, 38, 43, 46, 57), bringing the total to **125 window, 34
 East-West, 5 both, 1 neither = 165**. A tenth pass added two more hard rows on the same
-incompatibility (facts 14 and 21), for 167. An eleventh pass over the lab rows quoted in
+incompatibility (facts 14 and 21), for 167 rows. An eleventh pass over the lab rows quoted in
 `GATHER_2291`/`GATHER_2294` added five that speak of the 28-windows and the body pairings (`F2291-9`,
 `F2294-3`, `-7`, `-9`, `-10`), giving **129 window, 37 East-West, 5 both, 1 neither = 172**.
 
@@ -120,7 +120,7 @@ or a community/lab claim quoted in a gather note. And the non-English press row 
 | M11 | East and West pair, with one unresolved swap, and the pairing is corroborated by the first-symbol digit chain, the body-distance table (E1/W1 8, E4/W4 8, E4/E5 9) and the at-most-four-panel shared-key limit | F2205-19, F2291-18, F2291-19, F2291-23, F2294-3, F2294-9, F2294-10 |
 | M12 | At cell level the sides barely differ: two disjoint cells, and a ladder from 0.069 to 0.478 to 0.544/0.567 | F2251-19, F2251-20, I2251-2, I2251-4 |
 | M13 | The community closed East/West parity by argument, not by count; our reflection, overlay and half-text screens all returned NOTHING | F2251-38, F2208-116, A82, A28, A49, G08 |
-| M14 | Side-specific structure exists: East 3's partner change, the East/West-only offset excluded, the 19/18-glyph stretches, openings longer than any in-game pair, plus seven named side-specific rows (band order, Waite third wall, Korean East 1, odd-East first-glyph counts, the East 4/5 stereo pair, space-side parity) | F2288-25, F2288-30, fact108, I2300-4, F2291-6, I2288-6, I2288-7, I2288-9, I2248-1, I2294-5, I2140-1, I2135-1 |
+| M14 | Side-specific structure exists: East 3's partner change, the East/West-only offset excluded, the 19/18-glyph stretches, openings longer than any in-game pair, plus six named side-specific rows (band order, Waite third wall, Korean East 1, odd-East first-glyph counts, the East 4/5 stereo pair, space-side parity) | F2288-25, F2288-30, fact108, I2300-4, F2291-6, I2288-6, I2288-7, I2288-9, I2248-1, I2294-5, I2140-1, I2135-1 |
 | M15 | A two-class split is a finite algebraic test over the 246 pairs | I2228-3, fact16 |
 | M16 | The property cannot supply values: the bank demands consequences and beyond-panel predictions; the lab's reading leaves 570 ambiguities | F2301-2, F2301-4, F2301-20, F2291-25 |
 | M17 | The counting unit is undecided: occurrences or families, pairs or windows, windows or once-written excerpts | I2301-3, I2301-5, I2301-10, I2301-14, I2237-4, I2132-5, I2158-1 |
@@ -131,7 +131,8 @@ or a community/lab claim quoted in a gather note. And the non-English press row 
 M14 is the claim the widened screen changed most: its seven additions are all *tests* or *unverified
 external strings*, not measurements, so they extend the finding without strengthening it.
 
-M19 and M20 are the sixth pass's addition. Both are families of *tests*, not measurements: they were
+Of the 172 rows, 114 feed a merged claim; the other 58 are named tests or limits, mapped in
+`ranking.tsv` and `limits.tsv` rather than restated as claims. M19 and M20 are the sixth pass's addition. Both are families of *tests*, not measurements: they were
 missed because every one of them speaks about copies or placement rather than about windows, and the
 first five passes had screened on window vocabulary. They do not change any measured claim; they enlarge
 the runnable list and they expose C13.
@@ -296,8 +297,9 @@ fetched and no source was re-read that the first session had already listed.
 4. The ledger's own overlap table (`OVL-1`) had already noticed the five-count problem that Stage 3
    calls C1/C8/C9 — so the defect was recorded and never joined up.
 5. The sixth pass showed that the screen's vocabulary, not the record's coverage, set the row count:
-   the same property is also discussed as *copying*, and thirteen rows in the 2256/2280/2281/2284/2285/
-   2288/2289 folds had never been screened because none of them says "window". Seven of them treat the
+   the same property is also discussed as *copying*, and thirty rows in the 2256/2280/2281/2284/2285/2288/
+   2289 folds and in `EYE_FACTS` had never been screened because none of them says "window" in the term
+   the first passes used. Seven of them treat the
    differing positions as the signal, which is a different and cheaper test surface than the panel's
    count (M19, L17).
 
