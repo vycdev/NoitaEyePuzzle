@@ -15,7 +15,7 @@ No scratch was created; the temporary additions files under `generated/gather230
 
 ## Answer
 
-The record holds this property more densely than any other single one: 156 accepted rows name it and they
+The record holds this property more densely than any other single one: 160 accepted rows name it and they
 merge into twenty claims. But it has named the property four different ways — a community 28-window
 diagonal scan, a seven-context chord system, the research lab's thirteen fixed windows plus its separate
 four-wall 28-triangle passage, and our eighteen windows with 246 repaired pairs — and has carried
@@ -36,7 +36,7 @@ bound carries about one or about twenty-two false equalities.
 
 1. **What was done:** screened the Information and Ideas tables of `GATHER_2161`–`GATHER_2302`, plus
    `EYE_FACTS.md`, `IDEAS.md` and `DEV_STATEMENTS.md`, for every row that quantifies over the
-   eighteen-window panel or the East/West partition; 156 rows survive a rule that excludes rows merely
+   eighteen-window panel or the East/West partition; 160 rows survive a rule that excludes rows merely
    *using* isomorphs, and they merge into twenty claims.
 2. **What the record says:** our panel is 18 windows of 25–34 glyphs carrying 246 unique aligned pairs
    after the 2013 repair, is *not* a set of literal copies (three pairwise incompatibilities on record),
@@ -87,7 +87,9 @@ divergence, donor, sealed copy — and recovered thirteen rows the window terms 
 test, the 2280 declared-subset check, the seven kept 2281 rows about where copies differ, and four
 position tests from 2284, 2285, 2288 and 2289. A seventh pass on the east/west vocabulary added one more
 (2288's partial-resync count) and excluded the intra-body East 1 repeat at distance 28, which is not in
-the eighteen. They are all window rows, giving **116 window, 34 East-West, 5 both, 1 neither = 156**.
+the eighteen. An eighth pass over `EYE_FACTS.md` added four facts that the earlier passes had skipped because they speak of
+"copy windows" or "maximal survivors" (facts 23, 34, 60, 69). They are all window rows, giving **120
+window, 34 East-West, 5 both, 1 neither = 160**.
 
 Two negative results worth recording. `DEV_STATEMENTS.md` contains **nothing** on this property — no
 developer statement mentions a window, isomorphism, alignment or repeat; every row is our own measurement
@@ -99,8 +101,8 @@ or a community/lab claim quoted in a gather note. And the non-English press row 
 | # | Claim (plain name) | Rows |
 |---|---|---|
 | M1 | The panel itself: 18 windows, 25–34 glyphs, 246 unique pairs (281 occurrences) | fact6, fact7, fact166, fact176, fact186, I2228-1 |
-| M2 | It is not a set of literal copies: windows 8/9, windows 12/13 and clauses 10/11 conflict pairwise | fact16, fact17, fact29, fact165, F2291-13 |
-| M3 | The equality count depends on the trim rule, with no crosswalk between generations | fact7, fact8, F2239-10, F2242-14 |
+| M2 | It is not a set of literal copies: windows 8/9, windows 12/13 and clauses 10/11 conflict pairwise; the maximal jointly compatible subsets are 12 windows (S3) and 16 (U) | fact16, fact17, fact23, fact29, fact34, fact165, F2291-13 |
+| M3 | The equality count depends on the trim rule, with no crosswalk between generations; one generation counts 60 copy ties over 841 classes in 7 whole-window groups | fact7, fact8, F2239-10, F2242-14, fact60 |
 | M4 | ~22.2 of the 246 are expected false at the parent detector's measured precision; the 23 dropped pairs went for a different reason | F2239-2, F2242-14, I2242-7 |
 | M5 | The panel's geometry: ten signed post-fork offsets, no equal-clock pair, 131 pairs touching a 2027 cut cell | fact176, fact169 |
 | M6 | What it forces under its own premise: 78 glyphs one role, no fixed space class, no move-size bracket | fact170, fact171, fact172, fact186 |
@@ -236,14 +238,14 @@ own 46-triangle join already supplies a candidate container for every pair insid
 
 ## Stage 7 — the check
 
-Forty-nine cited rows re-read against their sources (eighteen in the first session, twenty in the second
-and third, eleven in the sixth and seventh passes): `F2242-14`, `F2291-1`, `F2291-7`, `F2291-13`, `F2291-18`, `F2291-19`,
+Fifty-three cited rows re-read against their sources (eighteen in the first session, twenty in the second
+and third, eleven in the sixth and seventh passes, four in the eighth): `F2242-14`, `F2291-1`, `F2291-7`, `F2291-13`, `F2291-18`, `F2291-19`,
 `F2251-19`, `F2251-20`, `F2300-3`, `F2300-9`, `F2288-25`, `F2239-2`, `I2300-4`, `F2175-4`, `fact165`,
 `fact166`, `fact170`, `fact176`, `I2301-14`, `I2301-7`, `I2132-5`, `I2267-2`, `I2140-1`, `I2237-4`,
 `I2248-1`, `I2288-6`, `I2288-7`, `I2288-9`, `I2294-5`, `I2291-6`, `I2240-10`, `I2237-1`, `I2251-11`,
 `F2228-10`, `F2240-29`, `F2240-28`, `F2294-1`, `F2251-32`, and in the sixth pass the ten new rows
 `I2280-7`, `I2281-1`, `I2281-2`, `I2281-5`, `I2281-10`, `I2281-11`, `I2281-12`, `I2281-13`, `I2256-15`,
-`I2288-8`, and in the seventh pass `I2288-2`.
+`I2288-8`, in the seventh pass `I2288-2`, and in the eighth `fact23`, `fact34`, `fact60`, `fact69`.
 All match on id, step and claim
 (`spotcheck.tsv`). Defects found and corrected: `F2300-3` sits at line 363 of its note, not 367 (that
 line is `F2300-7`); `F2251-20` also prints bin-width values 0.533/0.456/0.511, which the merge row had
