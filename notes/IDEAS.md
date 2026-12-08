@@ -46,7 +46,7 @@ recorded.
 **Not folded.** `notes/pending/step2296_IDEAS_ROWS.md` held no rows (deleted). Steps 2297 (lane 3) and 2298 (lane 2)
 have no journal entry yet and are **not** folded here.
 
-**This step's own rows: none.** The Finnish corner and the diary thread produced sixteen information rows and zero
+**This step's own rows: none.** The Finnish corner and the diary thread produced seventeen information rows and zero
 ideas; the four rejected candidates and why each fails the "predicts something about the glyphs" test are recorded in
 `notes/gather/GATHER_2299.md` under "Ideas".
 

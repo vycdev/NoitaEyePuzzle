@@ -32,3 +32,5 @@ Three record corrections, entered as information rows and not as ideas:
    accounts hold nothing from December 2023, and the archive's 68 captured statuses stop short of that month.
 3. **F2299-11** — the Pelit reviewer's non-disclosure request is unique among the five Finnish reviews of the same
    window, which makes it a per-outlet arrangement rather than an embargo on the Finnish press.
+4. **F2299-17** — across all three makers' Mastodon archives (480 + 98 + 315 statuses) there is exactly one sentence
+   in the vocabulary of writing systems, and it is the diary line.
