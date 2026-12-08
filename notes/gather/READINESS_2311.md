@@ -195,3 +195,26 @@ Two receipt additions, neither changing a status or count:
 No readable text appeared: no docketed test was run, nothing was read off the eyes, and nothing was
 fetched. **0 sources, 0 information items, 0 ideas.** No scratch over 1 GiB existed; the 16 KB
 HEAD copy used to restore this note was deleted after the audit, so nothing was kept.
+
+## Continuation 4 (final re-verification)
+
+A fourth session read the clock at 12:34 UTC with the hard limit at 13:54:47 UTC, found the step
+already closed by continuation 3, and re-ran the mechanical check set once more rather than opening
+anything. It again did not read a source: the continuation brief again names a nonexistent
+`notes/gather/GATHER_2311.md`, and the task body defines a record audit with an explicit 0-source
+count, so the generic "keep reading new sources" clause has nothing to apply to.
+
+- 40/40 docket ids once each in `readiness.tsv`, 40/40 `inputs.tsv` strings byte-identical to the
+  docket, 40/40 docket statuses carried, and every in-sitting id's sitting equals `passes.tsv`.
+- Status totals unchanged: 30 `held`, 7 `held as a quote only`, 3 `needs the eyes or an image`
+  (`I2288-7` blocked in sitting 3; `I2274-20` and `I2270-4` image-blocked), so 30 + 7 + 1 = 38
+  runnable plus the 2 image-blocked.
+- All 58 repo-path tokens in `held_at` exist; both controls re-verify (`GATHER_2294.md` carries
+  "5, 49" at three places; `EYE_FACTS.md` line 202 prints the first returns and lines 167/274 print
+  G2/G3/G4=5/9/24); `sittings_ready.tsv` reconciles row by row to 15 + 4 + 1 + 1 = 21 in-sitting
+  tests.
+- `notes/pending/step2307_IDEAS_ROWS.md` is still absent, so the lane duty remains satisfied;
+  nothing was deleted and no other pending file was touched.
+
+No status or count changed. **0 sources, 0 information items, 0 ideas**, no network request, no
+image read, no docketed test run.
