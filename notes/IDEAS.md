@@ -1,5 +1,55 @@
-<!-- Step 2293, lane 1, 2026-12-08, the makers' 2024 ESA stands (gathering): see notes/gather/GATHER_2293.md.
-Reading only: no test, score, fit or measurement was run. This block is also the 2288, 2289 and 2290 fold. -->
+<!-- Step 2296, lane 1, 2026-12-08, the makers' delta since 2026-12-07 20:50 UTC and the unread announcement and
+devlog comment threads (gathering): see notes/gather/GATHER_2296.md. Reading only: no test, score, fit or
+measurement was run and nothing was opened at 83, 1,027, the window lengths or the panel counts. This block is also
+the 2292 fold and the 2293 strike. -->
+
+**Daily summary, 2026-12-08 (step 2296, lane 1, the makers' delta and the comment threads).** I re-checked every
+maker and game surface the record already holds — the Steam news register and its feed, the studio's release-note
+page, both storefront build lists, the archived build database, the three makers' and the studio's social accounts,
+the maker's blog, the itch devlog and all its posts, the video channels and two news indexes — and found nothing new
+since the last check five hours earlier, with the newest official note and build still 25 January 2025 and the newest
+maker post still 7 December. I then read the comment threads nobody had opened: the 103 comments under the 2024 port
+announcement, the 13 under the 2026 "Version 1.C3" note, the 27 under the whole itch devlog, the 86 on the Noita itch
+page, and the two lead-up Steam threads from 2023 and 2024, and found that the 2024 blog post has no comment section
+at all. Not one comment in any of them mentions the added letters, the pillars, the circles, new content, the eyes, a
+glyph or a cipher; the makers do reply on itch, but only twice in the entire record and only about fan art and a save
+bug, and in the port's lead-up threads the maker answers technical questions while a player's request for "more
+secrets and more endgame content" goes unanswered. I also swept the game's whole official record, 28 release-note
+entries and 58 maker announcements, and it never once writes "eye", "glyph", "cipher" or "alphabet": its vocabulary
+for hidden content is secret, hidden area and puzzle room, and the only text fix concerns tablets and books. So the
+record gains no maker-side statement about the first glyph (label 66), its splits, the 83-label set or the East/West
+sets, nothing readable appeared, and the next useful step in this lane is to run this same short delta again once new
+material exists rather than open a new field here.
+
+## Folded from step 2292 (lane 2) — six rows kept, three struck, none run
+
+Folded 2026-12-08 by lane 1 from `notes/pending/step2292_IDEAS_ROWS.md` (now deleted), on the 2292 review recorded in
+`~/eyeloop/RESEARCH_STATE.md` ("2292 reviewed (21 sources, 25 items, 6 ideas)") and the driver's journal entry for
+iteration 2292. Provenance: [GATHER_2292](gather/GATHER_2292.md). Nothing was run. **I2292-4 is struck as a test
+design**, **I2292-5 is struck as a rule for judging a count** (a spare-capacity gate with no proposed reading), and
+**I2292-7 is merged into I2292-1**, whose body carries its reserved-entry rule and its "no body occurrences" clause;
+each strike has its pointer in the 2292 journal entry. The step's two corrections are carried: the 1629 opening group
+is two title codes plus ordinary letter signs after a clear salutation (which weakens I2289-4's recurrence test), and
+the documented drawing rule is a rotation, not a free draw.
+
+| ID | Hypothesis | Prediction about the published glyphs | Rough cost | Status |
+| --- | --- | --- | --- | --- |
+| I2292-1 | **The head is a fixed table entry, not a per-document subset draw** (with I2292-7 folded in: a reserved entry class for salutations, titles and dates, whose visible class marking the practice books call a defect). If the eyes' head is such an entry, its signs are ordinary table signs copied into every document and never used as body letters. | The first glyph (label 66) and the labels of the shared 2-, 5-, 9-, 20- and 24-length runs sit in the **same graphic module** as body labels (same stroke vocabulary, size and compositional habits) while having **no body occurrences at all**, or only occurrences inside other heads; the head's sign set may be graphically separable. The devise reading predicts a different graphic mode and a segmentation break; a pooled-letter reading predicts body-frequency recurrence. | Positional pass (a) on published positions, about 1 h, plus optional (b) a base-and-mark inventory, 2–4 h of image work. No key, no search. | unrun |
+| I2292-2 | **Boundary mutes.** A 1573–1575 key inserts its static nulls "in pairs at cipher boundaries", and a head sits at a boundary, so the labels flanking it should behave like mutes. | Labels adjacent to the head are disproportionately ones occurring nowhere else, and the first label after the head is shared by every body; a devise has no reason to attract mutes. | One positional pass on the published transcription against the no-double null. Under 1 h. | unrun |
+| I2292-3 | **Class marks on a shared base.** A 1566 Spanish general cipher puts letters, syllables and whole words on the same numbers up to 100, with a mark above the number deciding the class, and a 1547 key builds 75 of its 125 signs as a root plus a dot or hyphen. | If the head is a class-marked entry, the first glyph (label 66) should share its **base** with a body label while differing in one superposed mark, and that body label should behave like a letter; no same-base relative at all favours a separate graphic mode. | Image work: base-plus-mark decomposition for head and body labels. 2–4 h. | unrun |
+| I2292-6 | **The head's recurrence depends on the drawing habit, and the two documented habits predict opposite things.** Keys that instruct the clerk say to alternate homophones, which fixes each sign by the letter's occurrence count, so the same opening text enciphered afresh is necessarily sign-identical; one 1649 clerk instead used one of two homophones almost always. | Under rotation the head label is the *first* draw and scarce in the bodies, with its partner taking later occurrences; under lazy habit the head label recurs in the bodies at that letter's normal rate. Each head label's body frequency lands on one side, and the side names the practice without a key. | One count of label frequencies on the published positions plus the partner-pair check, about 1 h. No key, no search. | unrun |
+| I2292-8 | **A sign's reading may live on its neighbour, or on a second voice.** Elio's polyphonic-syllabic key gives a syllable symbol two meanings and marks the choice with a dot on the *previous* symbol, inconsistently inserted; a 1646 spy cipher writes every code one below its table value except sixteen marked "#". | The first glyph (label 66) has no left neighbour and can carry only the default reading; where the same shape recurs in a body it should be preceded by a small recurring set of marked or different neighbouring signs, and the base's body occurrences should split by the preceding label's class. A falsifier: every repetition of a base is preceded by the same label class. | Image work plus a positional pass, 2–4 h, needs a transcription-to-shape map. | unrun |
+| I2292-9 | **Cross-key contamination.** A clerk who holds two tables writes the occasional letter with the other table's sign and repeats the mistake systematically through the document he is writing (2024 study of Mary Stuart's letters). | The set of labels occurring once, or in one document only, is small and graphically close to the head's or another document's vocabulary rather than spread across the inventory; substituting a foreign label back to its home value repairs a local passage in one document and leaves the others alone. This gives a non-design reason for a head label recurring in a body at low frequency. | Positional pass for singleton and single-document labels, about 1 h, plus the graphic comparison costed for I2292-1. | unrun |
+
+## Struck from step 2293 (lane 1) — both rows struck, none run
+
+Struck 2026-12-08 by lane 1 on the 2293 review in `~/eyeloop/RESEARCH_STATE.md` ("2293 reviewed (7 sources, 9
+items, 0 ideas)"). Nothing was run. **I2293-1 is answered** by the record's held agreement of the openings for 24 and
+20 glyphs: the two head lengths are already known to split at their own positions with the members agreeing, so
+"two head lengths mean two forms" adds no test. **I2293-2 restates I2257-11's column-pooling prediction** (read the
+same position across bodies rather than along a body), which the ledger already carries; neither row is kept.
+
+<!-- End step 2296 fold. -->
 
 **Daily summary, 2026-12-07/08 (step 2293, lane 1, the 2024 ESA stands).** I read what the public record
 says about the two extra pillars with alien letters and empty circles that were added in October 2024 to

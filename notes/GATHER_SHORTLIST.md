@@ -1,6 +1,78 @@
-# Gathering shortlist · December 7, 2026
+# Gathering shortlist · December 8, 2026
 
-## Step 2287 refresh — the ranked twenty (December 7, 2026) — **current**
+## Step 2296 refresh — the ranked twenty (December 8, 2026) — **current**
+
+Refreshed by lane 1 at step 2296 on the 2292 fold only; no idea was accepted at 2293 or 2296, so nothing enters from
+either. Six 2292 rows are now eligible, and the strongest three are cheap position tests on the head, so they enter
+high; the 2293 rows are struck (one answered by the held 24/20 opening agreement, one a restatement of I2257-11) and
+do not appear. Six rows leave the twenty for the tail: **I2281-11**, **I2281-12**, **I2281-13**, **I2261-15**,
+**I2266-14** and **I2266-16**. Every entry is unrun and none is a plan.
+
+1. **I2281-1** (unrun, with I2281-9 merged) — The head is a devise, not a text: a short word written once between
+   two copies and cut through, belonging to neither body and meaningless on one half. The shared run is short,
+   recurs nowhere in the bodies, is not drawn from their label distribution, and the first divergence begins both
+   texts; ordinary body glyphs in ordinary proportions argue it is text. A devise also stands outside the eighteen
+   windows (45 min, positions and counts only).
+2. **I2284-4** (unrun) — A shared opening may be a written series, not a phrase: the alphabet run is the commonest
+   southern devise and a half of one keeps alternate letters. Within the 24 positions common to E1/W1/E2 no label
+   recurs, the labels sort strictly under one declared order, and the same order holds in every member; a repeated
+   label or a break of order argues for a phrase (20 min, published positions only).
+3. **I2292-1** (unrun; I2292-7 folded in) — The head is a fixed table entry, not a pooled draw, and a reserved entry
+   class for salutations, titles and dates is what the practice books prescribe. The first glyph (label 66) and the
+   labels of the shared 2-, 5-, 9-, 20- and 24-runs should sit in the same graphic module as body labels while having
+   no body occurrences at all, or only occurrences inside other heads; recurrence at a letter's rate argues for
+   running text (1 h positional pass; base-and-mark inventory 2–4 h, images deferred).
+4. **I2280-7** (unrun) — A check covers a declared subset: an exact relation holds across all nine on a named
+   position subset and fails for the same subset after relabelling, while controls drawing random subsets of the
+   same size find no relation at the same rate (45 min, positions only).
+5. **I2247-6** (unrun) — The binomial rung, all 1,600 maps of `x^n(x^{41}+a)` under one declared naming with the
+   4/4 gate (1–2 h, own freeze). Still the cheapest untested *family*.
+6. **I2292-6** (unrun) — Rotation versus lazy habit: under a written alternation rule the head label is the first
+   draw and scarce in the bodies, with its partner taking later occurrences; under the 1649 habit the head label
+   recurs at the letter's normal rate. Each head label's body frequency lands on one side and names the practice
+   without a key (1 h, label frequencies and partner pairs).
+7. **I2281-2** (unrun) — The sealed copy is the careless one, so variants concentrate on one side and that side has
+   lower local variety; even sharing argues for two independent copies (1 h, positions only). Qualified by the
+   1185 Dijon pair, which slips both ways.
+8. **I2292-2** (unrun) — Boundary mutes: the labels flanking the head are disproportionately ones occurring nowhere
+   else, the first label after the head is shared by every body, and the mute set is small with a regular position
+   (under 1 h, against the no-double null).
+9. **I2246-1** (unrun) — One shared value between two letter-moves kills every Latin-square description at once
+   (25 min).
+10. **I2246-15** (unrun) — Parker fixed-label and cycle-type census: exactly one fixed label and one shared cycle
+    type, or the whole diagonally-cyclic family dies (25–30 min).
+11. **I2283-1** (unrun; extends I2280-7) — A checked field can contain a clear external and a count is a function of
+    its declared list, so a constant head can be a check only if nothing in it would have to differ between bodies
+    of different length; a head whose length or interior tracks body length behaves like a count, not a label
+    (20 min, published positions and lengths only).
+12. **I2285-1** (unrun) — A reading variant is two-way: for each recurring differing pair (a,b) among the eighteen
+    windows both a→b and b→a occur somewhere, and the direction counts are not overwhelmingly one-sided; a one-way
+    distribution argues for copying, not reading (30 min, positions only).
+13. **I2292-9** (unrun) — Cross-key contamination: the labels occurring once, or in one document only, should be few
+    and graphically close to another document's vocabulary, and substituting a foreign label back to its home value
+    should repair one document and leave the others alone (about 1 h, positions plus the I2292-1 comparison).
+14. **I2285-2** (unrun) — A difference can be a parsing aid: differing positions are isolated single-label
+    substitutions with identical flanks, no adjacent differences, no length changes, a small number per window;
+    blocks or indels argue for refitting, not reading (30 min, positions only).
+15. **I2292-3** (unrun) — Class marks on a shared base: the first glyph shares its base with a body label while
+    differing in one superposed dot, stroke or line, and that body label behaves like a letter; no same-base relative
+    favours a separate graphic mode (2–4 h, images deferred).
+16. **I2281-5** (unrun) — Where the copies differ says which job each copy had: most differing positions fall in the
+    last part of a window and the openings agree; an even spread argues for two independent texts (30 min).
+17. **I2258-1** (unrun) — Positional exclusion: no trigram's first two eyes are both left or both down; ten
+    specific absent trigrams are predicted if the 2023 remark holds (15 min, naming-free).
+18. **I2292-8** (unrun) — A sign's reading may live on its neighbour: where the head's shape recurs in a body it is
+    preceded by a small recurring set of marked neighbours, and the base's occurrences split by the preceding label's
+    class (2–4 h, images deferred).
+19. **I2281-10** (unrun) — Two originals from one register, neither copied: agreement highest over an interior,
+    operative stretch, lower at opening and close, no donor body in pairwise agreement (1 h, positions only).
+20. **I2278-1** (unrun) — The address slot: every filing practice read keeps the addressee as its heading and drops
+    the rest of the frame, so if the nine are filed copies of one dispatch the only divergence should be one short,
+    address-shaped substitution per copy, never recurring (30 min, positions and lengths only).
+
+**Tail (left the twenty at 2296):** I2281-11, I2281-12, I2281-13, I2261-15, I2266-14, I2266-16.
+
+## Step 2287 refresh — the ranked twenty (December 7, 2026) — **superseded at 2296**
 
 Refreshed by lane 1 at step 2287. Three ledger corrections precede it: the 2026-12-07 19:10 correction strikes
 **I2271-2, -3, -10 and -12** (the nine share only the first glyph, label 66), the 2284 review
