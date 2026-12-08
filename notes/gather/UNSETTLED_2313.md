@@ -9,7 +9,8 @@ the window lengths or the panel counts. Read: `results/gather_2307_20261208/unse
 `SPEC_2309_twoclass.md` (pointer only), `notes/EYE_FACTS.md`, the named rows at their own gather
 notes and ranking receipts, and the journal's 2302, 2303, 2304, 2305, 2306 and 2309 result
 entries (2303–2305 added in the fourth session, the 2312 result entry in the seventh, the 2315 plan
-entry in the eighth; see the continuation reading log). Did not read or
+entry in the eighth, the run log `~/eyeloop/STATUS.md` in the ninth; see the continuation reading
+log). Did not read or
 cite `READINESS_2311.md`, lane 1's 2312 note or receipts, or `LEDGER_2312.md`; those steps have no
 result entry. No network, no new body, no image, no Eye input. Receipts:
 `results/gather_2313_20261208/` (`unsettled_audit.tsv`, `proposed_tests.tsv`, `docket_overlap.tsv`).
@@ -442,6 +443,33 @@ nothing unread.
 
 Closed early under the step's own rule ("stop when the sheet and its receipts are committed"), since
 no unread source remains in any of the three orders. No category, test, cost or count changed in this
+session.
+
+### Continuation log (same step, ninth session)
+
+Clock at resumption: 2026-12-08 14:39 UTC. The continuation asks for new sources in a fixed order,
+so this session first looked for any that did not exist when the eighth session closed at 14:36: the
+shared journal (`~/eyeloop/journal.md`) still ends at `## Iteration 2315 plan` with `## Iteration 2312
+result` as its last result entry; the state file (`~/eyeloop/RESEARCH_STATE.md`, 14:12 UTC) still
+shows this lane's "Not yet visited" section empty, no sweep due before 11 December and 2313 in flight;
+and the run log (`~/eyeloop/STATUS.md`, 14:13 UTC) was read for the first time in this step as the one
+remaining unvisited status document — it describes 2313 in general terms ("sorting the seventeen
+questions … into testable now, needs data we do not have, or not a test at all, with a cost for
+each") and names none of the seventeen, so it changes no classification. Order 3 of the continuation's
+list ("references met so far") is the record already screened; no sitting was padded with re-reads.
+
+- **Information.** None about the glyphs: the three documents above are bookkeeping about the loop,
+  not observations of the panel. **Ideas.** None admitted; counts stay **0 sources, 0 information
+  items, 0 idea rows**.
+- **Checks re-run on the committed receipts.** `unsettled_audit.tsv` 17 data rows with 17 distinct
+  `key` values and both `L6` spellings (`2303-L6-M15`, `2305-L6`); entry, kind, source-row and why
+  cells compared cell-for-cell against `results/gather_2307_20261208/unsettled.tsv` (four columns,
+  zero differences); category tally 6 (a), 2 (b), 5 (c), 4 (d); six of the seventeen one-hit phrases
+  re-grepped in the 2307 sheet, one hit each; `proposed_tests.tsv` 6 data rows; `docket_overlap.tsv`
+  27 data rows.
+
+Closed under the step's own rule ("stop when the sheet and its receipts are committed"), since no
+unread source remains in any of the three orders. No category, test, cost or count changed in this
 session.
 
 ## Limits
