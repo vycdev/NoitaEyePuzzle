@@ -2,7 +2,7 @@
 
 Lane 2, step 2326. **Reading only.** Clock read with `date -u`: start **2026-12-08 19:25:09 UTC**;
 stage checkpoints 19:39, 19:50, 20:00, 20:10 UTC; first close **20:15 UTC**. A second session resumed
-at **20:12 UTC** on the orchestrator's continuation and closed at **20:44 UTC**; its new reads are in
+at **20:12 UTC** on the orchestrator's continuation and closed at **20:35 UTC**; its new reads are in
 "Continuation, second session" below. Correction to an earlier
 draft of this header: it carried times about two hours ahead because `ls` prints local time here
 (UTC+2); the `date -u` readings above are the real ones. No program, no test, no formula, no
@@ -157,7 +157,7 @@ even-allocation" route. Recording a restatement as an idea would pad the count, 
   encyclopedia copy, both restating English sources. Chinese technical literature added terminology
   (谐音替换法, 转轮密码, 频率/连接/重复 三要素) and no new structure.
 
-## Continuation, second session (20:12–20:44 UTC)
+## Continuation, second session (20:12–20:35 UTC)
 
 The orchestrator's continuation resumed the same step and worked the places the first session had named
 but not opened, in the prescribed order. Every new body is listed here with its quote, and **none fed a
@@ -260,9 +260,10 @@ exists because the first session created it; it did not exist at the first start
 
 One reading step. Nothing was tested, fitted, built or run; no verifier, no script, no arithmetic at 83,
 1,027, the window lengths or the panel counts. **Reading time and the floor, stated honestly:** sources were
-read from 19:25 to about 20:15 UTC in the first session, roughly 50 minutes, and again from 20:12 to 20:44
-in the continuation, about 32 minutes of the step's clock, so the whole step spans 19:24–20:44 and spent
-roughly 80 minutes on the clock. That is short of the 110-minute reading floor the continuation set, and the
+read from 19:25 to about 20:15 UTC in the first session, roughly 50 minutes, and again from 20:12 to 20:35
+in the continuation, some 23 minutes of clock, so the whole step spans 19:24–20:35, about 71 minutes, of
+which the two reading blocks are about 50 and 23 minutes, overlapping by three, so about 70 minutes of
+reading. That is short of the 110-minute reading floor the continuation set, and the
 shortfall is reported rather than hidden: by the resume every remaining named place had been queried, and
 the eight bodies still open (listed above) each turned out to be textbook or a hedged puzzle post, while the
 rest of the venues refused (dxdy search requires a login, kryptografie.de's homophone page is gone, Zhihu
