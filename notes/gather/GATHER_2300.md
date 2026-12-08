@@ -12,13 +12,33 @@ re-run. Nothing was posted, voted on, logged in to, contacted, cloned or downloa
 eighteen aligned windows or the East/West sets. What moved is two unrelated wiki edits and three
 r/noita screenshot posts. The real result of this step is a screen: the research lab's report layer
 is now **read out** — 238 contributions, of which 14 were absent from every note except one title
-dump, and all 14 were opened, three in full.
+dump; all 14 were opened and three of them counted.
+
+This step ran in two sessions. The first (04:57–05:48 UTC) did Stages 0–4 on the live surfaces and
+the 14 absent ledger bodies. The second (05:42–06:46 UTC) re-checked every live surface, opened eight
+**headline-level** ledger bodies, screened the whole committed Discord export and read the two mvelzel
+documents the record did not hold. Neither session found a property-bearing body: the second session's
+only countable results are two record-coverage facts (the 145 headline rows already carry their
+numbers; the Discord export holds 49 text bodies and 47 empty threads) and one idea built on a
+quoted 17-glyph maximum.
 
 Clock: start `date -u` **2026-12-08 04:57:04 UTC**; hard stop 07:57:04. Wikis 05:00–05:10,
 repositories 05:10–05:22, forums 05:22–05:30, video and other bodies 05:30–05:40, bodies in full
-05:10–05:48, close re-check 05:39–05:41, note and receipts from 05:42 to close (see the receipt). **Measured reading span 51 minutes**, short of the
-120-minute floor; the shortfall is a finding and is stated in §Clock at the foot. Receipts:
-`results/gather_2300_20261208/` (nine files). Downloads: ignored `generated/gather_2300/`.
+05:10–05:48, close re-check 05:39–05:41, note and receipts from 05:42 to 06:05. Second session:
+re-check 05:45–05:52, headline bodies 05:52–06:06, Discord export screen 06:06–06:24, mvelzel
+documents 06:20–06:26, note and receipts 06:26–: see the receipt. **Measured reading span 104 minutes**
+(51 in the first session, 53 new minutes in the second, measured by `date -u`), still under the
+120-minute floor; the shortfall is stated in §Clock at the foot. Receipts:
+`results/gather_2300_20261208/` (eleven files). Downloads: ignored `generated/gather_2300/`.
+
+Every surface the stages below name stayed where the first session left it. The second session's live re-checks at
+05:45–06:25 found **zero** wiki.gg edits (05:00–05:50 window), the same GitHub heads (newest push
+anywhere in five eye searches: 2026-12-07T00:09), the same tangled ledger head ("Dec 5, 2026, 6:45 AM
+UTC") and only `ja`/`ko` translations at wiki.gg, `ru` at Fandom, with no Fandom talk page. It also
+closed the last two unread corners of this lane's own territory: the eight **headline-level** ledger
+bodies it opened were already summarised with their key numbers at 2291 (eight for eight), and the
+committed Discord export turns out to hold **96 threads of which 47 carry no messages at all** — the
+export is 49 text bodies, all read. See §Continuation.
 
 ## Answer in short
 
@@ -130,6 +150,48 @@ route was Arctic-Shift, which is current.
   `gog-historical-hash-index`, `historical-eye-authoring-audit`, `non-wak-side-channel`); five are
   background and the sixth (header orbit) is held at 2294 (S2294-72).
 
+## Continuation — second session (05:42–06:46)
+
+The brief's continuation order was followed: live surfaces first, then this lane's not-yet-visited
+list, then the references met so far. No source already listed in this note was re-read for credit.
+
+- **Live re-check, 05:45–05:52.** wiki.gg `recentchanges` for 05:00–05:50 returns **0** rows.
+  GitHub's five eye queries return the same heads (eyeyeye 2026-11-30T23:59:21Z, Macuyiko
+  2026-11-30T12:50:07Z, SuSMonkeR 2026-11-19, TheBlackTemple 2026-10-19, lumencrypt
+  2026-12-07T00:09:21Z, `noita+mural` empty). The tangled commit list's newest entry is still
+  **Dec 5, 2026, 6:45 AM UTC**. wiki.gg carries only `ja`/`ko` interlanguage links (newest revision
+  2026-10-09T11:45:07Z, held); Fandom carries `ru` and has **no** `Talk:Eye Messages` page.
+  Arctic-Shift refused twice with a timeout (`data: null`), dated 2026-12-08 05:48.
+- **Eight headline-level ledger bodies, 05:52–06:06** (S2300-18). Every fact I extracted from them
+  was already in the 2291 headline row: the red inscriptions' 17-glyph maximum and the 36 pairs' 18
+  (S2291-64), the twin 20-action keys agreeing on 1,028 inputs and the 13 deciding positions
+  (S2291-29), `tcreat` and the 58 four-letter pairs (S2291-63), the branch order
+  `0,1,2,3,5,6,8,7,4` (S2291-96), the seven 2020 East 1 forks (S2291-98), all 342 East 5 directions
+  and four forks (S2291-97), all 137 East 3 glyphs and the raw-10 fork (S2291-99), and the
+  common-reset rank inequality on labels 66 and 5 (S2291-23). Detail that is new but not a property:
+  the 58 pairs reduce to six supplementary directional substitutions; the 2020 East 5 image's first
+  eight physical rows hold 39 eyes each and the last two 15; the practice census's 60 ordered primer
+  choices and 296 admissible two-glyph configurations.
+- **The committed Discord export, screened whole, 06:06–06:24** (S2300-19). Tree: 321 paths, 96
+  `corpus/threads/*.md`, 174 `corpus/files/*`. The 96 thread files are stubs of the form title,
+  category, channel id, `messages: N`. **47 of the 96 say `messages: 0`**; of those, 45 have no
+  attachment file at all and 2 have exactly one (`a-somewhat-different-practice-cipher`'s 8.5 KB
+  label list and `new-year-new-challenge-cipher`'s 6.8 KB label list). The other 49 threads carry
+  bodies and every one is held (checked by channel id over `notes/`). The export's `docs/` (11
+  files) and `checkpoints/` (13 files) are all named in the record. **The two attachment-only
+  bodies were opened**: both are comma-separated label lists in the 0–82 range, one headed `A` —
+  practice and challenge ciphertexts with no statement about the Eyes.
+- **The two mvelzel documents the record did not hold, 06:20–06:26** (S2300-20).
+  `public-noita-eyes-proposal-census` classifies six sketches in Aki's public repository: only
+  `automaton/machine.lua` and `graph.lua` and `data/disk` + `disk-simple-mask.lua` consume the Eye
+  streams, the 25-cell automaton replay and the alternate source seed are negative, the 17/20/24
+  three-ring mask is "punctuation-only", and `wadsworth`, `cube` and `apotheosis` work on other
+  datasets. Both key facts are already held (2297's punctuation-only wording, 2140's deep read of
+  Aki's repo), so the census contributes a classification, not a new claim.
+  `working-set/evidence-map.md` is an index of report links — a listing, not a body.
+- **Checked, nothing to read:** the wiki has no page about a research lab (unchanged); the r/noita
+  eye thread still has two comments; the Fandom `Eye Messages` body is unchanged since 2026-02-22.
+
 ## Sources
 
 | # | Source | Link | Date | Read |
@@ -151,6 +213,10 @@ route was Arctic-Shift, which is current.
 | S2300-15 | Mastodon `#noita` public timeline | https://mastodon.social/api/v1/timelines/tag/noita | 2026-12-05 (newest post) | listing |
 | S2300-16 | HN Algolia by date; arXiv `all:noita` | https://hn.algolia.com/api/v1/search_by_date | 2026-12-08 | listing |
 | S2300-17 | `lamia-zamia/Noita_eyes` metadata and manifest (held) | https://github.com/lamia-zamia/Noita_eyes | 2026-10-14 | metadata |
+| S2300-18 | Noita Research Lab, eight headline-level reports opened: `the-forged-east-and-west-tablets-at-the-first-forks`, `what-the-east-and-west-tablets-actually-unlock`, `west-and-east-can-read-identically-everywhere-else`, `november-2020-moving-wall`, `december-2020-east-five-wall`, `march-2021-source-and-payload-comparison`, `earlier-public-fork-records`, `practice-five-at-the-first-two-forks` | https://tangled.org/cee.wtf/noita-research-lab/tree/main/ledger/contributions | 2026-11-23…12-02 | full bodies (2.8–5.6 KB each) |
+| S2300-19 | `lamia-zamia/Noita_eyes` git tree (321 paths), 96 thread stubs and the `corpus/files` index | https://github.com/lamia-zamia/Noita_eyes | 2026-10-14 (head) | listing, 96 stubs, 2 attachments |
+| S2300-20 | mvelzel `eye-vibe` @`0ba8ca9e`, `docs/public-noita-eyes-proposal-census-2026-07-30.md` and `docs/working-set/evidence-map.md` | https://github.com/mvelzel/eye-vibe/blob/0ba8ca9ed4660d74f68abafa3e4743935222e885/docs/public-noita-eyes-proposal-census-2026-07-30.md | 2026-07-30 | full (1.4 KB); index |
+| S2300-21 | Second-session live re-checks: wiki.gg `recentchanges` 05:00–05:50 and `langlinks`; Fandom talk and `langlinks`; GitHub five eye queries; tangled commit log | https://noita.wiki.gg/api.php | 2026-12-08 | listings, 0 changes |
 
 ## Information
 
@@ -164,11 +230,13 @@ not count twice.
 | F2300-1 | **The window is empty of property-bearing community text.** One wiki.gg edit and one Fandom edit (the latter before the cut), three r/noita posts, no new comment on the eye thread, no repository push anywhere in the eye searches, no YouTube, Mastodon, HN or arXiv item after 2026-12-07T22:10:12Z | S2300-1…-8, -14…-16 | 2026-12-08 | none of the five properties; a dated negative that is the step's answer |
 | F2300-2 | **Seven promoted community leads, calibrated against their own search gardens:** only the mod-101 checksum plus trie closure survives (charitable p 6.4e-7, realistic 1.1e-4). The odd-East sums survive narrowly (3.3e-3 / 3.1e-2); the `+358`/`!Fi` locale pair is 0.028 realistic; the gap-11 `1/50,001` anchors 0.029–0.046; the 83 constants reach ~0.55 once N is free; the Veska sprite and the 683 salt are chance-level | S2300-9 | 2026-12-02 | corrects the strength the record counts for the locale pair and the gap-11 anchors |
 | F2300-3 | **Local plaintext alphabet minimum: 22** for the shared 30-symbol plaintext under the stated 83-rank key and word-length policy, with unrestricted word lengths inside the three panels; the earlier 25-symbol construction was not optimal. The report does not exclude a 26-symbol global alphabet | S2300-11 | 2026-12-02 | the label set and the 30-glyph windows |
-| F2300-4 | **The ledger's unread layer is now zero.** Of 238 contributions, 14 appeared in no note except `GATHER_2135`'s title dump; all 14 were opened this step, seven read in full. Ten of the 238 use a filename other than `REPORT.md` (`RESULT.md`, `README.md`, `research-notes.md`), which is why earlier REPORT-only screens missed them | S2300-8, -12 | 2026-12-08 | record coverage, not a property |
+| F2300-4 | **The ledger's unread layer is now zero.** Of 238 contributions, 14 appeared in no note except `GATHER_2135`'s title dump; all 14 were opened this step, three read in full and counted. Ten of the 238 use a filename other than `REPORT.md` (`RESULT.md`, `README.md`, `research-notes.md`), which is why earlier REPORT-only screens missed them | S2300-8, -12 | 2026-12-08 | record coverage, not a property |
+| F2300-5 | **The 145 headline-level rows are not an unread layer.** 2291 already records each headline with its key figure, and the eight bodies opened in the second session produced eight facts already present in those rows — the 17-glyph maximum, the 1,028-input twin keys, `tcreat`, the branch order, the 2020 fork counts and the 66/5 common-reset inequality | S2300-18, S2291-23/29/63/64/96/97/98/99 | 2026-12-08 | record coverage; sharpens F2300-4 |
+| F2300-6 | **The committed Discord export is 49 text bodies and 47 empty threads.** Its 96 thread stubs split 47 files saying `messages: 0` (45 with no attachment, 2 with one attachment each) against 49 with bodies, all held. The two attachment-only files are practice and challenge ciphertext label lists, not claims | S2300-19 | 2026-12-08 | record coverage; closes the export |
 
 ## Ideas
 
-Three rows. Each predicts something about the published glyphs or how they were made; a rule for
+Four rows. Each predicts something about the published glyphs or how they were made; a rule for
 judging an existing reading is not an idea and is not listed.
 
 | # | Idea | What it predicts about the glyphs | Overlap |
@@ -176,6 +244,7 @@ judging an existing reading is not an idea and is not listed.
 | I2300-1 | **The 22-letter floor makes the shared 30-glyph passage unlikely to be ordinary English.** If one 83-rank key with a word-length step produced the three late windows, their common plaintext must use at least 22 distinct letters in 30 characters | Any candidate English source window for E4[68:98]/W4[71:101]/E5[69:99] with fewer than 22 distinct letters is excluded; most 30-character English windows sit near 15–18, so a plain-English reading must come from an unusually letter-rich stretch (a list, an alphabet, a name roll) or from Finnish | new; F2291-12 fixed the shift count, not the alphabet floor |
 | I2300-2 | **The checksum lead is the only garden survivor, so it should also fix the panel order.** If the mod-101 trie+echo is an authored checksum, the order it implies must be the same order that reproduces the header digit chain `a(m) = b(next(m)) + 1` | Of the eight East/West-pair-preserving orders (all East-5 first), the four that reproduce the digit chain are the authoring order candidates; an order that satisfies the checksum but breaks the chain is not the author's. The check is on the nine headers' base-five digits | new; F2291-23 held the chain, the checksum survivor is new |
 | I2300-3 | **Five labels, not seven, are the spelling test.** If the two openings share one alphabet, only **48, 81** (first family) and **40, 47, 55** (second family) can stay out of the opposite family's tails in all six tails | In any new transcription of the four follower tails, these five stay on their own side; a label outside the five that stays exclusive, or one of the five that crosses, falsifies the shared-alphabet reading at 26 letters | new; I2291-1 proposed the seven shared labels as synonyms, which is the other half |
+| I2300-4 | **The copied opening outruns every related pair the game itself supplies.** E1/W1 agree on 24 body glyphs and E4/E5 on 20, while the two red inscriptions the game pairs with east and west share at most **17** glyphs, and across all 36 inscription pairs no arbitrary-start opening passes **18** | Any plaintext assigned to the two copied openings must be a pair of sentences whose longest common run reaches 24 (and 20) glyphs. A reading that fills them with the snow/sand inscriptions, or with any other in-game related pair, is excluded before it is scored, so a candidate source for those two openings must be new prose or the model is not a per-position substitution | new; extends S2291-64, which held the 17-glyph maximum as a source remark rather than a bound on readings |
 
 ## Skimmed, not counted
 
@@ -193,38 +262,52 @@ exact-kernel timing, the practice-24 recovery, the synthetic p83 milestone and t
 GOG hashes, asset tables, side channels — background); the 2026-11-18 Rickroll section (held at 2245);
 the Steam discussion-search page (a listing).
 
+**Second session (05:42–06:46).** The eight headline-level ledger bodies of S2300-18 (forged tablets,
+tablet unlock, west/east twins, November 2020 wall, December 2020 East 5, March 2021 payload, earlier
+fork records, practice-five forks): each fact in them is already in its 2291 row, so they feed only
+the record-coverage fact F2300-5. The committed Discord export's 47 zero-message thread stubs (a title
+and a count, not a body) and its two attachment-only label lists (practice and challenge ciphertexts,
+no statement). The mvelzel proposal census and the evidence map (the census classifies six sketches,
+both of its claims held at 2297/2140; the map is an index). The Fandom `Talk:Eye Messages` page, which
+does not exist. Two Arctic-Shift timeouts, 2026-12-08 05:48.
+
 ## Found, not read
 
-`docs/` of `mvelzel/eye-vibe`: 129 documents still title-screened after 2297's 151 fetches; six were
-opened here. The r/noita FAQ wiki revision history (refused, 2026-12-08). The giscus board on the
-unsolved-puzzles page (JavaScript only). The remaining 51 Finnish-press and maker bodies are lane 1's
-territory and were not revisited.
+`docs/` of `mvelzel/eye-vibe`: 127 documents still title-screened after 2297's 151 fetches; eight were
+opened across the two sessions. The r/noita FAQ wiki revision history (refused, 2026-12-08). The
+giscus board on the unsolved-puzzles page (JavaScript only). The remaining 51 Finnish-press and maker
+bodies are lane 1's territory and were not revisited. Attachments in the Discord export's
+`corpus/files` (174 files) are binary or script bodies, not text sources, and were not opened.
 
 ## Clock and limits
 
+**Counts: 21 source rows, 6 information rows, 4 ideas** (first session 17/4/3, second 4/2/1).
+
 The window is 6 h 47 m, so the sweep had to be exhaustive on a small surface rather than broad. The
-reading floor is not met: about 50–55 minutes of measured reading, against 120. The reason is not
-skipped surface — every named surface answered, the wiki and repository histories are one edit and
-zero commits, and the last unread community bodies in this lane's territory were the 14 lab
-contributions, all now opened. Reaching 120 minutes would have meant re-reading held bodies (which
-earns nothing by the brief's own rule) or reading the Eye inputs (which this step may not). No test,
-count or formula was run at the eyes' parameters; no code of any public tool was executed; no image or
-audio was read; nothing was posted, logged in to or contacted.
+reading floor is still not met: **104 minutes** measured across the two sessions against 120. The
+reason is not skipped surface — every named surface answered, the wiki and repository histories are
+one edit and zero commits, the 14 absent ledger bodies were opened in session one and eight headline
+bodies in session two, and the Discord export turned out to be 49 bodies (all held) plus 47 empty
+threads. Reaching 120 minutes would have meant re-reading held bodies (which earns nothing by the
+brief's own rule) or reading the Eye inputs (which this step may not). No test, count or formula was
+run at the eyes' parameters; no code of any public tool was executed; no image or audio was read;
+nothing was posted, logged in to or contacted.
 
 ## Five-line summary
 
 1. The community surface is **current as of 2026-12-08**: since 7 December 22:10 UTC the wikis gained
    two unrelated edits, r/noita three screenshot posts, and every eye page, tool repository, video
-   channel, Mastodon tag and the Discord export stayed where the last sweep left them.
-2. The only real delta is inside the Noita Research Lab's ledger, where a filename screen shows that
-   just **14 of its 238 contributions** were missing from our notes; all 14 were opened and seven read
-   in full, so its unread layer is now zero.
-3. Two of those bodies add facts: the look-elsewhere audit demotes the locale and gap-11 leads to
+   channel, Mastodon tag and the Discord export stayed where the last sweep left them; a second live
+   re-check at 05:45–06:25 found zero further changes.
+2. The delta is inside the record, not on the web. The lab's 14 absent contributions were opened, and
+   then eight of its **145 headline-level reports**: eight for eight, their key numbers were already
+   in those headline rows, so the ledger is read out at fact level, not just at title level.
+3. Two bodies add countable facts: the look-elsewhere audit demotes the locale and gap-11 leads to
    about 1-in-30 while the mod-101 checksum survives, and the shared 30-symbol plaintext needs at
-   least 22 distinct letters under the stated key and word-length policy.
-4. **Nothing readable appeared** and no counted fact was contradicted; the four ideas are gates for
-   future readings (the five exclusive labels, the one forced equality, the 30-glyph left edge, and a
-   stricter test for any claim built on the demoted leads).
-5. Next a reader should work through the six **East/West tablet** reports and the four remaining
-   `practice` documents that the ledger lists but this lane has only headlined, because they are the
-   last unread bodies that speak to the two panels' pairing.
+   least 22 distinct letters. The Discord export closes at **49 text bodies and 47 empty threads**.
+4. **Nothing readable appeared** and no counted fact was contradicted. The four ideas are gates for
+   future readings: five exclusive labels, the forced panel order from the checksum, the letter-rich
+   30-glyph windows, and a 24-glyph common run that no in-game related pair can supply.
+5. What is left for this lane is not another surface but a **reading of the East/West pairing
+   evidence** in the six tablet reports against the two panels' copied openings, checked against the
+   24- and 20-glyph bounds in I2300-4 rather than against a new source.

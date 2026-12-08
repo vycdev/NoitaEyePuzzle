@@ -1,0 +1,26 @@
+# Discord export screen (step 2300, second session), reproducible
+
+Surface: https://github.com/lamia-zamia/Noita_eyes at head (2026-10-14). Read-only tree listing via
+the GitHub trees API; raw thread stubs via raw.githubusercontent.com. No clone, no archive.
+
+Method (commands, in order):
+
+1. `curl -s https://api.github.com/repos/lamia-zamia/Noita_eyes/git/trees/main?recursive=1`
+   -> 321 paths: 96 `corpus/threads/*.md`, 174 `corpus/files/*`, 11 `docs/*`, 13 `checkpoints/*`,
+   22 top-level files.
+2. For each of the 96 thread stubs, `rg -F -l <channel-id> notes/`; a thread whose only mention is
+   `GATHER_2133` is title-only.
+3. For each of those, list `corpus/files/<id>_*` attachments in the same tree.
+4. When a stub says `messages: 0` and lists an attachment, fetch the attachment and read its head.
+
+Result:
+
+- 47 of 96 stubs say `messages: 0`.
+- 45 of the 47 have no attachment; 2 have exactly one:
+  `1354671018949738526_message.txt` (8,505 B, practice cipher label list) and
+  `1325271134458871860_cipher.txt` (6,835 B, New-Year challenge label list).
+- 49 stubs carry bodies; every one is mentioned in `notes/` outside `GATHER_2133`, i.e. held.
+- The export's 11 `docs/` files and 13 `checkpoints/` files are all named in `notes/`.
+
+So the committed community export holds 49 text bodies, all read, and 47 empty threads. Closes the
+export for this lane (F2300-6).
