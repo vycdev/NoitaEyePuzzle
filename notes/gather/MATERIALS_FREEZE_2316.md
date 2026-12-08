@@ -361,3 +361,32 @@ the owner's choice of sitting remains exactly where step 2314 left it, now safer
 to execute. The pins were re-checked a third time at the step's close, after three
 later commits, and still compare equal: the owner is choosing between sittings on
 bytes that are the same bytes today as at the pack commit `00eb5d9f9`.
+
+## Continuation 4 — close check at the commit that closes the step
+
+A fifth session opened at 15:21 UTC (`date -u`), read the note and all eight
+receipts, and added one checker, `verify_close_2316.py`, writing
+`verify_close_2316.tsv`. It adds no research work and no count over glyphs; every
+line compares bytes, object ids or a sentence.
+
+At HEAD `13dd4543c`: 23 manifest rows, 22 present and hashed, **22 equal to
+their `sha_start` blob, 0 drifted, 0 missing**, 22 resolved at the pack commit and
+equal to `sha_pack`, **0 mismatches**. Stream header `message|position|label`,
+**1,027 data rows**, sha256 equal to `stream_manifest.json`. The docket sentence
+occurs **once** and cites `SITTING_PACK_2314.md`. `pair rows written: 0`. All
+verdicts PASS; 0 statistics, 0 tests, 0 network requests, 0 image reads.
+
+The checker itself needed two corrections before it could report, neither of them
+touching a receipt: a UTF-8 byte-order mark on the manifest header, and a
+tab-delimited file parsed with the comma default. Both were fixed in the checker's
+first run, before any verdict was recorded, so no earlier receipt was re-read or
+altered.
+
+Lane state, read from `~/eyeloop/RESEARCH_STATE.md` (line 57): the not-yet-visited
+list is empty in so many words — "every territory is read out and no outside
+corner remains on a named property" — and lane 2's next delta sweep is not before
+**2026-12-11 05:30 UTC**. This step's counts are fixed at **0 sources, 0
+information items, 0 ideas** and it bars network requests, so there is no new
+source in this lane's remit to open and opening one would break the counts it must
+report. The step closes here, well inside the 17:00:42 deadline, as its
+instructions permit.
