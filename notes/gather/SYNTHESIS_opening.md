@@ -46,7 +46,7 @@ file heads — had only been sampled; pass 3 added 38 more from the rhetoric, co
 maker-provenance vocabulary, pass 4 three more from apparatus and stemmatics, and pass 5 twenty-three more
 from a completeness diff that compared every I-row in the late notes with the table). The
 head is read in two irreconcilable ways: as a fixed non-text entry (a table entry, indicator, tag, marker, check,
-count or emblem; twenty-three rows) and as pooled or ordinary text whose labels recur in the bodies (three rows plus
+count or emblem; twenty-eight rows, five of them fact rows) and as pooled or ordinary text whose labels recur in the bodies (three rows plus
 one row that states both drawing habits and measures neither). The splits' coordinates are agreed by every row;
 what a split is an edge *between* is not — maker unit, window boundary, header field, editorial furniture,
 composition join or
