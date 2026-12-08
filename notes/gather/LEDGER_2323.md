@@ -274,3 +274,40 @@ Nothing was read, fetched, fitted, tested or computed; no Eye-derived file was o
 to be struck by lane 2 from `docket_align.tsv`.** Receipts: `scripts/verify_head_c18.py`
 (`ac0d63e86efccffe3470bb81466eb621bf2934f8`) and `verify_continuation_13.tsv`
 (`b7e95e268882dea5c189c24793a683ab3a47f455`).
+
+## Continuation 19, 19:19–19:4x UTC — the two consumers, and a precise correction
+
+Resumed at `8c06ce738` (working tree clean; `notes/pending/` holding the same two other-lane files,
+untouched, unread, unfolded and undeleted as the task requires). This sitting asked the question the
+task's title poses and that continuations 1–18 had not put to the actual consuming code: **does the
+2312 blind-spot inventory, and a plain status scan, now see the eight rows and their statuses?** A fresh
+script (`scripts/verify_head_c19.py`) ran the real `scripts/ledger_2312_inventory.awk` over
+`notes/IDEAS.md` and re-checked the fixed controls and Stage-5 gates alongside it:
+`verify_continuation_14.tsv`, **55 checks, 55 PASS**.
+
+What the consumers now see. The inventory emits one `c5` row for each of `I2237-4`, `-9`, `-10`, `-11`,
+`-15`, `-18`, `I2240-12` and `-16`, and its status column reads the seven live statuses and the one strike
+verbatim; `I2258-1` was already `c5` and now prints `unrun` instead of its cost in the status column. So
+the repair does what the task intended: the status scan sees a status, not a price.
+
+Two precision notes that the earlier wording left loose (recorded, not repaired — no text was changed):
+
+1. `I2237-18` still counts **9 naive pipe fields**, not 5: a backslash escape is invisible to a naive
+   `FS="|"` split, which is what the 2312 inventory uses for its `ncols` column. The repair is correct in
+   the sense the task asked for — GFM renders five cells, and an escape-aware split yields five — and the
+   inventory's status column still reads field 5 correctly, but its `ncols` column over-reports this row.
+   Any future gate that asserts "five cells" must split escape-aware, or ignore `ncols` here.
+2. "`grep -F` per id yields one row" holds for the eight as **anchored rows**: each id has exactly one
+   `| <id> |` line. `I2237-18` additionally occurs once in prose at `notes/IDEAS.md:2000`
+   ("the abelian-square census is I2237-18"), a pre-existing cross-reference, so a bare `grep -cF` on
+   that id returns two lines. No other converted id has a prose mention (bare counts 1).
+
+State unchanged by this sitting: parent `6ad7007fc^` 605, HEAD 613, conversion 11 added / 9 removed,
+`notes/IDEAS.md` blob `a7976e687aa872c535fbf5ac0aa8a3b20214f624`, `I2258-1` = its parent line + ` unrun |`,
+the three undocketed pastes byte-identical at 10/6/6 naive cells, no docket or pending file in the
+conversion's name list. The generic reading-floor appendage is again inapplicable for the body's reason
+(record step; Outputs fix 0/0/0; nothing fetched), and continuation 17 already probed the one fresh venue
+corner `~/eyeloop/RESEARCH_STATE.md` names for lane 1 with nothing new found. Nothing was read, fetched,
+run, fitted or computed; no Eye-derived file was opened; no arithmetic at 83, 1,027, the window lengths or
+the panel counts was performed. **The docket cell for `I2237-10` still has to be struck by lane 2 from
+`docket_align.tsv`.**
