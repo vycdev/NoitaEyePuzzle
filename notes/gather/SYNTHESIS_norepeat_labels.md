@@ -12,8 +12,10 @@ record does not merely leave the rule's price unsaid, it prices it three times i
 the window lengths or the panel counts, no code run, no Eye input read or hashed. `ORCHESTRATOR.md`
 is not in this clone, so the sixth-pass review is used only as the task quotes it; the lab's reports
 only as already quoted in `GATHER_2291`, `GATHER_2295`, `GATHER_2297` and `GATHER_2298`. Receipts: `results/gather_2304_20261208/` (thirteen files; the fifth sitting folded its rows and
-claims into the main tables and kept only its spot-check batch separately). No
-scratch was created.
+claims into the main tables and kept only its spot-check batch separately). Seven sittings in all: the
+first three screened the record, the fourth audited this note against its own receipts and the two sibling
+syntheses, the fifth screened the stage prose, and the sixth and seventh opened no new source. No scratch
+was created.
 
 A fifth sitting (`date -u` 09:08 UTC, continuation 4) did the one screen the earlier sessions had
 declared but not run: the **stage prose** of the gather notes, rather than their Information and Ideas
@@ -226,9 +228,9 @@ requests, and it has none for trigram or orientation). Everything the record hol
 | M28 | The word "repeat" has three senses here: adjacent equal labels (the rule), copied passages and return windows (also called repeats), and repeats in the word-combinatorics sense where a no-adjacent-repeat *word* is a different object | FACT2, F2205-20, F2251-16, I2240-8, I2240-20, I2237-18, I2298-4 |
 | M29 | Precedents for a designed no-repeat rule: a designed code with a published rate, a 2025 practice cipher that guarantees it by pairing, two 1901 filler conventions, Shannon's constrained example, a cosmetic exclude-previous line code priced at about 18 bits, the runs-test identity, a pair-distance test, a struck noise caveat — none applied to the eyes | F2237-61, PR2231-A, PR2233-A, I2260-11, F2260-32, F2237-10, F2234-4, F2244-5, I2289-5 |
 | M30 | The 83-label inventory as an open philological question: total or working count, merged inventory, alternative sums and key proposals, the game's own overlay keys | I2264-2, I2264-9, I2264-10, I2264-11, F2251-17, F2251-24, F2219-57, F2226-10, F2226-25, F2258-2 |
-| M31 | The anchor is one question with three candidate segments — a displayed line (I2298-6), a body split at 2/5/9/20/24 (I2301-20), a row pair or panel (FACT98) — and the record never equates them | I2298-6, I2301-20, FACT98, F2298-34, F2298-50, the 2305 fold paragraph at the top of IDEAS, SYNTHESIS_opening 179 |
-| M32 | A third use: the property as a boundary marker, arguing the makers' keyed 1:1 habit does not transfer because the eyes are 83 labels with no adjacent repeats | SYNTHESIS_opening 48; FACT2, fact3 |
-| M33 | The copied-passage density is a fourth currency: the windows synthesis prices "eighteen long repeats cannot be chance" against published duplicated-code densities, the second sense in M28 | SYNTHESIS_windows_sets 209; I2240-12, I2301-14, M3 |
+| M31 | The anchor is one question with three candidate segments — a displayed line (I2298-6), a body split at 2/5/9/20/24 (I2301-20), a row pair or panel (FACT98) — and the record never equates them | I2298-6, I2301-20, FACT98, F2298-34, F2298-50, the 2305 fold paragraph at the top of IDEAS, SYNTHESIS_opening M6 ("The splits are the prefix-tree forks at 2, 5, 9, 20, 24"), read at commit `85c9219b0` |
+| M32 | A third use: the property as a boundary marker, arguing the makers' keyed 1:1 habit does not transfer because the eyes are 83 labels with no adjacent repeats | SYNTHESIS_opening C5 ("the album ring's 1:1 substitution against"), read at commit `85c9219b0`; FACT2, fact3 |
+| M33 | The copied-passage density is a fourth currency: the windows synthesis prices "eighteen long repeats cannot be chance" against published duplicated-code densities, the second sense in M28 | SYNTHESIS_windows_sets C2 and Stage 5 rank 1 ("calibrate the panel's density against published duplicated-code densities"), read at commit `85c9219b0`; I2240-12, I2301-14, M3 |
 | M34 | The zero is reading-order-relative: the published traversal gives 0 doubles and 13 isomorphs, five alternatives 6/3, 5/0, 0/1, 0/1 and 0/0; three orders keep the zero, only the published one keeps the isomorphs | PR2291-A, F2205-22, F2219-43, F2245-4 |
 | M35 | The property has no outside carrier: no maker or porter statement, no non-English press body, nothing in `DEV_STATEMENTS` | PR2296-A, PR2302-A |
 | M36 | The rule is also a model score, not only a premise: progressive beats word-progressive by 2.4–3.2× (P=0.65 vs 0.21) | PR2291-B, PR2291-D, F2297-6, F2297-9 |
@@ -377,8 +379,10 @@ The fourth sitting added one, and it is about our own artifacts rather than abou
 - **C17, a row with three statuses.** `I2301-20` asks for the adjacent equality across a split — the
   last glyph of the left segment against the first of the right. The 2301 fold strikes it as "the
   split form of `I2298-6` and `I2295-4`" (the 2305 fold paragraph at the top of `notes/IDEAS.md`) and this note's rank 29 repeats
-  the strike; lane 1's `SYNTHESIS_opening` ranks it **second of 61** and calls it "cheap and
-  independent of any reading" (line 179); and our own `C14` ends by naming the same question — "count
+  the strike; lane 1's `SYNTHESIS_opening` (read at commit `85c9219b0`) now ranks it **fourth at
+  6.0/h** among 138 named tests and lists it as the "sharpest split-edge form"; the quotation this
+  paragraph first carried, "cheap and independent of any reading", no longer appears anywhere in that
+  note, so the citation here rests on the ranking table row; and our own `C14` ends by naming the same question — "count
   the rule per unit: per row pair, per body, per panel" — as the cheapest remedy for the per-line
   anchor. Three artifacts, three statuses for one question. The strike's reason is a claimed
   equivalence between a body split (a divergence point at 2, 5, 9, 20 or 24) and a displayed line (a
@@ -591,9 +595,9 @@ remains unvisited, re-checked the note against its receipts and changed nothing.
 (`date -u` 09:42 UTC, continuation 6, closed 09:48) likewise opened no new source — the state file's
 "Not yet visited" section still records no unread lane-2 territory and the next lane-2 delta sweep is
 not due before 2026-12-11 05:30 UTC — and closed the one stale sentence above that still described
-the screen as table-only. The 110-minute reading floor (07:57 UTC + 110 min = 09:47 UTC) is met with
-the record exhausted rather than with further reading, which is the honest outcome for a synthesis
-step.
+the screen as table-only. No reading floor applies to a synthesis: the screen stood exhausted (no unvisited
+lane-2 territory, the next delta sweep not due before 2026-12-11 05:30 UTC) and the step ended there, which is
+the honest outcome for a synthesis step.
 The second pass was widened once, as the task allows, and the 26 rows it added are marked "Second
 pass" in `source_rows.tsv`; the ten rows the third session added come straight from `EYE_FACTS` and
 are marked "Third session". The fifth sitting's fifteen rows come from stage prose, not from the tables, and four of them
