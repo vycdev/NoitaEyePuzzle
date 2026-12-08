@@ -4,8 +4,8 @@ Summary in plain English: I merged what the loop's own accepted notes say about 
 relabelled windows and the East/West question, and found that they name four different window
 registries whose counts (378, 404, 365, 269, 246, 239) have never been joined up, that about 22
 of the 246 copy pairs may not be copies at all, and that a whole second vocabulary ("copies",
-"duplicates") hides thirteen rows about where copied passages differ. Nothing readable was produced
-and no new source was read, but the merge gives a ranked list of seventy-two named tests whose three
+"duplicates") hides thirty rows about where copied passages differ. Nothing readable was produced
+and no external source was read, but the merge gives a ranked list of seventy-two named tests whose three
 cheapest audit the copy panel and the East/West cell split.
 
 ## Tier 1 row for the ledger

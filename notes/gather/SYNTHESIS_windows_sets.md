@@ -61,7 +61,7 @@ density calibration is) but it is first by how many published results depend on 
 ## Stage 1 — what the screen covered
 
 141 gather notes from 2161 to 2301 in the first session, plus `GATHER_2302` in the
-second, `EYE_FACTS` (189 numbered facts and their hand-off bullets), `IDEAS` (45,956 lines) and
+second, `EYE_FACTS` (189 numbered facts and their hand-off bullets), `IDEAS` (about 46,000 lines) and
 `DEV_STATEMENTS` (502 lines). A loose grep for window / isomorph / alignment / relabel / East / West /
 registry over the gather tables returns 649 rows in the first pass, most of which merely *use* an isomorph
 as a control. The inclusion rule used here is narrower: the row's claim must quantify over the panel's
