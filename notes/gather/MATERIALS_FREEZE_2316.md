@@ -551,3 +551,12 @@ with lane 2's next sweep not before 2026-12-11 05:30 UTC. There is no new source
 in this lane's remit to open; manufacturing one would break the counts the step
 must report. The deliverables, the audit and the one docket sentence are
 committed and pushed, so the step closes here.
+
+Closing re-hash: this commit was pushed behind two later landings — lane 3's
+`e09bd8583` (sitting 7, second pass) and lane 1's `3e90f9560` (step 2318, the
+ledger fold). Neither touched any of the 22 pinned files, and a re-hash at the
+new HEAD `719c2e6f8` gives **22 equal, 0 differ**. Neither changed any cell this
+note records: the sheet's order and cost cells come from the already-frozen
+`results/gather_2314_20261208/protocols.tsv`, and lane 1's 2318 cost inventory is
+its own file, which this step does not open. The pins a sitter needs therefore
+still hold on the commit that closes the step.
