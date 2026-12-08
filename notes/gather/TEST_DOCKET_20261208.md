@@ -232,3 +232,14 @@ distinct ids across `status_corrections.tsv`, `_pass3.tsv` and `_pass4.tsv`) int
 40 ids in zero places. The docket and the 2304 repair are therefore closed as they stand: 242 ranked
 entries, 255 named ids, 40 docketed, six sittings for the top twenty, seventeen unsettled
 contradictions or limits, zero sources, zero information items and no live idea.
+
+A tenth continuation (`date -u` 11:24-11:27 UTC) opened no source and changed no row. It checked the
+one thing that can still drift under a finished docket — the sibling note being written by another
+lane — and found it stable: `SYNTHESIS_opening`'s tip is still `af6af2dfe`, the commit this note
+already names, and the four cited cross-note phrases re-grep to exactly one hit each and zero for the
+one phrase `C17` records as vanished. `~/eyeloop/RESEARCH_STATE.md`'s "Not yet visited" section names
+no unread lane-2 territory (next delta sweep not before 2026-12-11 05:30 UTC), so this lane cannot
+add a source without inventing one. The continuation therefore ends the step here rather than reading
+further: the task's own rule is that no reading floor applies to a consolidation step and that it
+ends when the docket and the repair are complete, which they are. Zero sources, zero information
+items, zero ideas; no test, count or formula was run and nothing readable appeared.
