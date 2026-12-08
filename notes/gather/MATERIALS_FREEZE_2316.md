@@ -238,6 +238,57 @@ docket sentence.** Files read across the step: the three 2314 pack files
 step's own receipts. No pending rows are owed. Nothing readable appeared because
 nothing was read for meaning.
 
+## Continuation 2 — transcription fidelity and quoted-row locators
+
+A third session of the same step opened at 15:13 UTC (`date -u`), read the note and
+every receipt above, and added no research work: two checks the earlier sessions
+had not made, plus one wording correction. Clock at close, 15:1x UTC; the step is
+record work with no reading floor, and its own bar (`0 sources, 0 information
+items, 0 ideas`) bars adding any.
+
+**Check one — the stream is a transcription, not a reconstruction.** The earlier
+checks confirmed the stream's *shape*. `verify_fidelity.py` (written by this
+session) checks the *values* in the other direction: it re-derives the canonical
+sequence from `data/derived/trigrams.csv` by dropping the first row of each body,
+then compares every recorded row against the derived row, label for label and
+position for position. `verify_fidelity.tsv`: 1,036 source rows, 1,027 built rows,
+1,027 recorded rows, length delta 0, **row mismatches 0**, lengths
+98/102/117/101/136/123/118/119/113, sha256 equal to `stream_manifest.json`,
+verdict PASS. The checker prints no label value and computes no count over labels,
+so the "do nothing with the stream" bar is intact: it counts rows and compares
+strings, nothing more.
+
+**Check two — quoted-row coverage.** All 8 quoted rows in `materials.tsv` appear
+once each in `quoted_rows.tsv`, and its 10 gap rows match `gaps.tsv` one for one;
+no quoted row is unindexed and no quoted file is missing from `manifest.tsv`. Two
+of the eighteen `quoting_row` cells are not plain paths, because they are copied
+verbatim from the step-2314 pack rather than repaired: `notes/gather — docket row
+15` for `I2274-20`, and `notes/gather/GATHER_2258.md background (b)` for `I2258-1`.
+`locator_gaps.tsv` resolves both without editing the pack. For `I2274-20` either
+docket — `notes/gather/TEST_DOCKET_20261208.md` or
+`results/gather_2307_20261208/docket.tsv` — carries that row id at row 15, so both
+candidate readings land on the same row; the row is image-blocked, so no sitting
+run is affected either way. For `I2258-1` the path resolves and `background (b)`
+is a section label, not a row id.
+
+**One wording correction in this note.** Stage 1 says "nineteen are the sitting
+materials the pack's index certifies (`kind=file`), one is the pseudo-file …".
+`materials.tsv` actually carries **20** rows with `kind=file`: 19 `committed` plus
+the `published panel images` row, whose state is `not in clone`. The counts 19
+committed + 1 photo + 3 gap-only = 23 manifest rows are unchanged; only the
+sentence that implied the pseudo-file sat outside `kind=file` was loose. No
+manifest row, hash, drift flag, protocol, receipt cell or docket cell was touched.
+
+**On further reading.** The continuation template asks for new sources until 110
+minutes past 15:00 UTC. This step's own instructions set its counts at 0/0/0, bar
+a reading floor and bar every network request, and everything the note names as
+"read" is a fixed, already-recorded set of pack files and receipts; nothing new in
+that set exists to open. `~/eyeloop/RESEARCH_STATE.md` confirms it from the other
+side — "every territory is read out and no outside corner remains on a named
+property", the lane's not-yet-visited list is empty, and the next delta sweeps are
+not before 11 December. The step therefore closes early, as its instructions allow,
+rather than opening sources it has been told not to add.
+
 ## What the owner's sitting decision now rests on
 
 It rests on frozen bytes rather than a promise: any sitting 1–4 run now begins
