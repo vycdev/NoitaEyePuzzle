@@ -165,6 +165,15 @@ groups — the precedents for a designed no-repeat rule and the philological que
 inventory — and both are recorded as claims M29 and M30 rather than dropped, because a reader looking
 for "have we seen this rule before" needs them in one place.
 
+**Which claims are thin.** Counting the row pointers, only two claims rest on two rows — M16 (the
+inventory minima: 65/66 defaults, 79 homophone, 38 bag, 62 ranks, wheel 49–69, alphabet 22) and M22
+(the rule is private to the eyes: the wall texts repeat, the panels do not). M13 and M25 rest on three
+each. Everything else stands on four or more, and the two largest, M11 and M19 with thirteen apiece,
+are the definition and the lineage rather than the evidence. So the label half is not thin for want of
+rows; it is thin because most of its rows are definitions and proposals, and the two claims a
+skeptic would most want — how many labels there really are, and whether the rule is designed — are
+carried by M16 and M22, the thinnest in the table.
+
 ## Stage 3 — the contradictions (full table in `contradictions.tsv`)
 
 Sixteen, none smoothed. Five change conclusions.
