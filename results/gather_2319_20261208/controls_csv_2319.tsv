@@ -1,0 +1,4 @@
+case	expected	observed	verdict	detail
+R2	full-size CSV, exact authorised flags, real receipts: 246 pairs, 246 label-checked rows	exit=0 count=246 rows=246 labels_ok=246	PASS	
+R3	one body row truncated below the windows: exit 2, out-of-body	exit=2	PASS	REPLAY ERROR: window 6: coordinate [4, 66, 6, 75] is outside body 4 (length 4); entry 11 kind='composed chart injectivity' entry_json={"kind":"composed chart in
+R4	one interior empty CSV cell: exit 2, refused not shifted	exit=2	PASS	REPLAY ERROR: /Users/vycdev/code/NoitaEyePuzzle-lane2/results/gather_2319_20261208/planted/bodies_wide_interior.csv:5: interior empty value cell

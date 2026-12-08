@@ -284,6 +284,26 @@ file in this clone (`git ls-files` name listing), so the command's first argumen
 resolves here without regenerating anything. Whether its 9 rows actually align
 to 246 pairs remains the one unknown the authorised run tests.
 
+### The loader gap closed (R2–R4)
+
+R1 rehearsed the real geometry through the TSV loader, but the authorised
+command uses the CSV loader with its full flag set, so
+`run_csv_rehearsal_2319.py` builds a nine-row, 400-label invented CSV in exactly
+the real file's shape (one header row, id in column 0, name in column 1, values
+from column 2 on) and drives the same receipt chain through the program:
+
+| case | expected | observed | verdict |
+|---|---|---|---|
+| R2 | exact authorised flag set, real receipts, invented CSV: 246 pairs, every printed label equal to the CSV value at its coordinate | exit 0, count 246, 246 rows, 246/246 labels | PASS |
+| R3 | one body row truncated to 4 labels, below its windows: exit 2, out-of-body | exit 2, `window 6: coordinate [4, 66, 6, 75] is outside body 4 (length 4)` | PASS |
+| R4 | one interior empty CSV cell: exit 2, refused rather than silently shifted | exit 2, `interior empty value cell` at the right row | PASS |
+
+R2 is the closest possible rehearsal: same loader, same flags, same window and
+removal files, invented labels only. The only difference from the authorised run
+is the body content. R3 also confirms that a body file shorter than the receipt
+geometry is refused instead of producing a smaller answer, and R4 that the
+documented interior-empty-cell stop (D10) fires at full size.
+
 ## Observed results
 
 Runner: `results/gather_2319_20261208/run_planted_2319.py` (exit 0, verdict PASS).
@@ -332,9 +352,9 @@ trigram table was opened, hashed or passed to the program.
 0 sources, 0 information items, 0 ideas. Runs: 14 fully synthetic planted runs,
 17 extended synthetic shape cases (D0–D16), 6 target-checker cases (T0–T5), 2
 receipt-geometry rehearsals with invented labels, 160 randomised differential
-cases, 3 mutant runs of that suite (480 further program invocations), and 2
-independent arithmetic passes over the two receipts. All 202 committed checks
-PASS, and the four runners were re-run from the committed files in the third
+cases, 3 mutant runs of that suite (480 further program invocations), 3
+full-scale CSV loader cases (R2–R4), and 2 independent arithmetic passes over
+the two receipts. All 205 committed checks PASS, and the four runners were re-run from the committed files in the third
 pass with unchanged tables. 0 Eye files opened (the body path in stage 4 was
 checked by `git ls-files` name listing only), 0 network requests, 0 statistics
 about the puzzle. The program and the checker remain **unproven on real data**.
@@ -352,6 +372,8 @@ Files added in this continuation pass, all under
 `receipt_arith_2319.py`, `check_targets_2319.py`, `run_property_2319.py`,
 `run_mutants_2319.py`, `controls_extra_2319.tsv`, `controls_targets_2319.tsv`,
 `receipt_arith_2319.tsv`, `controls_property_2319.tsv`, `controls_mutants_2319.tsv`,
+`run_csv_rehearsal_2319.py`, `controls_csv_2319.tsv`, `bodies_wide.csv`,
+`bodies_wide_short.csv`, `bodies_wide_interior.csv`,
 and the planted inputs
 `bodies_p1.csv`, `bodies_p1_short.csv`, `bodies_p1_interior.csv`,
 `receipt_fake_12.json`, `receipt_fake_12b.json`, `receipt_fake_11.json`,
