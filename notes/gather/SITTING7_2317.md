@@ -192,6 +192,20 @@ rows once; 29/29 pins matching at the start commit and unchanged at the close HE
 and its receipts. `results/gather_2317_20261208/verify_close_2317.tsv` holds the lines. No count,
 formula or null was evaluated in this session either.
 
+**Continuation reading, third session (2026-12-08 16:46-16:56 UTC).** Two committed files named in
+the task were not quoted in the passes above, so they were read once here and nothing else was opened
+as a source: `results/gather_2313_20261208/docket_overlap.tsv` (27 data rows) and
+`unsettled_audit.tsv` (seventeen entry rows, one per accepted contradiction and limit, as the sheet
+states). The overlap file corroborates Stage 4's absorbed/new split without changing it: T2 has two
+rows there, I2292-1a and I2292-6, both verdict `absorbed` and both "same statistic: yes"; T6's I2298-5
+is `absorbed` with "same statistic: yes"; T5's I2289-7 is `partly` — "the straddle form of the same
+position-indexed count; T5 is its endpoint-on-cut restriction" — which is exactly the wording the sheet
+uses, so the one pass it rides is the row's own, not an addition. T3 and T4 have two kept candidate rows
+each (I2240-4 and I2239-2; I2240-4 and I2267-12), every one of them `kept` with "same statistic: no", so
+both remain new designs on bookkeeping, as stated. No docket candidate row is marked a duplicate of any
+of the six. Nothing was recomputed: the file's verdict columns were read, not re-derived, and no figure
+in it was evaluated.
+
 ## Limits
 
 Nothing here was run. The six protocols are designs, not results, and a sitting that stops early owes a
