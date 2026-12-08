@@ -28,8 +28,12 @@ that "every territory is read out and no outside corner remains on a named prope
 next delta sweep is not due before 2026-12-11 05:30 UTC. There is therefore no not-yet-visited item
 for this step to carry; the only remaining named material is the `ORCHESTRATOR.md` sixth-pass review,
 which is not in this clone and which the task quotes. The sitting re-read this note end to end against
-its receipts, confirmed the counts (164 rows, 36 claims, 18 contradictions, 21 limits, 32 tests,
-10 ideas, 75/75 spot checks) and found no row, claim or rank to change.
+its receipts, and added five spot checks of its own, all matching (80/80 checked rows). A mechanical
+cross-check that every id cited in the merged claims, the contradictions, the limits and the ranking
+appears in `source_rows.tsv` found four the ranking already used as named tests but the screen had
+classed as mere users (`F2237-41`, `F2258-6`, `I2244-5`, `I2258-3`); they are added, so the row count is
+**168** (82 no-repeat, 66 labels, 15 both, 5 neither) and the claims, contradictions, limits and
+ranking are unchanged.
 
 A fourth sitting (`date -u` 08:50 UTC, closed 09:10) did no new screening and opened no new
 source. It checked what the earlier three sessions asserted about themselves: the row-to-claim
@@ -127,7 +131,7 @@ passages, frequencies 3–26, `PR2291-C`), and two absence-of-carrier rows (`PR2
 1. **What was done:** screened the Information and Ideas tables of `GATHER_2161`–`GATHER_2302` plus
    `EYE_FACTS`, `IDEAS` and `DEV_STATEMENTS`, twice with widened synonyms, then `EYE_FACTS` again fact
    by fact in a third session; a fifth sitting screened the stage prose of `GATHER_2288`–`GATHER_2302`;
-   164 accepted rows name the property and merge into thirty-six claims.
+   168 accepted rows name the property and merge into thirty-six claims.
 2. **The rule:** it is observed once (`fact 2`) and read four ways (adjacent, distance-two, window,
    per-line); its null is calibrated in five incompatible currencies (11.58% English, 0.087%
    Finnish, community p≈2.0e-4 on trigrams, 0.65/0.21 on the ladder models, and a closed-form
@@ -179,7 +183,8 @@ the crib pair bound (`FACT132`), and five later facts that assume the rule insid
 the eyes; the rest are definitions, nulls, provenance, premises or ideas. The fifth sitting then read
 the **stage prose** of `GATHER_2288`–`GATHER_2302` (the tables had been the screen; the prose had not),
 and took the fifteen statements that no table row carries, marked `PR*` in `source_rows.tsv`; the set is
-**164 rows** (80 no-repeat, 64 labels, 15 both, 5 neither). The prose pass is where the reading-order
+**164 rows** (80 no-repeat, 64 labels, 15 both, 5 neither), and 168 after the sixth sitting's four test rows
+(82 no-repeat, 66 labels, 15 both, 5 neither). The prose pass is where the reading-order
 count lives, which is the one fact in this note that changes a conclusion on its own.
 
 One finding worth recording separately: `DEV_STATEMENTS.md` has **nothing** on either half — no
@@ -245,7 +250,7 @@ signs (`F2226-37`) and one half of the "82 or 86" chart question (`F2291-21`). `
 lists every asserted number with the row that asserts it, so the counts can be checked without
 re-reading the claims.
 
-**Completeness check.** Every one of the 164 rows is now cited by at least one merged claim, ranked
+**Completeness check.** Every one of the 168 rows is now cited by at least one merged claim, ranked
 test, contradiction, limit or spot check. The check found 17 rows cited nowhere; they fall into two
 groups — the precedents for a designed no-repeat rule and the philological questions about the label
 inventory — and both are recorded as claims M29 and M30 rather than dropped, because a reader looking
@@ -567,14 +572,15 @@ questions, and the only faults found were in the note's presentation (the rank-1
 column), not in the rows. The fifth sitting re-read its eight `PR*` rows against their notes (`PR2288-A` 2288:495, `PR2291-A`
 2291:718, `PR2291-B` 2291:706, `PR2291-C` 2291:716, `PR2291-D` 2291:684, `PR2292-A` 2292:217–219,
 `PR2296-A` 2296:47, `PR2302-A` 2302:529–530) plus the two anchors `C18` rests on (`FACT2` EYE_FACTS:24,
-`F2205-22` 2205:76); all ten matched. That makes **75 rows spot-checked out of 164** (`spotcheck.tsv`,
-`spotcheck_top_tests.tsv`). `bookkeeping_check.tsv` records the two mechanical checks that came with
+`F2205-22` 2205:76); all ten matched. That makes **75 rows spot-checked out of 168** (`spotcheck.tsv`,
+`spotcheck_top_tests.tsv`); the sixth sitting added five more (`F2219-43` 2219:214, `F2245-4` 2245:793,
+`F2297-6`/`-7`/`-8` 2297:386-388), all five matched, for **80 of 168**. `bookkeeping_check.tsv` records the two mechanical checks that came with
 it: the citation audit that found the one uncited row, and a count audit that reconciled the note,
 the receipts and `COUNTS.txt` before and after this sitting.
 
 ## Counts and limits of this note
 
-164 rows screened and merged into 36 claims; 18 contradictions; 21 limits; 32 tests ranked; 10 new
+168 rows screened and merged into 36 claims; 18 contradictions; 21 limits; 32 tests ranked; 10 new
 ideas; 0 sources and 0 information items credited (synthesis step). The screen covers the Information
 and Ideas tables of the gather notes, not their stage prose, so a claim stated only in a Stage
 section and not promoted to a row would be missed; the sibling 2303 synthesis made the same choice.
