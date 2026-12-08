@@ -6,8 +6,13 @@ input file was opened, hashed or searched; no image or audio was read; no reposi
 executed. Every number below is one a source prints, a date, or a count of what I read. Fetching was
 raw-file, one at a time, about 2 s apart, with a generic client name.
 
-**Counts: 69 counted sources (72 rows; one ○ re-read, two △ section-extensions of reports already counted, and one
-policy page noted-not-counted) covering about ninety-four bodies / 78 information items / 17 ideas (none tested).**
+**Counts: 83 counted sources (87 rows; one ○ re-read, three △ section-extensions of reports already counted, and
+policy/leads pages noted-not-counted) / 92 information items / 20 ideas (none tested).**
+A fifth sitting (07:23–07:52 UTC on 2026-12-08) read only bodies the note still listed unread and found the largest
+single gap: the **ZFD programme had no source row at all**. It added fourteen grouped rows (S2301-73…86), fourteen
+information items (F2301-79…92) and three ideas (I2301-18…20), and it is the sitting that turns this step's answer
+from "the layer restates gates the record holds" to "the layer contains one programme that fails its own published
+falsification criteria and says so in print".
 A fourth sitting (07:10–07:18) added six rows on bodies the note listed as unread: `cipher-lab`'s
 `SCIENTIFIC_LIMITATIONS.md` in full, `glossa-lab` spec 122's claims and registration cascade, spec 100's round-7
 correction, `kaphtor`'s confidence and break-check documents, and the unread method (§5.1–5.4) and appendix
@@ -800,8 +805,220 @@ convention barred from being called MDL (§5.3); a word-edge adjudication that r
 fracture (`kaphtor` break check); and a strata-count rule that forbids the blanket "N witnesses" form when a unit is
 image-only (`glossa-lab` C122-5). None opens a new field.
 
-**What this sitting does not do.** Nothing was computed. The two records quoted at greatest length are a
-self-application and a registration; both are documents about how a claim is graded, and neither touches the eyes.
+## Stage 8 — fifth sitting: the programme the note never counted, and the gates around it
+
+This sitting opened fourteen bodies the note still listed unread or absent. The largest is a hole in the record:
+**`denoflore/ZFD` — one of the four decipherment programmes named in the task — had no source row anywhere in the
+note**, so its grading and audit documents had never been read as documents. Its `validation/` folder turns out to
+hold the clearest published example of a programme withdrawing its own headline under its own test. Beside it,
+`open-indus`'s five policy documents (`NEGATIVE_ATLAS`, `ASSUMPTIONS`, `EXPERT_GATES`, `PREDICTION_REGISTRY`,
+`REVIEWING`) and `kaphtor`'s census and ceiling pages supply the missing *bookkeeping* layer: how a verdict is
+named, how a route is declared reopenable, how a hold-out is counted, and what a corpus can and cannot support.
+
+### U-1. A programme that withdraws its own language claim, in its own numbers
+
+The 29 November evidence audit re-runs the Croatian dictionary comparison on a corrected source selection and
+withdraws the June result: real-over-shuffled lift is Croatian **3.7539** [2.7104, 5.5138], Slovenian 3.2427,
+Czech 3.1633, Slovak 3.2088, Polish 3.7499, Italian 3.8490, **Latin 5.6783** [3.8165, 8.1527], and the audit's own
+sentence is "All six **paired** Croatian-minus-control lift intervals include zero in this primary selection. This
+comparison does not establish a Croatian advantage. Latin's larger point estimate also does not identify Latin as
+the manuscript language."
+
+The same file states what the repository's own headline score measures, and the answer is the sharpest thing in this
+sitting for a lane whose candidate scorers are frequency-based:
+
+> "The CSV-pipeline score is `0.30 × known-stem ratio + 0.25 × capped operator-type diversity + 0.25 × capped
+> model-gloss-category diversity + 0.20 × mean assigned confidence`. It contains no term for token order or
+> independent semantic judgement. A seeded permutation of word order leaves the score and component counts unchanged
+> in **all ten** folio/configuration cases. Calling it sentence syntax, procedural continuity or independently
+> measured semantic coherence is unsupported."
+
+Its decision labels are re-stated with their scope: "The archived v3 decision labels remain **5/5 frozen** and
+**4/5 shipping** under the original per-comparison gates. They are not familywise significance claims", the
+minimum plus-one empirical p is "**1/31 = 0.032258**", and "A post hoc Holm check rejects **0/15** comparisons
+within either configuration and **0/30** jointly." Two further adverse results are left standing rather than
+refitted: noise robustness is **NON-DISCRIMINATING**, and "the operator effect is stronger on shuffled text".
+
+### U-2. Two resampling populations that disagree, and the sentence that keeps both
+
+The frozen 3 December protocol names Czech as "the predeclared principal contrast", fixes 64 within-word shuffles,
+4,000 word-type bootstrap resamples and a separate 4,000-resample bootstrap **of the 226 source identifiers**, and
+says in advance that "**Source identifiers are not guaranteed independent physical leaves or scribal hands**" and
+that "neither [interval system] is a probability of language or origin". The follow-up then reports the grouped
+replication — 102 numbered-prefix groups — where Slovenian becomes [0.362, 0.726] and Polish [0.528, 0.882] while
+Latin is [−0.414, 0.041]; and it refuses to let the second population win: "It does not supersede the primary
+analysis, whose Slovenian and Polish adjusted intervals include zero. Neither analysis incorporates
+model-selection, historical-resource or transcription uncertainty. No probability of language or geography follows."
+
+### U-3. Coverage is not translation, and the programme says which number is which
+
+The compiler audit reproduces all **244** recipe files byte for byte and reports **46,578/48,379 = 96.2773 %**
+combined parser coverage (**35,568/36,959 = 96.2364 %** on the preferred selection), then strips the number of its
+meaning: `fully_resolved` is "the program's label for a rounded match score of at least 0.70 … mainly
+matched-character fraction … It is not a calibrated probability"; **18,247** fully-resolved tokens still carry
+unmatched residue; and "Coverage, complete character matching and independently verified translation accuracy must
+be reported as distinct quantities." The earlier 92.1 % headline is traced to a different script that "still reads
+`/home/claude/word_freq.csv`".
+
+### U-4. An annotation protocol that validates itself against the reading it supports
+
+`validation/EMBODIED_ANNOTATION_PROTOCOL.md` (v2.0) instructs the annotator to "embody a 15th century herbal
+manuscript illustrator" and then runs the step it calls **"Bidirectional Validation (THE KEY STEP)"**: for every
+text line containing a stem the reading already marks CONFIRMED, predict which plant part it should sit beside and
+check. The pass branch is "If YES: Annotation VALIDATED ✓"; the fail branch is "If NO: Either (a) annotation wrong,
+or (b) `ed` usage is broader than root" — a fork in which no outcome can count against the reading. This is the same
+non-blindness two other programmes disclose about their own inputs ("the grouping was not blind to the
+inscriptions"; "not blind: drawn by students who could see the transliteration"), here built into the method rather
+than disclosed as a limit.
+
+### U-5. A sealed validation reserve, and the arithmetic that shrinks it before use
+
+`glossa-lab` spec 113 designates a **sealed validation reserve** of **54** Meroitic entries and states the boundary:
+"a claim of a validated true reading requires a genuinely untouched reserve designated before construction begins",
+"**designation is not certification**", and the entries' "count as distinct texts" is itself open. Spec 118's
+registration then makes the use explicit — "**All three closures are required. No subset validates**" (FORWARD,
+BACKWARD, and a SHUFFLE in which "**If the shuffle finds structure, the method fails, not the data**"), with
+KC-3 voiding any run in which channels leak into each other and KC-4 voiding the validation on any reserve use
+before the validation step. The reconciliation executes on 2026-12-04 at identity level only and returns three
+classes — **37 A** (no prior identity), **11 B** (identity row, text untouched), **6 C** excluded — so that
+"**The reconciled validation population: 48 entries** … The raw 54 is not the validation population". One day later
+the record carries an audit determination that the reconciliation is **NOT REPRODUCIBLE** (the reserve input and
+package tree were deleted in a cleanup), and then a correction **withdrawing that determination** after the red team
+found the file byte-identical at its pin. The net statement left standing: the 54 and 48 "stand as a record only,
+internally consistent as filed, not independently re-executable from the surviving artefacts."
+
+### U-6. A maker-unit claim that fails its power gate, then passes sealed, then fails robustness
+
+`open-indus`'s carver-hands study is the closest published analogue of "are these splits maker units", and it fails
+twice. Gate 2 (power) fails outright: with hands reassigned at random within site × size strata and a hand-specific
+sign planted, rejection is **0.03 / 0.17 / 0.70 / 0.97** at 0 / 20 / 35 / 50 % planting, "the 20 % rule fails
+(power ≥ 0.8 required)", the smallest detectable effect is "about 40 % of a hand's seals sharing one hand-specific
+sign", and the reason is arithmetic: "**44 hands give only 289 within-hand pairs once near-copies are excluded**."
+The study then discloses an exploratory look that had mixed a planted signal with a real one ("This look was not
+planned … must be treated as exploratory"). The sealed confirmatory run gives ratio 1.31 (bootstrap CI 1.10–1.62),
+p = 0.0098 against α = 0.01, coded **POSITIVE**; the red team then gives an exact replica p = 0.0105 ("The sealed p
+fell under alpha by Monte Carlo luck"), an independent reimplementation p = 0.017 (tie handling and duplicate rows
+"which the prereg left open"), p = 0.008 after two data fixes, **p = 0.05** with text length in the strata, and "The
+grouping was not blind to the inscriptions". Final status: "**NOT CONFIRMED** … No re-run with fixes, because that
+would be a second look at the same data."
+
+### U-7. Count gates: two studies that stop before computing a statistic
+
+`local_hands` publishes only counts and returns **Gate: FAIL** — 18 families with ≥2 exclusive variants, 6 eligible,
+but **550** development tokens against a required 1,600, place-informative **394** against 1,100, neighbour-
+informative **482** against 1,500. The carver study's second direction (allographs by hand) dies one step earlier:
+the grouped seals carry "877 tokens of 212 Wells types", pairs with ≥10 tokens each number **1** under one
+concordance and **0** under the other, "only 2 hands contain both variants (6 tokens)", and "the kill rule needs
+≥15 pairs, so the study is dead". Both pages name what would reopen them.
+
+### U-8. The verdict vocabulary, the claim ladder, and a downgrade
+
+`docs/NEGATIVE_ATLAS.md` fixes the words: **"Refuted at stated power"**, **"Untestable"**, **"Weakened"**, each
+entry carrying question, method, data, key number, power, verdict, "**Not excluded**" and "what would reopen it";
+its claim ladder is "L0 structure, L1 function, L2 semantic field, L3 denotation, L4 phonetic value", and
+"Nothing in this project reached L3 or L4." Across 81 entries and 37 red-team reversals, "In cycles 7-10 no
+positive result survived a red team unweakened." The vocabulary is turned on the project's own earlier word choice:
+published phonetic keys move from "Refuted at stated power" to "**unsupported** (no evidence for these keys), not
+'refuted'" once the bench is shown unable to certify — the true Linear B key at Indus length and 74 % coverage
+scores 2.258 against a shuffle 99th percentile of 2.301, and "Keys hill-climbed on noise beat the true key
+(2.37-2.53)."
+
+### U-9. The assumption ledger with probabilities, and the reopen table
+
+`docs/ASSUMPTIONS.md` gives each load-bearing assumption a judged chance of being wrong — A1 "medium", A7
+"medium-high", A8 "**high**", A9 "**high**", and A13, *the bench can recognise true sound values*, "**high (our own
+results say so)**" with the consequence that "the goal's checkable form 'beats chance on our bench' cannot be met
+even by a correct key" — and a survival matrix coding every finding S (survives) / W (wording changes) / s
+(sensitive) / F (falls). `docs/EXPERT_GATES.md` turns each closed route into a three-column ask — what the test
+needed, what open data gave, what would reopen it — and states the governing conclusion: "No route on open data can
+now move the odds of reading the script." Its rows are the same arithmetic this lane keeps meeting: anchor pairs
+"more than 15" against "0 anchor-grade pairs"; a lexicon covering "about 90 %" against 32 %; a blind measurer at
+ICC ≥ 0.70 against 0.24–0.61; 200 confirmed splits against 25; 1,600 development tokens against 550; 3 usable pairs
+against 0 of 7.
+
+### U-10. The prediction registry, the review gate, and the unit arithmetic
+
+`docs/PREDICTION_REGISTRY.md` indexes every hash-frozen prediction with its pass bar, minimum sample and scoring
+script, and states the rule this record needs: "**'Min n' is the n below which a prediction is reported as not
+evaluable, not as failed**." Its drift accounting is explicit: 55 preregistration files, 50 matching a hash line,
+three matching only an amendment hash, five changed since their last line — four logging an amendment, one
+(`signlist_robustness`) logging none. Its forward state is "About 190 post-2010 objects were checked. 12 are truly
+new and 2 are scorable. Every prediction is below its minimum n", and a dry-run prediction that failed (RR 1.12,
+p = 0.72) "is retired and stays on record". `docs/REVIEWING.md` states the five rules of evidence a contribution
+must pass, including "Counts on distinct texts, not objects", "A planted control that actually plants something and
+shows the method finds it. A control that only redraws from the test's own rates is weak", and "A tool that scores
+keys or readings is also tried on a key fitted to the corpus, to check that fitting alone cannot pass it."
+`kaphtor`'s census supplies the unit arithmetic underneath: 1,719 records group into 1,603 documents, sides and
+merged records folded, joins counted once, and "**An object counts as an inscription only when two of its signs are
+certain**", with a doubtful list D1–D26 and the warning that the working labels "undercount GORILA documents".
+
+### U-11. A bounded ceiling and seven promotion gates
+
+`kaphtor`'s unread-corpus page stratifies what is left rather than treating it as one pool: 654 records translated,
+114 untranslated intact-bearing (28 of them "zero-blocker, ready immediately", including "2 false-100 % Troy
+stubs"), and an epigraphic floor of 951 of which **586** are single-sign nodule marks. It then publishes a four-
+column **coverage ceiling** (baseline / conservative / realistic / theoretical upper bound) for each denominator,
+so the programme states in advance how much cannot be read, and seven promotion gates each calibrated on a measured
+ceiling — the first barring "bare consonantal matches on unanchored len ≤ 3 hapaxes" because such matching hits
+20/24 on unread hapaxes against a 19.0/24 null, and requiring "Shoresh decoy-calibrated p < 0.05 (competitors
+enabled) plus ≥ 2 independent structural locks". Its zero-circularity calibration strips "all five frozen seal and
+ritual formulas" before comparing 275 formula-stripped types with 536 intact ones.
+
+### U-12. The face-reset comparison, the shared masks, and the papyri gate
+
+Three constructions from what remained unread, each quotable as a recipe. (i) 2610's change-point statistics: a
+zero-order split score G(c) whose "scanning many positions requires comparing the maximum with maxima from
+surrogate scans", and the reset comparison **L(A+B) − L(A) − L(B)**, "positive … when resetting at the face break
+shortens a code", with the authors' own caution that "at first order it includes finite prior and sequential-reset
+effects; **it is not an unrestricted causal comparison of two grammars**"; the face JSD uses ½-per-type smoothing
+and "The smoothing convention is essential for reproducing the reported 0.184-bit value". Its uncertainty resamples
+"held-out **physical or editorial units** 1,999 times … The trained predictor remains fixed", and "captures
+variation across the evaluation units represented in the sample, but not full training, catalogue or archaeological
+uncertainty". (ii) §5.13 supplies the same 999 reversal masks to KT1, LZW and three CTM-BDM block lengths, repeats
+the analysis with the whole H/P/Q parallel family excluded, and notes that "Removing exact duplicate whole lines
+would remove no lines, so it would not constitute a substantive repetition control for this corpus." (iii) The
+bank's **DCLP papyri page** (status 2026-10-08, corpus notes 2026-10-16) writes the only text-to-text gate met that
+anticipates its own chance rate: ≥12 consecutive legible letters over ≥2 lines with ≤1 mismatch, letters taken
+"ONLY … outside editorial supplements ([ ]) and outside `<supplied>/<gap>` elements, with underdotted (uncertain)
+letters excluded from the count", p < 1e-4 against a line-order-shuffled null with Bonferroni over all fragments
+searched, and the matched passage must **not** be "a formula or quotation attested in at least 5 distinct
+open-corpus works". Its trap list then withdraws the length criterion it had just written: "Twelve letters with one
+mismatch is chance-level against the open corpora (170 M Greek letters): 254 of 662 unidentified-or-unlabelled
+records reach it, and order-2 Markov controls of the same line lengths reach 16-17. Length does no discriminating
+work", and its own pre-registered null "re-creates the real junction of two lines about once in n-1 controls, so a
+one-junction hit ties its own null and can never reach p < 1e-4 under it (13 of 13 shortlisted parallels tied or
+lost)". Two further traps transfer directly: "Editorial supplements in [ ] were often restored FROM a suspected
+source text: matching on them is circular", and a clause read literally leaves "a pool of 6 transcribed records,
+not 150-250", with 656 more satisfying it vacuously.
+
+### U-13. What a corpus of this size can and cannot show
+
+The open-indus paper draft's limitations section is the most direct statement met of two facts this lane keeps
+hitting. On transcription: the two editions disagree on **12.9 %** of signs (95 % CI 11.1–14.9) on 469 objects
+matched "by serial and field number rather than by their signs", a held-out red team gets 14.0 %, and "Of all 120
+ways to pair the five plain fish signs, the corrected pairing fits best" — i.e. the mapping was *chosen* by fit. On
+reuse: "**The same held-out set has served dozens of experiments since the first cycle. Later tests were designed
+knowing earlier held-out results, so late-cycle held-out p-values may be optimistic**", and "Family splitting
+catches near-copies, not shared formulae such as the M162 count frame." On power: a genre differing by 0.57 bits
+per text is the 80 % floor while "Real Indus object type carries 0.15 bits", so a null on genres is expected; on the
+connective test, real Ur III thinned to Indus size recovers "son of" in 3 of 100 and 0 of 100 samples "against a bar
+of 80", so the test "was not run on Indus". On independence: "The red teams share a model family with the original
+analysts, so their independence is partial." The abstract's own summary of the order finding is the line this lane
+should keep beside its own: "Sign order is fixed, but four of seven non-linguistic codes pass the same order test,
+so order does not show language."
+
+**Close for the fifth sitting — two-passage or boundary references met here.** A face-reset code comparison with a
+finite-prior caution and a fixed-predictor unit bootstrap (2610 §5.6–5.7); shared masks across three information
+families with a parallel-family exclusion and a stated reason why exact-duplicate removal would be vacuous
+(§5.13); a papyri identification gate whose discriminating clause is *rarity against the open corpus*, not match
+length, and whose own null cannot reach its bar (DCLP); a sealed reserve with a forward/backward/shuffle closure
+triad and voiding rules (glossa-lab 113/118); a maker-unit claim that fails power, passes sealed, and is then
+withdrawn under replication without a re-look (open-indus carver hands); and the rule that a score invariant under
+word-order permutation cannot be called syntax (ZFD). None opens a new field: the deltas are all in *how a refusal
+is written down*.
+
+**What this sitting does not do.** Nothing was computed. Every number is printed by the body it is attributed to.
+No eye parameter was touched; no image or audio was read.
 
 ## Sources (S2301-n)
 
@@ -883,6 +1100,20 @@ self-application and a registration; both are documents about how a claim is gra
 | S2301-71 | Zenil & Uthamacumaran, arXiv 2610.08861: **§5.1–5.4** (provenance and units, KT/entropy, LZW–LZ78–Re-Pair, CTM/BDM) — extends S2301-22/25, no new count | the sections named | 2026-10-05; read 2026-12-08 | △ (same report) |
 | S2301-72 | Rozanova & Temerev, arXiv 2608.17096: **App. A.2–A.4** (coordinate fixed effect, blind direct-pixel audit, token-order robustness) — extends S2301-23/26, no new count | the sections named | 2026-08-17; read 2026-12-08 | △ (same report) |
 | ○ | `V3R1T4S/known-unknowns/unbroken-ciphers/noita-eye-messages.md` (its `success_criterion`) | re-read | — | ○ |
+| S2301-73 | `denoflore/ZFD`, `validation/evidence_audit/REPORT.md` **and** `validation/PROOF_KIT_RAGUSAN_CROATIAN_v1.md` (the corrected dossier and the audit that withdraws the June headline; both files of one claim, counted once) | both in full | report 2026-11-29, dossier current 2026-11-29; read 2026-12-08 | ▲ |
+| S2301-74 | `ZFD`, `validation/language_comparison_2026_12_03/PROTOCOL.md` **and** `AUDIT_FOLLOWUP.md` (the frozen principal contrast with its grouped replication; one diagnostic) | both in full | 2026-12-03; read 2026-12-08 | ▲ |
+| S2301-75 | `ZFD`, `validation/compiler_audit/COMPILER_AUDIT_2026-11-23.md` | in full | 2026-11-23; read 2026-12-08 | ▲ |
+| S2301-76 | `ZFD`, `validation/EMBODIED_ANNOTATION_PROTOCOL.md` (v2.0) and `validation/decoy_language_test/DECOY_TEST_REPORT.md` (its current design section; the June table kept as history and not re-counted) | the protocol in full, the decoy report's current design and results | protocol 2026-02, decoy updated 2026-11-29; read 2026-12-08 | ▲ |
+| S2301-77 | `AXIOVEX/glossa-lab`, `specs/113-meroitic-reading-program/records/validation-reserve-designation-2026-11-29.md` | in full | 2026-11-29; read 2026-12-08 | ▲ |
+| S2301-78 | `glossa-lab`, `specs/118-meroitic-gloss-induction-validation/spec.md` §6–§7, `records/reconciliation-2026-12-04.md` (with its appended audit determination and withdrawal), `records/spec118-exec-harness-provenance-2026-12-05.md` | the sections and records named | 2026-12-04…05; read 2026-12-08 | ▲ |
+| S2301-79 | `HarshInvader/open-indus`, `experiments/carver_text/GATES.md` and `experiments/local_hands/count_gate.md` (two maker-unit designs that die at a power gate and a count gate) | both in full | carver 2026-11-20, local_hands undated; read 2026-12-08 | ▲ |
+| S2301-80 | `open-indus`, `docs/NEGATIVE_ATLAS.md` (how-to-read, §1.1, §10b head, §11) and `docs/EXPERT_GATES.md` | the sections named, one page in full | atlas cycle-10 2026-11-15, gates 2026-11-26; read 2026-12-08 | ▲ |
+| S2301-81 | `open-indus`, `docs/ASSUMPTIONS.md` (answer-first, the load-bearing table, the survival matrix) and `docs/paper/AUDIT_DRAFT.md` §3.1–3.3, §5–§7 | the sections named | assumptions 2026-11-17, draft superseded by the LaTeX paper; read 2026-12-08 | ▲ |
+| S2301-82 | `open-indus`, `docs/PREDICTION_REGISTRY.md` (how to score, Part A, Counts) and `docs/REVIEWING.md` | the sections named, one page in full | registry 2026-11-15, reviewing undated; read 2026-12-08 | ▲ |
+| S2301-83 | `plasma-ai/kaphtor`, `docs/corpus-census.md` §1–§2 and `docs/linear-a-unread.md` §1, §5–§6 | the sections named | census 2026-10-22, unread updated 2026-12-08; read 2026-12-08 | ▲ |
+| S2301-84 | `kaphtor`, `docs/cretan-hieroglyphic-statistics.md` §1–§2, §4, §9, §13, §17 and `docs/human-review/word-in-context.md` | the sections named, one page in full | statistics updated 2026-12-07, review page 2026-11-27; read 2026-12-08 | ▲ |
+| S2301-85 | Zenil & Uthamacumaran, arXiv 2610.08861: **§5.6–5.7 and §5.13** (beyond S2301-22/25/71) — same report, no new count | the sections named | 2026-10-05; read 2026-12-08 | △ (same report) |
+| S2301-86 | `V3R1T4S`, `known-unknowns/ancient-texts/dclp-unidentified-literary-papyri.md` (criteria, traps, verification) | the success criteria, the traps and the verifier | bank page status 2026-10-08, corpus notes 2026-10-16; read 2026-12-08 | ▲ |
 
 Not counted (noted, decides no eye property): `V3R1T4S/AGENTS.md`'s contract lines 1–10 beyond S2301-15's use;
 `DONT_SPOIL_THE_HUNT.md`; `kit/`; `cipher-lab/TODO.md` (a roadmap); `cipher-lab/HANDOFF.md` (a status page);
@@ -971,9 +1202,27 @@ Not counted (noted, decides no eye property): `V3R1T4S/AGENTS.md`'s contract lin
 | F2301-78 | **A keyword permission gate fails open, and the correction is a negation check that fails closed.** "Permission basis: Miller grants nothing in this reply." "contains a granting term and no refusal term, and the gate opened"; the fix refuses any basis line bearing a negation even with a granting term, and "No standing, verdict, or tally changes" — execution still waits on a reply that "has not come". | S2301-69 |
 | F2301-53 | **A lead found on a corpus cannot be confirmed on the same corpus, and the independent sample can be zero.** A shape lead discovered on 41 bangle texts turns out to have no independent sample anywhere reachable: every published inscribed bangle traced is already one of the 50 catalogue rows the lead was found on, later volumes add only doubtful ornaments, "eligible new bangle texts: n = 0 confirmed, at most 1 doubtful", and the frozen minimum is 10 — so the confirmatory test is UNTESTABLE and stays frozen for the next sample, with its power stated anyway (null rate 0.0106). | S2301-50 |
 
-## Ideas (I2301-n, none tested)
+| F2301-53 | **A lead found on a corpus cannot be confirmed on the same corpus, and the independent sample can be zero.** A shape lead discovered on 41 bangle texts turns out to have no independent sample anywhere reachable: every published inscribed bangle traced is already one of the 50 catalogue rows the lead was found on, later volumes add only doubtful ornaments, "eligible new bangle texts: n = 0 confirmed, at most 1 doubtful", and the frozen minimum is 10 — so the confirmatory test is UNTESTABLE and stays frozen for the next sample, with its power stated anyway (null rate 0.0106). | S2301-50 |
+| F2301-79 | **A programme can withdraw its own language claim with its own table, and the withdrawal turns on a swap of one rival.** ZFD's corrected audit: every one of six paired Croatian-minus-control lift intervals includes zero (Croatian 3.7539 [2.7104, 5.5138] against Latin 5.6783 [3.8165, 8.1527]); "This comparison does not establish a Croatian advantage"; and the four propositions — Croatian language, Glagolitic script, medical genre, Ragusan origin — "are separate propositions. Their conjunction cannot be established by repeating one dictionary match in several tables." Two of the four (ikavian reflex, Ragusan origin) are withdrawn outright. | S2301-73 |
+| F2301-80 | **A headline coherence score can be order-invariant, and the audit that owns it says so.** The pipeline score is a weighted sum of known-stem ratio, operator-type diversity, gloss-category diversity and mean assigned confidence; "A seeded permutation of word order leaves the score and component counts unchanged in **all ten** folio/configuration cases. Calling it sentence syntax, procedural continuity or independently measured semantic coherence is unsupported." Its decision labels stay "5/5 frozen, 4/5 shipping … not familywise significance claims", with a minimum attainable p of 1/31 = 0.0323 and a post hoc Holm rejection of 0/15 and 0/30. | S2301-73 |
+| F2301-81 | **Two resampling populations can point opposite ways, and the fix is to keep both and name what neither covers.** Primary 500/4,000 word-type bootstrap: Croatian advantage over Slovenian and Polish includes zero. Grouped bootstrap over 102 numbered-prefix groups: Slovenian [0.362, 0.726] and Polish [0.528, 0.882] positive, Latin [−0.414, 0.041] crossing. The report's own rule: the grouped analysis "does not supersede the primary analysis", and "Neither analysis incorporates model-selection, historical-resource or transcription uncertainty." Also declared in advance: "Source identifiers are not guaranteed independent physical leaves or scribal hands." | S2301-74 |
+| F2301-82 | **Coverage, character match and translation are three quantities, and only the first is easy to print.** 46,578/48,379 = 96.2773 % "combined parser coverage"; `fully_resolved` means a rounded match score ≥0.70, "mainly matched-character fraction … not a calibrated probability"; 18,247 fully-resolved tokens still carry unmatched residue; "Coverage, complete character matching and independently verified translation accuracy must be reported as distinct quantities." An earlier 92.1 % headline is traced to a different script with a hard-coded path. | S2301-75 |
+| F2301-83 | **An annotation protocol can validate itself against the reading it is meant to test.** ZFD v2.0's "Bidirectional Validation (THE KEY STEP)": text lines containing a CONFIRMED stem are predicted to sit beside that plant part, "If YES: Annotation VALIDATED ✓", and if not, "Either (a) annotation wrong, or (b) `ed` usage is broader than root" — a fork with no failing branch. Its decoy comparison, by contrast, is honest: all six paired intervals include zero and "The higher Latin point estimate does not establish Latin identity". | S2301-76 |
+| F2301-84 | **A sealed reserve is designated before construction and still shrinks by count before use.** 54 entries designated (REM 1327–1342, 1343–1367, 0023F, 1368–1379) on criteria of never having been transcribed, joined or profiled; "designation is not certification"; identity reconciliation (identifiers only, no reserve text read) yields 37 class A + 11 class B = **48**, with 6 class C excluded as already partly in corpus — "The raw 54 is not the validation population", and the entries' "count as distinct texts" is itself subject to reconciliation. | S2301-77 |
+| F2301-85 | **Validation can be defined as three closures none of which may substitute for another, with a one-way null.** FORWARD prediction, BACKWARD regeneration and a SHUFFLE in which the pipeline must find nothing: "All three closures are required. No subset validates" and "**If the shuffle finds structure, the method fails, not the data**". Leakage between channels voids the run in full (KC-3); any reserve use before the validation step voids the validation (KC-4); "a failed closure or a failed preflight revises the search design, never the bar." | S2301-78 |
+| F2301-86 | **An audit's own determination can be wrong, and the record keeps both.** The reserve reconciliation was determined NOT REPRODUCIBLE on 2026-12-05 (its input and package tree deleted in a cleanup); the correction of the same day withdraws the determination after the file is found byte-identical at its pin. What survives is a narrower statement: the filed 54 and 48 "stand as a record only, internally consistent as filed, not independently re-executable from the surviving artefacts." | S2301-78 |
+| F2301-87 | **A maker-unit claim can pass its sealed test and still be withdrawn, and the two attritions are different.** Carver hands: the power gate fails first (rejection 0.03/0.17/0.70/0.97 at 0/20/35/50 % planting; minimum detectable effect ≈40 % of a hand's seals; "44 hands give only 289 within-hand pairs once near-copies are excluded"). The sealed run then passes (ratio 1.31, CI 1.10–1.62, p = 0.0098 against α = 0.01, POSITIVE). The red team kills it: exact replica p = 0.0105, independent reimplementation p = 0.017, p = 0.008 after two data fixes, **p = 0.05** with text length in the strata, "the grouping was not blind to the inscriptions" — status NOT CONFIRMED, and "No re-run with fixes, because that would be a second look at the same data." | S2301-79 |
+| F2301-88 | **Two maker-unit designs stop at a count, not at a result.** `local_hands` returns Gate: FAIL with 550 development tokens against 1,600 (394 against 1,100 place-informative; 482 against 1,500 neighbour-informative) although 6 of 18 families are eligible. The carver study's allograph direction dies at feasibility: 877 tokens of 212 types, pairs with ≥10 tokens each number 1 (0 under a second concordance), 2 hands hold both variants, "the kill rule needs ≥15 pairs". | S2301-79 |
+| F2301-89 | **The published verdict vocabulary is three words plus a "not excluded" field, and a downgrade is on record.** "Refuted at stated power / Untestable / Weakened", each entry carrying power and what would reopen it; claim ladder L0 structure → L4 phonetic value with "Nothing in this project reached L3 or L4"; 81 atlas entries, 37 red-team reversals, and "In cycles 7-10 no positive result survived a red team unweakened." Phonetic keys were shifted from "refuted" to "**unsupported**" once the bench failed on a known answer (true Linear B key 2.258 against a shuffle 99th percentile of 2.301; noise-fitted keys 2.37–2.53). | S2301-80 |
+| F2301-90 | **An assumption ledger can put a probability on its own instrument and code each finding's survival.** A1 language "medium", A7 names "medium-high", A8/A9 "high", A13 (bench recognises true values) "high (our own results say so)" with "the goal's checkable form … cannot be met even by a correct key"; every finding then carries S/W/s/F against each failed assumption. Complements it, a reopen table: what the test needed, what open data gave, what would reopen it — "No route on open data can now move the odds of reading the script." | S2301-81 |
+| F2301-91 | **A registry can separate "not evaluable" from "failed" and can account for its own drift.** Per prediction: pass bar, minimum n, scorer script, hash status. "'Min n' is the n below which a prediction is reported as not evaluable, not as failed." Drift: 55 preregs, 50 matching a hash line, 3 matching only an amendment, 5 changed of which 4 log an amendment; 38 forward predictions with "12 … truly new and 2 … scorable", and a failed dry-run prediction "retired and stays on record". The contribution gate beside it: counts on distinct texts not objects; "A control that only redraws from the test's own rates is weak"; "A tool that scores keys or readings is also tried on a key fitted to the corpus, to check that fitting alone cannot pass it." | S2301-82 |
+| F2301-92 | **A four-column coverage ceiling and seven pre-calibrated promotion gates bound what a corpus can ever yield.** 1,719 records → 1,603 documents with joins counted once and "an object counts as an inscription only when two of its signs are certain"; then 654 translated / 114 untranslated intact-bearing / 951 epigraphic floor (586 single-sign nodule marks), with baseline, conservative, realistic and theoretical-upper-bound coverage printed per denominator. The seven gates each rest on a measured ceiling (bare 3-consonant matching on unread hapaxes hits 20/24 against a 19.0/24 null, so it cannot promote), and the value calibration strips "all five frozen seal and ritual formulas" before comparing 275 formula-stripped types with 536 intact ones. | S2301-83 |
+| F2301-93 | **Two text corpora can be shown to share no words and still replicate a structural result, and a placebic control is what separates that from a fit.** Six CH sub-corpora with "0 intact multi-sign words … shared between any pair" each clear the Linear A alignment at p = 0.0020–0.0180, while whole-tablet semantic-field coherence is an honest null (19.2 % against 17.5 %, z = +0.52); the acrophony control shows strict blind vocabulary null in all five language families while "post-hoc synonym expansion inflates both Semitic (6/8, p = 0.0002) and Greek/Pre-Greek (5/8, p = 0.0017) simultaneously". 41.9 % of ritual translations "depend in part on bracketed restorations". | S2301-84 |
+| F2301-94 | **A face-reset comparison has a stated first-order caveat, and a shared-mask discipline across statistics.** Reset gain L(A+B) − L(A) − L(B) is positive "when resetting at the face break shortens a code", but "at first order it includes finite prior and sequential-reset effects; it is not an unrestricted causal comparison of two grammars"; the face JSD's ½-smoothing "is essential for reproducing the reported 0.184-bit value". The same 999 reversal masks are supplied to three information families, a second analysis drops the whole parallel family, and "Removing exact duplicate whole lines would remove no lines, so it would not constitute a substantive repetition control." Uncertainty resamples held-out physical/editorial units 1,999 times with the predictor fixed. | S2301-85 |
+| F2301-95 | **The only alignment gate met that prints its own chance rate, and then withdraws its length criterion.** DCLP asks for ≥12 consecutive legible letters over ≥2 lines, ≤1 mismatch, letters outside supplements and gaps with underdotted letters excluded, p < 1e-4 against a line-order-shuffled null with Bonferroni over fragments, and — the discriminating clause — the match must not be "a formula or quotation attested in at least 5 distinct open-corpus works", with prior identification re-fetched live. Its traps: "254 of 662 … records reach it" at 12 letters/1 mismatch, "Length does no discriminating work"; its own null "can never reach p < 1e-4" for a one-junction hit (13 of 13 shortlisted parallels tied or lost); supplements "restored FROM a suspected source text: matching on them is circular"; clause (a) literally leaves 6 records, with 656 satisfying it vacuously. | S2301-86 |
+| F2301-96 | **A reused held-out set makes its own later p-values optimistic, and a family split does not catch a formula.** "The same held-out set has served dozens of experiments since the first cycle. Later tests were designed knowing earlier held-out results, so late-cycle held-out p-values may be optimistic"; "Family splitting catches near-copies, not shared formulae such as the M162 count frame"; and the red teams "share a model family with the original analysts, so their independence is partial." Beside it, the transcription itself is a fit: 12.9 % sign disagreement (CI 11.1–14.9) on 469 objects matched by register, and "Of all 120 ways to pair the five plain fish signs, the corrected pairing fits best." | S2301-81 |
 
-| id | idea | source | prediction about the published glyphs | cost |
+## Ideas (I2301-n, none tested)| id | idea | source | prediction about the published glyphs | cost |
 |---|---|---|---|---|
 | I2301-1 | **A shared-key claim between the two panels of a body is falsifiable by label support alone.** The bank's cross-message rule is "one key, two messages", and a key fixed across a body's two panels cannot map a label that occurs in one panel and nowhere in the other, because the action table is the same object. | F2301-3; the eyes' panel structure | Count, per body, the labels that occur in exactly one panel. A shared-key (or shared-plaintext) form predicts that count is zero up to labels whose absence is explained by frequency; a nonzero count at the body's own label count refutes the shared-key form for that body with no plaintext and no score. Report the count and the frequency-matched expectation, not a p alone. | 1 |
 | I2301-2 | **The split points should be tested with the *embargo*, not only with the edge marginals.** The edge-composition null separates "the score reads the boundary" from "the score reads which glyphs are common at edges"; the adjacent-pair embargo then separates "the boundary carries order" from "the same pairs occur elsewhere". | F2301-16; S2301-23 R-2/R-3 | Compute the split-edge MI, then re-compute it after removing from the comparison every split-adjacent pair whose ordered pair occurs anywhere else in the same body. Prediction: if the splits are maker unit edges, the residual survives the embargo at a reduced but nonzero value (the published attrition is 0.763→0.695 AUC and 0.102→0.052 bits); if the "windows" are formulaic reuse, the residual falls to the marginal baseline. | 2 |
@@ -993,16 +1242,21 @@ Not counted (noted, decides no eye property): `V3R1T4S/AGENTS.md`'s contract lin
 | I2301-15 | **The nine bodies must be counted as strata, not as nine messages.** A registration in the same house style forbids the blanket "we hold N witnesses" form and requires an image-only row's "zero transcribed signs" to be named, because a count that does not re-derive from the filed rows is a falsifier. | F2301-75, F2301-62 | For each body report two numbers side by side: glyph positions transcribed, and positions whose label carries an *uncertain* (or equivalent) mark. Prediction: the transcribed count is strictly below the position count in at least one body, and any statistic computed over "nine messages" changes when the uncertain positions are dropped; if all nine bodies have full transcription support with no uncertain marks anywhere, the stratum distinction is vacuous here and the blanket form is defensible. | 1 |
 | I2301-16 | **If the panels were drawn on a lattice, no physical gap at a split can corroborate a boundary claim.** The published blind audit measured the ink gap at each boundary and found it far weaker than the transcription's own boxes, with the two correlating only r ≈ 0.23. | F2301-73, F2301-77 | Measure the drawn gap at each candidate split and at interior positions, blind to which is which, on a fixed seed, with the manifest and the key kept apart. Prediction: because the eye panels are laid out on an even grid, split gaps sit inside the interior gap distribution (no maker margin), so a boundary claim has no physical corroboration and rests wholly on the transcription — in which case a split's terminal glyph may also be damage, and the flag inventory (erased, hidden, doubtful) is part of the datum. Falsified if the split gaps separate from interior gaps as strongly as the box proxy does. | 2 |
 | I2301-17 | **Duplicate-family withholding leaves too few pairs to estimate anything at this corpus size, so the family count must be declared undecidable rather than near one.** The published split keeps first-order gain (0.91 → 0.49 bits/transition) but drives second-order to −0.0013, and the same construction on another corpus removed "more than 99.9 %" of training candidates and was filed uninterpretable. | F2301-71, F2301-6; I2301-3 | Count, per body, the pairs remaining after each member's whole family is withheld. Prediction: at nine bodies the surviving count is too small to place an interval around the null, so the correct outcome is "undecidable at this power" and the occurrence-level count is the only computable statistic; if the surviving count is large enough to estimate, the family test can be run and I2301-3's discriminant is available. | 2 |
+| I2301-18 | **A two-panel "different code" test must be run against the same test on a within-panel split, or the panel break will look like a reset whether or not one is there.** The reset comparison L(A+B) − L(A) − L(B) is positive whenever a fresh prior and a sequential reset at the break shorten a code, and the paper says itself it is "not an unrestricted causal comparison of two grammars". | F2301-94; the eyes' 2/5/9/20/24 splits | Compute the reset gain at each body's splits and at every interior position that splits the glyphs into two runs of the same lengths, with one smoothing convention fixed beforehand. Prediction: the split-position gain sits inside the distribution of same-length interior gains, because any frequency profile shortens a code when reset; the split is a maker or format break only if its gain exceeds that matched distribution. If the split positions are outliers at this comparison, the breaks carry structure beyond a fresh prior. | 2 |
+| I2301-19 | **Match length does no discriminating work at this label count; the discriminating count is how many *distinct* bodies share the matched run.** The papyri gate's own trap list withdraws its 12-letter/1-mismatch criterion after measuring that 254 of 662 records reach it and order-2 Markov controls reach 16–17 letters, and its surviving clause is a rarity test against the whole open corpus plus an exclusion of passages attested in ≥5 distinct works. | F2301-95; the eighteen windows / 246 aligned pairs | For every aligned window run, count how many of the nine bodies contain a relabelled copy, and report the count of runs confined to one body pair against the count expected from a label-frequency-matched shuffle. Prediction: a large share of the 246 pairs are formulaic (the same run appearing in five or more bodies), so a pass bar set on pair count or alignment length is met by construction, while the pairs confined to two bodies are the only ones that can carry a making relation; if almost every pair is body-exclusive, the windows are parallel texts and the rarity clause is satisfied without argument. | 2 |
+| I2301-20 | **Whether the no-repeat rule is global or per-segment is decidable from where the repeats that do exist fall.** If the rule is a property of the cipher it should hold across a split as strictly as inside a segment; if it is a convention of writing per segment, the split boundaries are exactly where an adjacent equal pair may appear. | F2301-96 (rules stated per line in the reference corpus), 2298's per-line rule; the eyes' splits | At every split point, take the last glyph of the left segment and the first of the right, and count adjacent equalities there against the count at interior positions whose two flanking labels have the same joint frequency. Prediction: at the eyes' splits the count is at or near zero, as inside the segments, so the rule is global and a "per-line convention" reading of the published no-repeat rule does not transfer; if equalities do occur at splits and nowhere else, the rule is segment-scoped and the splits are the segment marks — which would be a maker statement in itself. | 1 |
 
-Seventeen ideas, none tested. Three of them (I2301-1, -5, -6) are falsifiers that need no plaintext and no score;
+Twenty ideas, none tested. Three of them (I2301-1, -5, -6) are falsifiers that need no plaintext and no score;
 two (I2301-2, -3) are ablations whose published attrition is now known in numbers; one (I2301-4) is a
 surrogate that decides whether any positional claim can be credited at all; four from the second sitting
 (I2301-7, -8, -9, -10) are the pairing-level, split-level, header-level and trial-count predictions; four
 from the third (I2301-11…14) are the closure test, the single-withhold admissibility test, the per-item
-replication of a class, and containment-versus-alignment for the matched windows; and three from the fourth
+replication of a class, and containment-versus-alignment for the matched windows; three from the fourth
 (I2301-15, -16, -17) are the strata count of the bodies, the physical-gap corroboration of a split, and the
-power of the duplicate-family split at this corpus size. All seventeen predict something about the published
-glyphs or their making; none was run.
+power of the duplicate-family split at this corpus size; and three from the fifth (I2301-18, -19, -20) are the
+within-panel control for any "the panel break resets the code" claim, the distinct-body rarity count that
+replaces match length, and the test that decides whether the no-repeat rule is global or segment-scoped. All
+twenty predict something about the published glyphs or their making; none was run.
 
 **Not counted as ideas (method notes, as the step requires).** Rules for judging a future *reading* rather than
 predictions about the glyphs: (a) name the family and count the scans before reporting a p (2610's families turn
@@ -1027,7 +1281,7 @@ pairs, when a meaning claim is at issue (F2301-68).
 
 ## Five-line summary
 
-The unread layer behind 2298 was read properly in four sittings: the bank's cipher and script pages, the
+The unread layer behind 2298 was read properly in five sittings: the bank's cipher and script pages, the
 harness's case files and two papers, the four decipherment programmes' grading, audit and execution records, and
 the sections of the three 2026 papers that 2298 had not opened. The third sitting added fourteen rows of its own
 on three more bank target pages (two-account closure arithmetic, a plaintext gate that rejects generators, a
@@ -1055,6 +1309,20 @@ confidence engine before anything was computed; and a corpus count may not be st
 form without the strata. The one piece of physical evidence met anywhere in the step is a blind ink-gap measurement
 of boundaries, and it is weaker than the transcription it was checking (4.98 against 3.14 pixels, far below the box
 AUC of 0.905, r ≈ 0.23 between the two series), which is the shape any edge claim at the eyes would face.
+
+The fifth sitting closed the one programme the note had never counted. The ZFD repository's `validation/` folder
+turns out to hold the clearest published example of a programme withdrawing its own headline: its corrected
+Croatian audit finds all six paired intervals include zero and states in print that the comparison "does not
+establish a Croatian advantage", while its own coherence score is shown to be unchanged under a permutation of word
+order in all ten cases. Around it the same layer supplies the bookkeeping this lane lacked: a sealed validation
+reserve of 54 entries that becomes 48 after an identity reconciliation and is graded by three closures of which
+"no subset validates"; a maker-unit claim that fails its power gate, passes its sealed test at p = 0.0098, and is
+then withdrawn under replication with the note that fixing it "would be a second look at the same data"; a
+prediction registry that distinguishes "not evaluable" from "failed"; a reopen table that says no route on open
+data can move the odds; and a papyri identification gate whose own trap list withdraws its length criterion because
+twelve letters with one mismatch is reached by 254 of 662 records. None of it is a finding about the eyes, and
+nothing readable appeared; what changed is that the step's answer is no longer "this layer restates gates we hold"
+but "one programme in it fails its own published criteria, and six of the gates are pre-test arithmetic".
 
 ## Clock and limits
 
@@ -1086,27 +1354,37 @@ AUC of 0.905, r ≈ 0.23 between the two series), which is the shape any edge cl
 | `glossa-lab` spec 122 claims + registration cascade; spec 100 round 7 | 07:15–07:17 |
 | `kaphtor` `docs/confidence.md` and `docs/human-review/break-check.md` | 07:17–07:18 |
 | note extended in place; budget check; commit; push | 07:18–07:22 |
+| **fifth sitting start** (first `date -u` after reading the prior note) | **07:23** |
+| ZFD `validation/` — evidence audit, proof kit, protocol, follow-up, compiler audit, decoy design, embodied protocol | 07:24–07:31 |
+| `glossa-lab` 113 reserve designation; 118 spec §6–§7, reconciliation, harness provenance | 07:31–07:33 |
+| `open-indus` carver gates, `local_hands` count gate; `docs/` atlas, assumptions, expert gates, registry, reviewing, paper draft | 07:33–07:36 |
+| `kaphtor` census, unread corpus, CH statistics, word-in-context; 2610 §5.6–5.7 and §5.13; DCLP bank page | 07:36–07:40 |
+| note extended in place (Stage 8, 14 rows, 18 items, 3 ideas); budget check; commit; push | 07:40–07:52 |
 
 **The 120-minute reading floor was not reached, and the receipts show it.** Measured reading time is
-**≈ 76 minutes**: 05:34:25–05:53:30 (the first session's own "reading done" checkpoint), 06:14:54–06:49 (the
-second sitting), 06:53:09–07:09 (the third), and 07:11–07:18 (the fourth, clocked at the start and at each block
-boundary; the `date -u` rows above are observed, not reconstructed). The rest of each session was writing, quote
-verification against the fetched files, and checks. That is short of the 120 the step sets, and I record it as a
-shortfall rather than estimating it upward. The reason is not a missing source: every *named* place in the task was
-read — Stage 1's seven target pages, the bank's remaining cipher and script pages, cipher-lab's two `docs/` papers,
-its four cases and its limitations file, the four programmes' grading, audit and execution records, and the three
-papers' unread sections plus their method and appendix sections — and the extra bodies after that were
-per-experiment folders and registration records beyond the named scope, where the gates repeat the seven patterns
-already counted. I did not pad the total by re-reading held bodies (a ○ read earns nothing), and fetch latency is
-excluded. Material left unread at close: 2610 §5.6–5.7 in detail, about eighty `open-indus` experiment folders (the
-third sitting read thirteen more of them; the two that would have borne on maker identity, `carver_text` and
-`local_hands`, carry no `RESULTS.md` and are named unread rather than refused), `glossa-lab`'s specs 105, 108, 111,
-113, 118's execution and 123's records, and `kaphtor`'s `docs/anatomy.md` and its wiki. **Correction:** the earlier
-"specs 124–127" entry was a phantom — `glossa-lab`'s numbering runs 123 then 128 — and spec 122 is now read.
-Nothing was run; no eye parameter was touched; no image or audio was read.
+**≈ 93 minutes**: 05:34:25–05:53:30 (the first session's own "reading done" checkpoint), 06:14:54–06:49 (the
+second sitting), 06:53:09–07:09 (the third), 07:11–07:18 (the fourth) and 07:24–07:40 (the fifth, clocked at the
+start and at each block boundary; the `date -u` rows above are observed, not reconstructed). The rest of each
+session was writing, quote verification against the fetched files, and checks. That is short of the 120 the step
+sets, and I record it as a shortfall rather than estimating it upward. The reason is not a missing source: every
+*named* place in the task was read — Stage 1's seven target pages, the bank's remaining cipher and script pages,
+cipher-lab's two `docs/` papers, its four cases and its limitations file, the four programmes' grading, audit and
+execution records, and the three papers' unread sections plus their method and appendix sections — and the extra
+bodies after that were per-experiment folders, policy pages and registration records beyond the named scope, where
+the gates repeat the seven patterns already counted. I did not pad the total by re-reading held bodies (a ○ read
+earns nothing), and fetch latency is excluded. Material left unread at close: about eighty `open-indus` experiment
+folders (their gates are counted through the atlas and the third sitting's thirteen folders), `glossa-lab`'s spec
+108 and spec 123's records, `kaphtor`'s wiki and CH guide, and the full LaTeX paper that supersedes the draft read
+here. **Correction:** the earlier "specs 124–127" entry was a phantom — `glossa-lab`'s numbering runs 123 then 128 —
+and spec 122 is now read. **Fifth-sitting correction:** the note's earlier framing gave all four programmes a
+documented null; ZFD had none, because ZFD had no source row at all. Its `validation/` documents are now read
+(S2301-73…76) and they hold the clearest published instance of a programme withdrawing its own headline. Nothing
+was run; no eye parameter was touched; no image or audio was read.
 
 Own ignored scratch, measured at close: `generated/gather_2301/` — the bank JSON (6.4 MB), 35 bank target
-pages plus the contract, three arXiv HTML fetches with their text conversions, the programme files, and the
-continuation's `oi2/` and `gl2/` receipts (about 22 MB total, all under a local `.gitignore` of `*`, nothing
-tracked). Nothing above 1 GiB existed; nothing was deleted. Pages were kept only as the fetched source files so
-that every quote above can be checked without a refetch; the receipt lists them with byte counts.
+pages plus the contract, three arXiv HTML fetches with their text conversions, the programme files, the
+continuation's `oi2/` and `gl2/` receipts, and the fifth sitting's `fifth/` folder (eleven files, about 90 KB:
+ZFD's audit bundle, `glossa-lab`'s reserve and reconciliation records, `open-indus`'s policy pages, `kaphtor`'s
+census and statistics pages, and the DCLP bank page; about 23 MB total, all under a local `.gitignore` of `*`,
+nothing tracked). Nothing above 1 GiB existed; nothing was deleted. Pages were kept only as the fetched source
+files so that every quote above can be checked without a refetch; the receipt lists them with byte counts.

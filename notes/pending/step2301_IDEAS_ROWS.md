@@ -1,11 +1,11 @@
 # Step 2301 — Tier 1 rows for lane 1 to fold into notes/IDEAS.md
 
 Gathering only; nothing was run. Full note: `notes/gather/GATHER_2301.md`; receipts:
-`results/gather_2301_20261208/`. Counts after the fourth sitting: 69 counted sources (72 rows, two section-extensions
-and one policy page not counted) / 78 information items / 17 ideas (none tested). No readable text appeared and
-nothing in the step is a finding about the eyes.
+`results/gather_2301_20261208/`. Counts after the fifth sitting: 83 counted sources (87 rows, three section-extensions and the policy/leads pages
+not counted) / 92 information items / 20 ideas (none tested). No readable text appeared and nothing in the step is
+a finding about the eyes.
 
-**Summary (two sentences, plain English).** Four sittings read the material the previous step found but did not
+**Summary (two sentences, plain English).** Five sittings read the material the previous step found but did not
 open: an outside party's acceptance pages for unsolved ciphers and scripts, a reproduction harness's papers, cases
 and limitations, four 2026 decipherment programmes' grading, audit and execution records, the unread sections of
 three 2026 papers, and then further target pages and experiment folders of one of those programmes. No readable
@@ -13,7 +13,14 @@ text appeared; the useful result is a precise picture of what a "two passages sh
 show, of the gates that have to be passed *before* such a claim is scored — expressibility of the answer in the
 supply, demonstration on known answers, a measured minimum detectable effect, honest handling of near-copies and
 duplicate units, and a count stated as strata rather than as "N witnesses" — and of the one published physical
-measurement of a word boundary, which proved weaker than the transcription it was checking.
+measurement of a word boundary, which proved weaker than the transcription it was checking. The fifth sitting
+closed the one programme the step had never counted at all, and found the sharpest single document in the layer:
+a programme that publishes a corrected audit withdrawing its own language claim (all six paired intervals include
+zero against a rival language) and states that its own coherence score is unchanged under a permutation of word
+order in all ten cases. Around it sit a sealed validation reserve that shrinks from 54 to 48 entries before use and
+is graded by three closures of which no subset suffices, a maker-unit claim that passes its sealed test and is then
+withdrawn under replication without a re-look, and a text-identification gate whose own trap list withdraws its
+match-length criterion because twelve letters with one mismatch is reached by 254 of 662 records.
 
 | id | idea | hypothesis, expected observation, test | result | one numerical line |
 |---|---|---|---|---|
@@ -36,11 +43,20 @@ measurement of a word boundary, which proved weaker than the transcription it wa
 | I2301-16 | A lattice leaves no physical gap at a split | The published blind audit found the ink gap at boundaries far weaker than the transcription's own boxes (4.98 vs 3.14 px, +1.84; r ≈ 0.23 with the box gap). Test: measure drawn gaps at splits and interior positions, blind, fixed seed, manifest and key kept apart. | NOTHING (Tier 1 test, unrun) | Prediction: split gaps sit inside the interior distribution, so a boundary claim rests wholly on the transcription and a terminal glyph may be damage (the published reversal: a mark ruled a fracture edge) |
 | I2301-17 | The duplicate-family split has no power at this corpus size | The published split keeps first-order gain (0.91→0.49 bits/transition) but drives second-order to −0.0013; the same construction on another corpus removed more than 99.9 % of training candidates and was filed uninterpretable. Test: count pairs surviving whole-family withholding, per body. | NOTHING (Tier 1 test, unrun) | Prediction: the surviving count is too small to place an interval around the null, so the honest outcome is "undecidable at this power" and only the occurrence count is computable |
 
-Notes for the fold: all seventeen are unrun and earn no SIGNAL. Several further results from this step are method
+| I2301-18 | The panel break needs a within-panel control | A code comparison that resets at a two-panel break is positive whenever a fresh prior and a sequential reset shorten the code, so it cannot by itself show that the break is a maker or format mark. Test: compute the reset gain at each split and at interior positions splitting the glyphs into two runs of the same lengths, one smoothing convention fixed beforehand. | NOTHING (Tier 1 test, unrun) | Prediction: the split gain sits inside the matched interior distribution; the published caution is that the comparison is "not an unrestricted causal comparison of two grammars" |
+| I2301-19 | Rarity across bodies, not match length | At this label count, alignment length does no discriminating work: the published identification gate found 254 of 662 records reach twelve letters with one mismatch, while its surviving clause was a rarity count against the whole corpus plus exclusion of passages attested in five or more works. Test: per matched run, count how many of the nine bodies carry a relabelled copy, against a frequency-matched shuffle. | NOTHING (Tier 1 test, unrun) | Prediction: many of the 246 pairs are formulaic (present in five or more bodies), so a bar set on pair count or length is met by construction |
+| I2301-20 | Global or per-segment no-repeat rule | If the rule is a property of the cipher it holds across a split as strictly as inside a segment; if it is a per-segment writing convention, the splits are exactly where an adjacent equal pair may appear. Test: count adjacent equalities at the splits against interior positions with matched joint frequency. | NOTHING (Tier 1 test, unrun) | Prediction: the split count is at or near zero, so the rule is global and a per-line reading does not transfer; a nonzero split-only count would make the splits the segment marks |
+
+Notes for the fold: all twenty are unrun and earn no SIGNAL. Several further results from this step are method
 notes, not ideas, and should not be promoted as rows: the expressibility audit before thresholds are set; the
 admissibility rule that a channel must recover known answers before it may be scored; the requirement to print a
 minimum detectable effect before calling a failure an exclusion; the "no power" versus "null" distinction; and
 the rule that near-copies and repeated units be merged before a count is treated as independent trials; a
 pairing null's attainable minimum p at the realised k (0.083 at k ≤ 4 with one shared unit); a key having to be
 worse on a generator's output than on the real text; a list-dependent p called a fragility when the effect size
-holds; and a count gate's removals stated as "the association was never computed".
+holds; and a count gate's removals stated as "the association was never computed". The fifth sitting adds four
+more method notes worth keeping beside those: a score that is unchanged under a permutation of word order cannot be
+called syntax (a programme's own audit says so of its headline metric); "not evaluable" is a third outcome beside
+passed and failed, and a registry should say so before the data arrive; a maker-unit grouping must be blind to the
+text it is testing, or the test partly measures the grouper; and a claim cannot be repaired on the data that
+produced it — the published wording is "no re-run with fixes, because that would be a second look".
