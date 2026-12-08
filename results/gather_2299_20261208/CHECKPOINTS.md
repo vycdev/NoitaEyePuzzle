@@ -123,3 +123,9 @@
   paragraph, and the two new dated refusals in "Refusals and dated negatives". Counts unchanged: 39 sources,
   28 facts, 0 ideas.
 - 05:58 UTC — pending rows, ledger paragraph sentence, checks, commit, push.
+- 05:54–05:58 UTC — the museum's WordPress REST index, the one route where its search page had refused: `search?search=noita`
+  returns one game item (the held exhibition page) among ordinary posts; `exhibition` returns 19 items including it;
+  `posts` content search returns 20 news posts whose only *Noita* strings are the ordinary word *noita* (a witch,
+  2024-09-30 and 2024-09-12); `hempuli`, `purho` and `teikari` each return `[]`. One new source row (S2299-40) and one
+  new fact (F2299-29). Raw JSON kept in `generated/gather_2299/vap_*.json`.
+- 05:56 UTC — counts updated everywhere to 40 sources / 29 facts / 0 ideas; reading figure 89 minutes.

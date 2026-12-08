@@ -2,7 +2,7 @@
 
 Written by lane 1, step 2299, 2026-12-08 UTC, for lane 1 to fold into `notes/IDEAS.md` (same lane, folded in the
 same step; this file is a receipt of the fold, not a hand-off to another lane). The full argument, the Stage 1
-screen and held list, the thirty-nine source rows and the twenty-eight information rows in the note (the fold receipt below lists the eight that carry record corrections) and every dated refusal are in
+screen and held list, the forty source rows and the twenty-nine information rows in the note (the fold receipt below lists the ten that carry record corrections) and every dated refusal are in
 `notes/gather/GATHER_2299.md`; receipts are in `results/gather_2299_20261208/`.
 
 **Two-sentence summary for the ledger.** Twenty-two Finnish-language texts the record did not hold were read in
@@ -73,10 +73,12 @@ no new source. It tried the only two route families six sessions had left untouc
 the two Finnish outlets that publish Noita bodies (`pelit.fi` timed out with zero bytes; `pelaaja.fi` served the
 "Temporarily Offline" page) and the National Library's digitised-press archive (`digi.kansalliskirjasto.fi` serves an
 Angular shell with no *noita* string, and three anonymous data routes return the 404 shell). All four refused, are
-logged in the note's Refusals and in `results/gather_2299_20261208/refusals.md`, and earn nothing. The window went to
-the note's five-line plain summary and the checks. Final counts stand at **thirty-nine source rows, twenty-eight
-information rows, no ideas**; reading figure about 85 minutes across the step, with twenty-two Finnish-language
-bodies read for credit.
+logged in the note's Refusals and in `results/gather_2299_20261208/refusals.md`, and earn nothing. The museum then answered where its own search page had refused: its WordPress
+REST index, queried at 05:54–05:58, holds exactly one item about the game — the held exhibition page — no Noita Day
+news post, and no hit for any maker's name (S2299-40, **F2299-29**), which is this step's one late row and turns the
+museum corner from a refusal into a body-level negative. The rest of the window went to the note's five-line plain
+summary and the checks. Final counts stand at **forty source rows, twenty-nine information rows, no ideas**; reading
+figure about 89 minutes across the step, with twenty-two Finnish-language bodies read for credit.
 
 ## Idea rows
 **None.** This is a zero-row file. The nine candidates considered and the reason each fails are listed under "Ideas"
@@ -86,7 +88,7 @@ them as ideas would have been padding.
 
 ## What this step does hand the ledger
 
-Three record corrections, entered as information rows and not as ideas:
+The rows that carry record corrections, entered as information and not as ideas:
 
 1. **F2299-1** — the diary-cipher post's canonical URL, and the fact that its thread holds **zero** replies. The
    brief's "four replies" is 2296's own hedge ("the four replies there (if any)"), not a metadata figure.
@@ -106,3 +108,5 @@ Three record corrections, entered as information rows and not as ideas:
    self-explaining, so its 2020 wording is a consistent line; the Finnish review set is six across four outlets.
 9. **F2299-22** — the only Finnish-language Noita maker interview the routes surfaced is video (2019, Teikari);
    the page carries no transcript or text, and the 2021 Noita Day interview is a stream already held in part.
+10. **F2299-29** — the museum's own index holds exactly one item about the game, the held exhibition page, no Noita Day
+    news post, and no hit for any maker's name; its news posts use *noita* only as the ordinary Finnish word, a witch.

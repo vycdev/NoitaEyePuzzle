@@ -35,15 +35,16 @@ this folder's receipts, `git log -3` and `~/eyeloop/RESEARCH_STATE.md`, confirme
 deletion were already in the ledger, and confirmed that every body the six earlier sessions left unread is either
 read, refused with a date, or held — so the remaining minutes went to this note's close-out, not to a re-read, which
 by the brief's rule earns nothing. Session eight (continuation **05:49–05:58 UTC**) reached the brief's 110-minute
-checkpoint (05:49) with nothing unread, so it read no new body either: it re-read the committed note, `git log -5` and
+checkpoint (05:49) with nothing unread, so it opened no new press body: it re-read the committed note, `git log -5` and
 `~/eyeloop/RESEARCH_STATE.md`, then tried the only two route families six sessions had left untouched — a Wayback CDX
 enumeration for the two Finnish outlets that actually publish Noita bodies (`pelit.fi`, `pelaaja.fi`) and the National
-Library's digitised-press archive (`digi.kansalliskirjasto.fi`) — and every request refused (Refusals), so no
-source row was added; the window went to this five-line summary, the receipts, the pending rows, the ledger and the
-checks. Reading figure by
-`date -u`: **about 85 minutes of source reading across the six sessions** (about 40 in the first, about 15 of body and
-archive reading in the second, eleven in the third, four of route work in the fourth, about seven in the fifth, about
-eight in the sixth), under the brief's
+Library's digitised-press archive (`digi.kansalliskirjasto.fi`) — and every one of those refused (Refusals). The
+museum then answered where its own search page had refused: its WordPress REST index, queried at 05:54–05:58, holds
+exactly one item about the game and no Noita Day post (F2299-29), which is the step's one late row; the rest of the
+window went to this five-line summary, the receipts, the pending rows, the ledger and the checks. Reading figure by
+`date -u`: **about 89 minutes of source reading across seven reading sessions** (about 40 in the first, about 15 of
+body and archive reading in the second, eleven in the third, four of route work in the fourth, about seven in the
+fifth, about eight in the sixth, and four of museum-index work in the eighth), under the brief's
 120-minute floor, and the shortfall is a finding rather than an
 omission — the continuation's 110-minute checkpoint (05:49) was not reached because no unread text body remained:
 every one in the named outlets was read out by 04:38, Yle refused six routes and its
@@ -409,6 +410,21 @@ to a channel whose feed is titled "SnoopSniper" and carries zero entries; the st
 reachable by channel id. Handle-based lookups of the makers' video surfaces are therefore unsafe, and the record's
 held values are all by id (F2299-24).
 
+## Session eight — the museum's own index, a live negative where the shell had refused (2026-12-08, 05:54–05:58 UTC)
+
+The museum's public site search serves only a script shell (Refusals), but its WordPress REST index answers
+anonymously, so the corner that had stood as a refusal becomes a body-level negative. `wp-json/wp/v2/search?search=`
+returns across all content types exactly one item about the game — the held exhibition page "Noita – Peli-idean pitkä
+matka" (S2216-6) — among ordinary museum posts; the `exhibition` endpoint's nineteen items include that page and nothing
+else about the game; the `posts` endpoint's content search returns twenty news posts whose only *Noita* strings are the
+ordinary Finnish word *noita*, a witch, in the Songlines astronomy story (2024-09-30) and a Halloween event notice
+(2024-09-12); and the queries `hempuli`, `purho` and `teikari` each return `[]`. So the museum has published exactly one
+Finnish text about the game, the one this record already holds, and issued no Noita Day news post of its own: the two
+2021 event pages that 404 live are absent from its own index too, which makes their removal the museum's withdrawal
+rather than a search failure. The material read here is the index itself and the twenty news posts' text screened for
+the game's and the makers' names, not read as articles; the held exhibition page was not re-read. Limit: one site's
+index, which covers its posts, pages and exhibitions but not its audio and video catalogue entries.
+
 ## Sources
 
 | ID | Source | Read |
@@ -438,6 +454,7 @@ held values are all by id (F2299-24).
 | S2299-37 | `journal.fi` federated search, second pass, by the makers' own names: `Hempuli` (zero articles) and `Teikari` (92 articles, first page read: music education, sewing-machine stitch elasticity, a zoological accession list, public administration, a 1970s book review — none about a game) | 2026-12-08, 05:29–05:31 UTC |
 | S2299-38 | The studio's and the maker's blog addresses: `noitagame.com/blog/`, `/devlog/` and `/index.xml` (all 404), `devlog.noitagame.com` (a WordPress dev log, newest post 2019-10-06), and `hempuli.com/blog` with its `?feed=rss2` endpoint (serves the HTML shell; newest headline "Monthly update: November 2026"; no `December 2026` string). Extended in session six with the blog's browse-by-year index (`?rule=year&ruleid=2011/2012/2015/2019/2022`, ten newest posts each) and the devlog's live front pages 1–3 (thirty posts, 2019-04-13 → 2019-10-06) for a language screen | 2026-12-08, 05:30–05:31 and 05:38–05:39 UTC |
 | S2299-39 | The nine-surface delta set, third pass: the three Mastodon account objects, Hempuli's and the two studio Bluesky feeds, the Steam news API for app 881100, the itch devlog RSS, Nolla's YouTube feed by channel id | 2026-12-08, 05:30–05:31 UTC |
+| S2299-40 | The museum's WordPress REST index, `vapriikki.fi/wp-json/wp/v2/`: `search` for `noita`, `nolla`, `hempuli`, `purho`, `teikari`; the `exhibition` and `posts` endpoints with the `noita` content search (twenty news posts' text screened) | 2026-12-08, 05:54–05:58 UTC |
 
 ## Information
 
@@ -471,6 +488,7 @@ held values are all by id (F2299-24).
 | F2299-26 | **No Finnish scholarly-journal article carries the studio's name or either maker's name in its metadata.** `journal.fi`'s phrase queries `"Nolla Games"` and `"Environmental Station Alpha"` return zero articles, the pen name `Hempuli` returns zero, and `Teikari`'s 92 hits are a common surname in unrelated fields (music education, sewing machines, zoology, public administration) with not one about a game. The limit is stated: this is a metadata search of one federation, not a full-text scan of every Finnish journal. | S2299-36, S2299-37 |
 | F2299-27 | **The maker side has one live blog, and it is personal, not the studio's.** Every studio blog address 404s (`noitagame.com/blog/`, `/devlog/`, `/index.xml`); the only studio dev log is `devlog.noitagame.com`, frozen at 2019-10-06; the "blog" the record's delta tables track is `hempuli.com/blog`, whose feed endpoint now serves its HTML shell and whose newest headline remains "Monthly update: November 2026" with no December 2026 post. Later steps should look for maker prose there, as F2299-24 says to look for video by channel id. | S2299-38 |
 | F2299-28 | **Neither maker text surface carries a Finnish-language post.** The personal blog's sixty sampled posts — its ten newest (2026-05-01 → 2026-12-05) and the ten newest of 2011, 2012, 2015, 2019 and 2022 — contain not one Finnish function word or Finnish morphological marker, and the studio devlog's thirty live posts (2019-04-13 → 2019-10-06) are all English, so Stage 4's language-tier negative now covers prose as well as the account language tags. The same devlog pass finds exactly one five-bit string in those thirty posts, the held Oct 6, 2019 `BACKGROUND` line (already tested as a convention at IDEAS A59), so no new encoded text exists on the maker side. Limit: sixty posts of 688, a language screen and not a content read. | S2299-38 (○ held work) |
+| F2299-29 | **The museum's own index holds exactly one item about the game, and it is the held exhibition page.** Its WordPress REST search returns that page and no other game item across all content types; its nineteen exhibitions include it; its news posts mention *noita* only as the ordinary Finnish word *noita* (a witch) in the Songlines astronomy story of 2024-09-30 and a Halloween notice of 2024-09-12; and `hempuli`, `purho` and `teikari` return empty. The two 2021 Noita Day event pages that 404 live are absent from the index as well, so their removal was the museum's own withdrawal, not a search failure. Limit: one site's posts, pages and exhibitions; its audio and video catalogue entries are not covered. | S2299-40 |
 
 ## Ideas
 
@@ -578,8 +596,8 @@ the eyes' own label behaviour is what distinguishes those families, and nothing 
 3. The thread the lane still owed does not exist to read: the reply's metadata reports **zero** replies, and the post
    it answers is deleted past recovery on every public route tried.
 4. Nothing readable appeared and nothing was tested.
-5. What is left is a record-shape result: the Finnish corner is read out at thirty-nine sources and twenty-eight
-   facts, with no idea and every refusal carrying a date.
+5. What is left is a record-shape result: the Finnish corner is read out at forty sources and twenty-nine facts,
+   with no idea and every refusal carrying a date.
 
 The Finnish corner of this puzzle's record is now read out: twenty-two Finnish-language texts the record did not hold
 — Pelaaja.fi's review and six news notes, Pelit's 2017 reveal note, six Muropaketti pieces, three Gamereactor Suomi
@@ -601,4 +619,4 @@ length is audio that this step may not read. Nothing readable appeared, nothing 
 are about the record's shape: which Finnish bodies exist, that they are silent on all five named properties, that the
 one thread the lane still owed was empty, and that the two accounts it had not been shown to include — Harjola's
 Bluesky and the reply side of both Mastodon archives — hold nothing new either. Twenty-five information rows and no ideas
-was the count when the fourth session closed; the fifth's two additions are named at the end of this paragraph. The third session added only three: the six-hour silence (F2299-23), the handle caution (F2299-24) and the encyclopedia's closed reference list (F2299-25); its other routes were refusals or re-reads and earn nothing. A fourth session closed the last three index families — the Finnish scholarly-journal federation, the thesis repository and Finna, and the largest Finnish daily's search — and found one clean phrase-level zero (no article in the federation's metadata carries the studio's name) and three bot walls, so the record stands at thirty-five source rows, twenty-five information rows and no ideas, and the Finnish corner is read out. A fifth session (05:29–05:47) added no body either: it extended the federation's zero to the makers' own names — `Hempuli` returns no article and `Teikari`'s 92 are unrelated fields (F2299-26) — and corrected what "the blog" in the delta tables is, a personal blog at `hempuli.com/blog`, since every studio blog address 404s and the studio's own dev log has been frozen since 2019-10-06 (F2299-27); its nine-surface third pass at 05:30–05:31 gave two hours of silence with nothing published (F2299-23), and one Wayback domain query for the largest regional daily timed out with no bytes. A sixth session added one more record-shape row and no body: the two maker text surfaces that carry no language tag, the personal blog and the devlog, hold no Finnish-language post either (F2299-28), and the devlog's thirty live posts carry the one held `BACKGROUND` string and nothing else encoded. The step closes at **thirty-nine source rows, twenty-eight information rows and no ideas**; the three rows over the brief's "about twenty-five" are record-shape and coverage corrections, not background, and are labelled as such here.
+was the count when the fourth session closed; the fifth's two additions are named at the end of this paragraph. The third session added only three: the six-hour silence (F2299-23), the handle caution (F2299-24) and the encyclopedia's closed reference list (F2299-25); its other routes were refusals or re-reads and earn nothing. A fourth session closed the last three index families — the Finnish scholarly-journal federation, the thesis repository and Finna, and the largest Finnish daily's search — and found one clean phrase-level zero (no article in the federation's metadata carries the studio's name) and three bot walls, so the record stands at thirty-five source rows, twenty-five information rows and no ideas, and the Finnish corner is read out. A fifth session (05:29–05:47) added no body either: it extended the federation's zero to the makers' own names — `Hempuli` returns no article and `Teikari`'s 92 are unrelated fields (F2299-26) — and corrected what "the blog" in the delta tables is, a personal blog at `hempuli.com/blog`, since every studio blog address 404s and the studio's own dev log has been frozen since 2019-10-06 (F2299-27); its nine-surface third pass at 05:30–05:31 gave two hours of silence with nothing published (F2299-23), and one Wayback domain query for the largest regional daily timed out with no bytes. A sixth session added one more record-shape row and no body: the two maker text surfaces that carry no language tag, the personal blog and the devlog, hold no Finnish-language post either (F2299-28), and the devlog's thirty live posts carry the one held `BACKGROUND` string and nothing else encoded. A seventh session read nothing, and an eighth added one more: the museum's own index, queried through its REST routes where its search page had refused, holds exactly one item about the game — the held exhibition page — and no Noita Day news post, so the two withdrawn 2021 event pages were the museum's withdrawal rather than a search failure (F2299-29). The step closes at **forty source rows, twenty-nine information rows and no ideas**; the four rows over the brief's "about twenty-five" are record-shape and coverage corrections, not background, and are labelled as such here.
