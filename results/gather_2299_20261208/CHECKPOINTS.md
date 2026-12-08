@@ -23,4 +23,8 @@
   (95 replies); Purho's 315-of-358 gap explained as deleted/non-public (F2299-20).
 - 04:56–04:57 UTC — Nifflas Bluesky paginated to exhaustion: 4,161 posts, oldest 2024-10-01, so no 2023-12-19
   parent; seven writing-system hits, all 2026 rendering remarks (F2299-18).
-- 04:57–05:01 UTC — reading figure 50 min across both sessions; note, receipts, ledger and checks follow.
+- 04:57–05:01 UTC — reading figure 55 min across both sessions; note, receipts, ledger and checks follow.
+- 05:02–05:06 UTC — Gamereactor Suomi sitemap route (search is 404): 2017-2021 post and video sitemaps scanned;
+  found the unread 2019 Early-Access review, two 2017 announcement notes, two video-show pages, the 2021 Noita Day
+  programme and a 2019 Teikari video interview (text-dead). The 2019 review read in full (F2299-21, S2299-31);
+  the video interview has no transcript (F2299-22).

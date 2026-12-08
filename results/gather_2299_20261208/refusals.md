@@ -26,3 +26,7 @@ Tamperelainen, 04:52: tamperelainen.fi/?s=noita -> 200 page, zero Noita hits.
 Konsolifin, 04:52: konsolifin.net/haku?q=noita -> 403.
 Nifflas, 04:56-04:57: nifflas.com does not resolve; nifflas.lp1.nl serves a login form and was not entered;
   Bluesky archive 4,161 posts, oldest 2024-10-01 -> cannot hold the 2023-12-19 parent.
+Gamereactor Suomi, 05:02-05:06: site search still 404, so the WordPress sitemap index was used instead (an index,
+  not a refusal); the 2019 "Noita - Arvi Teikari haastattelussa" page is video-only (title + related videos, no
+  transcript or blurb) and video is out of scope; two 2017 notes and two weekly video-show pages carry no design
+  text. No source row for any of those four.

@@ -2,7 +2,7 @@
 
 Written by lane 1, step 2299, 2026-12-08 UTC, for lane 1 to fold into `notes/IDEAS.md` (same lane, folded in the
 same step; this file is a receipt of the fold, not a hand-off to another lane). The full argument, the Stage 1
-screen and held list, the thirty source rows, the twenty information rows and every dated refusal are in
+screen and held list, the thirty-two source rows, the twenty-two information rows and every dated refusal are in
 `notes/gather/GATHER_2299.md`; receipts are in `results/gather_2299_20261208/`.
 
 **Two-sentence summary for the ledger.** Twenty-two Finnish-language texts the record did not hold were read in
@@ -40,3 +40,7 @@ Three record corrections, entered as information rows and not as ideas:
    children's character, witch history, archive pages); the broadcaster's own six search endpoints are 404.
 7. **F2299-20** — Purho's public Mastodon record is complete at 315, not "315 of 358": re-pagination with replies
    and boosts returns the same 315, so the 43-status difference is deleted or non-public, not unread.
+8. **F2299-21** — Gamereactor Suomi's 2019 Early-Access review already called the game plotless and barely
+   self-explaining, so its 2020 wording is a consistent line; the Finnish review set is six across four outlets.
+9. **F2299-22** — the only Finnish-language Noita maker interview the routes surfaced is video (2019, Teikari);
+   the page carries no transcript or text, and the 2021 Noita Day interview is a stream already held in part.

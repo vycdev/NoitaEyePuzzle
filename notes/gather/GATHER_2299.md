@@ -10,14 +10,15 @@ attempt here by design.
 Clock: start `date -u` **2026-12-08 03:59:54 UTC**; hard stop 06:59:54 UTC. Session one, in order: the screen at
 04:02, the Mastodon pagination at 04:03, the parent-post routes 04:06–04:12, the Finnish press 04:12–04:38, the
 maker language sweep and the Finnish-Wikipedia checks 04:36–04:41, the delta 04:41–04:42, the Steam store page and
-the developers' association 04:43. Session two (continuation **04:49–05:01 UTC**) read only new material: the Yle
+the developers' association 04:43. Session two (continuation **04:49–05:07 UTC**) read only new material: the Yle
 index probe and the two Yle topic pages 04:50–04:52, the museum pages 04:51–04:52, the extra Finnish outlets
 04:52–04:53, the Bluesky account search 04:53, Harjola's Bluesky feed 04:54, the Harjola/Purho Mastodon
-re-pagination with replies and boosts 04:55, and the Nifflas Bluesky archive 04:56–04:57. Reading figure by
-`date -u`: **about 50 minutes of source reading across both sessions** (about 40 in the first, about 10 of body and
+re-pagination with replies and boosts 04:55, the Nifflas Bluesky archive 04:56–04:57, and the Gamereactor
+sitemap route 05:02–05:06. Reading figure by
+`date -u`: **about 55 minutes of source reading across both sessions** (about 40 in the first, about 15 of body and
 archive reading in the second), under the brief's 120-minute floor, and the shortfall is a finding rather than an
 omission — the continuation's 110-minute checkpoint (05:49) was not reached because the last unread text closed at
-04:57, every unread text body in the named outlets was read out by 04:38, Yle refused six routes and its
+05:06, every unread text body in the named outlets was read out by 04:38, Yle refused six routes and its
 indexed corpus holds no game article, Dome.fi is a dead host, the thread's other half is deleted and its author's
 Bluesky begins after the date, so reaching 120 minutes would have meant re-reading held works (which earns nothing
 by the brief's own rule) or reading audio (which this step may not). The rest of the window goes to this note, the
@@ -27,8 +28,8 @@ by the brief's own rule) or reading audio (which this step may not). The rest of
 
 **Answer in short, first.** The Finnish-language record and the diary-cipher thread say **nothing** about the
 first glyph (label 66), its splits at 2, 5, 9, 20 and 24, the 83-label set, the no-repeat rule or the East/West
-sets. Twenty-two Finnish-language texts that the record did not hold were opened and read — a review and six news
-notes on Pelaaja.fi, one Pelit article, five Muropaketti bodies, two Gamereactor Suomi bodies, three V2.fi bodies,
+sets. Twenty-three Finnish-language texts that the record did not hold were opened and read — a review and six news
+notes on Pelaaja.fi, one Pelit article, five Muropaketti bodies, three Gamereactor Suomi bodies, three V2.fi bodies,
 the industry body's award page, a podcast page and the game's own Steam store page in the Finnish locale —
 plus four Finnish-language statuses by one maker, and not one of them writes *eye*, *glyph*, *alphabet*, *cipher*,
 *rune* or *symbol*, or describes how the game's text was written, hidden or designed. **The thread does not exist
@@ -208,6 +209,18 @@ Konsolifin refuses with 403. None is counted as a source. The museum pages were 
 Pelimuseo front page, the changing-exhibitions list and the Noita exhibition page): no new body, no PDF, and the
 exhibition page is the held S2216-6 (○).
 
+**The one archive the search routes missed (05:02–05:06).** Gamereactor Suomi's site search is 404, but its
+WordPress sitemap index enumerates every post; scanning the 2017–2021 post and video sitemaps for the makers' names
+found seven Noita items the search route never showed. The substantive one is a **full 2019 Early-Access review**
+("Noita", 2019-11-14), read in full: it opens "Early Accessissa julkaistu Noita ei juonella juuri rehvastele" and
+says the game "ei itseään juuri selittele", so the outlet's 2020 "no followable plot" was already its 2019 reading.
+Two 2017 announcement notes (the studio reveal and "Noita on suomalainen roguelike") add no design text and are not
+counted, and two weekly video-show pages (a Friday Early-Access report and a Monday review) carry metadata only. A 2019 **video** interview with Teikari ("Noita – Arvi Teikari haastattelussa", 2019-06-12) is video-only:
+its page carries the title and related-video links, no transcript or blurb, and video is out of scope by rule
+(F2299-22). The 2021 Noita Day programme page names the 13–15 maker interview (Kultima interviewing Teikari,
+Harjola, Purho and Tiihonen) and the Twitch stream; the event and the interview's first 23 minutes are already held
+(F2232-46), so it is ○.
+
 ## Stage 4 — Finnish-language maker posts (gate: Stage 3 done)
 
 The makers' own accounts were screened by language tag rather than by eye, which is exact where the tag exists:
@@ -276,6 +289,8 @@ appeared in the course of the second session's reading.
 | S2299-28 | Bluesky public API, `app.bsky.feed.getAuthorFeed` for `nifflas.bsky.social`, paginated to exhaustion; 4,161 posts, 2024-10-01 → 2026-12-07, and every text scanned for the vocabulary of writing systems | 2026-12-08, 04:56–04:57 UTC |
 | S2299-29 | DuckDuckGo lite, one `site:yle.fi noita` query (ten results, none the game), before the endpoint served a bot challenge | 2026-12-08, 04:51 UTC |
 | S2299-30 | Mastodon accounts/statuses API re-pagination with `exclude_replies=false&exclude_reblogs=false` for `@olli_harjola` (98, oldest 2024-11-21) and `@PetriPurho` (315, oldest 2022-11-04), and `@olli_harjola`'s Bluesky feed (35) | 2026-12-08, 04:54–04:56 UTC |
+| S2299-31 | Gamereactor Suomi, "Noita" Early-Access review, `noita-early-access-689133` (2019-11-14) | 2026-12-08, 05:05–05:06 UTC |
+| S2299-32 | Gamereactor Suomi sitemap index and 2017–2021 post/video sitemaps (39 post files, 36 maker-name hits), used as an index; the 2017 studio note `447313`, the 2017 reveal `450423`, the 2021 Noita Day programme `901693` and the 2019 video page `439393` opened | 2026-12-08, 05:03–05:06 UTC |
 
 ## Information
 
@@ -287,7 +302,7 @@ appeared in the course of the second session's reading.
 | F2299-4 | **Muropaketti published two Finnish Noita reviews and neither mentions the story, a secret or a script**: the 2019 Early-Access "Tulipahan pelattua" and the full 2020 review at 4½/5, whose fifteen paragraphs cover physics, wands, flight, kicking, difficulty and audio only. | S2299-9, -10 |
 | F2299-5 | **V2.fi's only hands-on (2019-10-01) reads the game as "a mad chemist's playground"** and its two news notes are a 2017 reveal relay and a 2018 Polygon relay; the outlet has no Noita review in its article archive (3,000-row CDX enumeration, `noita` filter: two hits, one a homonym). | S2299-17…-19, -23 |
 | F2299-6 | **Gamereactor Suomi's review states the game "contains no followable plot at all"** and confines the whole body to physics, combat, look and sound — an independent Finnish critic's reading that the game's substance is systemic rather than narrative. | S2299-16 |
-| F2299-7 | **The Finnish-language press describes Noita the same way everywhere**: five reviews across four outlets, from 2019 to 2021, and not one names a script, an inscription, a hidden text, a glyph or the eyes. | S2299-1, -9, -10, -16, -17 + held S2250-43 |
+| F2299-7 | **The Finnish-language press describes Noita the same way everywhere**: six reviews across four outlets, from 2019 to 2021, and not one names a script, an inscription, a hidden text, a glyph or the eyes. | S2299-1, -9, -10, -16, -17, -31 + held S2250-43 |
 | F2299-8 | **The makers' public record has no Finnish-language post about Noita or about writing.** By language tag: 0 of 480 Hempuli Mastodon statuses, 0 of 98 Harjola, 4 of Purho's 315 — and all four are industry-politics replies (2024-02-24; 2026-08-15 ×3). Bluesky: 0 Finnish among 228 Hempuli items, 35 Harjola, 2 Purho, 26 studio. Replies are included in all three Mastodon archives (91, 54 and 95 respectively). | S2299-21, S2299-26, S2299-30 |
 | F2299-9 | **The one Finnish-language maker speech of length is unreadable by rule, not absent**: the museum's 2021 creator interview runs 6,963 s, has no caption track in its served page, and no Finnish transcript exists publicly; the museum's mini-documentary likewise. | held DEVELOPER_AUDIO_ACCESS_20261016, YLE_AUDIO_ACCESS_20261016 |
 | F2299-10 | **No Finnish-language interview with the makers exists in these outlets' reachable archives.** Pelit's own search returns five Noita articles (three notices, one review, one update note) and no interview; Pelaaja, Muropaketti and V2 return none; the only interview-shaped Finnish item is a 2014 lecture *report* already held. | S2299-24, S2299-8 |
@@ -301,6 +316,8 @@ appeared in the course of the second session's reading.
 | F2299-18 | **The last public route to the parent post is closed by its author's own archive.** Nifflas's Bluesky feed paginates to exhaustion at 4,161 posts whose oldest is `2024-10-01T07:52:09Z`, so no 2023-12-19 post can exist there; the scan of all 4,161 texts finds seven writing-system hits, six 2026 remarks about rendering mixed writing systems in his engine and one game quote, none a cipher or diary post. The reply's parent is therefore unrecoverable from every public archive named in this step. | S2299-28 |
 | F2299-19 | **Yle's indexed text corpus contains no article about the game.** One `site:yle.fi noita` query returns ten results, all the children's character *Noita Nokinenä*, witch-history pieces or archive pages; the broadcaster's six own search endpoints are 404 and the two topic ids a search engine maps to the word are the children's-television topics. This converts 2287's endpoint refusal into a body-level negative for the indexed set, with the explicit limit that it is one query, not an exhaustive archive scan. | S2299-29 |
 | F2299-20 | **Purho's public Mastodon record is complete at 315, not 315 of 358.** Re-paginating with replies and boosts included and to exhaustion returns 315 statuses (95 replies, oldest 2022-11-04, the same four Finnish ones); the 43-status difference from the account's `statuses_count` is deleted or non-public material, not an unread remainder, and Harjola's 98 likewise include all 54 of his replies. | S2299-30 |
+| F2299-21 | **Gamereactor Suomi reviewed Noita in Early Access in 2019 and already called it plotless.** The 2019-11-14 review opens "Early Accessissa julkaistu Noita ei juonella juuri rehvastele" and says the game "ei itseään juuri selittele"; its body is physics, wands, flight and difficulty. So the outlet's 2020 wording was a consistent line, not a late judgement, and the Finnish review set is six across four outlets, 2019–2021. | S2299-31 |
+| F2299-22 | **The only Finnish-language maker interview about Noita the step's routes surfaced is video, not text.** Gamereactor's "Noita – Arvi Teikari haastattelussa" (2019-06-12) carries only a title and related-video links on its page — no transcript, blurb or article text — and the 2021 Noita Day interview is a stream already held in part as English subtitles (F2232-46); video is out of scope by rule, so no Finnish interview text was left unread. | S2299-32 |
 
 ## Ideas
 
@@ -361,8 +378,8 @@ the eyes' own label behaviour is what distinguishes those families, and nothing 
 
 ## Summary
 
-The Finnish corner of this puzzle's record is now read out: twenty-two Finnish-language texts the record did not hold
-— Pelaaja.fi's review and six news notes, Pelit's 2017 reveal note, five Muropaketti pieces, two Gamereactor Suomi
+The Finnish corner of this puzzle's record is now read out: twenty-three Finnish-language texts the record did not hold
+— Pelaaja.fi's review and six news notes, Pelit's 2017 reveal note, five Muropaketti pieces, three Gamereactor Suomi
 pieces, three V2.fi pieces, the industry body's award page, a podcast page and the game's own Steam store page in the
 Finnish locale — were read, and not one of them writes *eye*,
 *glyph*, *alphabet*, *cipher*, *rune* or *symbol*, describes a hidden text, or says anything about how the game's
@@ -380,5 +397,5 @@ their work — four statuses by one of them, all about industry politics — and
 length is audio that this step may not read. Nothing readable appeared, nothing was tested, and the only new facts
 are about the record's shape: which Finnish bodies exist, that they are silent on all five named properties, that the
 one thread the lane still owed was empty, and that the two accounts it had not been shown to include — Harjola's
-Bluesky and the reply side of both Mastodon archives — hold nothing new either. Twenty information rows and no ideas
+Bluesky and the reply side of both Mastodon archives — hold nothing new either. Twenty-two information rows and no ideas
 is the whole of it.

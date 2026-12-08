@@ -18,7 +18,7 @@ archive's sixty-eight captured posts from that account stop short of December 20
 in October 2024, so every route was tried and named and none can recover it; Yle is likewise closed, since its own
 search endpoints return 404 and its indexed corpus contains only the children's character and witches, not the game.
 What comes next is none of the four rows folded from earlier steps: the Finnish record is read out and contributes no
-idea, and the only new facts are about the record's shape — twenty information rows and no ideas — which are entered
+idea, and the only new facts are about the record's shape — twenty-two information rows and no ideas — which are entered
 as information rather than as tests.
 
 ## Step 2299 fold — the 2294 and 2295 review rows, kept and struck
@@ -48,7 +48,7 @@ recorded.
 **Not folded.** `notes/pending/step2296_IDEAS_ROWS.md` held no rows (deleted). Steps 2297 (lane 3) and 2298 (lane 2)
 have no journal entry yet and are **not** folded here.
 
-**This step's own rows: none.** The Finnish corner and the diary thread produced twenty information rows and zero
+**This step's own rows: none.** The Finnish corner and the diary thread produced twenty-two information rows and zero
 ideas; the four rejected candidates and why each fails the "predicts something about the glyphs" test are recorded in
 `notes/gather/GATHER_2299.md` under "Ideas".
 
