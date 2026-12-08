@@ -629,6 +629,11 @@ makers' earlier games ("daha önce Swapper, Baba is You ve Crayon Physics oyunla
 "had developed Swapper, Baba is You and Crayon Physics separately"), which the closed makers' corner already
 holds.
 
+- **Document-sharing and blog hosts, probed last**: `scribd.com/search?query=noita` answers a 3 KB bot
+  challenge with no document list; `pikselgezgini.com` and `viciojogos.com.br` do not resolve; and
+  `jogatina.com.br`, which answers, is a Brazilian card-and-board-game portal with no Noita content. No
+  Turkish or Brazilian uploaded guide or essay about the game was found. Recorded as routes, not counted.
+
 ### 6f. The hub's forum list, and one false lead closed
 
 The Steam hub's discussion index ([`app/881100/discussions/`](https://steamcommunity.com/app/881100/discussions/))
