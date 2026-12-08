@@ -72,4 +72,18 @@ controls 5/5 at 18:02: docket 40; verdicts 3/25/12; IDEAS id rows 605; pending a
 step clock: 16:17:01-18:04 UTC (close bounded by closing commit 01d112659, 18:03:38), about 107 minutes, eleven sessions
 ledger edits this session: 0; ledger rows 605 before and after; shortlist and docket untouched
 public sources opened: 0 (RESEARCH_STATE closes lane 1 reading until 2026-12-11 03:30 UTC)
+twelfth session (start 18:05:11 UTC, same step, same 2-hour cap; continuation #15)
+continuation arrived after the close commit e5ef6b44 (18:04:26); read-only verification, no repair, no edit to the note or its receipts
+controls 5/5 at 18:06:27: docket 40 data rows; verdicts 3/25/12; IDEAS id rows 605 (604 before the fold, as control c requires);
+  pending absent; I2298-8 1 h, I2298-4 2 h
+4 corrected cells each grep exactly once in notes/IDEAS.md; 4/4 carry the "(cost from its own gather row, step 2320)" marker
+folded I2242-7: 1 delimited row in IDEAS.md, 1x in GATHER_2242.md (new_rows.tsv records 3/3 cells equal), 0 hits before
+orphan split re-derived by grep: 7 live ids carry 1 hit each in pasted blocks (I2237-18 carries 2), I2242-7 folded (1),
+  I2244-17 / F2229-17 / F2288-26 carry 0 (1 struck + 2 facts) = 12
+journal check: I2244-17 struck at journal :37973; I2237-10 struck inside the 2237 list clause, so it has no literal full-id line
+research-map.html rebuilt 18:03 (after the 17:17 ledger edit); node tests/test_research_map.cjs: 0 fail, 0 cancelled
+reading: closed by rule, not skipped — RESEARCH_STATE:99 puts no reading floor on a docket/ledger step, and :57 holds the
+  lane-1 sweep until 2026-12-11 03:30 UTC; 0 public sources were opened in any session
+step clock: 16:17:01-18:06:27 UTC, 109 minutes wall, twelve sessions, about 108 minutes awake; under the 120-minute cap
+ledger edits this session: 0; ledger rows 605 before and after; note, shortlist and docket untouched
 whole step: 0 sources, 0 information items, 0 ideas; no readable text appeared (nothing was run)
