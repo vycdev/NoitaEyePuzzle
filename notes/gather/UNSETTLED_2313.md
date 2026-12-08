@@ -1,7 +1,8 @@
 # What would test the seventeen unsettled items
 
 Lane 3, step 2313. Clock read with `date -u` at 2026-12-08 13:10:52 UTC; stages checkpointed at
-13:24, 13:27 and 13:41 UTC. **Record-only.** Transcribed, classified and costed; ran no research
+13:24 and 13:27 UTC, with this sheet committed at 13:32 UTC (corrected in continuation; the first
+draft named 13:41, which was later than the commit). **Record-only.** Transcribed, classified and costed; ran no research
 code, evaluated no statistic and no formula, recomputed no count, and did no arithmetic at 83, 1,027,
 the window lengths or the panel counts. Read: `results/gather_2307_20261208/unsettled.tsv` and
 `docket.tsv` and `dedupe_map.tsv`, the three syntheses and their receipts, `AUDIT_2306_counts.md`,
