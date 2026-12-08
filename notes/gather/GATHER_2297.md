@@ -119,9 +119,10 @@ same nine base-five header strings and the same canonical order; its own proper-
 inventory in one sentence: after the distinct markers all nine share two values, the trie branches
 E1/W1/E2 (24 shared) and the other six (five), within which E3/E4/W4/E5 share nine and E4/W4/E5 share
 20 — our split set exactly, with the 9 included. The same five numbers reappear as the
-corpus's `BEXIT` branch-depths word `2,5,24,9,20` in canonical trie-path order (fixed in the
-fourteenth-horizon recursive-check report, where the rule itself is negative `0/5`): our named splits
-are exactly the five trie branch depths. The corpus's research log also gives its own calibrated
+corpus's `BEXIT` branch depths (fixed in the fourteenth-horizon recursive-check report, where the rule
+itself is negative `0/5`; the report lists them as `2,24,5,9,20` in trie-path order, and reordering to
+canonical message order gives `2,5,24,9,20` = BEXIT): our named splits are exactly the five trie branch
+depths. The corpus's research log also gives its own calibrated
 version of the first-eye chain our F2291-23 holds: "the first eye of each message is one direction
 clockwise from the second eye of the next message", 8 of 9 circular links in canonical order with
 W4→E5 the sole failure, a perfect eight-link chain from the unique start E5 (E5, E1, W1, E2, W2, E3,
