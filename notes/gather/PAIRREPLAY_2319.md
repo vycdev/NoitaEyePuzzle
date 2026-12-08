@@ -384,3 +384,24 @@ and the planted inputs
 `bodies_p1.csv`, `bodies_p1_short.csv`, `bodies_p1_interior.csv`,
 `receipt_fake_12.json`, `receipt_fake_12b.json`, `receipt_fake_11.json`,
 `removals_d1/d3/d4/d5/d8/d9/d12/d15/d16.json`, `windows_d6/d7/d13/d14/d15.json`.
+
+## Fourth pass: closing verification at HEAD
+
+Before closing, the committed tree was re-checked against its own claims. Re-running
+`run_planted_2319.py` returned exit 0 with all 15 rows PASS and rewrote
+`controls.tsv` and `audit.tsv` byte for byte (SHA-256 prefixes `4eeb3463a795cc81`
+and `4bc5bbeba975f086`); `controls_property_2319.tsv` matches the hash recorded in
+the third pass (`2d53396e2305a985…`). Fresh greps over `pairreplay.py` and every
+planted file returned 0 hits for the forbidden literals (the alphabet size, the
+stream length, the target count, the two planted body lengths and the window
+widths) and 0 hits for any Eye path, body name or derived table. The tree is
+clean and HEAD equals `origin/main`. No Eye file was opened or hashed; no network
+request; no statistic about the puzzle.
+
+The continuation asked for further reading up to 110 minutes past 16:05 UTC. This
+step's own rule is 0 sources and no reading floor, and its deliverable is a program
+plus controls; both are committed and reproduce, and the task states that an early
+close is correct at that point. Every place the step permits has been read (the spec
+and the two receipts, quoted above), so the step closes here rather than opening
+files it forbids. The one command above has not been run and the program remains
+**unproven on real data**.
