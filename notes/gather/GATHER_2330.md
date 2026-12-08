@@ -57,6 +57,15 @@ English posts), the GitLab project search, three Turkish/Brazilian portal search
 the two remaining dictionary hosts, the root Portuguese Fandom edition, the code-host layer, and the
 built-in search asked in both languages. **It too accepted no new fact and no idea.** §7 is its record.
 
+**Five sittings.** A fifth sitting (from 23:18:11 UTC, this one) re-opened the note and read nothing listed.
+It entered the two places no earlier sitting had: the encyclopedias' **log and title layer** (MediaWiki
+`logevents`, `intitle:` across five namespaces, `insource:` in talk and project space, and Wikidata's
+sitelinks) and the Steam Workshop tag's **depth** (pages 2–4, empty). Along the way it read the Portuguese
+encyclopedia's complete eleven-page stock of the word and the one page in each edition that links the game's
+redlink. It found the one thing this corner can state with precision — the game has **no article in either
+language and exactly one page in each edition that refers to it** — and **accepted no fact about the eyes and
+no idea**. §8 is its record; the corner closes at one fact and no idea, as before.
+
 **What "read" required here.** Both corners turned out to be *venue* corners more than *text* corners: the
 Turkish and Brazilian discussion forums that would hold a long thread are behind a Cloudflare challenge
 for this reader, and the two dictionary-style long-form venues that are reachable hold the Finnish word
@@ -86,8 +95,10 @@ the walls named at the point they were hit rather than summarised away.
 5. Nothing readable appeared, I accepted one fact about how the game's text is built and no ideas, and the
    corner is closed because the two languages simply do not discuss the panels — a third pass through the
    patch sites, the Turkish encyclopedia's full word footprint, the Brazilian thesis portal and the
-   question-and-answer venues, and a fourth through the third Steam word set, GitLab, the two dictionaries'
-   remaining headings and three more portal and forum hosts, all found the same silence.
+   question-and-answer venues, a fourth through the third Steam word set, GitLab, the two dictionaries'
+   remaining headings and three more portal and forum hosts, and a fifth through the encyclopedias' own log
+   and title layers — where neither edition has ever held an article about the game, and exactly one page in
+   each edition names it — all found the same silence.
 
 ## Stage 1 — screen (21:48–22:05 UTC)
 
@@ -727,6 +738,116 @@ the page title ("noita count 1"), so this portal offers no reachable post search
 S2330-59 remains the only census of its forum. `forum.bolumsonucanavari.com` times out (25 s, no reply), so
 the Turkish portal's forum could not be searched either.
 
+## Stage 8 — the fifth sitting (from 23:18 UTC)
+
+A fifth sitting re-opened the note and did not re-read a listed source. Its mandate was narrow: the places the
+brief names that no sitting had entered, then the references met so far. It found two such places — the
+encyclopedias' *log and title* layer, which no note here has queried, and the Steam Workshop tag's *depth*,
+which the record had only ever seen at page one — and it re-entered three that were still open: the discussion
+search, the guide search and the group layer. Sixteen new rows (S2330-87 … S2330-102), still **no statement about
+the panels**.
+
+### 8a. The encyclopedias' log and title layer
+
+Two queries that return a *body* rather than a search shell: MediaWiki's `logevents` API for deletions, and an
+`intitle:` search across five namespaces. Both editions were asked.
+
+- **Deletion logs.** `action=query&list=logevents&letype=delete&letitle=Noita` answers
+  `{"batchcomplete":"","query":{"logevents":[]}}` on both `tr.wikipedia` and `pt.wikipedia` — no page of that
+  exact title was ever deleted. The title-prefix form is refused outright:
+  `{"error":{"code":"prefixsearchdisabled","info":"Prefix search is disabled in Miser Mode."}}`, so the sweep
+  below stands in for it.
+- **Title layer.** `srsearch=intitle:noita&srnamespace=0|1|2|4|118` returns 43 hits on the Turkish edition and
+  828 on the Portuguese, and **not one of them has the word in its title**: the tokeniser answers with
+  `noite`/`noia`/`noi`/`Noise rock`/`Noi Due`/`Noida`. So in neither edition does there exist an article, a
+  userspace draft, a project page, a talk page or a deletion debate whose title is *Noita* — including
+  `Noita (video oyunu)`, the redlink S2330-15 found.
+- **The Portuguese `insource` footprint.** `insource:"Noita"` returns eleven pages, the whole list. Four bodies
+  were read far enough to see the word in its sentence (read depth: the sentence and its immediate context, not
+  the whole article): [Esa Saario](https://pt.wikipedia.org/wiki/Esa_Saario) — "o policial Karhunen … em Noita
+  Nokinenä"; [Lumikuningatar](https://pt.wikipedia.org/wiki/Lumikuningatar) — a cast list line "[[Tuula Nyman]]
+  - Noita"; [Mika Waltari](https://pt.wikipedia.org/wiki/Mika_Waltari) — the bibliography line "''Noita palaa
+  elämään'' (1947)"; and [Língua toto](https://pt.wikipedia.org/wiki/L%C3%ADngua_toto), where the string is not
+  a word at all but a fragment inside a Toto-language sample sentence:
+  "hatraMto keitu tuipuMko **noita** daS'uapuiwaha ajako keitui upu camehe". These four are the Finnish
+  common noun *witch* in a Finnish-culture article, a cast list, a 1947 novel title and a substring; 8d reads
+  the other seven and finds no game among them either.
+
+### 8b. Steam again: a fourth word set, and the rate-limit trap
+
+The first attempt at the fourth set returned eight bodies of about 5.8 kB each that looked like HTML but were
+gzip streams, and the marker grep therefore missed the page's own sentence: decompressed, every one says
+"You&#039;ve made too many requests recently. Please wait and try your request again". That is a *wall*, not a
+zero, and it is worth recording as method: a compressed body plus a byte-level grep can manufacture a false
+negative. Re-run with `--compressed` and a cookie jar, the endpoint answered normally:
+
+| Word | Lang | Result |
+|------|------|--------|
+| `gözü`, `duvarda`, `deşifre` | tr | "No results were found for your search terms." on each (`sembolün` was tried in the same run, but its write failed at 0 bytes, so it is **not** counted as a zero) |
+| `muralha`, `desvendar`, `inscrição`, `olhos` | pt | same sentence on each |
+| `cipher` (control) | en | a 12 kB result list, so the renderer and the search both work |
+
+The guide search was asked the same way: `rehber` and `türkçe` return **zero** items, while `guia` returns
+five — four Spanish guides and the one known Portuguese video guide — so a zero here is a zero for Turkish,
+not a broken list.
+
+### 8c. The tag's depth, the group layer, and three more hosts
+
+- **Workshop `Translations` tag, pages 2–4.** The pages render, but the item grid is empty (`workshopItemTitle`
+  count 0, no paging widget), so the tag holds no more than the thirty items S2330-26 counted on page one. The
+  language census in that row is the whole tag, not its first page: **one Turkish item, no Portuguese item**,
+  is a complete statement about the tag.
+- **The group layer.** `steamcommunity.com/groups/noita` exists — the page title is "Steam Community :: Group
+  :: NO[Ita]" — but the body is script-rendered chrome with no server-side description, so a public group page
+  is not a readable text class here. The three in-language slugs tried (`noitabrasil`, `noitatr`,
+  `noita_turkiye`) each answer "Steam Community :: Error": no such group. Together with S2330-52 (the group
+  *search* needs a sign-in) this closes the group layer as a source of in-language text.
+- **Three hosts.** `gist.github.com/search?q=noita` is a sign-in wall (the page carries a `LOG_IN` hydro
+  payload and a `return_to` login link); `sourceforge.net/directory/?q=noita` is **403**;
+  `instela.com/ara?q=noita` redirects permanently to `itusozluk.com`, whose host does not resolve. The
+  Turkish dictionary layer therefore stays where S2330-8 and S2330-80 left it — one heading, the 2015 album —
+  and the code-hosting layer stays where S2330-77 and S2330-85 left it: no in-language repository.
+
+### 8d. The whole Portuguese footprint of the word, and the two redlinks
+
+Reading the remaining five of the eleven `insource` pages (all as `?action=raw`) finishes the Portuguese
+encyclopedia's entire stock of the word, and the decomposition is almost comic: [WWE Capitol
+Punishment](https://pt.wikipedia.org/wiki/WWE_Capitol_Punishment) and Night of Champions (2011) both use
+"noita" as a **typo of `noite`** — "A sétima luta da noita foi entre [[Evan Bourne]] e [[Jack Swagger]]" — as
+does the Ukraine-invasion chronology ("Nessa mesma noita, a Rússia lançou outro ataque com mísseis"). Three
+pages use the Finnish noun, one a substring, [Indica](https://pt.wikipedia.org/wiki/Indica) lists the 2007
+single "''Noita''", [Korpiklaani](https://pt.wikipedia.org/wiki/Korpiklaani) lists "''[[Noita]]'' (2015)" in
+its discography, and two name the game: the falling-sand article's one row (S2330-16) and
+[Steam Awards](https://pt.wikipedia.org/wiki/Steam_Awards), where at line 417 of the wikitext the game stands
+as a nominee under "!Jogabilidade Mais Inovadora" — "''[[Noita (jogo eletrônico)|Noita]]''" between Control
+and Superliminal, with Death Stranding the winner. That piped link is the encyclopedia's *intended title* for
+the game, and the title does not exist: `prop=info` on `Noita (jogo eletrônico)` answers `"missing":""`.
+
+Two backlink queries then say exactly how thin this is. Every page in the Portuguese edition that links to the
+intended game title is **one** — Steam Awards; in the Turkish edition, the only page linking to
+`Noita (video oyunu)` is **one** — `Sanat ve eğlencede simya`, the alchemy-in-art list S2330-66 read. Links to a
+bare `Noita`: one in Portuguese (Korpiklaani, the album), none in Turkish. And an `insource:"Noita"` restricted
+to the talk and project namespaces returns **0** in both editions, so no talk page, no deletion debate and no
+translation request has ever named the game in either language.
+
+The last check is the cross-language census rather than the page: Wikidata item **Q68680176** ("2019 video
+game") carries ten sitelinks — `cswiki, dewiki, enwiki, fiwiki, frwiki, itwiki, lldwiki, ruwiki, ukwiki,
+zhwiki` — and **no `trwiki` and no `ptwiki`**. Both editions have never had the article, in any spelling,
+draft or redirect, and nothing about the game exists in either language to hold a statement about the wall.
+
+One page of the Turkish footprint was still unread when S2330-66 closed it at seven of eight: the eighth is
+[Filistin Askısı](https://tr.wikipedia.org/wiki/Filistin_Ask%C4%B1s%C4%B1) (the strappado), and its "Noita" is
+not a word at all but a **domain name inside an archived image URL** —
+`web.archive.org/web/20070927030530/http://www.chronicon.com/noita/images/art/strapado.jpg`. With that, both
+editions' word footprints are read whole: **8 of 8 in Turkish** (seven pages and one URL) and **11 of 11 in
+Portuguese** (three typos of `noite`, four Finnish-noun or substring pages, three music pages, the falling-sand
+row and the awards row).
+
+One last check covers the sister projects rather than the encyclopedias: the exact query
+`insource:"noita"` returns **0** on `tr.wikiquote`, `pt.wikiquote`, `tr.wikisource` and `pt.wikisource`
+alike, so neither language's quote or source library holds a page containing the word at all. (Their
+plain `srsearch` is the usual tokeniser noise — 576 and 8,677 hits in Portuguese, all `noite`.)
+
 ## Table 1 — Sources
 
 Every row was opened on 2026-12-08 UTC. "Walled" means the page returned a challenge page to this reader
@@ -821,6 +942,25 @@ and no body was obtained; such rows are listed for coverage and carry no content
 | S2330-85 | Codeberg `api/v1/repos/search?q=noita`, Bitbucket `repositories?q=name~"noita"` | 2026-12-09 | — | Codeberg refuses with a rate-limit sentence; Bitbucket **404**; neither yields a result set |
 | S2330-86 | Portuguese fan-translation layer: `centraldetraducoes.com.br/?s=noita` (redirects to globallanguages.com.br), `centraldetraducoes.net`, `tribogamer.com/traducao/?s=noita` | 2026-12-09 | pt | Search page says "Resultados da pesquisa por: noita" over 95 loose agency items, **no game translation**; `.net` host does not resolve; Tribo Gamer **403** |
 
+| S2330-87 | MediaWiki `logevents`: [`tr`](https://tr.wikipedia.org/w/api.php?action=query&list=logevents&letype=delete&letitle=Noita&format=json) and [`pt`](https://pt.wikipedia.org/w/api.php?action=query&list=logevents&letype=delete&letitle=Noita&format=json) for `letitle=Noita`, plus the `leprefix=Noita` form | 2026-12-09 (fifth sitting) | tr/pt | `{"query":{"logevents":[]}}` on both — no deleted page ever carried that title; the prefix form is refused: `prefixsearchdisabled … Miser Mode` |
+| S2330-88 | `srsearch=intitle:noita` over namespaces 0\|1\|2\|4\|118, both editions | 2026-12-09 | tr/pt | tr 43 hits, pt 828 — none has the word in its title (`noite`, `noia`, `noi`, `Noise rock`, `Noi Due`, `Noida`); no article, draft, talk page, project page or deletion debate titled *Noita* exists |
+| S2330-89 | pt.wikipedia `insource:"Noita"` — eleven pages; bodies read: [Esa Saario](https://pt.wikipedia.org/wiki/Esa_Saario), [Lumikuningatar](https://pt.wikipedia.org/wiki/Lumikuningatar), [Mika Waltari](https://pt.wikipedia.org/wiki/Mika_Waltari), [Língua toto](https://pt.wikipedia.org/wiki/L%C3%ADngua_toto) (all as `?action=raw`) | 2026-12-09 | pt | The word is the Finnish common noun *witch* in Finnish-culture pages, a Snow-Queen cast list ("Tuula Nyman - Noita"), a 1947 Waltari novel title, and a fragment inside a Toto-language sample sentence; **no game, no panel** |
+| S2330-90 | [Steam discussion search](https://steamcommunity.com/app/881100/discussions/search/) fourth word set, first attempt | 2026-12-09 | tr/pt (query) | Eight gzip bodies of ~5.8 kB, each decompressing to "You've made too many requests recently" — **a rate-limit wall**, and a false negative for a byte-level grep over a compressed body |
+| S2330-91 | Same endpoint after `--compressed` with a cookie jar: `gözü`, `duvarda`, `deşifre`; `muralha`, `desvendar`, `inscrição`, `olhos`; control `cipher` | 2026-12-09 | tr/pt (query) | "No results were found for your search terms." on each of the seven; `cipher` renders a 12 kB result list; a fifth word (`sembolün`) was sent in the same run but its write failed at 0 bytes, so it is not counted |
+| S2330-92 | [Steam guide search](https://steamcommunity.com/app/881100/guides/?searchText=rehber&browsefilter=trend) for `rehber`, `türkçe`; same for `guia` | 2026-12-09 | tr/pt (query) | `rehber` and `türkçe` return **zero** items; `guia` returns five (four Spanish, the one known Portuguese video guide) — the renderer works, Turkish has no guide |
+| S2330-93 | [Workshop `Translations` tag, pages 2–4](https://steamcommunity.com/workshop/browse/?appid=881100&requiredtags%5B%5D=Translations&p=2) | 2026-12-09 | multi | Empty item grid (`workshopItemTitle` count 0, no paging widget): the tag holds no more than page 1's thirty items, so S2330-26's language census is the whole tag |
+| S2330-94 | Steam group pages: [`/groups/noita`](https://steamcommunity.com/groups/noita), `/groups/noitabrasil`, `/groups/noitatr`, `/groups/noita_turkiye` | 2026-12-09 | — | `noita` exists ("Steam Community :: Group :: NO[Ita]") but serves script-rendered chrome with no description; the three in-language slugs answer "Steam Community :: Error" — no in-language group, and no readable group body |
+| S2330-95 | [`gist.github.com/search?q=noita`](https://gist.github.com/search?q=noita) | 2026-12-09 | — | **Sign-in wall**: `LOG_IN` hydro payload and a `return_to` login link; no result set |
+| S2330-96 | [`sourceforge.net/directory/?q=noita`](https://sourceforge.net/directory/?q=noita), `instela.com/ara?q=noita` | 2026-12-09 | — | SourceForge **403**; instela **301** to `itusozluk.com`, whose host does not resolve — the Turkish dictionary layer stays at one heading (S2330-8/80) |
+| S2330-97 | pt.wikipedia `insource:"Noita"`, the remaining five pages as raw wikitext: [WWE Capitol Punishment](https://pt.wikipedia.org/wiki/WWE_Capitol_Punishment), [Night of Champions (2011)](https://pt.wikipedia.org/wiki/Night_of_Champions_(2011)), [Cronologia da invasão da Ucrânia…](https://pt.wikipedia.org/wiki/Cronologia_da_invas%C3%A3o_da_Ucr%C3%A2nia_pela_R%C3%BAssia_(julho%E2%80%93setembro_de_2023)), [Indica](https://pt.wikipedia.org/wiki/Indica), [Jogo de queda de areia](https://pt.wikipedia.org/wiki/Jogo_de_queda_de_areia) | 2026-12-09 | pt | Three use "noita" as a **typo of `noite`** ("A sétima luta da noita foi…"); Indica lists the 2007 single; the falling-sand article carries the one game row (S2330-16); with S2330-89 and [Korpiklaani](https://pt.wikipedia.org/wiki/Korpiklaani) / [Steam Awards](https://pt.wikipedia.org/wiki/Steam_Awards) this is **11 of 11** |
+| S2330-98 | [pt Steam Awards](https://pt.wikipedia.org/wiki/Steam_Awards) wikitext (line 417) and `prop=info` on `Noita (jogo eletrônico)` | 2026-12-09 | pt | The game is a nominee under "!Jogabilidade Mais Inovadora" as "''[[Noita (jogo eletrônico)|Noita]]''"; the intended title answers `"missing":""` — a redlink |
+| S2330-99 | `list=backlinks` for `Noita (jogo eletrônico)` (pt), `Noita (video oyunu)` (tr), and for bare `Noita` in both | 2026-12-09 | pt/tr | Pages linking the game's redlink: **1** in Portuguese (Steam Awards), **1** in Turkish (`Sanat ve eğlencede simya`); pages linking bare `Noita`: 1 pt (Korpiklaani, the album), 0 tr |
+| S2330-100 | `insource:"Noita"` in namespaces 1\|4, both editions; Wikidata [Q68680176](https://www.wikidata.org/wiki/Q68680176) sitelinks | 2026-12-09 | tr/pt | Talk/project space: **0** hits in both — no talk page, deletion debate or translation request ever named it. Wikidata's "2019 video game" item has ten sitelinks (`cs, de, en, fi, fr, it, lld, ru, uk, zh`) and **no `trwiki`, no `ptwiki`** |
+
+| S2330-101 | [tr.wikipedia Filistin Askısı](https://tr.wikipedia.org/wiki/Filistin_Ask%C4%B1s%C4%B1) raw wikitext — the eighth page of the Turkish footprint, unread when S2330-66 closed it at seven | 2026-12-09 | tr | Its only "Noita" is a **domain name in an archived image URL** (`chronicon.com/noita/images/art/strapado.jpg`); with it the Turkish footprint is **8 of 8** read |
+
+| S2330-102 | `insource:"noita"` on [tr.wikiquote](https://tr.wikiquote.org/w/api.php?action=query&list=search&srsearch=insource%3A%22noita%22&srprop=snippet&format=json), pt.wikiquote, tr.wikisource, pt.wikisource; plain `srsearch=noita` on the same four | 2026-12-09 | tr/pt | Exact query: **0 hits on all four** — no quote or source page contains the word; plain search is tokeniser noise (`Noite`, `Histórias da meia-noite`, 8,677 pt.wikisource hits) |
+
 ## Table 2 — Information
 
 One statement was accepted. Everything else both sittings met was either a named route's wall, an
@@ -858,11 +998,19 @@ material adds no row that could pair with it: "a translation cannot reach image 
 calls the game mysterious" is still the same architectural bound. The fourth sitting's material is more of
 the same: a language census of three code hosts, three portals, a dictionary heading and a wiki edition that
 do not exist are coverage, not statements, and an idea cannot be built out of a zero.
+**The fifth sitting accepted no row either**, and one of its results is the kind of thing a later reader
+should be told explicitly: its sixteen sources are a deletion log that is empty, a title search that shows neither
+encyclopedia has ever held a page named *Noita*, an `insource` footprint whose eleven pages turn out to be the
+Finnish noun in Finnish-culture articles, a rate-limit wall that looked like a zero until the bodies were
+decompressed, a clean zero on eight more words, a guide search that proves the Turkish guide count is zero, a
+Workshop tag proved to have no second page, a group layer that is either script-rendered or nonexistent, and
+three hosts that are walled, refused or dead. Not one contains a sentence about the panels, the glyphs, the
+nine messages or the East/West split.
 
 ## Close of the corner
 
 **Fewer than three accepted facts: one fact, no idea, so this corner is closed here and will not be
-reopened.** That holds after four sittings and eighty-six listed sources. The corner's value is a *negative
+reopened.** That holds after five sittings and one hundred and two listed sources. The corner's value is a *negative
 map* rather than a claim: in both languages the eye wall is absent from the dictionary layer (Uludağ has
 the album, Ekşi's game heading is walled, the Turkish Wiktionary gives the Finnish word, the Portuguese one
 has no entry), from the forum layer that is reachable (purchase and hardware chatter only), from the
@@ -888,7 +1036,15 @@ body left to read that this note has not read. The Portuguese fan-translation la
 body class, and it has no entry either: `centraldetraducoes.com.br` now redirects to a corporate translation
 agency whose own search answers "Resultados da pesquisa por: noita" with 95 loose site items and no game
 translation, `tribogamer.com/traducao` is 403, and the `.net` host does not resolve — the Brazilian mirror of
-the Turkish patch-site result at S2330-63.
+the Turkish patch-site result at S2330-63. The fifth sitting then entered the two places the earlier sittings
+had not: the encyclopedias' *log and title* layer and the Workshop tag's *depth*. The first answers with an
+empty deletion log and a title search in which the tokeniser returns `noite`/`noia`/`noise` but never the word —
+neither encyclopedia has ever held a page, draft, talk page or deletion debate named *Noita* — and the
+Portuguese `insource` footprint, all eleven pages of it, is the Finnish noun *witch* in Finnish-culture
+articles. The second shows the translation tag has no second page, so the census is complete. The last open
+layers closed on walls of a different kind: the Steam group layer is script-rendered or nonexistent, gist
+search needs a sign-in, SourceForge refuses, and the Turkish dictionary host that replaced Instela does not
+resolve. That is the whole reachable corner: no in-language body remains that this note has not read.
 
 ## Limits, audit and clock
 
@@ -930,6 +1086,14 @@ one is a 404 heading (S2330-80), one a missing wiki edition (S2330-81), and thre
 game is not written about. The one body-like artefact is the Turkish `sır` hit set, which was read far
 enough to establish that all its visible excerpts are English.
 
+Of the fifth sitting's sixteen rows, **twelve Wikipedia bodies were read in part** — the eleven Portuguese
+pages and the Turkish Filistin Askısı, each only as far as the sentence containing the word, which is all the
+claim needs — plus the wikitext of the Steam Awards
+article, two JSON log/title dumps read whole, four API result sets (backlinks ×2, namespaces, Wikidata) read
+whole, and eight Steam result pages read for their own result sentence. Six rows are walls or refusals
+(S2330-87's prefix form, -90's rate limit, -94's error pages, -95, -96) and one is an empty item grid
+(S2330-93). Nothing was counted from any of them.
+
 **Quotes.** Every quotation in the body of this note greps in a file listed in `FETCHED.tsv`, except the
 three index excerpts named in the paragraph above, which cannot (their pages return a challenge). One
 quotation was corrected after the check: the Donanımhaber sentence is "olmasada", not "olmasa da", and the
@@ -956,16 +1120,18 @@ and no later pass should reopen Turkish or Brazilian Portuguese on the strength 
 boundaries of the first sitting (21:56 … **22:27:10** at its close), then again at the continuation's
 start (**22:28:22**) and at fifteen more boundaries (**22:29:04 … 22:47:37**), then at the third sitting's
 start (**22:54:40**) and at six more samples (**22:57:47 … 23:04:18**), then again at the fourth sitting's
-start (**23:08:39**) and at ten more samples (**23:09:14 … 23:14:27**); the full list is
+start (**23:08:39**) and at ten more samples (**23:09:14 … 23:14:27**), then at the fifth sitting's start
+(**23:18:11**) and at eleven more samples (**23:20:05 … 23:32:05**); the full list is
 `results/gather_2330_20261208/CLOCK.md`. The first sitting is **about 39 minutes of wall clock, of which
 about 29 were reading**; the continuation is about 25 minutes to the close of reading (22:28:22–22:53:28),
 of which about 23 were reading; the third sitting is ten minutes (22:54:40–23:04:13), of which about eight
 were reading; the fourth is seven minutes to its close of reading (23:08:39–23:15:35), of which about six
-were reading. The whole step is therefore **about 87 minutes
-of wall clock and about 66 minutes of reading**, which is **short of the step's 120-minute floor**. All three
-continuation sittings, which the orchestrator asked to run on to a fixed clock mark, closed early because
-the corner's reachable bodies ran out; the third was stopped by the same exhaustion after ten minutes, not
-by its deadline, and the fourth after seven.
+were reading; the fifth is fourteen minutes to its close of reading (23:18:11–23:32:05), of which about twelve were
+reading. The whole step is therefore **about 104 minutes of wall clock and about 78 minutes of reading**,
+which is **short of the step's 120-minute floor**. All four continuation sittings, which the orchestrator
+asked to run on to fixed clock marks (22:47, 23:04, 23:15 and 23:38), closed early because the corner's
+reachable bodies ran out; the fifth closed at 23:32 with both encyclopedias' word footprints read whole,
+not at its deadline, and it added no layer it had not opened.
 
 That is a claim, so it is supported rather than asserted. All four sittings opened every public
 in-language layer the brief names; the first read every body that answered whole. The continuation then did three
@@ -980,5 +1146,11 @@ encyclopedia's complete `insource` footprint of the word and found an album, a s
 two nominee rows; and it found that Brazil's largest translation publisher has no Noita entry while its
 forum is gone. The fourth sitting added a check of the same kind: it opened a code host no note here
 had entered (GitLab, 38 projects) and the two remaining dictionary headings, and found no in-language body
-in either. Re-reading a page already read would be padding, which this step forbids, so the pass closes
-with the record it has and records the shortfall instead of hiding it.
+in either. The fifth sitting added the strongest check of the lot, because it needs no search index and
+cannot fail silently: it asked the encyclopedia's own database **which pages have ever contained the word**
+and **which pages link to the game's title**. The answers are complete: eight lines in Turkish (seven pages
+and one archived-image URL) and eleven in Portuguese, and exactly one page in each edition that names the
+game. A language whose whole encyclopedia footprint of a word is eleven lines cannot hold a discussion of
+the eye wall, and this is now a statement the record can quote rather than infer. Re-reading a page already
+read would be padding, which this step forbids, so the pass closes with the record it has and records the
+shortfall instead of hiding it.

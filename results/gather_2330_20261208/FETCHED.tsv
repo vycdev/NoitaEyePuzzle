@@ -169,3 +169,38 @@ S2330-85	https://codeberg.org/api/v1/repos/search?q=noita&limit=50	2026-12-09	21
 S2330-85	https://api.bitbucket.org/2.0/repositories?q=name~%22noita%22&pagelen=50	2026-12-09	243	a445961203fb6a29	HTTP 404
 S2330-86	https://www.centraldetraducoes.com.br/?s=noita	2026-12-09	174056	92ebc3e582e2b607	agency search page, 95 loose items, no game entry
 S2330-86	https://www.tribogamer.com/traducao/?s=noita	2026-12-09	5974	989c48a3669cc1fe	HTTP 403
+S2330-87	https://tr.wikipedia.org/w/api.php?action=query&list=logevents&letype=delete&letitle=Noita&format=json	2026-12-09	45	c2e572d4c7ad46a8	JSON whole: logevents []
+S2330-87	https://pt.wikipedia.org/w/api.php?action=query&list=logevents&letype=delete&letitle=Noita&format=json	2026-12-09	45	c2e572d4c7ad46a8	JSON whole: logevents []
+S2330-87	https://tr.wikipedia.org/w/api.php?action=query&list=logevents&letype=delete&leprefix=Noita&lelimit=50&format=json	2026-12-09	408	ce0fb714a6e15346	error page: prefixsearchdisabled
+S2330-88	https://tr.wikipedia.org/w/api.php?action=query&list=search&srsearch=intitle%3Anoita&srnamespace=0|1|2|4|118&srlimit=50&format=json	2026-12-09	18061	4e659b42a3b66c74	JSON whole: 43 hits, none titled Noita
+S2330-88	https://pt.wikipedia.org/w/api.php?action=query&list=search&srsearch=intitle%3Anoita&srnamespace=0|1|2|4|118&srlimit=50&format=json	2026-12-09	18640	6dbf9f3cb8e01c07	JSON whole: 828 hits, none titled Noita
+S2330-89	https://pt.wikipedia.org/w/index.php?title=Esa_Saario&action=raw	2026-12-09	4443	d69dfb9a7c45076c	Noita sentence in context
+S2330-89	https://pt.wikipedia.org/w/index.php?title=Lumikuningatar&action=raw	2026-12-09	2248	d3aff7998c9e6348	cast-list line only
+S2330-89	https://pt.wikipedia.org/w/index.php?title=Mika_Waltari&action=raw	2026-12-09	18320	3577b84c3fe9fb5e	bibliography line only
+S2330-89	https://pt.wikipedia.org/w/index.php?title=L%C3%ADngua_toto&action=raw	2026-12-09	12603	e8f1e9b06b2387ba	sample-sentence substring only
+S2330-90	https://steamcommunity.com/app/881100/discussions/search/?q=g%C3%B6z%C3%BC	2026-12-09	26612	bf6dd957cf3eee35	gzip decompressed: rate-limit sentence
+S2330-91	https://steamcommunity.com/app/881100/discussions/search/?q=olhos	2026-12-09	30393	42cb3a4bd7f7eba0	No results sentence
+S2330-92	https://steamcommunity.com/app/881100/guides/?searchText=guia&browsefilter=trend	2026-12-09	70797	4363f2a0590b477a	item titles counted: 5
+S2330-93	https://steamcommunity.com/workshop/browse/?appid=881100&requiredtags%5B%5D=Translations&p=2	2026-12-09	486330	0d64b69c3ac10157	empty item grid
+S2330-94	https://steamcommunity.com/groups/noita	2026-12-09	50986	4f16690b6a61c700	title NO[Ita], no description
+S2330-94	https://steamcommunity.com/groups/noitabrasil	2026-12-09	25816	312e78a198672ca9	Steam Community :: Error
+S2330-95	https://gist.github.com/search?q=noita	2026-12-09	164137	37eb403162573e15	sign-in wall
+S2330-96	https://sourceforge.net/directory/?q=noita	2026-12-09	5428	8b72ebe1b090148f	HTTP 403 body
+S2330-97	https://pt.wikipedia.org/w/index.php?title=WWE_Capitol_Punishment&action=raw	2026-12-09	17344	5e0cb84fe383d715	noita=noite typo sentence
+S2330-97	https://pt.wikipedia.org/w/index.php?title=Night_of_Champions_(2011)&action=raw	2026-12-09	13132	f334d5017c11eb82	noita=noite typo sentence
+S2330-97	https://pt.wikipedia.org/w/index.php?title=Indica&action=raw	2026-12-09	2931	b55c7aefd3655bb9	album/single line only
+S2330-97	https://pt.wikipedia.org/w/index.php?title=Cronologia_da_invas%C3%A3o_da_Ucr%C3%A2nia_pela_R%C3%BAssia_(julho%E2%80%93setembro_de_2023)&action=raw	2026-12-09	359673	874364753f1d1091	noita=noite typo sentence
+S2330-97	https://pt.wikipedia.org/w/index.php?title=Jogo_de_queda_de_areia&action=raw	2026-12-09	5498	b38a62d45e98a3c5	the one game row (known from S2330-16)
+S2330-98	https://pt.wikipedia.org/w/index.php?title=Steam_Awards&action=raw	2026-12-09	36421	ac2e12f83c62e453	nominee line 417 in context
+S2330-98	https://pt.wikipedia.org/w/api.php?action=query&titles=Noita%20(jogo%20eletr%C3%B4nico)&prop=info&format=json	2026-12-09	204	a899b744a1ed4703	JSON: missing ""
+S2330-99	https://pt.wikipedia.org/w/api.php?action=query&list=backlinks&bltitle=Noita%20(jogo%20eletr%C3%B4nico)&bllimit=100&format=json	2026-12-09	93	dc3f9b8606089329	JSON whole: 1 backlink
+S2330-99	https://tr.wikipedia.org/w/api.php?action=query&list=backlinks&bltitle=Noita%20(video%20oyunu)&bllimit=100&format=json	2026-12-09	110	5048fbb72aff5869	JSON whole: 1 backlink
+S2330-99	https://pt.wikipedia.org/w/api.php?action=query&list=backlinks&bltitle=Noita&bllimit=200&format=json	2026-12-09	91	706b72ba26a92821	JSON whole: 1 (Korpiklaani)
+S2330-99	https://tr.wikipedia.org/w/api.php?action=query&list=backlinks&bltitle=Noita&bllimit=200&format=json	2026-12-09	45	c038a7c7c0a87fe3	JSON whole: 0
+S2330-100	https://pt.wikipedia.org/w/api.php?action=query&list=search&srsearch=insource%3A%22Noita%22&srnamespace=1|4&srlimit=50&format=json	2026-12-09	71	688d401ed6447a04	JSON whole: 0
+S2330-100	https://tr.wikipedia.org/w/api.php?action=query&list=search&srsearch=insource%3A%22Noita%22&srnamespace=1|4&srlimit=50&format=json	2026-12-09	71	688d401ed6447a04	JSON whole: 0
+S2330-100	https://www.wikidata.org/wiki/Special:EntityData/Q68680176.json	2026-12-09	91037	f49e06de37ea49b9	sitelinks read whole: 10, no tr/pt
+S2330-100	https://pt.wikipedia.org/w/api.php?action=query&titles=Noita&prop=info&format=json	2026-12-09	181	3508d9c816a6ddbb	JSON: missing
+S2330-101	https://tr.wikipedia.org/w/index.php?title=Filistin_Ask%C4%B1s%C4%B1&action=raw	2026-12-09	9515	aa3369b509d045c5	one archived-image URL only
+S2330-102	https://tr.wikiquote.org/w/api.php?action=query&list=search&srsearch=insource%3A%22noita%22&srprop=snippet&format=json	2026-12-09	71	688d401ed6447a04	JSON whole: 0 hits
+S2330-102	https://pt.wikisource.org/w/api.php?action=query&list=search&srsearch=noita&srlimit=10&format=json	2026-12-09	3985	b1eeb3648634457c	JSON whole: fuzzy 8,677, all noite

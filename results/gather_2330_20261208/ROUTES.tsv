@@ -93,3 +93,9 @@ https://codeberg.org/api/v1/repos/search?q=noita	2026-12-09	curl	HTTP 429 with a
 https://api.bitbucket.org/2.0/repositories?q=name~"noita"	2026-12-09	curl	HTTP 404 (query endpoint refuses anonymous use)	S2330-85
 https://centraldetraducoes.net/?s=noita	2026-12-09	curl	DNS failure	—
 https://www.tribogamer.com/traducao/?s=noita	2026-12-09	curl	HTTP 403	S2330-86
+https://steamcommunity.com/app/881100/discussions/search/?q=... (8 words)	2026-12-09	curl without --compressed	gzip bodies (~5.8 kB) decompress to "You've made too many requests recently"; lookalike zero until decompressed	S2330-90
+https://gist.github.com/search?q=noita	2026-12-09	curl (Chrome UA)	HTTP 200 sign-in shell: LOG_IN hydro payload and return_to login link; no result set	S2330-95
+https://sourceforge.net/directory/?q=noita	2026-12-09	curl	HTTP 403	S2330-96
+https://www.instela.com/ara?q=noita	2026-12-09	curl -L	HTTP 301 to itusozluk.com; DNS does not resolve (curl: could not resolve host)	S2330-96
+https://tr.wikipedia.org/w/api.php?...leprefix=Noita	2026-12-09	curl	JSON error prefixsearchdisabled (Miser Mode); exact-title log queried instead	S2330-87
+https://steamcommunity.com/groups/noitabrasil (and noitatr, noita_turkiye)	2026-12-09	curl	HTTP 200 "Steam Community :: Error" — no such group	S2330-94

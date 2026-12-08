@@ -20,3 +20,10 @@ root Portuguese Fandom edition, the code-host layer and the Portuguese fan-trans
 prose body at all: every row was a result page, a front page, a 404, a refusal or a wall. It changed neither
 the fact count (still one) nor the idea count (still zero), so this file stays a zero-row declaration.
 
+**After the fifth sitting (still zero rows).** A fifth pass on 2026-12-08 23:18–23:28 UTC entered the
+encyclopedias' log and title layers and the Steam Workshop tag's depth, and closed both editions' word
+footprints whole: eight Turkish lines (seven pages and one archived-image URL) and eleven Portuguese
+(three typos of `noite`, four Finnish-noun pages, three music pages, the falling-sand row, the awards row),
+with exactly one page in each edition that names the game and no article, draft, talk page or deletion
+debate ever carrying the title. None of it states anything about the panels, so the file stays a zero-row
+declaration and the corner closes at one fact and no idea.

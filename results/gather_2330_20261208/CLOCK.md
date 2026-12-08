@@ -98,3 +98,25 @@ of which about eight were reading and two receipts.
 Each row above is a separate `date -u` call. The fourth sitting's reading interval is 23:08:39–23:15:35,
 about seven minutes of wall clock, of which about six were reading and one the receipts. No prose body was
 found in it: the layers it entered hold result pages, front pages, 404s and walls.
+
+## Fifth sitting (2026-12-08 23:18–23:38 UTC target)
+
+| UTC | Stage |
+|-----|-------|
+| 23:18:11 | fifth sitting start; note and receipts re-read, no listed source re-read |
+| 23:20:05 | Steam fourth word set, first attempt (rate-limit bodies) |
+| 23:21:33 | Steam retry with `--compressed` and cookie jar |
+| 23:22:31 | Workshop tag pages 2–4, group layer |
+| 23:23:27 | gist, SourceForge, instela |
+| 23:24:43 | Wikipedia logs and `intitle` layer |
+| 23:26:31 | Portuguese `insource` bodies, awards row |
+| 23:26:51 | backlinks and namespace queries |
+| 23:27:32 | Wikidata sitelinks |
+| 23:28:23 | close of reading (Filistin Askısı, the eighth Turkish page) |
+| 23:31:31 | sister projects (Wikiquote/Wikisource, both languages): exact query 0 on all four |
+| 23:32:05 | close of reading, final |
+
+Each row is a separate `date -u` call. The fifth sitting's reading interval is 23:18:11–23:32:05, about fourteen
+minutes of wall clock, of which about twelve were reading. The step's total is therefore about 104 minutes of
+wall clock and about 78 minutes of reading: still short of the 120-minute floor, with the corner's reachable
+bodies exhausted (both encyclopedias' word footprints now read whole: 8/8 Turkish, 11/11 Portuguese).

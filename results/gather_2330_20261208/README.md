@@ -98,3 +98,24 @@ two more forum hosts and the Portuguese fan-translation layer, and every one ret
 page, a 404, a refusal or a wall. One method note belongs to later lanes: Steam's discussion search folds
 accents, so the Turkish `sır` returns 34 English posts matching *sir* — a non-zero hit count in that
 endpoint does not mean in-language content.
+
+## Fifth sitting (2026-12-08, 23:18:11–23:28:23 UTC)
+
+Fifteen further rows (S2330-87 … S2330-101) were appended to `FETCHED.tsv` and six to `ROUTES.tsv`. The
+sitting entered two places no earlier one had: the encyclopedias' **log and title layer** and the Steam
+Workshop tag's **depth**. It reads Portuguese and Turkish Wikipedia far enough to finish both word
+footprints whole (8/8 Turkish, 11/11 Portuguese) and adds four method notes for later lanes:
+
+14. **Ask the encyclopedia's database, not a search index.** `logevents`, `intitle:` across namespaces,
+    `list=backlinks` and `insource:` in talk/project space are exact and quotable: here, no page titled
+    *Noita* was ever deleted, no page in either edition has the word in its title, and exactly one page per
+    edition links the game's redlink (`Steam Awards`; `Sanat ve eğlencede simya`). `leprefix` is refused
+    ("prefixsearchdisabled … Miser Mode"), so `intitle:` stands in for it.
+15. **A gzip body plus a byte-level grep manufactures a false negative.** Eight Steam search pages looked
+    like 5.8 kB HTML zeros; decompressed, each said "You've made too many requests recently". Always pass
+    `--compressed` (and a cookie jar) before reading a zero as a zero.
+16. **A tag page's depth is testable in one fetch.** The Workshop `Translations` tag's pages 2–4 render with
+    an empty item grid, so page 1's thirty items are the whole tag; a "first page only" census is complete.
+17. **Steam group pages are not a text class.** `/groups/noita` returns chrome plus a script-rendered body,
+    and guessed in-language slugs answer "Steam Community :: Error"; with the sign-in-walled group *search*,
+    the group layer holds no in-language text.
