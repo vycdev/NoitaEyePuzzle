@@ -929,3 +929,104 @@ cell, shortlist line or lane-2/lane-3 note is modified. `notes/pending/` remains
   five pairs are corrections or errors, which is the 2312 gate's own classification.
 - This session still opens no public source: the network and sweep rules above are the reason, and the
   85-minute total is wall clock across seven sessions, not continuous work.
+
+## Eighth session of the same step (same 2-hour limit)
+
+**Clock.** Started `date -u` **17:43 UTC**; the step's first seven sessions ran 16:17:01–17:42 UTC
+(about 80 minutes). This session is a continuation of that same step, not a new one, and stops at the
+110-minute reading mark (**18:06 UTC**) with the close-out.
+
+**What was read, and what was not.** First the step's own record: this note, `git log -3`, all seven
+receipt sets, the folded row in place, and the shortlist block that the step edited. Then lane 1's
+not-yet-visited list in `~/eyeloop/RESEARCH_STATE.md`, which is the place the brief names second. That
+file closes the question of public reading for this step by rule, and the two lines are worth quoting
+rather than paraphrasing:
+
+- `:57` — "Every territory is read out and no outside corner remains on a named property; all three
+  syntheses are written (2303 windows/sets, 2304 rule/labels, 2305 head/splits). Delta sweeps: lane 1
+  not before **2026-12-11 03:30 UTC**".
+- `:99` — "Sweeps at most once every 72 hours per territory; between sweeps, one synthesis per lane at
+  0 sources and 0 items. No reading floor applies to a synthesis, docket, ledger, readiness, protocol,
+  specification, pack, manifest, freeze, build or transcription step."
+
+So the reading order's second and third items both resolve to: no public source may be opened, and none
+is owed, for a docket/ledger repair before 11 December. Reading therefore continued on our own record,
+and the remaining minutes went to re-deriving the step's central claim with a fresh implementation.
+
+### New check AL — findability, re-derived from scratch at HEAD (`continuation7/findability_eighth.tsv`)
+
+`continuation7/findability_eighth.py` is a new parser; it imports nothing from the earlier sessions. It
+reads the docket, then classifies each id by the shape of the line that carries it: a **canonical** row
+(first pipe cell is the id), a **pasted** row (first cell is `2026-12-02 / Tier1 / I2237-4`, the shape
+lane-2 gather steps paste for folding), or **absent**.
+
+- **29 canonical + 8 pasted + 3 absent = 40.** The three absent are `F2229-17`, `F2288-26` (facts, kept
+  out by design) and `I2244-17` (struck; its strike lives in `## Iteration 2244 result`).
+- No docketed id has more than one canonical line, so the fold created no duplicate.
+- The 0-hit statement holds where it should: an absent id has `hits_total` 0, and `I2242-7`, the one
+  folded id, has exactly **1** hit, at `notes/IDEAS.md:46163`.
+- This reproduces the third session's count exactly, by a different route; that agreement is the point
+  of the check, not a new claim.
+
+### New check AM — the folded row, cell by cell, against its own gather row
+
+The row at `notes/IDEAS.md:46163` has **5 cells**. Checked verbatim against `notes/gather/GATHER_2242.md`:
+`I2242-7` yes, hypothesis yes, prediction yes, cost (`0.5 h: both receipts exist; no eye input`) yes,
+status (`unrun; folded from GATHER_2242.md at step 2320`) is the mandated fold phrasing and is not
+expected to appear in the source note. **4 of 4 source-side cells verbatim; 5 of 5 cells present.**
+
+### New check AN — the eight pasted docketed rows carry no status cell
+
+Reading the eight pasted lines that hold docketed orphans (`continuation7` inline check, no receipt file:
+eight lines, printed shape only):
+
+| line | id | cells | status word on the line |
+| --- | --- | --- | --- |
+| 2013 | `I2240-12` | 4 | none |
+| 2041 | `I2240-16` | 4 | none |
+| 2395 | `I2237-4` | 4 | none |
+| 2400 | `I2237-9` | 4 | none |
+| 2401 | `I2237-10` | 4 | none |
+| 2402 | `I2237-11` | 4 | none |
+| 2407 | `I2237-15` | 4 | none |
+| 2411 | `I2237-18` | 8 | none |
+
+Seven are the four-cell `date / Tier / cost` shape, which by construction **cannot carry a status**; the
+eighth (`I2237-18`) is an eight-cell row in a different paste and still carries no status word. So a
+sitter who greps any of these ids lands on a row that states the test and its price and says nothing
+about whether the test is live — and for `I2237-10`, struck in `## Iteration 2237 result`, the pasted
+row reads exactly like the seven live ones. This is the concrete reason the step hands lane 2 a strike
+pointer rather than editing the pasted block itself: giving a four-cell paste a status means adding a
+cell to a shape that seven other rows share, which is a status edit this step is forbidden to make.
+
+### Controls at close, and housekeeping
+
+`date -u` at the checks: **17:46 UTC**. Control (c) `grep -cE '^\| *I[0-9]' notes/IDEAS.md` = **605**
+(the post-fold count; it was 604 before the step). `notes/pending/` is still **absent** — no fold was
+owed and none was opened, and `ls` fails. The step's own diff remains what the seventh session measured:
+`notes/IDEAS.md` 4 cost cells plus the folded block and the summary paragraph, `notes/GATHER_SHORTLIST.md`
+1 line (rank 9's cost), this note and `results/gather_2320_20261208/`; no docket cell, no lane-2 or
+lane-3 note, no status or verdict cell, no row added or deleted after the fold.
+
+**Counts for the whole step remain 0 sources, 0 information items, 0 ideas.** Nothing was computed about
+the eyes; the only numbers this session produced are line numbers and row counts in our own record.
+
+### Close of the eighth session
+
+`date -u` at close: **17:50 UTC**. Session length about 7 minutes; the step's eight sessions total about
+**87 minutes** of the 120-minute cap. The brief's 110-minute reading mark (18:06 UTC) was **not reached**:
+reading stopped at 17:47 because the only remaining items were public sources, and `RESEARCH_STATE:57`
+and `:99` forbid a sweep before 2026-12-11 03:30 UTC and place this step among those with no reading
+floor. That is a rule closing the gate, not a shortage of time. `notes/pending/` absent; ledger 605
+broad rows (595 canonical) before and after this session; shortlist untouched this session. This commit
+touches this note and `results/gather_2320_20261208/continuation7/` only.
+
+### Limits (eighth session)
+
+- The fresh parser classifies by line shape, so a row written in a third shape (neither id-first nor
+  `2026-…`-first) would be counted absent; the 8 pasted hits were spot-checked against their lines and
+  are the `2026-12-02 / Tier1 / …` shape.
+- `hits_total` is a line-hit count, not an occurrence count within a line; two ids sharing one line
+  would each count it.
+- The reading gate is closed by `RESEARCH_STATE:99` rather than by the absence of material; if the owner
+  wants the sweep moved earlier, that is a change to the 72-hour rule, not to this repair.
