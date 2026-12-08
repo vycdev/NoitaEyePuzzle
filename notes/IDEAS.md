@@ -20,11 +20,12 @@ in October 2024, so every route was tried and named and none can recover it; Yle
 search endpoints return 404 and its indexed corpus contains only the children's character and witches, not the game.
 What comes next is none of the four rows folded from earlier steps: the Finnish record is read out and contributes no
 idea, and the only new facts are about the record's shape — the makers' own names also appear in no Finnish scholarly
-article, and the blog the record tracks is a personal one because every studio blog address is gone — which are
-entered as information rather than as tests, twenty-seven rows of it and no ideas.
+article, the blog the record tracks is a personal one because every studio blog address is gone, and neither maker
+text surface carries a Finnish-language post — which are entered as information rather than as tests, twenty-eight
+rows of it and no ideas.
 
-Reading figure and scope for the gather itself: thirty-nine source rows and twenty-seven information rows over about
-seventy-seven minutes of source reading in five sessions (`notes/gather/GATHER_2299.md`, receipts in
+Reading figure and scope for the gather itself: thirty-nine source rows and twenty-eight information rows over about
+eighty-five minutes of source reading in six sessions (`notes/gather/GATHER_2299.md`, receipts in
 `results/gather_2299_20261208/`); twenty-two Finnish-language bodies read for credit and no idea, because no Finnish
 body or maker post predicts anything about the published glyphs.
 
@@ -54,7 +55,7 @@ recorded.
 **Not folded.** `notes/pending/step2296_IDEAS_ROWS.md` held no rows (deleted). Steps 2297 (lane 3) and 2298 (lane 2)
 have no journal entry yet and are **not** folded here.
 
-**This step's own rows: none.** The Finnish corner and the diary thread produced twenty-two information rows and zero
+**This step's own rows: none.** The Finnish corner and the diary thread produced twenty-eight information rows and zero
 ideas; the four rejected candidates and why each fails the "predicts something about the glyphs" test are recorded in
 `notes/gather/GATHER_2299.md` under "Ideas".
 

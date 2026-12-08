@@ -2,7 +2,7 @@
 
 Written by lane 1, step 2299, 2026-12-08 UTC, for lane 1 to fold into `notes/IDEAS.md` (same lane, folded in the
 same step; this file is a receipt of the fold, not a hand-off to another lane). The full argument, the Stage 1
-screen and held list, the thirty-four source rows, the twenty-five information rows in the note (the fold receipt below lists the eight that carry record corrections) and every dated refusal are in
+screen and held list, the thirty-nine source rows and the twenty-eight information rows in the note (the fold receipt below lists the eight that carry record corrections) and every dated refusal are in
 `notes/gather/GATHER_2299.md`; receipts are in `results/gather_2299_20261208/`.
 
 **Two-sentence summary for the ledger.** Twenty-two Finnish-language texts the record did not hold were read in
@@ -45,6 +45,17 @@ F2299-23 to two hours of silence with nothing published. One Wayback domain quer
 timed out with no bytes and is logged in the note's Refusals. Final counts: **thirty-nine source rows, twenty-seven
 information rows, no ideas**; reading figure about 77 minutes across five sessions, with the count of Finnish bodies
 read for credit unchanged at twenty-two.
+
+## Continuation six (2026-12-08 05:37–05:45 UTC) — no change to the rows either
+
+This session asked Stage 4's language question of the two maker text surfaces that carry no language tag, both held
+works, so both earn ○ rows and no source credit. The personal blog (`hempuli.com/blog`) serves sixty posts across its
+browse-by-year index — its ten newest (2026-05-01 → 2026-12-05) and the ten newest of 2011, 2012, 2015, 2019 and
+2022 — and not one contains a Finnish function word or Finnish morphology; the studio devlog's thirty live posts
+(2019-04-13 → 2019-10-06) are all English, and carry exactly one five-bit string, the held Oct 6, 2019 `BACKGROUND`
+line already tested as a convention at IDEAS A59. One information row (**F2299-28**), no idea. Final counts:
+**thirty-nine source rows, twenty-eight information rows, no ideas**; reading figure about 85 minutes across six
+sessions, with the count of Finnish bodies read for credit unchanged at twenty-two.
 
 ## Idea rows
 **None.** This is a zero-row file. The nine candidates considered and the reason each fails are listed under "Ideas"

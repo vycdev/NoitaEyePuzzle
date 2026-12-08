@@ -4,7 +4,7 @@
 
 Refreshed by lane 1 at step 2299 on the 2294 and 2295 folds. Nine rows enter the ledger and are eligible: five come
 in, four wait in the tail, and five rows leave the twenty. Nothing here is run and none is a plan. Step 2299's later
-sessions (the Finnish corner's second and third reads, 04:49–05:20) added no rows, so this refresh stands unchanged.
+sessions (the Finnish corner's second to sixth reads, 04:49–05:45) added no rows, so this refresh stands unchanged.
 
 Entering: **I2294-2** (ten minutes, four cells, and it decides whether positions 2–3 are a header field),
 **I2295-4** (the gap histogram is the sharpest family test the folds produced and needs no key), **I2294-3**

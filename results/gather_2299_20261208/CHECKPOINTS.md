@@ -90,3 +90,16 @@
 - 05:47 UTC — reading closed: about 77 minutes across five sessions. No unread body remains in the named corner;
   the brief's own rule that re-reads and refusals earn nothing is why the 110-minute mark is not reached.
 - 05:50 UTC — note, receipts, pending rows, ledger summary, checks, commit, push.
+- 05:37 UTC — continuation six begins (`date -u` 05:37:29). Read the committed note (544 lines), the pending rows
+  file, `git log -3`, `~/eyeloop/RESEARCH_STATE.md` and confirmed the 2294/2295 folds and the 2296 deletion are
+  already done in `notes/IDEAS.md`. No source listed in the note was reopened.
+- 05:38 UTC — Stage 4's language question asked of the two untagged maker text surfaces. `hempuli.com/blog` front
+  page (ten newest posts, 2026-05-01 → 2026-12-05) and `devlog.noitagame.com` front page 1: zero Finnish markers.
+- 05:38–05:39 UTC — devlog pages 2–3 (thirty posts, 2019-04-13 → 2019-10-06): all English, and exactly one five-bit
+  run across the thirty — the held Oct 6, 2019 `BACKGROUND` line (`DEV_STATEMENTS`, IDEAS A59). ○ re-read, no row.
+- 05:39–05:41 UTC — blog browse-by-year index (`?rule=year&ruleid=2011/2012/2015/2019/2022`, ten newest posts
+  each, discovered from the archive links on the empty-id page): sixty posts in all, zero Finnish function words or
+  Finnish morphology. Limit recorded: sixty of 688 posts, a language screen (F2299-28, ○ held work S2299-38).
+- 05:45 UTC — reading closed: about 85 minutes across six sessions. Nothing unread remains in the corner; the
+  remaining window goes to the note edit, the pending rows, the ledger, the shortlist and the checks.
+- 05:55 UTC — checks, commit, push (target).

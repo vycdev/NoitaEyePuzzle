@@ -51,3 +51,11 @@ Gamereactor Suomi, 05:02-05:06: site search still 404, so the WordPress sitemap 
 | `theseus.fi` simple-search / discover / DSpace REST / oai | 05:31-05:40 | Angular shell or Cloudflare 403 challenge |
 | `finna.fi`, `api.finna.fi` | 05:40 | 403 Cloudflare challenge |
 | `is.fi/haku/?query=noita` | 05:44 | 552 KB Next.js shell, only the query echo; results client-fetched |
+
+## Session six (2026-12-08, 05:37–05:45 UTC)
+
+No refusal and no new negative route: the sixth session's requests all answered 200 (the blog's front page and five
+year listings, the devlog's front page and pages 2–3). Its only negative is a coverage negative, not a refusal — the
+language screen of the two maker text surfaces (F2299-28) — and both surfaces are held works, so it earns ○ rows.
+The devlog's one five-bit string is the held `BACKGROUND` line and not a new find; IDEAS A59 already tested that
+convention against the eyes (600 readings, best 10.714, p = .855, NOTHING).

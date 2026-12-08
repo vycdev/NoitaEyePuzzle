@@ -26,9 +26,13 @@ largest Finnish daily's search — and found one clean phrase-level negative and
 (continuation **05:29–05:47 UTC**) read no new Finnish body, because none is left: it put the makers' own names into
 the Finnish scholarly-journal index, re-ran nine of the lane's surfaces at 05:30–05:31 UTC for a fresh dated value,
 and settled what "the blog" in the record actually is (F2299-27); its one bid for a new Finnish body, a Wayback
-domain query for the largest regional daily, timed out with no bytes (Refusals). Reading figure by
-`date -u`: **about 77 minutes of source reading across the five sessions** (about 40 in the first, about 15 of body and
-archive reading in the second, eleven in the third, four of route work in the fourth, about seven in the fifth), under the brief's
+domain query for the largest regional daily, timed out with no bytes (Refusals). Session six (continuation
+**05:37–05:45 UTC**) asked Stage 4's language question of the two maker text surfaces nobody had screened for
+language — the personal blog and the live devlog — and found no Finnish on either (F2299-28); both are held works, so
+they earn ○ rows and no source credit. Reading figure by
+`date -u`: **about 85 minutes of source reading across the six sessions** (about 40 in the first, about 15 of body and
+archive reading in the second, eleven in the third, four of route work in the fourth, about seven in the fifth, about
+eight in the sixth), under the brief's
 120-minute floor, and the shortfall is a finding rather than an
 omission — the continuation's 110-minute checkpoint (05:49) was not reached because no unread text body remained:
 every one in the named outlets was read out by 04:38, Yle refused six routes and its
@@ -337,6 +341,28 @@ it; the itch devlog's newest entry is still 2025-01-25 14:45:52Z; Nolla's YouTub
 the personal blog still ends at the November post. **Two hours of silence from 2296's 03:29 cut to 05:31**, with
 nothing published on any of the nine (the value now carried in F2299-23).
 
+## Session six — the language of the two maker text surfaces (2026-12-08, 05:37–05:45 UTC)
+
+Stage 4 screened the makers' *accounts* by language tag, which is exact where the tag exists, but two text surfaces
+carry no tag: `hempuli.com/blog` (F2299-27) and the studio devlog. Both are held works, so neither earns a source row;
+what is new is the *question*, asked of them for the first time.
+
+**The personal blog.** The blog is a hand-written static page with a browse-by-year index
+(`index.php?rule=year&ruleid=YYYY`), so its served pages can be screened for Finnish without opening every post.
+Its front page serves the ten newest posts (2026-05-01 → 2026-12-05) in full, and the year listings serve the ten
+newest of 2011, 2012, 2015, 2019 and 2022 — sixty posts spanning the blog's whole life. Not one contains a Finnish
+function word or Finnish morphology (` ja `, ` että `, ` ei `, ` mutta `, ` myös `, ` kanssa `, ` kirjoit`, `salais`,
+`silmä`, `aakkon`, `päivä`): every sampled body is English, including the 2011 and 2012 posts from the period when
+he was writing for a Finnish jam scene. The limit is stated: this is sixty posts, not all 688, and it is a language
+screen, not a content read (the content reads are held at S2144-1, -2, -8, S2161-3 and S2222-11…-13).
+
+**The devlog.** The live devlog (Tumblr, `devlog.noitagame.com`) was paged once for the language question and once to
+check whether the one encoded string the record holds is alone in it. Thirty posts, 2019-04-13 → 2019-10-06, every
+one English; and across all thirty exactly **one** run of the five-bit form appears, the Oct 6, 2019 `BACKGROUND`
+line already held at `DEV_STATEMENTS` and already tested as a cipher convention at IDEAS **A59** (600 readings, best
+10.714, p = .855, NOTHING). So the re-read adds no encoded text: the studio's only hidden string remains the one the
+record has, and the devlog's live pages confirm F2299-27's freeze date from the front side rather than from a crawl.
+
 ## Stage 5 — this lane's own delta, 2026-12-08 03:31 UTC → 04:42 UTC
 
 | Surface | Held value (2296, 03:29) | This read | Result |
@@ -399,7 +425,7 @@ held values are all by id (F2299-24).
 | S2299-34 | Steam `ISteamNews` app 881100, newest twenty-five items; the itch devlog RSS; Nolla's YouTube feed by channel id; Hempuli's account object — re-read as the Stage 5 second pass | 2026-12-08, within 05:09–05:20 UTC |
 | S2299-36 | `journal.fi` federated search (`/index/search`) used as an index: the phrase queries `"Nolla Games"` and `"Environmental Station Alpha"` (both zero articles) and the OR-matched `Noita Purho` / `Noita Hempuli` (80 / 36, all folklore and archaeology) | 2026-12-08, 05:29–05:31 UTC |
 | S2299-37 | `journal.fi` federated search, second pass, by the makers' own names: `Hempuli` (zero articles) and `Teikari` (92 articles, first page read: music education, sewing-machine stitch elasticity, a zoological accession list, public administration, a 1970s book review — none about a game) | 2026-12-08, 05:29–05:31 UTC |
-| S2299-38 | The studio's and the maker's blog addresses: `noitagame.com/blog/`, `/devlog/` and `/index.xml` (all 404), `devlog.noitagame.com` (a WordPress dev log, newest post 2019-10-06), and `hempuli.com/blog` with its `?feed=rss2` endpoint (serves the HTML shell; newest headline "Monthly update: November 2026"; no `December 2026` string) | 2026-12-08, 05:30–05:31 UTC |
+| S2299-38 | The studio's and the maker's blog addresses: `noitagame.com/blog/`, `/devlog/` and `/index.xml` (all 404), `devlog.noitagame.com` (a WordPress dev log, newest post 2019-10-06), and `hempuli.com/blog` with its `?feed=rss2` endpoint (serves the HTML shell; newest headline "Monthly update: November 2026"; no `December 2026` string). Extended in session six with the blog's browse-by-year index (`?rule=year&ruleid=2011/2012/2015/2019/2022`, ten newest posts each) and the devlog's live front pages 1–3 (thirty posts, 2019-04-13 → 2019-10-06) for a language screen | 2026-12-08, 05:30–05:31 and 05:38–05:39 UTC |
 | S2299-39 | The nine-surface delta set, third pass: the three Mastodon account objects, Hempuli's and the two studio Bluesky feeds, the Steam news API for app 881100, the itch devlog RSS, Nolla's YouTube feed by channel id | 2026-12-08, 05:30–05:31 UTC |
 
 ## Information
@@ -433,6 +459,7 @@ held values are all by id (F2299-24).
 | F2299-25 | **The Finnish encyclopedia article's entire reference list is already inside the record.** Its three citations are the held Pelit Early-Access note, the Gamereactor review (S2299-16) and the studio press kit, which is held at S2144-14 — so the stub cannot lead a later step to an unread Finnish body, and the press-kit re-read adds nothing (○). | S2299-33 |
 | F2299-26 | **No Finnish scholarly-journal article carries the studio's name or either maker's name in its metadata.** `journal.fi`'s phrase queries `"Nolla Games"` and `"Environmental Station Alpha"` return zero articles, the pen name `Hempuli` returns zero, and `Teikari`'s 92 hits are a common surname in unrelated fields (music education, sewing machines, zoology, public administration) with not one about a game. The limit is stated: this is a metadata search of one federation, not a full-text scan of every Finnish journal. | S2299-36, S2299-37 |
 | F2299-27 | **The maker side has one live blog, and it is personal, not the studio's.** Every studio blog address 404s (`noitagame.com/blog/`, `/devlog/`, `/index.xml`); the only studio dev log is `devlog.noitagame.com`, frozen at 2019-10-06; the "blog" the record's delta tables track is `hempuli.com/blog`, whose feed endpoint now serves its HTML shell and whose newest headline remains "Monthly update: November 2026" with no December 2026 post. Later steps should look for maker prose there, as F2299-24 says to look for video by channel id. | S2299-38 |
+| F2299-28 | **Neither maker text surface carries a Finnish-language post.** The personal blog's sixty sampled posts — its ten newest (2026-05-01 → 2026-12-05) and the ten newest of 2011, 2012, 2015, 2019 and 2022 — contain not one Finnish function word or Finnish morphological marker, and the studio devlog's thirty live posts (2019-04-13 → 2019-10-06) are all English, so Stage 4's language-tier negative now covers prose as well as the account language tags. The same devlog pass finds exactly one five-bit string in those thirty posts, the held Oct 6, 2019 `BACKGROUND` line (already tested as a convention at IDEAS A59), so no new encoded text exists on the maker side. Limit: sixty posts of 688, a language screen and not a content read. | S2299-38 (○ held work) |
 
 ## Ideas
 
@@ -541,4 +568,4 @@ length is audio that this step may not read. Nothing readable appeared, nothing 
 are about the record's shape: which Finnish bodies exist, that they are silent on all five named properties, that the
 one thread the lane still owed was empty, and that the two accounts it had not been shown to include — Harjola's
 Bluesky and the reply side of both Mastodon archives — hold nothing new either. Twenty-five information rows and no ideas
-was the count when the fourth session closed; the fifth's two additions are named at the end of this paragraph. The third session added only three: the six-hour silence (F2299-23), the handle caution (F2299-24) and the encyclopedia's closed reference list (F2299-25); its other routes were refusals or re-reads and earn nothing. A fourth session closed the last three index families — the Finnish scholarly-journal federation, the thesis repository and Finna, and the largest Finnish daily's search — and found one clean phrase-level zero (no article in the federation's metadata carries the studio's name) and three bot walls, so the record stands at thirty-five source rows, twenty-five information rows and no ideas, and the Finnish corner is read out. A fifth session (05:29–05:47) added no body either: it extended the federation's zero to the makers' own names — `Hempuli` returns no article and `Teikari`'s 92 are unrelated fields (F2299-26) — and corrected what "the blog" in the delta tables is, a personal blog at `hempuli.com/blog`, since every studio blog address 404s and the studio's own dev log has been frozen since 2019-10-06 (F2299-27); its nine-surface third pass at 05:30–05:31 gave two hours of silence with nothing published (F2299-23), and one Wayback domain query for the largest regional daily timed out with no bytes. The step closes at **thirty-nine source rows, twenty-seven information rows and no ideas**; the two rows over the brief's "about twenty-five" are record-shape corrections, not background, and are labelled as such here.
+was the count when the fourth session closed; the fifth's two additions are named at the end of this paragraph. The third session added only three: the six-hour silence (F2299-23), the handle caution (F2299-24) and the encyclopedia's closed reference list (F2299-25); its other routes were refusals or re-reads and earn nothing. A fourth session closed the last three index families — the Finnish scholarly-journal federation, the thesis repository and Finna, and the largest Finnish daily's search — and found one clean phrase-level zero (no article in the federation's metadata carries the studio's name) and three bot walls, so the record stands at thirty-five source rows, twenty-five information rows and no ideas, and the Finnish corner is read out. A fifth session (05:29–05:47) added no body either: it extended the federation's zero to the makers' own names — `Hempuli` returns no article and `Teikari`'s 92 are unrelated fields (F2299-26) — and corrected what "the blog" in the delta tables is, a personal blog at `hempuli.com/blog`, since every studio blog address 404s and the studio's own dev log has been frozen since 2019-10-06 (F2299-27); its nine-surface third pass at 05:30–05:31 gave two hours of silence with nothing published (F2299-23), and one Wayback domain query for the largest regional daily timed out with no bytes. A sixth session added one more record-shape row and no body: the two maker text surfaces that carry no language tag, the personal blog and the devlog, hold no Finnish-language post either (F2299-28), and the devlog's thirty live posts carry the one held `BACKGROUND` string and nothing else encoded. The step closes at **thirty-nine source rows, twenty-eight information rows and no ideas**; the three rows over the brief's "about twenty-five" are record-shape and coverage corrections, not background, and are labelled as such here.
