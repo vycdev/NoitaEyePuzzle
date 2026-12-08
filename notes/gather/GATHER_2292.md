@@ -370,14 +370,15 @@ Five ideas; the first is the one this step would defend.
 2. The 2026 shared-pool setting states its rule plainly — each document uses a different proper subset of one
    per-letter pool and no code carries two letters — but publishes no drawing rule, no subset size and nothing
    about openings, so it cannot predict how many head signs recur; the historical record is silent in the same place, because the choice among a letter's several signs was taught orally and never written down.
-3. Ten documented many-document systems were read: a Thirty Years' War key collection where one table has several
+3. Eleven documented many-document systems were read: a Thirty Years' War key collection where one table has several
    users and often equal homophone counts per letter; a Venetian key reused for years; a 1547 imperial nomenclator
    whose signs are built as root-plus-mark; the 1565 Spanish and 1573-1575 Italian ciphers, both keeping the opening
    in clear prose with the cipher inline; Cifrario B, one table with seven named users over five years, and the 1566
    general cipher that puts letters, syllables and whole words on the same numbers under a class mark; Philip III's
    1610 nomenclator, where two secretaries share one pool and a fixed thirteen-group close recurs; a 1629 order whose
-   clear salutation precedes an opening group of two title codes plus ordinary letter signs; and a papal nuncio's key
-   covering a year of despatches until the office changed hands.
+   clear salutation precedes an opening group of two title codes plus ordinary letter signs; a papal nuncio's key
+   covering a year of despatches until the office changed hands; and a 1678 correspondent's five keys, allocated by
+   recipient and replaced when one proved to be missing letters.
 4. The practice therefore says a head can hold ordinary table signs and still never recur as body letters - it is a
    fixed entry or title code copied into every document, and the 1629 opening group shows exactly that mixture - so
    plain recurrence is a weaker discriminator than 2289 assumed and the test moves to the split between
@@ -391,6 +392,6 @@ Five ideas; the first is the one this step would defend.
 
 Read-only. No test, count, formula or fit at the cipher's own scale; no synthetic data; nothing fitted to the
 eyes; no arithmetic at 83, 1,027, a window length or a panel count. Every number quoted is its source's own.
-Five of the eleven new bodies (S2292-5, S2292-6, S2292-11, S2292-13, S2292-14) are self-published Zenodo deposits or
-preprints, not peer-reviewed, and are marked as such wherever used. Two intended bodies (the 2025 key-extraction and 2026 alphabet-identification
+Six of the twelve new bodies (S2292-5, S2292-6, S2292-11, S2292-13, S2292-14, S2292-16) are self-published Zenodo
+deposits or preprints, not peer-reviewed, and are marked as such wherever used. Two intended bodies (the 2025 key-extraction and 2026 alphabet-identification
 papers) could not be reached; the routes are dated above and are not retried.
