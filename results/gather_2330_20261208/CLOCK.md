@@ -34,3 +34,31 @@ Adrenaline, Outerspace, Clube do Hardware, Turkmmo), a 404 (GameVício's forum p
 Hardware.com.br, r10, oyunfor, oyungezer, bolumsonucanavari), a 403 (Reddit), an empty index (Game World,
 Nintendoblast, Nintendoblast, Merlin, IDC) or a non-existent wiki (pt-br Fandom, tr/pt Wikipedia). Reading
 the same pages again would be padding, which the step forbids, so the pass closed and recorded the shortfall.
+
+## Continuation sitting (2026-12-08, from 22:28 UTC)
+
+| UTC | Event |
+|-----|-------|
+| 22:28:22 | `date -u` before reading the earlier note; continuation starts |
+| 22:29:04 | after the scratch directory and the second Turkish word set |
+| 22:30:39 | after the dictionary/encyclopedia host probes |
+| 22:31:12 | after the Portuguese and Turkish GitHub queries |
+| 22:31:40 | after the Steam guide browse pages 2–4 |
+| 22:32:18 | after the Turkish catalogue and forum probes |
+| 22:33:02 | after the four YouTube description pages |
+| 22:34:06 | after the Brazilian blog probes |
+| 22:34:52 | after the Workshop full-text search and its four items |
+| 22:35:34 | after the second Steam-hub word set and the dictionary hosts |
+| 22:36:46 | after the Onedio and Outsider reads |
+| 22:37:02 | after SteamDeckPlayable and the Steam group search |
+| 22:38:39 | after the review-API probes and the note's continuation skeleton |
+| 22:43:26 | after the Technopat sitemap enumeration and its two new threads |
+| 22:44:12 | after the nine-word guide search |
+| 22:51:28 | after the three-playlist description enumeration (19 descriptions) |
+| 22:52:48 | after the four YouTube search pages and the 23-description sweep |
+| 22:53:14 | after the note's count reconciliation and the receipts |
+| 22:53:28 | close of reading; checks and commit follow |
+
+The continuation's own reading time is the interval between the first and last row above; the two
+sittings' totals are stated in `GATHER_2330.md`. No time in this table is estimated: each row was written
+immediately after a `date -u` call.

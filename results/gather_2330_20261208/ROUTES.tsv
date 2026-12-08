@@ -41,3 +41,16 @@ https://www.tamindir.com/oyun/noita/	2026-12-08	curl	redirects to the Mac-games 
 https://html.duckduckgo.com/html/?q=noita+göz+duvar	2026-12-08	curl	HTTP 202 bot wall	S2330-1
 https://lite.duckduckgo.com/lite/?q=noita+göz+duvar	2026-12-08	curl	HTTP 202 "bots use DuckDuckGo too"	S2330-1
 https://store.steampowered.com/appreviews/881100?json=1&language=turkish	2026-12-08	curl JSON API	302 to the store page; HTML instead of JSON; filterLanguage on the community review page is ignored	S2330-1
+https://steamcommunity.com/search/groups/?q=noita	2026-12-08	curl	Sign-in shell ("giriş yap"); no group rows for a guest	S2330-52
+https://store.steampowered.com/appreviews/881100?json=1&language=portuguese	2026-12-08	curl	302 to the store front; 0 bytes	S2330-53
+https://steamcommunity.com/app/881100/reviews/?browsefilter=mostrecent&l=turkish	2026-12-08	curl	HTTP 200 but script-rendered; no review body in the HTML	S2330-53
+https://www.bing.com/search?q=Noita+g%C3%B6zler+duvar+mesaj	2026-12-08	curl (tr locale)	Result shell with no organic rows (no b_algo)	S2330-54
+https://www.mojeek.com/search?q=Noita+g%C3%B6zler+duvar	2026-12-08	curl	No results block; unrelated links only	S2330-54
+https://search.brave.com/search?q=Noita+g%C3%B6zler	2026-12-08	curl	HTTP 429 rate limit	S2330-54
+https://www.ecosia.org/search?q=Noita+g%C3%B6zler	2026-12-08	curl	HTTP 403	S2330-54
+https://itusozluk.com/noita	2026-12-08	curl, three address shapes	Connection failure (000) for http, https and www	S2330-55
+https://www.kizlarsoruyor.com/noita	2026-12-08	curl	HTTP 403	S2330-55
+https://www.infopedia.pt/dicionarios/lingua-portuguesa/noita	2026-12-08	curl	HTTP 403	S2330-55
+https://www.dicionariopopular.com/noita	2026-12-08	curl	HTTP 404	S2330-55
+https://www.jogosz.com.br/jogos-de-roguelike	2026-12-08	curl	Connection failure (000)	S2330-55
+https://aminoapps.com/search?q=noita	2026-12-08	curl	Connection failure (000)	S2330-55

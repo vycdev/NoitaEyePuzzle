@@ -46,3 +46,22 @@ re-open any of them.
    JSON API (`appreviews?json=1&language=turkish`) redirects to the store page and returns HTML; the
    community review page's `filterLanguage=` parameter is ignored, so Steam user reviews are **not** a
    language-filterable body class here.
+
+## Continuation sitting (from 22:28 UTC)
+
+The step ran a second sitting without re-reading any listed source. It added 31 source rows
+(S2330-32 … S2330-62), 64 pages read as new bodies, 0 facts and 0 ideas, and closed the corner on the
+same single fact.
+
+Two method notes for a later lane:
+
+8. **Sitemaps are the way around a broken XenForo search.** Technopat's own search is unusable, but its
+   `sitemap.php` index (98 files) enumerates every thread URL; grepping the downloaded files found the
+   complete Noita corpus (nine threads, all price/hardware) in one pass. Donanımhaber publishes 276
+   sitemaps covering its current window, and none carries a Noita URL. The sitemaps were fetched,
+   grepped locally and deleted; only the index XML is kept.
+9. **Steam's Workshop full-text search matches "supported languages" lists, not body language.** The
+   Portuguese query returns English mods that *list* Portuguese; the Turkish query returns the two known
+   Turkish projects plus one English mod. A language census must read the body (as in 5b), never the hit.
+   Steam group search needs a sign-in and the review API redirects to the store front, so group boards
+   and reviews remain unreadable body classes here.

@@ -29,12 +29,25 @@ about the published glyphs?
    Korean.
 4. `notes/pending/step2330_IDEAS_ROWS.md` did not exist.
 
+**Two sittings.** The first sitting (21:48–22:27 UTC) built everything above. A continuation sitting
+(22:28 UTC onward) re-opened the note, did **not** re-read any listed source, and swept the places the
+first sitting had left: the Steam hub with a second set of Turkish and Portuguese words, the Workshop's
+own full-text search, GitHub's repository search in both languages, the remaining Turkish and Brazilian
+game pages and blogs the index could reach, four more video descriptions, the Turkish and Portuguese
+Wiktionaries, the Turkish dictionary layer's alternative hosts, and — because the site's own search is
+unusable — a complete sitemap enumeration of Technopat's Noita threads. It also recorded five new route
+failures (Steam group search needs a sign-in, the Steam review API redirects, the store review page is
+not server-rendered, three external web indexes refuse this host, and the Turkish dictionary host is
+unreachable). **It accepted no new fact and no idea** — the heads below carry its thirty-one rows — and
+the corner therefore closes on the same one fact as before.
+
 **What "read" required here.** Both corners turned out to be *venue* corners more than *text* corners: the
 Turkish and Brazilian discussion forums that would hold a long thread are behind a Cloudflare challenge
 for this reader, and the two dictionary-style long-form venues that are reachable hold the Finnish word
 and a 2015 album rather than the game. The reachable bodies are therefore a localisation mod, a handful of
 hardware-and-purchase threads, two forum threads seen only through a search index, two Wikipedia
-sentences, two Steam guides in Portuguese, and three video descriptions. That is what is read below, with
+sentences, two Steam guides in Portuguese, seven video descriptions, and a layer of catalogue and
+listicle pages that turned out to be machine translations or store blurbs. That is what is read below, with
 the walls named at the point they were hit rather than summarised away.
 
 ## Five-line summary
@@ -42,7 +55,7 @@ the walls named at the point they were hit rather than summarised away.
 1. I read the Turkish and Brazilian-Portuguese community record looking for anything about the eye wall,
    because those were the two large languages no note in this repository had ever opened.
 2. The Turkish side is a price-and-hardware conversation: eight forum threads on whether the game is worth
-   buying or will run on a laptop, a dictionary heading that turns out to be a 2015 folk-metal album, an
+   buying or will run on a laptop (a sitemap check confirms that is every Noita thread on the site), a dictionary heading that turns out to be a 2015 folk-metal album, an
    encyclopedia with no article at all, and — the one real find — two fan translation projects that say
    exactly what the game's text consists of: thousands of translated lines, a pixel font extended by hand,
    and one kind of text baked into image files that no translation can touch.
@@ -51,7 +64,9 @@ the walls named at the point they were hit rather than summarised away.
    silent on the panels.
 4. The places that would have held a long thread — the Turkish dictionary site's game page, a 2020 Turkish
    forum thread and the old Brazilian forums — are behind a bot check or gone, and the only Portuguese talk
-   about the eyes is a machine translation of English Reddit posts.
+   about the eyes is a machine translation of English Reddit posts; a second pass through the Workshop's
+   full-text search, GitHub in both languages, the remaining catalogues, blogs and video descriptions found
+   the same silence (one Turkish translation, no Portuguese Workshop item, no Portuguese repository).
 5. Nothing readable appeared, I accepted one fact about how the game's text is built and no ideas, and the
    corner is closed because the two languages simply do not discuss the panels.
 
@@ -366,6 +381,160 @@ addresses. Second, the Steam guide browse page (30 guides by trend) was read as 
 list: its languages are English, Russian (many), Spanish, Chinese and French, with **no Turkish and no
 Portuguese guide** in the thirty — the same absence the guide search showed, now from the other direction.
 
+## Stage 5 — the continuation sitting (from 22:28 UTC)
+
+Nothing listed above was opened again. Everything in this section is a **new** page, search result set or
+wall, opened between 22:28 and the close; the clock samples are in `results/gather_2330_20261208/CLOCK.md`.
+
+### 5a. The Steam hub, second word set
+
+Eight more Turkish words were put to the same discussion search: `harf`, `yazılar`, `semboller`,
+`alfabe`, `kod`, `çözmek`, `anlam`, `garip`. Seven returned **zero**. The eighth, `kod`, returned **15
+rows**, but the endpoint matches *substrings* of English too: the rows are English threads carrying the
+word "code" (`3185736218666270503`, `3038228835122793110`, `2248929785835329357`), not Turkish posts. So
+the Turkish count stays zero.
+
+Five further Portuguese words — `escrita`, `letras`, `mistério`, `olhando`, `decifrar` — all returned
+**zero**. With 2a's eleven (and `tradução` already among them), that is twenty Turkish and sixteen
+Portuguese words the hub has never answered with a post in either language.
+
+### 5b. The Workshop's own full-text search
+
+The `Translations` tag census (S2330-26) counts titles. The Workshop's `searchtext=` box searches bodies,
+so it was asked for `türkçe`, `português`, `brasil` and `pt-br`.
+
+- `türkçe` returns three items: the two Turkish projects already read (S2330-3, S2330-5) and an unrelated
+  English alchemy mod whose supported-language list contains the word.
+- `português`, `brasil` and `pt-br` return **no Portuguese item at all**. Every hit is an English mod
+  whose description lists Portuguese among its *supported languages*: `2866701037` ("Chemical
+  Curiosities"), `3473790004` ("Prospector Perk"), `3635992834` ("Parallel Parity") and `3847028015`
+  ("Wand Combo Guide", "In 11 languages"). Four of them were opened to confirm the bodies are English.
+  This is the same trap as Steam's `?l=` parameter (2a) in a different place: a language word in a
+  description is not a body in that language, and the Workshop holds **zero** Portuguese-authored Noita
+  items.
+
+### 5c. Repositories, in both languages
+
+GitHub's repository search (public, unauthenticated) was asked six Portuguese combinations —
+`noita segredo`, `noita olhos`, `noita criptografia`, `noita traducao`, `noita portugues`, `noita
+semente` — and each returned **total_count 0**. The two Turkish spellings (`noita turkce`, `noita
+türkçe`) each return **1**, the translation repository already read (S2330-4). The same repository's
+issue list is empty and its tree holds only `README.md`, `RIGHTS.md` and installer metadata, so no
+translator's discussion of untranslatable text exists there beyond the README's own sentence (F2330-1).
+
+### 5d. Turkish and Brazilian game pages and blogs the index could reach
+
+The first sitting's claim that the reachable Turkish layer is price-and-hardware chatter survives this
+pass, with one correction of scope: a handful of *catalogue and list* pages do exist, all of them
+generic. Each was read whole and none names the panels.
+
+- **Onedio**, "Hogwarts Legacy'nin Çıkmasını Beklerken…" (undated in the page; list): "Noita, oldukça
+  interaktif ve çeşitlilik sahibi bir oyun. Finlandiya mitolojisinden ilham alınarak hazırlanan bu 2
+  boyutlu oyunda Noita adlı bir büyücüyü canlandırıyor…" ("Noita is a very interactive and varied game.
+  In this 2-D game inspired by Finnish mythology you play a witch called Noita…"). No eye word.
+- **Onedio**, "Son Dönemlerin En İyi 10 Rogue-Like Oyunu" (list): "2020 yılında çıkan ve oldukça büyülü
+  bir Rogue-Like yapısı sunan Noita, her pikselin fiziksel olarak simüle edildiği bir harita içerisinde
+  geçiyor." ("Noita, released in 2020, offers a very magical roguelike structure and takes place in a map
+  where every pixel is physically simulated."). No eye word.
+- **Yudum**, `yudum.net/oyun/noita`: a Turkish catalogue entry whose body is the English store blurb
+  ("Noita is a magical action roguelite set in a world where every pixel is physically simulated…"), no
+  Turkish prose about the game's content.
+- **CeBo Translator**, "Noita Türkçe mi?" (2026): "Hayır. Noita resmi Türkçe dil desteğine sahip değil:
+  Steam'deki 11 dil arasında Türkçe yok." ("No. Noita has no official Turkish support: Turkish is not
+  among the eleven languages on Steam.") A localisation fact with no eye content; it agrees with the
+  Workshop census that Turkish support is fan-made only.
+- **vgtimes TR**, `tr.vgtimes.com/games/noita/`: an auto-translated Russian portal page ("Yorum
+  çevrildi / Orijinalini göster (RU)" is on the page). Its review text is generic; no eye word.
+- **Outsider Gaming**, Portuguese and Turkish versions of "6 multi-layered games with hidden content"
+  (2025-07-07): both are machine translations of one English listicle. The Noita paragraph says only
+  that "os jogadores esbarram em símbolos enigmáticos, zonas estranhas…" ("players run into enigmatic
+  symbols, strange zones…") — a generic sentence that names no panel, count or split; the invented-glyph
+  language in the same article belongs to TUNIC, not Noita.
+- **SteamDeckPlayable PT**, `steamdeckplayable.com/pt/noita-no-steam-deck` (checked 2026-06): "Noita
+  funciona muito bem no Steam Deck." A hardware verdict, no eye word.
+- **tr.wiktionary**, `noita`: the Finnish headword, "noita (çoğul noidat) cadı" ("noita (plural noidat)
+  witch"), with derived words `noita-akka`, `noitarumpu`, `noitarovio`. The Portuguese Wiktionary has no
+  entry (404). The dictionary layer therefore agrees with the Uludağ finding (2b): in Turkish the word
+  resolves to Finnish lore, not to the game.
+
+### 5e. Four more video descriptions (descriptions only, no video watched)
+
+Four Turkish and two Portuguese watch pages were opened for their description text only; none was
+played. Turkish: `nGGvUzhKoHs` ("bu videoda noita adlı mahzenlerde yaratık avladığımız oyunu oynadım" —
+"in this video I played the game where we hunt creatures in dungeons called Noita"), `k_lQHoW4S-Q`
+(channel boilerplate), and the two already in 2d. Portuguese: `8nHpVlL8tWo` ("Além de ser lotado de
+secrets, quests e coisas para se fazer quase impossíveis de descobrir sozinho" — "besides being packed
+with secrets, quests and things almost impossible to discover alone") and `HR2uW-b5t6M` ("Eu amei esse
+jogo…"). **None** contains `göz`, `şifre`, `duvar`, `olho`, `parede`, `cifra` or `símbolo`; the only
+secret word is the generic plural in the Portuguese description.
+
+Late in the sitting the description layer was swept systematically rather than by search hit: the Turkish
+playlist `PLfy3g-bFsJ1GodUBR1ygJRTwg_XDV7rM1` (five entries, three Noita episodes), the Brazilian
+`PL35vlLN05OTqxHYPZsF4TpOvB0DhGp34K` (eleven Noita episodes by the "Idunn" channel), and the Turkish
+Holythoth playlist `PLFRyeq__GfMIukUP0gsv1lafPxG0v4NuT` (three entries) were enumerated and every watch
+page's `shortDescription` read — **nineteen more descriptions**. The playlists themselves are
+contaminated: one entry in the first is a Rolls-Royce advert and one in the second an AMG G63 tug-of-war,
+so the enumeration is not a guarantee of topic. Across all nineteen, **zero** contain `göz`, `gizem`,
+`şifre`, `duvar`, `sembol`, `olho`, `segredo`, `parede`, `cifra`, `enigma`, `símbolo` or `glifo`; the
+closest is one Portuguese episode title, "Secrets do amuleto da terra e do outro lado da árvore"
+("secrets of the earth amulet and beyond the tree"), which is the earth-amulet quest, not the panels. The
+Brazilian descriptions are a fixed template of social links around two sentences on pixel physics.
+
+The same sweep then widened to the two channels' search results: four YouTube searches
+(`noita oynanış türkçe`, `noita türkçe inceleme`, `noita gameplay português`, `noita pt-br`) were run and
+every new Turkish- or Portuguese-titled hit's description read — **twenty-three more**, bringing the
+step's description total to forty-nine. **Zero** contain any eye word from the list above. The layer is a
+mixture of let's-plays, "is Noita hard" shorts and beginner tips (one Portuguese beginner guide, one
+Portuguese "dica que mudou meu jeito de jogar"), and not one mentions a wall, a cipher or a panel.
+
+### 5f. A complete enumeration of Technopat's Noita threads, and the guide search in both languages
+
+The first sitting found Technopat's own search unusable (XenForo form, Cloudflare on POST). This sitting
+enumerated the site instead: its public `sitemap.php` index lists 98 sitemaps, and a local search of all
+98 for the string `noita` (the sitemaps were fetched, grepped and deleted, nothing retained) returns
+eleven URLs — a tag page (`etiket/noita/`), eight thread URLs of which **two** had not been read
+(`4300-4500-hd-series-noita-oynatir-mi.1955901` and a second `i3-5005u` hardware thread `.2383092`), and
+one member profile. Both new threads were opened: an "will my HD-series laptop run it" thread and an
+`i3 5005U` twin of the already-read hardware thread. Both are hardware questions with no eye word (the
+only `göz` is the browser-warning boilerplate). The tag page itself lists one thread, the `noita-16-tl`
+price thread. So the **complete** Technopat Noita corpus is nine threads, and every one is a purchase,
+price or hardware thread — a much stronger statement than the first sitting's search-based one.
+
+The Steam guide search was also asked nine further in-language words — Portuguese `glifos`,
+`criptografia`, `linguagem`, `símbolos`, `olho`; Turkish `glif`, `semboller`, `yazı`, `gizem` — and each
+returned **zero** guides. No Portuguese or Turkish translation of an eye or glyph guide exists on the hub.
+
+The same sitemap move was tried on **Donanımhaber**: its index lists 276 sitemaps (about five million
+URLs across the fetched files, a rolling window of recent threads), and a local search finds **no**
+`noita` URL in any of them. That is a negative for the current window only — the Noita pages the web
+index reached are older — and it says nothing about the forum's archive. The sitemaps were deleted after
+the grep; only `dh_index.xml` is kept as the receipt. Separately, page 1 of the Donanımhaber
+"best hit-feel" thread (whose page 2 carries the one Noita sentence read in the first sitting) was read
+in the continuation and contains **no** Noita mention; its page 3 answers 404, so the thread has two pages
+and the single mention on page 2 is the whole of it.
+
+### 5g. Routes that failed in this sitting
+
+Recorded in `ROUTES.tsv` with the method and the exact outcome. None is a source.
+
+- **Steam group search** (`search/groups/?q=noita`) answers the sign-in shell ("giriş yap"); group
+  discussion boards are therefore not readable without an account.
+- **Steam review text** is not available to this reader: the `appreviews` JSON endpoint answers a 302 to
+  the store front for `language=turkish` and `language=portuguese`, and the community review page is
+  script-rendered (no review body in the HTML). This confirms and extends the README's note that Steam
+  reviews are not a language-filterable body class.
+- **External web indexes**: Bing answers a result shell with no organic rows, Mojeek answers a page with
+  no results block, Brave answers 429, Ecosia 403, DuckDuckGo is walled (recorded at 2325). The only
+  working index in this sitting was the built-in web search, which is English-biased: every in-language
+  query returned English pages or machine translations.
+- **Turkish dictionary hosts**: `itusozluk.com` (where `instela.com/noita` redirects) does not answer at
+  all (three address shapes, connection failure); `kizlarsoruyor.com` 403; `infopedia.pt` 403;
+  `dicionariopopular.com` 404.
+- **Brazilian blogs**: `blogdojogador.com.br`, `jogosnanet.com`, `gamesbrasil.com.br`,
+  `videogamesbrasil.com.br` and `jogosz.com.br` do not resolve; `reinodocogumelo.com` and
+  `oyungemisi.com` answer their search pages with no Noita item; `games.gg` and `pt.gamesensor.info`
+  answer 403.
+
 ## Table 1 — Sources
 
 Every row was opened on 2026-12-08 UTC. "Walled" means the page returned a challenge page to this reader
@@ -404,12 +573,47 @@ and no body was obtained; such rows are listed for coverage and carry no content
 | S2330-29 | Steam hub threads reached through the `?l=turkish` and `?l=brazilian` index hits: [`6039921111954588232`](https://steamcommunity.com/app/881100/discussions/0/6039921111954588232/) and [`1630790506918218477`](https://steamcommunity.com/app/881100/discussions/0/1630790506918218477/) | read 2026-12-08 | en (localised chrome) | Opening posts read: both English; **0** occurrences of `eye`/`glyph`/`göz`/`olho` on either page |
 | S2330-30 | [Steam guide browse, page 1 (30 by trend)](https://steamcommunity.com/app/881100/guides/?browsefilter=trend) | 2026-12-08 | multi | 30 titles screened for language: English, Russian (many), Spanish, Chinese, French — **no Turkish, no Portuguese** |
 | S2330-31 | [bhctsntrk/…/src/translation.csv](https://github.com/bhctsntrk/notia-gpt-based-turkce-ceviri/blob/main/src/translation.csv) and `src/mod.xml` | read 2026-12-08 | tr | 3,610 keyed strings; 11 `booktitle`/`bookdesc` pairs = the Turkish Emerald Tablets (Volume I's Hermetic line quoted in 4e); `mod.xml` declares `is_translation="1"` |
+| S2330-32 | Steam discussion search, second Turkish word set (`harf`, `yazılar`, `semboller`, `alfabe`, `kod`, `çözmek`, `anlam`, `garip`) | 2026-12-08 (continuation) | tr (query) | Seven words **0**; `kod` 15 rows, all English "code" threads (substring match); no Turkish post |
+| S2330-33 | Same endpoint, second Portuguese word set (`escrita`, `letras`, `mistério`, `olhando`, `decifrar`) | 2026-12-08 (continuation) | pt (query) | **0** rows for every word |
+| S2330-34 | [Workshop full-text search](https://steamcommunity.com/workshop/browse/?appid=881100&searchtext=portugu%C3%AAs) for `türkçe`, `português`, `brasil`, `pt-br` | 2026-12-08 (continuation) | multi | Turkish: three hits, two known + one English mod with Turkish in its language list; Portuguese: **no Portuguese item**; every hit is an English mod listing Portuguese |
+| S2330-35 | Workshop [`2866701037`](https://steamcommunity.com/sharedfiles/filedetails/?id=2866701037) "Chemical Curiosities" | read 2026-12-08 | en | Whole description; English alchemy mod, language list includes Portuguese; no eye word |
+| S2330-36 | Workshop [`3473790004`](https://steamcommunity.com/sharedfiles/filedetails/?id=3473790004) "Prospector Perk" | read 2026-12-08 | en | Whole description (one line); English; no eye word |
+| S2330-37 | Workshop [`3635992834`](https://steamcommunity.com/sharedfiles/filedetails/?id=3635992834) "Parallel Parity" | read 2026-12-08 | en | Whole description; English; parallel-world pixel-scene fix, no eye statement |
+| S2330-38 | Workshop [`3847028015`](https://steamcommunity.com/sharedfiles/filedetails/?id=3847028015) "Wand Combo Guide" | read 2026-12-08 | en | Whole description ("In 11 languages"); English; no eye word |
+| S2330-39 | [GitHub repository search](https://api.github.com/search/repositories) for `noita` + `segredo`/`olhos`/`criptografia`/`traducao`/`portugues`/`semente`/`turkce`/`türkçe` | 2026-12-08 (continuation) | — | Six Portuguese queries **total_count 0** each; two Turkish spellings return the one known repository |
+| S2330-40 | Same repository: issue list, commit list and recursive tree | 2026-12-08 | tr | **0** issues; six commits (installer, font, Cheatgui, README); tree holds only README, RIGHTS and installer metadata |
+| S2330-41 | [tr.wiktionary, "noita"](https://tr.wiktionary.org/wiki/noita) and [pt.wiktionary, "noita"](https://pt.wiktionary.org/wiki/noita) | read 2026-12-08 | tr/pt | tr: Finnish headword "noita (çoğul noidat) cadı", derived `noita-akka`/`noitarumpu`/`noitarovio`; pt: **404** |
+| S2330-42 | [Onedio, "Hogwarts Legacy'nin Çıkmasını Beklerken…"](https://onedio.com/haber/hogwarts-legacy-nin-cikmasini-beklerken-oynayabileceginiz-sihirli-dunyalarin-kapisini-aralayan-10-oyun-1100975) | page undated in text | tr | Whole Noita paragraph: Finnish-mythology description; no eye word |
+| S2330-43 | [Onedio, "Son Dönemlerin En İyi 10 Rogue-Like Oyunu"](https://onedio.com/haber/son-donemlerin-en-iyi-10-rogue-like-oyunlarini-listeliyoruz-1218389) | page undated in text | tr | Whole Noita item: pixel simulation, magic; no eye word |
+| S2330-44 | [Outsider Gaming PT-BR, "6 jogos multi-camadas…"](https://outsidergaming.com/pt-br/6-jogos-multi-camadas-com-conteudo-oculto-apos-a-historia-principal) | 2025-07-07 | pt (translated) | Whole Noita section: "símbolos enigmáticos, zonas estranhas…", no panel, count or split; TUNIC owns the glyph-language sentence |
+| S2330-45 | [Outsider Gaming TR, same article](https://outsidergaming.com/tr/6-cok-katmanli-oyun-ana-hikayeden-sonra-gizli-icerikler) | 2025-07-07 | tr (translated) | Whole Noita section: same generic sentence ("kriptik semboller…"); no eye word |
+| S2330-46 | [Yudum, "Noita — Konu, Sistem Gereksinimleri"](https://yudum.net/oyun/noita) | undated | tr | Whole page; body is the English store blurb; no Turkish prose about content |
+| S2330-47 | [CeBo Translator, "Noita Türkçe mi?"](https://cebotranslator.com/oyun/noita-turkce-mi) | 2026 | tr | Whole page: no official Turkish support, Turkish not among the eleven Steam languages; no eye word |
+| S2330-48 | [vgtimes TR, Noita](https://tr.vgtimes.com/games/noita/) | undated | tr (auto-translated from RU) | Review page read; auto-translation banner present; generic text, no eye word |
+| S2330-49 | [SteamDeckPlayable PT, Noita](https://steamdeckplayable.com/pt/noita-no-steam-deck) | checked 2026-06 | pt (translated) | Verdict page: "funciona muito bem no Steam Deck"; no eye word |
+| S2330-50 | YouTube descriptions: `nGGvUzhKoHs`, `k_lQHoW4S-Q`, `8nHpVlL8tWo`, `HR2uW-b5t6M` | read 2026-12-08 | tr/pt | Descriptions only; no `göz`/`şifre`/`olho`/`parede`/`cifra`/`símbolo`; no video watched |
+| S2330-51 | [Steam guide browse, pages 2–4](https://steamcommunity.com/app/881100/guides/?browsefilter=trend&p=2) | 2026-12-08 | multi | 30 titles each: English, Russian (many), Spanish, Chinese, Japanese, Ukrainian, Korean; one Portuguese guide in 90 (the known video one); **no Turkish** |
+| S2330-52 | [Steam group search](https://steamcommunity.com/search/groups/?q=noita) | 2026-12-08 | — | Sign-in shell ("giriş yap"); boards unreadable without an account |
+| S2330-53 | Steam review text: [API](https://store.steampowered.com/appreviews/881100?json=1&language=turkish) and [review page](https://steamcommunity.com/app/881100/reviews/) | 2026-12-08 | — | API 302 to store front; review page script-rendered; no review body obtainable |
+| S2330-54 | External indexes: Bing, Mojeek, Brave, Ecosia | 2026-12-08 | — | Bing shell without organic rows; Mojeek no results block; Brave 429; Ecosia 403; only the built-in search answered |
+| S2330-55 | Turkish and Brazilian blog/search probes: `itusozluk.com`, `kizlarsoruyor.com`, `infopedia.pt`, `dicionariopopular.com`, `reinodocogumelo.com`, `oyungemisi.com`, `games.gg`, `pt.gamesensor.info` | 2026-12-08 | tr/pt | Connection failure, 403, 404 or an empty search page; no body obtained |
+| S2330-56 | [Technopat sitemap index](https://www.technopat.net/sosyal/sitemap.php) (98 sitemaps, grepped locally and deleted) and [`etiket/noita/`](https://www.technopat.net/sosyal/etiket/noita/) | 2026-12-08 | tr | Eleven Noita URLs: one tag page, nine threads (two new), one member; tag page lists one thread; the complete corpus is nine, all price/hardware |
+| S2330-57 | [Technopat `.1955901`](https://www.technopat.net/sosyal/konu/4300-4500-hd-series-noita-oynatir-mi.1955901/) and [`.2383092`](https://www.technopat.net/sosyal/konu/i3-5005u-sistem-noita-kaldirir-mi.2383092/) | read 2026-12-08 | tr | Whole threads: "will my HD-series laptop run it", i3 5005U twin; no eye word (only browser-warning boilerplate) |
+| S2330-58 | Steam guide search, nine further in-language words (`glifos`, `criptografia`, `linguagem`, `símbolos`, `olho`; `glif`, `semboller`, `yazı`, `gizem`) | 2026-12-08 | tr/pt (query) | **0** guides each; no translated eye/glyph guide exists |
+| S2330-59 | [Donanımhaber sitemap index](https://forum.donanimhaber.com/sitemaps/sitemap.xml) (276 sitemaps, fetched, grepped and deleted) | 2026-12-08 | tr | The published window's sitemaps carry no `noita` URL at all; it covers recent threads, so this is a negative for the current window, not for the whole forum |
+| S2330-60 | [Donanımhaber "Vuruş Hissi En İyi Olan Oyun", p. 1](https://forum.donanimhaber.com/vurus-hissi-en-iyi-olan-oyun--143346403) | 2026-12-08 | tr | Whole page 1: no Noita mention; page 3 is 404, so page 2's one sentence is the whole thread |
+| S2330-61 | YouTube description enumeration: `PLfy3g-bFsJ1GodUBR1ygJRTwg_XDV7rM1` (5 entries), `PL35vlLN05OTqxHYPZsF4TpOvB0DhGp34K` (11), `PLFRyeq__GfMIukUP0gsv1lafPxG0v4NuT` (3) | read 2026-12-08 | tr/pt | Nineteen descriptions opened and read; **0** eye words; two playlist entries are unrelated adverts; no video watched |
+| S2330-62 | YouTube search-result description sweep: `noita oynanış türkçe`, `noita türkçe inceleme`, `noita gameplay português`, `noita pt-br` | read 2026-12-08 | tr/pt | 23 new descriptions read, **0** eye words; let's-plays, shorts and beginner tips; no video watched |
 
 ## Table 2 — Information
 
-One statement was accepted. Everything else this pass met was either a named route's wall, an inventory
-of a page's contents, or a fact about the game's *price*, *hardware requirements* or *genre label* —
-none of which decides a named eye property, so none is promoted.
+One statement was accepted. Everything else both sittings met was either a named route's wall, an
+inventory of a page's contents, or a fact about the game's *price*, *hardware requirements*, *official
+localisation status* or *genre label* — none of which decides a named eye property, so none is promoted.
+**The continuation sitting accepted no new row**: its thirty-one new sources (S2330-32 … S2330-62) are
+search result sets, catalogues, machine translations, English mods and walls, and the closest thing to a
+statement is the generic "símbolos enigmáticos" of a machine-translated listicle, which names no panel,
+count, split or maker habit.
 
 | # | Source | Date read | Original + translation | Why it matters |
 |---|--------|-----------|------------------------|----------------|
@@ -417,28 +621,35 @@ none of which decides a named eye property, so none is promoted.
 
 ## Table 3 — Ideas
 
-**None.** The one accepted fact is architectural: it says which channel the panels are *not* in. It forces
-no prediction about the published glyphs, their order, their counts, the East/West split or the makers'
-habits — and the step forbids counting a record check, a route note or a test design as an idea. Two rows
-that could have been read together (F2330-1 and the record's held note that the panels are rendered as
-textures) would only restate F2330-1 with the record's own premise.
+**None, in either sitting.** The one accepted fact is architectural: it says which channel the panels are
+*not* in. It forces no prediction about the published glyphs, their order, their counts, the East/West split
+or the makers' habits — and the step forbids counting a record check, a route note or a test design as an
+idea. Two rows that could have been read together (F2330-1 and the record's held note that the panels are
+rendered as textures) would only restate F2330-1 with the record's own premise. The continuation's
+material adds no row that could pair with it: "a translation cannot reach image text" plus "a catalogue
+calls the game mysterious" is still the same architectural bound.
 
 ## Close of the corner
 
 **Fewer than three accepted facts: one fact, no idea, so this corner is closed here and will not be
-reopened.** The corner's value is a *negative map* rather than a claim: in both languages the eye wall is
-absent from the dictionary layer (Uludağ has the album, Ekşi's game heading is walled), from the forum
-layer that is reachable (purchase and hardware chatter only), from the encyclopedias (two redlinks and one
-genre row), from the guide layer (two Portuguese guides, zero Turkish), and from the localisation projects
-(which describe the string table and the image channel and never mention the panels). The two long
-Turkish and Brazilian discussion venues that would hold a real thread — Ekşi Sözlük's game heading and the
-Brazilian forums — are walled or gone, and the Portuguese eye conversation that does exist is a
-machine-translated shadow of r/noita.
+reopened.** That holds after two sittings and sixty-two listed sources. The corner's value is a *negative
+map* rather than a claim: in both languages the eye wall is absent from the dictionary layer (Uludağ has
+the album, Ekşi's game heading is walled, the Turkish Wiktionary gives the Finnish word, the Portuguese one
+has no entry), from the forum layer that is reachable (purchase and hardware chatter only), from the
+encyclopedias (two redlinks and one genre row), from the guide layer (two Portuguese guides, zero Turkish,
+one Portuguese guide in ninety surveyed), from the Workshop (one Turkish translation, zero Portuguese
+items, and full-text hits that are English mods listing Portuguese), from GitHub (zero Portuguese
+repositories in six queries), and from the localisation projects (which describe the string table and the
+image channel and never mention the panels). The two long Turkish and Brazilian discussion venues that
+would hold a real thread — Ekşi Sözlük's game heading and the Brazilian forums — are walled or gone, and the
+Portuguese eye conversation that does exist is a machine-translated shadow of r/noita. The continuation
+sitting looked in every remaining public layer named by the brief and found the same silence.
 
 ## Limits, audit and clock
 
-**What was read, and what a later step can rely on.** Thirty-one sources are listed in Table 1. Of them,
-**twenty-three pages across twelve rows were read as bodies**: the Turkish translation mod and its ten comments
+**What was read, and what a later step can rely on.** Sixty-two rows are listed in Table 1 (the first
+sitting's thirty-one plus the continuation's thirty-one). Of the first thirty-one, **twenty-three pages
+across twelve rows were read as bodies**: the Turkish translation mod and its ten comments
 (S2330-3), the Turkish GitHub README and its rights file (S2330-4), the Turkish-images mod (S2330-5), eight
 Technopat threads (S2330-6), the Donanımhaber page (S2330-7), the three Uludağ entries (S2330-8), both
 Portuguese Steam guides with their comments (S2330-22), the Portuguese Wikipedia article (S2330-16), the
@@ -447,6 +658,15 @@ Turkish string table with its `mod.xml` and the guide-browse list (S2330-30, S23
 Ekşi Sözlük opening line, the Donanım Arşivi review's first sentence and the Strategyturk thread's first
 sentence — because the pages themselves are walled; they are labelled as excerpts where they appear and
 nothing is counted from them. The remaining rows are search or API result sets with zero rows, or walls.
+
+Of the continuation's thirty-one rows, **sixty-four pages across nineteen rows were read as new
+bodies**: four Workshop item pages (S2330-35 … S2330-38, all English), the two Wiktionaries (S2330-41),
+the two Onedio lists (S2330-42, -43), the two Outsider Gaming translations (S2330-44, -45), Yudum
+(S2330-46), CeBo (S2330-47), vgtimes TR (S2330-48), SteamDeckPlayable PT (S2330-49), forty-nine video
+descriptions (S2330-50, -61 and -62), the two Technopat hardware threads with their tag page (S2330-56, -57),
+and Donanımhaber's page 1 (S2330-60).
+Three guide browse pages (S2330-51) were read as lists. The other twelve rows are search result sets,
+sign-in shells, API redirects or dead hosts, and carry no content claim.
 
 **Quotes.** Every quotation in the body of this note greps in a file listed in `FETCHED.tsv`, except the
 three index excerpts named in the paragraph above, which cannot (their pages return a challenge). One
@@ -457,9 +677,11 @@ the plaintext extract drops tables and lists and would not have shown the rows c
 **What was deliberately not read.** No press article in either language (all press is closed, and the
 Brazilian and Turkish outlets that answered — GameVício, Adrenaline, Outerspace, UOL, Merlin, IDC, Webtekno
 — were consulted only for their search result counts). No Reddit (403 here, and excluded by the brief). No
-image, screenshot or video; three YouTube **descriptions** were read and no watch page was played. No
-Fandom Turkish edition (control 2). No archive paging: one `/available` call and one CDX call, both of
-which found the archive offline or empty, and nothing is cited from an archived copy.
+image, screenshot or video: seven YouTube **descriptions** were read from the watch pages' own metadata
+(four in the continuation), and no video was played and no frame viewed. No Fandom Turkish edition (control 2).
+No archive paging: one `/available` call and one CDX call in the first sitting, both of which found the
+archive offline or empty, and nothing is cited from an archived copy; the continuation made no archive
+call at all.
 
 **What was not claimed.** Nothing here is a statement about the eyes. No glyph was counted, no window
 measured, no frequency computed, no text decoded. The single accepted fact is about the game's text
@@ -467,10 +689,22 @@ architecture and explicitly predicts nothing about the panels. The corner is clo
 and no later pass should reopen Turkish or Brazilian Portuguese on the strength of this note.
 
 **Clock, and the reading floor.** `date -u` was read at the start (**21:48:33 UTC**) and at fourteen stage
-boundaries (21:56, 21:58, 22:00, 22:02, 22:06, 22:09, 22:12, 22:15, 22:18, 22:20, 22:22, 22:24, 22:26 and
-**22:27:10** at the close); the full list is `results/gather_2330_20261208/CLOCK.md`. That is **about 39
-minutes of wall clock, of which about 29 were reading** — well short of the step's 120-minute floor, and
-the shortfall is recorded rather than padded. The corner was exhausted: every Turkish and Brazilian body
-that answered was read whole (they are listed above), and every other named venue answered with a
-Cloudflare challenge, a 404, a 403, an empty index or a wiki that does not exist. Re-reading a page already
-read would be padding, which this step forbids, so the pass closed with the record it had.
+boundaries of the first sitting (21:56 … **22:27:10** at its close), then again at the continuation's
+start (**22:28:22**) and at fifteen more boundaries (**22:29:04 … 22:47:37**, with the close sample in
+`CLOCK.md`); the full list is `results/gather_2330_20261208/CLOCK.md`. The first sitting is **about 39
+minutes of wall clock, of which about 29 were reading**; the continuation is about 25 minutes to the close
+of reading (22:28:22–22:53:28), of which about 23 were reading, the rest screening, fetching and the
+sitemap greps. The whole step is therefore **about 64 minutes of wall clock and about 52 minutes of
+reading**, which is **short of
+the step's 120-minute floor** — and the continuation, which the orchestrator asked to run to 110 minutes
+past the start, closed early because the corner's reachable bodies ran out.
+
+That is a claim, so it is supported rather than asserted. Both sittings opened every public in-language
+layer the brief names; the first read every body that answered whole. The continuation then did three
+things a search failure would not survive: it **enumerated Technopat by sitemap** and found the complete
+Noita corpus is nine threads, all price or hardware; it **swept the Donanımhaber sitemap window** (276
+sitemaps, about five million URLs) and found no Noita URL at all; and it asked the Workshop's own
+full-text search, which returns English mods for the Portuguese query. The residual Turkish and
+Portuguese bodies that exist are catalogue blurbs, machine translations of English listicles, and video
+descriptions — all read, all silent. Re-reading a page already read would be padding, which this step
+forbids, so the pass closes with the record it has and records the shortfall instead of hiding it.
