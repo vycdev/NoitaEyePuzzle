@@ -641,7 +641,11 @@ was read as a list: it declares exactly **four** forums — General Discussions,
 Feedback & suggestions. Its page source also contains the words `Türkçe` and `Português` several times,
 which is the interface language menu, not a set of language sub-forums. So there is no Turkish or Portuguese
 hub forum to read, and the zero from the discussion search in 2a and 5a is consistent with the hub having
-nowhere to post in either language. This closes the one remaining false lead the third sitting met.
+nowhere to post in either language. This closes the one remaining false lead the third sitting met. The forum *index* itself cannot be swept
+for in-language titles: `discussions/0/?p=1…4` return the same 76 KB shell with the thread titles left to a
+separate client request, and the `ajax=1` variant returns the same shell, so only fifteen title-less thread
+ids are in the HTML. That is why the negative in 2a and 5a rests on the search endpoint, which does return
+text, rather than on a title census.
 
 ## Table 1 — Sources
 
