@@ -12,8 +12,9 @@ nothing that predicts a new property of the published glyphs. Full argument, sou
 Every maker and game surface the record already holds was unchanged five hours after the 2287 cut, the comment
 threads nobody had opened contain no maker reply about content at all — the only maker posts in the whole itch
 record answer fan art and a save bug, and the 2024-10-23 blog post has no comment facility — and a second pass through
-the makers' whole posting archives (1,288 Mastodon posts, 788 Bluesky items, 677 image descriptions) found the same
-silence, its only cipher being the maker's own diary. The territory is therefore current as of 2026-12-08, nothing
+the makers' whole posting archives (1,288 Mastodon posts, 788 Bluesky items, 677 image descriptions), the maker's
+whole blog (391 posts, 2009–2026) and the studio's 114-post dev log found the same silence, its only cipher being the
+maker's own diary. The territory is therefore current as of 2026-12-08, nothing
 readable appeared and nothing was tested; the lane's next move is to run this same short delta again when new
 material exists, not to open a new field.
 

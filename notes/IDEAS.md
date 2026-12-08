@@ -21,7 +21,8 @@ descriptions the makers wrote for their own pictures, the two 2026 posts about t
 game and its sequel, and a hundred and three of the maker's own development posts about that game — and none of it
 writes "eye", "glyph", "cipher" or "alphabet": the official vocabulary for hidden content is secret, hidden area and
 puzzle room, the only text fix concerns tablets and books, the only cipher any maker mentions is his own diary, and
-the maker who shipped an invented script never wrote about it in three years of weekly posts. So the record gains no maker-side statement about the first glyph (label
+the maker who shipped an invented script never wrote about it in three years of weekly posts, and his whole blog
+across seventeen years never uses the word glyph, alphabet or cipher. So the record gains no maker-side statement about the first glyph (label
 66), its splits, the 83-label set or the East/West sets, nothing readable appeared, and the next useful step in this
 lane is to run this same short delta again once new material exists rather than open a new field here.
 
