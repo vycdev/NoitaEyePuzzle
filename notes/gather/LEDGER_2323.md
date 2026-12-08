@@ -247,3 +247,30 @@ tested. The list is at 613 with `I2237-10` still the only struck row. The two pe
 undeleted, as the task requires; the lane-1 fold of `step2321_IDEAS_ROWS.md` remains owed to the next
 lane-1 gathering step, not to this record step. Nothing was fetched into the repository, run, fitted or
 computed; no Eye-derived file was opened.
+
+## Continuation 18, 19:15–19:20 UTC
+
+Resumed at `bc3dde92d` (working tree clean, `notes/pending/` holding the same two other-lane files,
+`step2321_IDEAS_ROWS.md` and `step2324_IDEAS_ROWS.md`, untouched and unfolded as the task requires, so
+this run again folds nothing). Because the previous sitting had already probed the one fresh venue corner
+named in `~/eyeloop/RESEARCH_STATE.md` (lane 1's Japanese note.com/Hatena/5ch and Chinese
+Zhihu/NGA/Tieba/Bilibili) and surfaced nothing not already in the record, and because the Outputs fix the
+whole step at **0 sources, 0 information items, 0 ideas** with nothing fetched, no further source reading
+was admissible here. This sitting therefore re-ran the gates only, with a fresh script rather than an
+earlier one: `scripts/verify_head_c18.py` → `verify_continuation_13.tsv`, **69 checks, 0 non-PASS**.
+
+It reads the ledger via `git show` at HEAD and at the conversion commit's parent, and re-confirms:
+parent `6ad7007fc^` at 605 id-anchored rows with exactly one paste per docketed id; HEAD at 613 with each
+of the eight ids exactly one anchored five-cell row (also in the working tree); the seven live statuses and
+the `I2237-10` strike verbatim, with `I2237-10` still one exact-id row; `I2237-18` carrying four escaped
+pipes and the mathematics clause `\|u\| = \|v\| = h`, escape-aware split five cells; `I2258-1` byte-equal
+to its parent line plus ` unrun |`; the three undocketed pastes (`I2240-9`, `I2240-14`, `I2240-26`) still
+one paste each, byte-identical to the parent at 10/6/6 naive cells; the conversion still 11 added /
+9 removed with no docket or pending file in its name list. `notes/IDEAS.md` is unchanged by this sitting
+(blob `a7976e687aa872c535fbf5ac0aa8a3b20214f624`) and still counts **613**.
+
+Nothing was read, fetched, fitted, tested or computed; no Eye-derived file was opened; no arithmetic at
+83, 1,027, the window lengths or the panel counts was performed. **The docket cell for `I2237-10` still has
+to be struck by lane 2 from `docket_align.tsv`.** Receipts: `scripts/verify_head_c18.py`
+(`ac0d63e86efccffe3470bb81466eb621bf2934f8`) and `verify_continuation_13.tsv`
+(`b7e95e268882dea5c189c24793a683ab3a47f455`).
