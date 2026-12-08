@@ -72,8 +72,9 @@ null side of C1 has five currencies rather than four.
    `EYE_FACTS`, `IDEAS` and `DEV_STATEMENTS`, twice with widened synonyms, then `EYE_FACTS` again fact
    by fact in a third session; 149 accepted rows name the property and merge into thirty claims.
 2. **The rule:** it is observed once (`fact 2`) and read four ways (adjacent, distance-two, window,
-   per-line); its null is calibrated in four incompatible currencies (11.58% English, 0.087%
-   Finnish, community p≈2.0e-4 on trigrams, 0.65/0.21 on the ladder models), its cost is quoted in
+   per-line); its null is calibrated in five incompatible currencies (11.58% English, 0.087%
+   Finnish, community p≈2.0e-4 on trigrams, 0.65/0.21 on the ladder models, and a closed-form
+   Smirnov asymptotic in the record's own source that no row uses), its cost is quoted in
    two more (15.33 bits per position, 18.829 bits per bank), and its unit — glyph or trigram — is
    stated differently by every carrier; one 2021 comment says the zero appeared only after the unit
    changed.
