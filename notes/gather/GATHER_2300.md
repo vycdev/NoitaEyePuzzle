@@ -17,7 +17,7 @@ dump; all 14 were opened and three of them counted.
 This step ran in two sessions. The first (04:57–05:48 UTC) did Stages 0–4 on the live surfaces and
 the 14 absent ledger bodies. The second (05:42–06:50 UTC) re-checked every live surface, opened eight
 **headline-level** ledger bodies, screened the whole committed Discord export, read the mvelzel
-documents the record did not hold, and read 67 corpus report openings. Neither session found a property-bearing body: the second session's
+documents the record did not hold, and read 72 corpus report openings. Neither session found a property-bearing body: the second session's
 countable results are two record-coverage facts (the 145 headline rows already carry their
 numbers; the Discord export holds 49 text bodies and 47 empty threads), two making-side facts about
 the 15 October 2020 release, and one idea built on a quoted 17-glyph maximum.
@@ -26,7 +26,7 @@ Clock: start `date -u` **2026-12-08 04:57:04 UTC**; hard stop 07:57:04. Wikis 05
 repositories 05:10–05:22, forums 05:22–05:30, video and other bodies 05:30–05:40, bodies in full
 05:10–05:48, close re-check 05:39–05:41, note and receipts from 05:42 to 06:05. Second session:
 re-checks 05:45–05:52, eight headline bodies and the subject greps 05:47–05:56, Discord export screen
-and two mvelzel documents 05:56–06:02, 67 corpus report openings 06:02–06:22, note and receipts
+and two mvelzel documents 05:56–06:02, 72 corpus report openings 06:02–06:22, note and receipts
 06:14–06:50 (see `CLOCK2.md`). **Measured reading span about 88 minutes** (51 in session one, about 37
 in session two, by `date -u`), under the 120-minute floor; the shortfall is stated in §Clock. Receipts:
 `results/gather_2300_20261208/` (twelve files). Downloads: ignored `generated/gather_2300/`.
@@ -294,7 +294,7 @@ no statement). The mvelzel proposal census and the evidence map (the census clas
 both of its claims held at 2297/2140; the map is an index). The Fandom `Talk:Eye Messages` page, which
 does not exist. Two Arctic-Shift timeouts, 2026-12-08 05:48.
 
-**Corpus reports read for subject, 06:06–06:14 (background, not counted):** **67** `docs/` reports of
+**Corpus reports read for subject, 06:02–06:22 (background, not counted):** **72** `docs/` reports of
 `mvelzel/eye-vibe` at `0ba8ca9e`, each read from its scope/outcome sections (several past their
 conclusions): `fifth-wide-fanout`, `seventh-wide-funnel`, `ninth-causal-batch`, `tenth-wide-horizon`,
 `eleventh`/`twelfth`/`thirteenth` wide tranches, `fifteenth`/`sixteenth`/`seventeenth` batches,
@@ -309,8 +309,8 @@ was already held.
 
 ## Found, not read
 
-`docs/` of `mvelzel/eye-vibe`: 171 filenames still uncited in `notes/`; 67 of them were opened for
-their scope/outcome sections this session, so about 104 remain unopened. The corpus's `working-set`
+`docs/` of `mvelzel/eye-vibe`: 171 filenames still uncited in `notes/`; 72 of them were opened for
+their scope/outcome sections this session, so about 99 remain unopened. The corpus's `working-set`
 was read (`current-state`, `evidence-map`). The r/noita FAQ wiki revision history (refused, 2026-12-08). The
 giscus board on the unsolved-puzzles page (JavaScript only). The remaining 51 Finnish-press and maker
 bodies are lane 1's territory and were not revisited. Attachments in the Discord export's
@@ -322,7 +322,7 @@ bodies are lane 1's territory and were not revisited. Attachments in the Discord
 
 The window is 6 h 47 m, so the sweep had to be exhaustive on a small surface rather than broad. The
 reading floor is still not met: **about 88 minutes** measured across the two sessions against the 120-minute floor, because the
-reading that remained was thin: seventy-five corpus report openings, every one a negative, a frozen
+reading that remained was thin: seventy-two corpus report openings, every one a negative, a frozen
 protocol or a synthesis of facts already in `notes/`. The
 reason is not skipped surface — every named surface answered, the wiki and repository histories are
 one edit and zero commits, the 14 absent ledger bodies were opened in session one and eight headline
