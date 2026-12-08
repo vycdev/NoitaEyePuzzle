@@ -317,6 +317,22 @@ reviewed nor applied it. Continuation (14) again asked for new sources until 110
 body sets a 90-minute limit, no reading floor, 0 sources / 0 information items / 0 ideas, forbids proposing an idea
 and forbids network fetch, so no source was read. The five stages are done and the step closes here.
 
+## Fifteenth sitting (continuation 19), 2026-12-08 11:15–11:20 UTC
+
+Start 11:15 UTC by `date -u`. The committed repair was already closed at `518e70401`; nothing in the chain has
+changed since the fourteenth sitting (step 2307's later commit `a83ee1bac` touches only its own docket, receipt and
+map files, and the journal's `## Iteration 2306 result` heading was already recorded at the thirteenth). Continuation
+(19) again carries a reading instruction — new sources until 110 minutes past 10:14 UTC — which conflicts with this
+task's body: a ledger step, no reading floor, 0 sources / 0 information items / 0 ideas, no idea proposed, no network
+fetch, and end when the five stages are done. No source was read and nothing was invented. Re-ran the stage-5 checks
+mechanically: `## Iteration 2303 result`, `## Iteration 2304 result` and `## Iteration 2305 result` are each found
+exactly once in `~/eyeloop/journal.md`; each of the twenty current shortlist ids appears exactly once as an `unrun`
+row in `notes/IDEAS.md`; the 2305 section keeps three of five and the 2304 section has five kept, one merged and four
+struck, matching both headers; `notes/pending/` holds only `step2307_IDEAS_ROWS.md`, whose step still has no result
+entry, so it is listed and not folded; the four forbidden opening phrasings return zero hits in both files, including
+a case-insensitive `the 66`; `check_artifact_budget.py`, `build_research_map.py` (332 nodes, PASS) and
+`test_research_map.cjs` (0 fail) pass. No verdict, status, pointer or shortlist row changed at this sitting.
+
 ## Limits
 
 Nothing was read, fetched, downloaded, run or evaluated. No source was opened, no note of another lane was edited,
