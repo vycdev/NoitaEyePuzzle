@@ -52,8 +52,8 @@ Runner counts: **0 sources, 0 information items, 0 tests**; five ideas, each new
 
 The record says the nine bodies share **exactly one glyph, label 66**, and then fork at body positions **2, 5, 9,
 20 and 24** — though one published raw table prints **66 at raw 1 and 5 at raw 2 in all nine**, so even the number of shared cells is contested (C27, M41); it does **not** say what the glyph or the splits mean, and the two things it says most often about
-them are incompatible. Two hundred and ten live accepted rows bear on one of the three parts (two
-of them method rows) and merge into forty-two claims (pass 1 found 72; pass 2 widened the terms and added 36, which is a correction: pass 1's claim
+them are incompatible. Two hundred and twenty-three live accepted rows bear on one of the three parts (two
+of them method rows) and merge into forty-five claims (pass 1 found 72; pass 2 widened the terms and added 36, which is a correction: pass 1's claim
 to have listed every such row was wrong, because whole analogy families — chancery frames, incipits, signal and
 file heads — had only been sampled; pass 3 added 38 more from the rhetoric, codicology, annotation and
 maker-provenance vocabulary, pass 4 three more from apparatus and stemmatics, and pass 5 twenty-three more
