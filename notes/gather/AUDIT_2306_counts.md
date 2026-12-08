@@ -1,8 +1,8 @@
 # Audit: which window-synthesis rows are still accepted, and what each count counts
 
-Lane 3, step 2306, four sittings. Clock: `date -u` start **2026-12-08 09:05:12 UTC**, first close **09:44 UTC**;
-continuation sitting **09:47–10:02 UTC**; third sitting **10:02–10:16 UTC**; fourth sitting **10:20–10:31 UTC**,
-final close **10:31 UTC** (86 minutes of the two-hour limit). Audit
+Lane 3, step 2306, five sittings. Clock: `date -u` start **2026-12-08 09:05:12 UTC**, first close **09:44 UTC**;
+continuation sitting **09:47–10:02 UTC**; third sitting **10:02–10:16 UTC**; fourth sitting **10:20–10:31 UTC**;
+fifth sitting **10:32–10:52 UTC**, final close **10:52 UTC** (107 minutes of the two-hour limit). Audit
 and record repair only: no network fetch, no test, no formula evaluated, no arithmetic
 at 83, 1,027, the window lengths or the panel counts, no research code written or run, no Eye input read
 or hashed. Receipts: `results/gather_2306_20261208/`.
@@ -22,8 +22,8 @@ folders are earlier steps' work and were left untouched.
 
 Nothing readable appeared and nothing was run. The synthesis's acceptance figure was wrong: **157 of the
 173 screened rows are accepted, not 173**. Sixteen rows are struck or merged by the journal's own review
-entries, and they are not marginal — they carry **29 citation sites** across the merged claims, the
-contradictions, the limits and the ranked tests (30 across the whole synthesis, once the stage-7 log's
+entries, and they are not marginal — they carry **28 citation sites** across the merged claims, the
+contradictions, the limits and the ranked tests (29 across the whole synthesis, once the stage-7 log's
 I2280-6 is added). Three of the sixteen are merges into a kept row, so the
 point survives; the other thirteen are strikes, and in three places the strike removes the only support:
 M15 (the two-class bipartite test) loses both of its rows, and the "openings longer than any in-game pair"
@@ -41,8 +41,8 @@ about the glyphs — with one important caveat found on the way: the row that cl
 1. **What was done:** checked every id the synthesis cites (173 source rows plus eleven non-row ids, 184
    ids) against the journal's strike and merge lists from 2026-12-02 onward, then built a unit register for
    the counts and a convention register for the four window registries.
-2. **What changed:** 17 of 184 cited ids are struck or merged (14 struck, 3 merged) and account for 30
-   citation sites (29 inside claims, contradictions, limits and ranking; one in the stage-7 log);
+2. **What changed:** 17 of 184 cited ids are struck or merged (14 struck, 3 merged) and account for 29
+   citation sites (28 inside claims, contradictions, limits and ranking; one in the stage-7 log);
    the accepted row count is 157; M15 has no accepted support; M14 and M18 each lose one sub-point; the
    rest are citation swaps to the kept row that carries the same point.
 3. **What the unit register says:** nineteen count rows (the eighteen named plus 250) each
@@ -159,6 +159,33 @@ did not pad with re-reads. It checked the registers against the synthesis's own 
   tests/limits omit the one screened row that is neither, I2302-1, which stage 1 lists only as the
   excluded row it was screened to be. The sentence therefore needs the excluded row named, not a new
   count. Marked in the corrections; no claim and no measured number changes.
+
+## What the fifth sitting found
+
+The continuation again had nothing new to read: `~/eyeloop/RESEARCH_STATE.md` says every territory is
+read out, no outside corner remains on a named property, and lane 3's next delta sweep is not due before
+2026-12-11 06:58 UTC. So the sitting went back to the one figure in this note that is purely mechanical
+and had only been asserted, not recomputed — the citation-site tally — and it did not reproduce.
+
+- **Off by one.** The note said the sixteen rows carry 29 sites inside the four sections and 30 across the
+  note. Recounted from `acceptance.tsv`'s `where_cited` column alone, the sections carry **28**: claims 7
+  (M7 twice, M14, M15 twice, M17, M18), contradictions 3, limits 5 (L7 and L12 both name I2301-10), ranking
+  13. With the single stage-7 log mention of I2280-6 the whole note is **29**. The earlier figure had
+  counted one of the rows twice. Corrected in this note, in the synthesis header (item 1) and in item 10;
+  the five-line summary above now reads 29/28.
+- **The stage-2 denominator explanation was itself inexact.** Item 11 said "the non-claim source rows
+  number 59" and that the printed 58 omits I2302-1. But 59 is 173 − 114, and it is not a category: 121
+  source rows cite a merged claim, of which seven are struck or merged (leaving 114), and 52 never cite a
+  claim (35 named in the ranking or limits tables, 17 only in a contradiction, in prose or nowhere else,
+  nine of the 52 struck, I2302-1 among them). The printed 58 was the bare
+  remainder 173 − 114 − 1 and silently counted the seven struck claim rows as "tests or limits". Item 11
+  and the stage-2 sentence now state the split as 121 + 52 instead of 114 + 58 + 1.
+- **Receipt nit.** I2302-1's stage-2 mention in the denominator sentence is not recorded in the register's
+  `prose=` flag (only the stage-1 exclusion is). It is a prose mention, not a site, so no tally moves; the
+  note says so in synthesis item 12 rather than editing the receipt after the fact.
+
+Neither finding touches a claim, a measured count, a unit or a verdict. Both are bookkeeping in the
+repair's own arithmetic, which is the kind of error this audit exists to catch.
 
 ## Contradiction verdicts
 

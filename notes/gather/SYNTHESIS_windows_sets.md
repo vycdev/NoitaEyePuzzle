@@ -17,7 +17,7 @@ No scratch was created; the temporary additions files under `generated/gather230
 
 The record holds this property more densely than any other single one: 157 accepted rows name it and they
 merge into twenty claims (173 rows were screened; sixteen of them are struck or merged by the journal, and
-those sixteen account for 29 citation sites — see the step-2306 corrections at the end). But it has named the property four different ways — a community 28-window
+those sixteen account for 28 citation sites — see the step-2306 corrections at the end). But it has named the property four different ways — a community 28-window
 diagonal scan, a seven-context chord system, the research lab's thirteen fixed windows plus its separate
 four-wall 28-triangle passage, and our eighteen windows with 246 repaired pairs — and has carried
 five different "copy equality" counts (378, 404, 365, 269, 246) with no crosswalk, so most apparent
@@ -135,10 +135,10 @@ struck at 2302 and is listed here only as the excluded row it was screened to be
 M14 is the claim the widened screen changed most: its seven additions are all *tests* or *unverified
 external strings*, not measurements, so they extend the finding without strengthening it.
 
-Of the 173 screened rows, 114 feed a merged claim; 58 are named tests or limits, mapped in
-`ranking.tsv` and `limits.tsv` rather than restated as claims; the one remaining row is I2302-1, the
-excluded row stage 1 screened out (denominator completed at step 2306; the audited total is 157, see the
-corrections). M19 and M20 are the sixth pass's addition. Both are families of *tests*, not measurements: they were
+Of the 173 screened rows, 121 cite a merged claim (114 after the seven struck or merged ones), and the
+other 52 never do — 35 are named in the ranking or limits tables, 17 appear only in a contradiction, in
+prose, or nowhere else, and nine of the 52 are struck, among them I2302-1, the excluded row stage 1
+screened out (denominator completed at step 2306; the audited total is 157, see the corrections). M19 and M20 are the sixth pass's addition. Both are families of *tests*, not measurements: they were
 missed because every one of them speaks about copies or placement rather than about windows, and the
 first five passes had screened on window vocabulary. They do not change any measured claim; they enlarge
 the runnable list and they expose C13. The 2306 audit moves five more claims: M7, M14, M17 and M18 lose a
@@ -394,9 +394,10 @@ here. Receipts: `results/gather_2306_20261208/` (`acceptance.tsv`, `counts_units
    (2234, 23:16), I2237-1 (2237, 2026-12-02 01:39), I2240-3 (2240, 03:36), I2255-6 (2255, 13:48),
    I2291-1, -3, -5, -6, -7 (2291, 2026-12-08 00:08), I2300-4 (2300, 07:06), I2301-10 (2301, 07:56) and
    I2302-1 (2302, 08:11). Thirteen are struck and three are merged (I2234-3 into I2234-7, I2240-3 into
-   I2240-21, I2301-10 into I2301-3). They account for **29 citation sites** across the claims, the
-   contradictions, the limits and the ranking (30 across the whole note: `I2280-6`, struck at 2280, is
-   cited once in the stage-7 log). The task brief named two of them (I2300-4, I2301-10); the
+   I2240-21, I2301-10 into I2301-3). They account for **28 citation sites** across the claims, the
+   contradictions, the limits and the ranking (29 across the whole note: `I2280-6`, struck at 2280, is
+   cited once in the stage-7 log; recounted in the fifth sitting, see item 12). The task brief named two
+   of them (I2300-4, I2301-10); the
    other fourteen were found by checking every cited id against the journal.
 2. **M15 has no accepted support.** Both its rows (I2228-3, I2230-2) were struck as already covered by
    the C07 two-colouring. C07's tested object, however, is the c1/body16 transition graph
@@ -434,15 +435,30 @@ here. Receipts: `results/gather_2306_20261208/` (`acceptance.tsv`, `counts_units
    now says "both of its *test* rows are struck" and names what `fact16` does. No count changes.
 10. **How "citation site" is counted, and two receipt gaps.** A site is one place in a claim row, a
    contradiction, a limit or a rank that cites the id *as support*; a re-narration in the stage prose or a
-   second mention on the same line is not a second site. The tally of 29 inside the four sections plus the
+   second mention on the same line is not a second site. The tally of 28 inside the four sections plus the
    one stage-7 log mention is reproducible from `acceptance.tsv`'s `where_cited` column, once two prose
    mentions that column had omitted are recorded there: `I2302-1` in the stage-1 exclusion sentence and
    `I2237-1` in the stage-2 gap-census sentence. They are not support sites, so they are marked `prose=`
-   and the tally stays 29 + 1.
-11. **The stage-2 row partition has a missing denominator, corrected in stage 2's own sentence.** "Of the
-   173 screened rows, 114 feed a merged claim; the other 58 are named tests or limits" covers 172 rows.
-   The register (`acceptance.tsv`, `where_cited` contains `claims=M`) names 121 rows cited by a merged
-   claim, seven of them struck or merged, which leaves the printed 114 accepted claim rows; the non-claim
-   source rows number 59, so the 58 tests/limits omit the one screened row that is neither — `I2302-1`,
-   listed in stage 1 only as the excluded row it was screened to be. The sentence now says so. No claim,
-   no test and no measured number changes.
+   and the tally stays 28 + 1. (The first four sittings printed 29 and 30; the fifth sitting recounted
+   the column and found the off-by-one, see item 12.)
+11. **The stage-2 row partition has a missing denominator, corrected in stage 2's own sentence (fifth
+   sitting refined the explanation).** "Of the 173 screened rows, 114 feed a merged claim; the other 58
+   are named tests or limits" covers 172 rows. The register (`acceptance.tsv`, `where_cited` contains
+   `claims=`) names 121 rows cited by a merged claim, seven of them struck or merged, which leaves 114
+   accepted claim rows. But 173 − 114 = 59, and that 59 is not a category: 52 source rows are never cited
+   by a claim (35 named in the ranking or limits tables, 17 only in a contradiction, in prose or nowhere
+   else, nine of the 52 struck), and seven cite a claim yet are struck or merged — `I2228-3`, `I2230-2`,
+   `I2234-3`, `I2240-3`, `I2255-6`, `I2300-4`, `I2301-10`. The printed
+   58 was the remainder 173 − 114 − 1, so it silently counted the seven struck claim rows as "tests or
+   limits"; the one row it truly omits is `I2302-1`, the excluded row stage 1 screened out. The sentence
+   now states the split rather than one undifferentiated remainder. No claim, no test and no measured
+   number changes.
+12. **Citation-site tally recounted (fifth sitting).** The four sections carry **28** support sites for the
+   seventeen struck or merged ids, not 29: claims 7 (`I2228-3`, `I2230-2`, `I2234-3`, `I2240-3`,
+   `I2255-6`, `I2300-4`, `I2301-10`), contradictions 3 (`I2234-3`, `I2240-3`, `I2301-10`), limits 5
+   (`I2228-3`, `I2234-3`, `I2240-3`, `I2301-10` twice), ranking 13 (the thirteen ranks the stage-5 note
+   names), plus the one stage-7 log mention of `I2280-6` = **29 across the whole note**. The recount is
+   reproducible from `acceptance.tsv`'s `where_cited` column alone, which is what the earlier figure
+   claimed and did not match. `I2302-1` has no support site (its two mentions are prose, one in stage 1
+   and one in stage 2's denominator sentence); the register's `prose=` flag should carry both, and does
+   not yet — a receipt nit, not a site.
