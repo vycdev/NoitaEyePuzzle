@@ -5,9 +5,10 @@ see notes/gather/GATHER_2299.md. Reading only: no test, score, fit or measuremen
 they have no journal entry yet. -->
 
 **Daily summary, 2026-12-08 (step 2299, lane 1, the Finnish corner and the diary-cipher thread).** I read the whole
-Finnish-language corner of this puzzle's record — eighteen press bodies the record did not hold, a review and six news
-notes on Pelaaja.fi, one Pelit article, five Muropaketti pieces, two Gamereactor Suomi pieces, three V2.fi pieces and
-the Finnish game industry's award page — and not one of them writes eye, glyph, alphabet, cipher, rune or symbol, or
+Finnish-language corner of this puzzle's record — twenty-two texts the record did not hold, a review and six news
+notes on Pelaaja.fi, one Pelit article, six Muropaketti pieces, three Gamereactor Suomi pieces, three V2.fi pieces,
+the Finnish game industry's award page and the game's own Steam page in the Finnish locale — and not one of them
+writes eye, glyph, alphabet, cipher, rune or symbol, or
 says anything about how the game's writing was designed, hidden or made. The Finnish reviews all treat the game as
 systems and physics, with one saying outright that it has no followable plot, and only the already-held Pelit review
 records a request to withhold the story, which no other Finnish outlet repeats. I also recovered the maker's
@@ -18,7 +19,7 @@ archive's sixty-eight captured posts from that account stop short of December 20
 in October 2024, so every route was tried and named and none can recover it; Yle is likewise closed, since its own
 search endpoints return 404 and its indexed corpus contains only the children's character and witches, not the game.
 What comes next is none of the four rows folded from earlier steps: the Finnish record is read out and contributes no
-idea, and the only new facts are about the record's shape — twenty-two information rows and no ideas — which are entered
+idea, and the only new facts are about the record's shape — twenty-five information rows and no ideas — which are entered
 as information rather than as tests.
 
 ## Step 2299 fold — the 2294 and 2295 review rows, kept and struck

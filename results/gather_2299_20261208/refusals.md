@@ -30,3 +30,18 @@ Gamereactor Suomi, 05:02-05:06: site search still 404, so the WordPress sitemap 
   not a refusal); the 2019 "Noita - Arvi Teikari haastattelussa" page is video-only (title + related videos, no
   transcript or blurb) and video is out of scope; two 2017 notes and two weekly video-show pages carry no design
   text. No source row for any of those four.
+
+## Continuation three, 2026-12-08 05:12–05:36 UTC
+
+| Route | Date | Result |
+| --- | --- | --- |
+| Aamulehti `?q=noita` | 05:12 | 308 → 200, 513 KB, results client-rendered, no result markup |
+| Turun Sanomat `?q=noita` | 05:12 | 301 → 200, 542 KB, same shell |
+| Kaleva `?q=noita` | 05:13 | 200, 89 KB, only the query echo |
+| Iltalehti `?q=noita` | 05:13 | 200, 346 KB, no *noita* string at all |
+| `vapriikki.fi/search/noita/` | 05:14 | 200, 325 KB, result list script-loaded, empty in HTML |
+| Bing, three Finnish maker-interview queries | 05:17–05:19 | "no results" page for all three: endpoint not serving this client |
+| Mojeek `"Nolla Games" haastattelu` | 05:17 | 403 |
+| searx.be | 05:20 | anti-bot interstitial |
+| Pelaaja/Muropaketti WP search `noita silmä`, `noita salaisuus` | 05:31 | 20 recent unrelated posts, no Noita URL; OR-matching, unusable |
+| `youtube.com/@NollaGames` | 05:27 | serves a "SnoopSniper" feed, zero entries (wrong target, not a refusal) |

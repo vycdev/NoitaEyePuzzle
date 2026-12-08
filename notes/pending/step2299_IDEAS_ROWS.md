@@ -2,18 +2,28 @@
 
 Written by lane 1, step 2299, 2026-12-08 UTC, for lane 1 to fold into `notes/IDEAS.md` (same lane, folded in the
 same step; this file is a receipt of the fold, not a hand-off to another lane). The full argument, the Stage 1
-screen and held list, the thirty-two source rows, the twenty-two information rows and every dated refusal are in
+screen and held list, the thirty-four source rows, the twenty-five information rows in the note (the fold receipt below lists the eight that carry record corrections) and every dated refusal are in
 `notes/gather/GATHER_2299.md`; receipts are in `results/gather_2299_20261208/`.
 
 **Two-sentence summary for the ledger.** Twenty-two Finnish-language texts the record did not hold were read in
-full — a Pelaaja.fi review and six news notes, Pelit's 2017 reveal, five Muropaketti pieces, two Gamereactor Suomi
-pieces, three V2.fi pieces, the Finnish industry body's award page, a podcast page and the game's own Steam
-store page in the Finnish locale — plus four Finnish-language maker statuses,
+full — a Pelaaja.fi review and six news notes, Pelit's 2017 reveal, six Muropaketti pieces, three Gamereactor Suomi
+pieces, three V2.fi pieces, the Finnish industry body's award page and the game's own Steam store page in the
+Finnish locale — plus four Finnish-language maker statuses,
 and none of them names the first glyph, the splits, the 83-label set, the no-repeat rule, the East/West sets, a
 script, an alphabet or a cipher; the only first-party cipher sentence in the makers' archive remains the 2023-12-19
 diary reply, whose thread measures empty (0 replies) and whose parent post is deleted past recovery. The corner is
 read out and the step therefore contributes **no idea**: every candidate failed the brief's test that an idea predict
 something about the published glyphs or how they were made, and the four rejections are recorded in the note.
+
+## Continuation three (2026-12-08 05:09–05:45 UTC) — no change to the rows
+
+The third session read no new text body. Every route it opened was either a client-rendered search shell (Aamulehti,
+Turun Sanomat, Kaleva, Iltalehti, the museum's own search), an engine refusal (Bing, Mojeek, searx.be), an unusable
+OR-matched archive query, or a re-read of a held work (the studio press kit, S2144-14). It does add three information
+rows and no ideas: the six-hour silence to 05:29 (**F2299-23**), the studio's YouTube handle resolving to a different
+channel so video surfaces must be looked up by channel id (**F2299-24**), and the Finnish encyclopedia's three
+references all being inside the record (**F2299-25**). The count of Finnish bodies read for credit is **twenty-two**,
+and the note corrects its own earlier "twenty-three" and the ledger's first-draft "eighteen" to that figure.
 
 ## Idea rows
 

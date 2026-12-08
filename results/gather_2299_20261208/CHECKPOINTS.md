@@ -28,3 +28,24 @@
   found the unread 2019 Early-Access review, two 2017 announcement notes, two video-show pages, the 2021 Noita Day
   programme and a 2019 Teikari video interview (text-dead). The 2019 review read in full (F2299-21, S2299-31);
   the video interview has no transcript (F2299-22).
+- 05:09 UTC — continuation three begins; reads GATHER_2299.md, the receipts and `git log -3`; clock `date -u`
+  05:08:58 UTC; the 110-minute checkpoint (05:49) noted.
+- 05:12–05:13 UTC — regional dailies' search pages (Aamulehti 308→200 513 KB, Turun Sanomat 301→200 542 KB,
+  Kaleva 89 KB, Iltalehti 346 KB): all client-rendered shells, no result markup; no body claimed.
+- 05:14–05:15 UTC — `vapriikki.fi/?s=noita` → `/search/noita/` (325 KB), zero result rows in served HTML;
+  `pelimuseo.fi` is the same site. Held exhibition page remains the only museum text.
+- 05:17–05:20 UTC — Bing (three Finnish maker-interview queries, all "no results"), Mojeek 403, searx.be anti-bot:
+  endpoint refusals, not dated negatives.
+- 05:18 UTC — Neogames FGA 2021 feature: nominee and winner lists only, no maker sentence; not counted.
+- 05:20–05:29 UTC — Stage 5 second pass: Hempuli Mastodon 796 / 2026-12-03; Bluesky newest 2026-12-07 12:46;
+  blog head "Monthly update: November 2026"; Steam newest maker item 2025-01-25 across 25 items; itch newest
+  2025-01-25; Nolla YouTube 15 entries, newest 2022-03-31. Silence now 03:29 → 05:29 (F2299-23).
+- 05:27 UTC — `@NollaGames` YouTube handle serves a "SnoopSniper" feed with zero entries; studio feed is by
+  channel id `UCOW-sQkfqvRU0Yn0aB9pS7g` (F2299-24).
+- 05:31 UTC — Pelaaja/Muropaketti WordPress search for `noita silmä` and `noita salaisuus`: twenty recent
+  unrelated posts, no Noita URL; OR-matching makes the query unusable, not a negative.
+- 05:33–05:36 UTC — Finnish Wikipedia's reference list: three citations, all held (Pelit note, Gamereactor review,
+  studio press kit S2144-14); press kit re-read is ○ (F2299-25).
+- 05:38–05:45 UTC — counts corrected (twenty-two bodies, twenty-five information rows); note, receipts, ledger and
+  checks follow. Reading figure ~85 minutes across three sessions; stop before the 110-minute checkpoint with
+  every named route closed or refused, by the brief's own rule that re-reads earn nothing.
