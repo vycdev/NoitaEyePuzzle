@@ -1,0 +1,7 @@
+case	expected	observed	verdict	detail
+T0	twelve-row invented table	table written	PASS	
+T1	exit 0, TARGET OK	exit=0	PASS	08/generated/targets_table.tsv rows 12 columns 8 target_a 12 target_b 12 TARGET OK: table, receipt A and receipt B agree
+T2	exit 2, row-count mismatch quoted	exit=2	PASS	12 target_b 12 TARGET ERROR: table has 11 rows, target A is 12; table has 11 rows, target B is 12; no receipt, protocol or stream is touched
+T3	exit 2, receipt disagreement quoted	exit=2	PASS	et_b 11 TARGET ERROR: the two receipts disagree (12 versus 11); table has 12 rows, target B is 11; no receipt, protocol or stream is touched
+T4	exit 2, missing key quoted	exit=2	PASS	TARGET ERROR: key 'absent_key' is not in /Users/vycdev/code/NoitaEyePuzzle-lane2/results/gather_2319_20261208/planted/receipt_fake_12.json
+T5	rehearsal table and both real receipts agree	exit=0	PASS	9_20261208/generated/r1.tsv rows 246 columns 8 target_a 246 target_b 246 TARGET OK: table, receipt A and receipt B agree

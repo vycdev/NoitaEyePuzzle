@@ -308,6 +308,12 @@ def main() -> int:
                            "the flag set the authorised command uses"))
         audit_rows.append(("self_consistent_wrong_ledger_refused", "no", "no",
                            "D4 exits 0 with a smaller count; only the printed targets catch it"))
+    targets_table = HERE / "controls_targets_2319.tsv"
+    if targets_table.exists():
+        rows = [line.split("\t") for line in targets_table.read_text(encoding="utf-8").splitlines()[1:] if line]
+        passed = sum(1 for r in rows if len(r) > 3 and r[3] == "PASS")
+        audit_rows.append(("target_checker_cases_pass", str(len(rows)), str(passed),
+                           "invented receipts plus one rehearsal; table in controls_targets_2319.tsv"))
     arith = HERE / "receipt_arith_2319.tsv"
     if arith.exists():
         values = dict(line.split("\t") for line in arith.read_text(encoding="utf-8").splitlines()[1:] if "\t" in line)

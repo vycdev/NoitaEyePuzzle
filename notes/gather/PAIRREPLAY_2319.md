@@ -217,6 +217,26 @@ differs, the run stops and touches no receipt, protocol or stream. No synthetic
 body file is substituted into this command; the rehearsal R1 used invented labels
 only to exercise the geometry path and is not the authorised run.
 
+The same step also runs the checker, which reads both receipt numbers itself and
+embeds none:
+
+```sh
+python results/gather_2319_20261208/check_targets_2319.py \
+  --pairs results/gather_2319_20261208/authorised_pairs.tsv \
+  --target-a results/fixsize_2041_20261128/STAGE0.json --target-a-key unique_pairs \
+  --target-b results/windowimply_2013_20261128/STAGE0.json --target-b-key unique_aligned_pairs
+```
+
+It prints the table path, row count, column count and both targets; it exits 0
+only when the rows, receipt A and receipt B all agree, and exits 2 otherwise,
+naming all three numbers and stating that no receipt, protocol or stream is
+touched. This is the guard against the one silent failure the replay program
+cannot catch on its own — a self-consistent but wrong ledger (D4). Cases T1–T5 in
+`controls_targets_2319.tsv` exercise it on invented receipts (12/12 agreeing,
+11 disagreeing, a missing key, a one-row-short table) and once on the real
+receipts with the R1 rehearsal table; all six pass. Like the program, the checker
+is **unproven on real data**.
+
 ## Observed results
 
 Runner: `results/gather_2319_20261208/run_planted_2319.py` (exit 0, verdict PASS).
@@ -262,18 +282,18 @@ trigram table was opened, hashed or passed to the program.
 
 ## Counts and hygiene
 
-0 sources, 0 information items, 0 ideas. Runs: 14 fully synthetic planted runs
-plus 17 extended synthetic cases (15 replayed later from the committed runner,
-17 new: D0–D16), 2 receipt-geometry rehearsals with invented labels, and 2
-independent arithmetic passes over the two receipts. 0 Eye files opened, 0
-network requests, 0 statistics about the puzzle. The program remains **unproven
-on real data**. All writes are repository-local; run outputs went under the
-ignored `results/gather_2319_20261208/generated/` area, which was deleted after
-the runs.
+0 sources, 0 information items, 0 ideas. Runs: 14 fully synthetic planted runs,
+17 extended synthetic shape cases (D0–D16), 6 target-checker cases (T0–T5), 2
+receipt-geometry rehearsals with invented labels, and 2 independent arithmetic
+passes over the two receipts. 0 Eye files opened, 0 network requests, 0
+statistics about the puzzle. The program and the checker remain **unproven on
+real data**. All writes are repository-local; run outputs went under the ignored
+`results/gather_2319_20261208/generated/` area, which was deleted after the runs.
 
 Files added in this continuation pass, all under
-`results/gather_2319_20261208/`: `run_shapes_2319.py`,
-`receipt_arith_2319.py`, `controls_extra_2319.tsv`, `receipt_arith_2319.tsv`,
-and the planted inputs `bodies_p1.csv`, `bodies_p1_short.csv`,
-`bodies_p1_interior.csv`, `removals_d1/d3/d4/d5/d8/d9/d12/d15/d16.json`,
-`windows_d6/d7/d13/d14/d15.json`.
+`results/gather_2319_20261208/`: `run_shapes_2319.py`, `run_targets_2319.py`,
+`receipt_arith_2319.py`, `check_targets_2319.py`, `controls_extra_2319.tsv`,
+`controls_targets_2319.tsv`, `receipt_arith_2319.tsv`, and the planted inputs
+`bodies_p1.csv`, `bodies_p1_short.csv`, `bodies_p1_interior.csv`,
+`receipt_fake_12.json`, `receipt_fake_12b.json`, `receipt_fake_11.json`,
+`removals_d1/d3/d4/d5/d8/d9/d12/d15/d16.json`, `windows_d6/d7/d13/d14/d15.json`.
