@@ -186,7 +186,8 @@ Two receipt additions, neither changing a status or count:
 1. `readiness.tsv` now carries `printed_rate`, copied from each test's own ranking row where that row
    prints one (26 tests, e.g. I2294-2 24.0/h, F2288-26 16.0/h, I2274-20 3.3/h). The 14 rows sourced
    from the 2304 ranking print only a qualitative band and are marked "not printed". No rate was
-   computed.
+   computed. *(Corrected in continuation 9: the counts are 27 with a rate and 13 without, because
+   `I2295-3` does print one at `ranking.tsv`; see below.)*
 2. `sittings_ready.tsv` now carries `image_blocked` as its own column. S5 therefore reads 1 held,
    0 short, 0 blocked, 1 image-blocked; S3 keeps the one blocked row (`I2288-7`). The in-sitting sum
    is 15 held + 4 short + 1 blocked + 1 image-blocked = 21, and the whole-table sum remains
@@ -262,9 +263,12 @@ test was run.
   30 + 7 + 1 = 38 runnable plus the 2 image-blocked.
 - All 58 path tokens in `held_at` resolve on disk; all 17 distinct `F…/S…/I…` row ids grep under
   `notes/`; the 14 rows without a printed rate are marked "not printed" (26 carry one).
+  *(Continuation 9 recounts 59 tokens over 21 distinct paths, and 27 rows with a rate / 13 without.)*
 - The printed rates were traced to their source this time: they are copied verbatim from
   `results/gather_2305_20261208/ranking.tsv` (`rate_per_hour` column), e.g. `I2294-2` 24.0 and
   `I2274-20` 3.3 in `ranking_pass3.tsv`; no rate was computed.
+  *(Continuation 9 finds two printing tables: 13 of the 27 rates are the 2303 ranking's
+  `metric_plaus_per_hour`, 14 are a 2305 pass's `rate_per_hour`; `rates.tsv` gives each one.)*
 - Both controls re-read: `GAPS.csv` is the 401-line `body,gap,count,…` table and `EYE_FACTS.md`
   lines 202–203 print the first returns 14/82/182/320; `GATHER_2294.md` F2294-8 and I2294-2 print
   "`5, 49` at positions 2–3 of the six shared openings".
@@ -365,3 +369,64 @@ declares zero rows and was left in place.
 
 **0 sources, 0 information items, 0 ideas**, no network request, no image read, no docketed test run,
 no formula evaluated, no count taken on the eyes. Nothing readable appeared, because nothing was run.
+
+## Continuation 9 (12:58–13:30 UTC, the rate column audited properly)
+
+Ninth session, clock read at 12:58 UTC (hard limit 13:54:47 UTC), tree clean at `279bc6f7e`. Like
+continuations 3–8 it opened no source: the task body fixes this step as a record audit with an
+explicit 0-source count, and that is why the continuation template's "keep reading new sources"
+clause is not executed here. This session did three checks earlier ones had not done, and one of them
+found a wrong cell.
+
+**(a) Every named row id is in the file the row names.** Earlier sessions checked that the 17
+distinct `F…/S…/I…` row ids grep *somewhere under `notes/`*. The note actually claims the id sits in
+the file cited for that row, so this session checked that stronger claim: for each readiness row, the
+cited paths were extracted and each id and `EYE_FACTS` number looked up **in those files only**.
+Result: **20/20 citations resolve in the file named** (e.g. `F2240-29` in `GATHER_2240.md`,
+`S2288-37` in `GATHER_2288.md`, fact 28 as an opening `38. **…` line of `notes/EYE_FACTS.md`), over
+20 distinct files, with no id resolving only elsewhere. The four rows that cite `M1`/`M6` were checked
+the same way: both are table rows at `notes/gather/SYNTHESIS_opening.md` lines 163 and 168.
+
+**(b) Full recount from the receipts.** 40/40 docket ids once each in `inputs.tsv` and
+`readiness.tsv`, in docket order; 40/40 `inputs` strings byte-identical to the docket's; 40/40 docket
+statuses carried; statuses 30 `held` / 7 `held as a quote only` / 3 `needs the eyes or an image`, so
+30 + 7 + 1 = 38 runnable plus the 2 image-blocked; 21/21 sitting assignments equal `passes.tsv` once
+its `tests` field is parsed as `"tests N id, N id"` (the earlier script bug); 59 path tokens over 21
+distinct paths, none missing; all 17 row ids present; the six sitting rows re-add to
+6+5+6+1+2+1 = 21 in-sitting tests with 15 held + 4 short + 1 blocked + 1 image-blocked.
+
+**(c) The rate column, audited row by row — one error found and fixed.** `readiness.tsv`'s
+`printed_rate` was checked against **both** tables on the record that print a per-hour number:
+`results/gather_2303_20261208/ranking.tsv` column `metric_plaus_per_hour` and the 2305 passes'
+`rate_per_hour` (pass 5 spells it `rate_per_h`). Every number now ties to a row, and one did not:
+
+- `I2295-3` (row 22) was marked "not printed", but `results/gather_2305_20261208/ranking.tsv` prints
+  **2.5/h** for it. The cell now reads `2.5/h`, so the column is **27 with a rate, 13 without**, not
+  26/14. No status, sitting or readiness count changes; only the rate cell.
+- Provenance, now recorded per row in a fifth receipt `results/gather_2311_20261208/rates.tsv`: **13**
+  of the 27 numbers are the 2303 ranking's `metric_plaus_per_hour` (the tests that pass 3 never
+  re-priced) and **14** are a 2305 pass's `rate_per_hour` (`ranking.tsv` 4, pass2 3, pass3 6, pass6
+  1). No number was computed; a rate of 12.0/h, for instance, is printed at 2303 rank 1, not derived
+  from a cost.
+- Two tests have **two different printed rates** because both tables price them: `I2281-1` is 4.8 in
+  the 2303 ranking and 4.0 in `ranking.tsv`; `I2281-5` is 4.0 in the 2303 ranking and 1.3 in
+  `ranking_pass2.tsv`. The receipt quotes the 2303 value and `rates.tsv` records the other beside it.
+  This is a disagreement between accepted rows, not an arithmetic error, and no rate was re-computed
+  to break the tie.
+- No docketed test appears among the ranks the 2306 delta dropped: every docketed id with a
+  non-"none" action in `results/gather_2306_20261208/ranking_delta.tsv` was checked, and none is in
+  this docket, so no printed rate is quoted from a struck row.
+
+**Unchanged: the answer.** 30 of the 38 runnable tests are ready, seven are one input short, one is
+blocked, and the two image-blocked tests (`I2274-20`, `I2270-4`) are separate. Sitting 1 (6/6, about
+4.5 h) and sitting 6 (1/1, 2–3 h) could start today; nothing else can. No status moved, so the short
+and blocked inputs and their rows stand exactly as tabled above.
+
+`notes/pending/step2307_IDEAS_ROWS.md` is still absent (lane duty satisfied);
+`notes/pending/step2311_IDEAS_ROWS.md` still declares zero rows and was left in place.
+
+**0 sources, 0 information items, 0 ideas**, no network request, no image read, no docketed test run,
+no formula evaluated, no count taken on the eyes. Nothing readable appeared, because nothing was run.
+Scratch: the six check scripts of this step lived in a *not* ignored `generated/gather_2311_20261208/`
+(the earlier session's "ignored" label was wrong); that directory holds well under 1 MB, is deleted
+before this commit, and nothing is kept.
