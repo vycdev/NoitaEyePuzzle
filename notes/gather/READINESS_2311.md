@@ -417,6 +417,18 @@ distinct paths, none missing; all 17 row ids present; the six sitting rows re-ad
   non-"none" action in `results/gather_2306_20261208/ranking_delta.tsv` was checked, and none is in
   this docket, so no printed rate is quoted from a struck row.
 
+**(d) Two more held rows re-read against the files they rest on** (`audit.tsv` rows 11–12, so twelve
+rows have now been checked against the bytes and the required five are among them). `I2295-3`'s
+per-body label counts: `data/derived/trigrams.csv` carries 1,036 data rows over nine messages
+(99/103/118/102/137/124/119/120/114) with no empty `value` cell, so the grouping the test needs is one
+count away. `I2274-18`'s heads and tails: `data/raw/ngraham_trigrams.csv` has nine `Pos` rows named
+exactly East 1–East 5 and West 1–West 4 and 137 numbered columns, so the head-1–24 range and every tail
+range exist. The four "cheapest way" cells that quote a source size or identifier were also checked and
+hold: `S2288-37` is read "in full (6,057 B)" at `GATHER_2288.md` line 635, `F2288-34` prints the 81- and
+67-character anchors and the 14-character run 28 apart, `S2247-14` prints the 88,871,176 bigram counts
+(7,448,536/88,871,176 = 8.381%), and `S2251-8`/`S2240-19` are the CptButtocks repository row and Baker's
+STOC 1993 paper (pp. 71–80).
+
 **Unchanged: the answer.** 30 of the 38 runnable tests are ready, seven are one input short, one is
 blocked, and the two image-blocked tests (`I2274-20`, `I2270-4`) are separate. Sitting 1 (6/6, about
 4.5 h) and sitting 6 (1/1, 2–3 h) could start today; nothing else can. No status moved, so the short
