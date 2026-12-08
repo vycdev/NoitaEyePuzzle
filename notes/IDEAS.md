@@ -1,3 +1,55 @@
+<!-- Step 2299, lane 1, 2026-12-08, the Finnish-language makers and press, and the one unread maker thread (gathering):
+see notes/gather/GATHER_2299.md. Reading only: no test, score, fit or measurement was run and nothing was opened at
+83, 1,027, the window lengths or the panel counts; no image or audio read. This block is also the 2294 fold, the
+2295 fold and their strikes, and it records that 2296's pending file held no rows. 2297 and 2298 are NOT folded:
+they have no journal entry yet. -->
+
+**Daily summary, 2026-12-08 (step 2299, lane 1, the Finnish corner and the diary-cipher thread).** I read the whole
+Finnish-language corner of this puzzle's record — eighteen press bodies the record did not hold, a review and six news
+notes on Pelaaja.fi, one Pelit article, five Muropaketti pieces, two Gamereactor Suomi pieces, three V2.fi pieces and
+the Finnish game industry's award page — and not one of them writes eye, glyph, alphabet, cipher, rune or symbol, or
+says anything about how the game's writing was designed, hidden or made. The Finnish reviews all treat the game as
+systems and physics, with one saying outright that it has no followable plot, and only the already-held Pelit review
+records a request to withhold the story, which no other Finnish outlet repeats. I also recovered the maker's
+2023-12-19 diary-cipher post by paginating his account back to that date and read it in full, and found that its
+metadata reports zero replies rather than the four the brief expected, so the thread under it is empty. The post it
+answers cannot be read at all: its author has left the fediverse, his account no longer exists, his own server is
+gone, and the public archive's sixty-eight captured posts from that account stop short of December 2023, so every
+route was tried and named and none can recover it. What comes next is none of the four rows folded from earlier
+steps: the Finnish record is read out, contributes no idea, and the only new facts are about the record's shape,
+which are entered as information rows rather than as tests.
+
+## Step 2299 fold — the 2294 and 2295 review rows, kept and struck
+
+Folded by lane 1 at step 2299 from `notes/gather/GATHER_2294.md`'s Ideas table (the pending file held prose, not
+rows) and `notes/pending/step2295_IDEAS_ROWS.md`. Per direction: **I2294-1, -2, -3, -5, -6 are kept** and **I2294-4
+is struck**; **I2295-2, -3, -4, -5 are kept** and **I2295-1 is struck**. None of the nine has been run.
+
+| ID | Hypothesis | Prediction about the published glyphs | Rough cost | Status |
+| --- | --- | --- | --- | --- |
+| I2294-1 | **If one book was scanned once, the nine fitted source offsets should be monotone under some panel order.** The nine offsets (92,962 / 42,793 / 179,032 / 222,785 / 157,294 / 75,529 / 188,005 / 27,900 / 66,185) would then be addresses along one forward reading, not independent picks. | Some permutation of the nine panels makes the offsets climb by a plausible page-sized step; if none does, a single forward scan is out, which bears on *how* the book was chosen and not on the fit. | 20 min: rank the nine and count ascending runs against all 9! orders | unrun (no key needed; needs the nine offsets only) |
+| I2294-2 | **Positions 2–3 carry a family signature, not text.** `5, 49` at 2–3 on the six shared-opening panels is the same marker the `66 5` header carries, so the three panels with shorter openings should show a *different* fixed pair there. | E3, W2 and W3 share a pair at 2–3 that is absent from the other six; a clean 6/3 split makes 2–3 a header field and moves where text can start. | 10 min: read four cells | unrun (published positions only) |
+| I2294-3 | **The 28-window's left flank is a designed edge.** The passage was placed so the cell before it cannot be mistaken for part of the pattern, which is why one neighbour is fragile and another is not. | At E4, W4 and E5 the cell before the window (67, 70, 68) is not one of the window's repeated labels, while the cell after it may be. | 15 min: four cells against four repeat sets | unrun (published positions only) |
+| I2294-5 | **All nine first glyphs are counts of something in the Wall corpus, not just the odd-East three.** The maker numbered the panels by counts taken from the earlier in-game wall texts, and the odd-East 50/63/33 are the visible end of that rule. | The remaining six values (80, 36, 76, 34, 27, 77 — 50 shared) each match a count of a different Wall feature, and the three known matches are not isolated; a clean bijection makes the header a citation index. | 2 h: tabulate countable Wall features by panel | unrun (needs the held Wall corpus) |
+| I2294-6 | **If the middle eye is a control channel, a correct reading must consume its four single-eye classes in cycle order.** The counterclockwise up/right/down/left cycle of ranks 5, 10, 15, 20 is an operation alphabet, not an accident of repeats. | The four classes' first occurrences appear in that same temporal order in every panel that carries the full cycle, and a panel that stops early stops immediately before "right". | 30 min: first and repeat positions, panel by panel | unrun (published positions only) |
+| I2295-2 | **I2291-2's six-pair constraint is a *letter* constraint, so it holds only for a letter-valued pool — and that is the discriminator.** A syllabic pool makes a 28-label alignment an alignment of elements, and a doubling code makes a repeated letter one label; under either, the six pairs need not be six letters. | If a letter-for-letter reading satisfying all six pairs exists and uses no double, the syllabic and doubling families die for that passage; if every letter reading breaks at one of the six, the passage is element-valued. | 45 min: analytic, no key | unrun |
+| I2295-3 | **The no-adjacent-repeat property selects the doubling convention, not the cipher family — and it predicts a small non-letter label class.** Three documented keys give doubled letters a dedicated repetition sign, one hides them behind mutes, one omits a member, and one writes a doubled code; a length-matched null shows a 12-run in 27.4 % of random encipherments, so the property is expected under those designs and argues *against* writing doubles twice. | A small class of labels behaves as a repeat instruction rather than as a letter: it is rare, never first in a body, and its occurrence predicts a copy of the preceding label's reading. | 1 h: label-frequency and neighbour pass | unrun |
+| I2295-4 | **The eyes' no-repeat rule may be a *window* rule, and the gap profile says which.** The record has only ever treated the property as adjacent (I2289-1) or as a doubling convention (I2295-3); a solver-side account of a comparable cipher treats a 17-wide no-repeat window as a purposeful process. | An adjacency-only rule leaves gap counts above 2 on the chance curve; a window rule shows a hard floor below the window's width and then a jump to chance, and the floor is the maker's parameter. | 30 min: gap histogram against a shuffled pool | unrun (published positions only) |
+| I2295-5 | **The *length* of a matched passage separates a self-copying maker from repeated text.** A maker-side account of an unread corpus has near-repeated groups peaking over three consecutive lines, decays, and is one-sided (17 cases one way, none the other); a copy-generator predicts short-separation matches and no long matched passage. | A text with content yields long matched passages between the eighteen windows; a copy-generator yields short ones only, in one direction. | 1 h once a reading exists | unrun (needs a reading) |
+
+**Struck.** **I2294-4** (the five two-letter returns as a veto) is struck per direction — it is a rule for judging a
+reading, not an idea, and the journal entry that rejected it is the 2294 note's own item (g). **I2295-1** (near-flat
+counts as a calibration signature) is struck per direction — its prediction is that "any correct reading must
+reproduce the flatness", which no observation of the published labels can separate from the allocation rule already
+recorded.
+
+**Not folded.** `notes/pending/step2296_IDEAS_ROWS.md` held no rows (deleted). Steps 2297 (lane 3) and 2298 (lane 2)
+have no journal entry yet and are **not** folded here.
+
+**This step's own rows: none.** The Finnish corner and the diary thread produced sixteen information rows and zero
+ideas; the four rejected candidates and why each fails the "predicts something about the glyphs" test are recorded in
+`notes/gather/GATHER_2299.md` under "Ideas".
+
 <!-- Step 2296, lane 1, 2026-12-08, the makers' delta since 2026-12-07 20:50 UTC and the unread announcement and
 devlog comment threads (gathering): see notes/gather/GATHER_2296.md. Reading only: no test, score, fit or
 measurement was run and nothing was opened at 83, 1,027, the window lengths or the panel counts. This block is also

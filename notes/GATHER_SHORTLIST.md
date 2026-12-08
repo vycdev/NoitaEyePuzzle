@@ -1,6 +1,79 @@
 # Gathering shortlist · December 8, 2026
 
-## Step 2296 refresh — the ranked twenty (December 8, 2026) — **current**
+## Step 2299 refresh — the ranked twenty (December 8, 2026) — **current**
+
+Refreshed by lane 1 at step 2299 on the 2294 and 2295 folds. Nine rows enter the ledger and are eligible: five come
+in, four wait in the tail, and five rows leave the twenty. Nothing here is run and none is a plan.
+
+Entering: **I2294-2** (ten minutes, four cells, and it decides whether positions 2–3 are a header field),
+**I2295-4** (the gap histogram is the sharpest family test the folds produced and needs no key), **I2294-3**
+(fifteen minutes, four cells), **I2294-6** (the middle-eye cycle order, thirty minutes) and **I2295-3** (the
+repetition-sign class, one hour). Four folded rows stay in the tail for cost or dependency: **I2294-1** (it presumes
+a fitted-per-panel book, a premise the ranking cannot repair), **I2294-5** (two hours and it needs the held Wall
+corpus tabulated), **I2295-2** (analytic, and it only bites once a reading exists) and **I2295-5** (needs a reading).
+Leaving the twenty: **I2258-1**, **I2292-3** and **I2292-8** (the last two defer to images, 2–4 h), **I2281-10** and
+**I2278-1**.
+
+1. **I2294-2** (unrun) — Positions 2–3 are a family signature, not text: E3, W2 and W3 share a pair at 2–3 absent
+   from the six shared-opening panels, which would make 2–3 a header field and move where text can start (10 min,
+   four cells).
+2. **I2281-1** (unrun, with I2281-9 merged) — The head is a devise, not a text: a short word written once between
+   two copies and cut through, belonging to neither body and meaningless on one half. The shared run is short,
+   recurs nowhere in the bodies, is not drawn from their label distribution, and the first divergence begins both
+   texts (45 min, positions and counts only).
+3. **I2295-4** (unrun) — The no-repeat rule may be a *window* rule: an adjacency-only rule leaves gap counts above 2
+   on the chance curve, while a window rule shows a hard floor below the window's width and then a jump to chance,
+   with the floor as the maker's parameter (30 min, gap histogram against a shuffled pool).
+4. **I2294-3** (unrun) — The 28-window's left flank is a designed edge: at E4, W4 and E5 the cell before the window
+   (67, 70, 68) is not one of its repeated labels while the cell after it may be (15 min, four cells).
+5. **I2284-4** (unrun) — A shared opening may be a written series, not a phrase: the alphabet run is the commonest
+   southern devise and a half of one keeps alternate letters. Within the 24 positions common to E1/W1/E2 no label
+   recurs, the labels sort strictly under one declared order, and the same order holds in every member (20 min).
+6. **I2292-1** (unrun; I2292-7 folded in) — The head is a fixed table entry, not a pooled draw, and a reserved entry
+   class for salutations, titles and dates is what the practice books prescribe. The first glyph (label 66) and the
+   labels of the shared 2-, 5-, 9-, 20- and 24-runs sit in the same graphic module as body labels while having no
+   body occurrences at all, or only inside other heads (1 h positional pass; marks 2–4 h, images deferred).
+7. **I2294-6** (unrun) — If the middle eye is a control channel, a correct reading consumes its four single-eye
+   classes (ranks 5, 10, 15, 20) in the counterclockwise cycle, and a panel that stops early stops before "right"
+   (30 min, first and repeat positions panel by panel).
+8. **I2280-7** (unrun) — A check covers a declared subset: an exact relation holds across all nine on a named
+   position subset and fails for the same subset after relabelling, while controls drawing random subsets of the
+   same size find no relation at the same rate (45 min, positions only).
+9. **I2247-6** (unrun) — The binomial rung, all 1,600 maps of `x^n(x^{41}+a)` under one declared naming with the
+   4/4 gate (1–2 h, own freeze). Still the cheapest untested *family*.
+10. **I2292-6** (unrun) — Rotation versus lazy habit: under a written alternation rule the head label is the first
+    draw and scarce in the bodies, with its partner taking later occurrences; under the 1649 habit the head label
+    recurs at the letter's normal rate (1 h, label frequencies and partner pairs).
+11. **I2295-3** (unrun) — The no-adjacent-repeat property selects the doubling convention, not the cipher family,
+    and predicts a small non-letter label class: a rare label, never first in a body, whose occurrence predicts a
+    copy of the preceding label's reading (1 h, frequency and neighbour pass).
+12. **I2281-2** (unrun) — The sealed copy is the careless one, so variants concentrate on one side and that side has
+    lower local variety; even sharing argues for two independent copies (1 h, positions only).
+13. **I2292-2** (unrun) — Boundary mutes: the labels flanking the head are disproportionately ones occurring nowhere
+    else, the first label after the head is shared by every body, and the mute set is small with a regular position
+    (under 1 h, against the no-double null).
+14. **I2246-1** (unrun) — One shared value between two letter-moves kills every Latin-square description at once
+    (25 min).
+15. **I2246-15** (unrun) — Parker fixed-label and cycle-type census: exactly one fixed label and one shared cycle
+    type, or the whole diagonally-cyclic family dies (25–30 min).
+16. **I2283-1** (unrun; extends I2280-7) — A checked field can contain a clear external and a count is a function of
+    its declared list, so a constant head can be a check only if nothing in it would have to differ between bodies
+    of different length (20 min, published positions and lengths only).
+17. **I2285-1** (unrun) — A reading variant is two-way: for each recurring differing pair (a,b) among the eighteen
+    windows both a→b and b→a occur somewhere, and the direction counts are not overwhelmingly one-sided; a one-way
+    distribution argues for copying, not reading (30 min, positions only).
+18. **I2292-9** (unrun) — Cross-key contamination: the labels occurring once, or in one document only, should be few
+    and graphically close to another document's vocabulary, and substituting a foreign label back to its home value
+    should repair one document and leave the others alone (about 1 h).
+19. **I2285-2** (unrun) — A difference can be a parsing aid: differing positions are isolated single-label
+    substitutions with identical flanks, no adjacent differences, no length changes, and few per window (30 min).
+20. **I2281-5** (unrun) — Where the copies differ says which job each copy had: most differing positions fall in the
+    last part of a window and the openings agree; an even spread argues for two independent texts (30 min).
+
+**Tail (left the twenty at 2299):** I2258-1, I2292-3, I2292-8, I2281-10, I2278-1. **Folded but not entered:**
+I2294-1, I2294-5, I2295-2, I2295-5 (reasons above).
+
+## Step 2296 refresh — the ranked twenty (December 8, 2026) — **superseded at 2299**
 
 Refreshed by lane 1 at step 2296 on the 2292 fold only; no idea was accepted at 2293 or 2296, so nothing enters from
 either. Six 2292 rows are now eligible, and the strongest three are cheap position tests on the head, so they enter

@@ -1,0 +1,309 @@
+# GATHER 2299 — the Finnish-language record, and the one unread maker thread
+
+Lane 1, step 2299, 2026-12-08. **Reading only.** No test, count, score, fit, formula, script or arithmetic was
+run at 83, 1,027, the window lengths or the panel counts; no Eye input file was opened, hashed, searched or
+measured; no game file, binary, asset or save was opened or downloaded; no image or audio was read; the Steam
+client was not used and nothing was posted, voted on, purchased, logged in to or contacted. Every statement below
+comes from a public page, a public API response or a public archive capture that was read. There is no decode
+attempt here by design.
+
+Clock: start `date -u` **2026-12-08 03:59:54 UTC**; hard stop 06:59:54 UTC. The screen ran at 04:02, the
+Mastodon pagination at 04:03, the parent-post routes 04:05–04:12, the Finnish press 04:15–04:50, the maker
+language sweep 04:52–05:00, the Finnish-Wikipedia checks 05:00–05:04, the delta 05:06–05:10, and verification
+re-reads of the longest Finnish bodies 05:10–05:40; the note, ledger, checks and commit follow. Reading figure by
+`date -u`: **about 60 minutes of body reading**, and it stops there because the corner ran out, not because the
+clock did — every unread text body in the named outlets was read by 04:50, Yle refused six routes, Dome.fi is a
+dead host, and the thread's other half is deleted, so the rest of the window goes to the ledger duty this lane
+owns and to auditing this note's own claims against the saved texts. Checkpoints are in
+`results/gather_2299_20261208/CHECKPOINTS.md`; receipts in the same folder; downloads under ignored
+`generated/gather_2299/`.
+
+**Answer in short, first.** The Finnish-language record and the diary-cipher thread say **nothing** about the
+first glyph (label 66), its splits at 2, 5, 9, 20 and 24, the 83-label set, the no-repeat rule or the East/West
+sets. Twenty-two Finnish-language texts that the record did not hold were opened and read — a review and six news
+notes on Pelaaja.fi, one Pelit article, five Muropaketti bodies, two Gamereactor Suomi bodies, three V2.fi bodies,
+the industry body's award page, a podcast page and the game's own Steam store page in the Finnish locale —
+plus four Finnish-language statuses by one maker, and not one of them writes *eye*, *glyph*, *alphabet*, *cipher*,
+*rune* or *symbol*, or describes how the game's text was written, hidden or designed. **The thread does not exist
+to read**: the 2023-12-19 diary-cipher reply survives, it is reproduced below in full, and it is the maker's only
+first-party cipher sentence — but its metadata reports **zero replies** (not the four the brief assumed) and the
+post it answers is **deleted beyond recovery**, because the person it answers left the fediverse and his instance
+is gone. Nothing readable appeared; nothing was tested. The corner is read out, and that is this step's result.
+
+**One correction to the brief.** The brief says the post "counts four replies in the post metadata". It does not,
+and 2296 never claimed it did: 2296 wrote "the four replies there (if any) are unread", its own hedge. The live
+record says `replies_count: 0`, `reblogs_count: 0`, `favourites_count: 7`, `in_reply_to_id: null`,
+`in_reply_to_account_id: "352"`, `mentions: []`. So the thread under the maker's reply is empty by measurement,
+and the only unread half was the *parent*, which is gone (F2299-2).
+
+## Stage 1 — the screen (gate), and the held list
+
+`grep -il` over `notes/` (all markdown, `notes/gather/*.md` included) and `notes/DEV_STATEMENTS.md`, 2026-12-08
+04:02 UTC. The bare token `Yle` also matches hundreds of ordinary words in prose, so the broadcaster was screened
+with word boundaries and its domain.
+
+| Term | Files matched | What the matches were |
+| --- | --- | --- |
+| `Pelaaja` | 10 | the museum-reopening note (2250) and ledger prose; **no Noita body** |
+| `Pelit` | 23 | the five Pelit rows at 2250, the 2014 lecture report (2144/2146) and the Grimrock interview (2197) |
+| `Muropaketti` | 7 | the Fantastic Arcade report (2146/2182), the 2017 pre-release news (2220), the 2024 patch news (2250) |
+| `V2.fi` | 8 | the 2009 Crayon Physics interview (2146), the 2021 museum-day notice (2204) |
+| `Dome.fi` | 0 | — the outlet appears nowhere in the record |
+| `\bYle\b` or `yle.fi` | 16 | the Kupla audio notes, the caption work and the 2287 refusal; **no Yle text article** |
+| `haastattelu` | 4 | 2204, 2210, 2227, 2232 — interview *searches*, not bodies |
+| `suomeksi` | 2 | 2204, 2218 — the "in Finnish" request in two sweep notes |
+| `diary` | 24 | 2296's F2296-17 and the ledger; the audit trail of the one cipher line |
+| `cipher` | 1,678 | the whole puzzle's prose; no help |
+| `Nifflas` | 2 | GATHER_2296 only (the diary line and its refusal) |
+| `status URL` | 2 | GATHER_2296's refusal and its `NEXT:` |
+
+**Held list by title, and every drop.** Built from the Sources tables of 2287 (44 rows), 2290 (68), 2293 (17)
+and 2296 (59), plus the earlier Finnish steps (2144, 2146, 2197, 2204, 2216, 2218, 2220, 2222, 2227, 2250) whose
+rows the four files do not repeat. Dropped by name, and not re-read for credit:
+
+- **Pelit:** "Noita ilmestyi Early Accessiin" (2019-09-25, S2250-41); "Noita valmistuu lokakuussa" (2020-09-23,
+  S2250-42); "Noita – Noidan kehä" (2021-03-08, S2250-43; its "at the developers' request I won't open the story"
+  line is held at F2150-7); "Noita sai uutta sisältöä päivityksessä" (read as a supplementary confirmation of the
+  Epilogue at CHECK_2150, counted there); "Pelit & peliala II" lecture report (2014-01-20, S2144-6 / S2146-37);
+  "Legend of Grimrock 2" interview (2013-04-09, S2197-1).
+- **Muropaketti:** "Petri Purho esitteli tulevaa Noitaa FantasticArcade-tapahtumassa" (S2146-25, re-cited 2182);
+  "Suomalaistudion Noita on roguelite…" (2017-07-26, S2220-42); "Noita-peli sai uuden päivityksen…" (2024-04-09,
+  S2250-13); "The Swapper kutkuttelee kloonattujakin aivonystyröitä" (the earlier game; S2290's territory).
+- **V2.fi:** "Värikynällä tähtiin" (2009-03-02, S2146-24); "Suomen pelimuseossa sunnuntaina Noita-päivä"
+  (2021-11-15, S2204-5); the 2018 Games With Gold note and the 2019 "rajahtaa, sulaa ja murenee" news, both
+  homonym-or-roundup rows of the same archive.
+- **Yle:** no text article is held; the Kupla/Purho episode (2021-11-02) and the museum recording are *audio*, held
+  as ASR locators (YLE_AUDIO_ACCESS_20261016, DEVELOPER_AUDIO_ACCESS_20261016), and audio is out of scope here.
+- **The Finnish museum (Vapriikki):** the exhibition page "Noita – Peli-idean pitkä matka" (S2216-6 / S2218-18),
+  the 2022 and 2023 annual reports (S2218-17, S2180-1), the past-exhibition list (S2204-40), the English Studio
+  capture (S2204-42), the publications and photo-archive pages (S2216-8, -9), and the 2026 reopening news (2227).
+- **Finnish Wikipedia:** "Noita (videopeli)" (S2220/S2245) and "Kryptologia" (2250).
+- **Other Finnish bodies already held:** Ilta-Sanomat 2021-11-10 and the 2020-08-29 review (S2250-12, -33);
+  eepelit.fi/noita (S2250-24); Kielikello 3/2001 (S2250-22); the Aalto exhibition paper and the museum audio
+  (DEV_STATEMENTS). **Refused, not held:** Helsingin Sanomat (paywall shell), SuomiGameHUB (403),
+  the museum's Facebook post (login shell), Instagram (login wall).
+
+Nothing held was re-read for credit; where a held body came back in a check it is marked ○ and earns no row.
+
+## Stage 2 — the diary-cipher thread (gate: Stage 1 done)
+
+**The status URL, recovered.** `@Hempuli@mastodon.gamedev.place` (account id 109291074407846020) was paginated
+through the public statuses API, 40 at a time, 480 statuses over 12 pages back to 2023-11-04 (the account record
+says 796 and `last_status_at` 2026-12-03). The index is `generated/gather_2299/status_index.tsv`; the target sits
+on page 11:
+
+> **2023-12-19T07:36:00.570Z, id 111605931086346445, https://mastodon.gamedev.place/@Hempuli/111605931086346445**
+> "@Nifflas That's so cool! I write some stuff in my diary in a cipher and it got to the point where I was having
+> trouble writing normal cursive because my mind was by default in cipher state"
+> `replies_count 0`, `reblogs_count 0`, `favourites_count 7`, `visibility public`, `language en`, no media.
+
+**The thread, in full: there is none.** `GET /api/v1/statuses/111605931086346445/context` returns
+`ancestors: []`, `descendants: []`. One person favourited nothing publicly; the reply belongs to no conversation
+the host can still render. That is the whole thread, and it is stated here as a measurement rather than a
+judgement.
+
+**The parent, and every route tried (all 2026-12-08, 04:05–04:12 UTC).**
+
+| Route | Result |
+| --- | --- |
+| `in_reply_to_id` on the status object | **null** — the parent row is gone, so the id is not recoverable from the reply |
+| `in_reply_to_account_id` = 352 | `/api/v1/accounts/352` and `/accounts/352/statuses` both `{"error":"Record not found"}` |
+| `lookup?acct=Nifflas` on gamedev.place | `Record not found` — the account is gone, and not by a `moved` redirect (a move returns the new record) |
+| `lookup?acct=Nifflas@cornerof.world` on mastodon.social | a **cached Twitter bridge**: `bot: true`, 7,757 statuses, `last_status_at 2023-05-07`, its note pointing at `mastodon.gamedev.place/@Nifflas`; its newest cached status is a bridged tweet of 2023-05-07 |
+| `cornerof.world` itself | instance dead: DNS never resolves (`host` times out, `curl` 000 on `/api/v1/instance`) |
+| mastodon.social `@Nifflas` (the same person's other account) | exists, 10 statuses, all 2022-10-27 — nothing in 2023 |
+| Wayback CDX for the reply page | exactly one capture, 2023-12-25 16:03:31; the saved HTML is the JavaScript shell (26,668 B) and renders no thread |
+| Wayback CDX for `mastodon.gamedev.place/@Nifflas*` | 68 distinct status captures, newest ids `1119…`/`1124…`/`1132…` (2024); **none in the 2023-12 id range**, and one profile capture (2022-11-04) |
+| `nifflas.com` | does not resolve (000) |
+| Nifflas's Bluesky (`nifflas.bsky.social`) | exists, 4,013 posts; no route from the reply to a 2023-12-19 Mastodon post |
+
+So the parent is **unrecoverable from public archives**: it was posted by a person who is not one of the Noita
+makers and who has since left the fediverse, on an account deleted from the host and an instance that no longer
+exists. This is a dated route failure with every route named, not a refusal by a rights-holder and not a paywall.
+The substantive half of the step's question is therefore answered by the reply alone, which is already held
+(F2296-17) and is reproduced above in full for the first time with its URL.
+
+**What the reply does and does not say.** It says the maker writes some diary content in a cipher, by hand, in
+cursive, habitually enough that ordinary cursive became effortful — a practice-cipher habit in his own hand, not a
+design statement, and not a description of any invented alphabet. It is consistent with 2290's finding that his
+only shipped invented script is a fixed substitution with a public crib, and it mentions no inventory, no symbol
+set, no counting rule and no panel. It names none of the five properties.
+
+## Stage 3 — Finnish-language press bodies (gate: Stage 1 done)
+
+Outlets were screened by title first, then read. Pelaaja.fi and Muropaketti expose WordPress search APIs, so their
+whole Noita set could be enumerated (`search=noita|nolla games|environmental station alpha|hempuli|purho|teikari|
+pelimuseo|swapper`); Pelit's own search takes `?search_query=`; V2.fi has no search route, so its article archive was
+enumerated from Wayback CDX with a `noita` filter (3,000 rows); Gamereactor Suomi was reached through the two URLs
+the Finnish Wikipedia cites plus its own pages.
+
+| # | Body | Date | Read | Named properties? |
+| --- | --- | --- | --- | --- |
+| S2299-1 | Pelaaja.fi, Miikka Lehtonen, [Noita review](https://www.pelaaja.fi/arvostelut/noita/), 8/10, from print 217 | 2021-01-18 | full | **No.** Physics, balance, no progression; no story, secrets, glyphs or writing |
+| S2299-2 | Pelaaja.fi, [Uusi suomalainen pelistudio on syntynyt…](https://www.pelaaja.fi/uutiset/uusi-suomalainen-pelistudio-on-syntynyt-palkituilta-kotimaisilta-kehittajakonkareilta/) | 2017-07-16 | full | No — the studio's founding trio only |
+| S2299-3 | Pelaaja.fi, [Uusi suomalaispeli Noita paljastui pc:lle](https://www.pelaaja.fi/uutiset/uusi-suomalaispeli-noita-paljastui-pclle/) | 2017-07-24 | full | No — engine, "4 years in development", early access "201X" |
+| S2299-4 | Pelaaja.fi, [Suomalaispeli Noita esittäytyy uudella pelikuvatrailerilla](https://www.pelaaja.fi/uutiset/suomalaispeli-noita-esittaytyy-uudella-pelikuvatrailerilla/) | 2018-06-17 | full | No — E3 trailer |
+| S2299-5 | Pelaaja.fi, [Noita pääsee pian vapauteen…](https://www.pelaaja.fi/uutiset/noita-paasee-pian-vapauteen-uusi-hypnoottinen-suomalaispeli-sai-steam-paivayksen/) | 2019-08-29 | full | No — EA date |
+| S2299-6 | Pelaaja.fi, [Suomalainen Noita on pian valloillaan…](https://www.pelaaja.fi/uutiset/suomalainen-noita-pian-valloillaan-varsinainen-julkaisupaiva-paljastui/) | 2020-09-23 | full | No — 1.0 date |
+| S2299-7 | Pelaaja.fi, [Suomalainen indie-hitti Noita iskettiin alennusmyyntiin jättipäivityksen kera](https://www.pelaaja.fi/uutiset/suomalainen-indie-hitti-noita-iskettiin-alennusmyyntiin-jattipaivityksen-kera/) | 2024-04-10 | full | No — the Epilogue 2 contents list, no letters |
+| S2299-8 | Pelit, Tuukka Grönholm, [Noita-roguelite valjastaa luonnonvoimat](https://www.pelit.fi/artikkelit/roguelite-noita/) | 2017-07-25 | full | No — reveal note, names the three makers |
+| S2299-9 | Muropaketti, [Tulipahan pelattua: Noita on jo Early Access -vaiheessa vaikuttava roguelite…](https://muropaketti.com/pelit/peliarvostelut/tulipahan-pelattua-noita-on-jo-early-access-vaiheessa-vaikuttava-roguelite-valmis-peli-saattaa-olla-jopa-viiden-tahden-arvoinen/) | 2019 | full | No |
+| S2299-10 | Muropaketti, [Arvostelu: Noita on melkein viiden tähden roguelite…](https://muropaketti.com/pelit/arvostelu-noita-on-melkein-viiden-tahden-roguelite-jonka-armottomuus-voi-tosin-olla-monelle-liikaa/), 4½/5 | 2020-12 | full | No — 15 paragraphs of physics, wands, difficulty, audio |
+| S2299-11 | Muropaketti, [Noita valittiin vuoden 2020 parhaaksi peliksi…](https://muropaketti.com/pelit/peliuutiset/noita-valittiin-vuoden-2020-parhaaksi-peliksi-emmeka-yhtaan-ihmettele-miksi-armoton-mutta-todella-lumoava-peli/) | 2021 | full | No — award notice quoting its own review |
+| S2299-12 | Muropaketti, [Kehutun Noita-pelin kehityksestä kertova näyttely saapuu Pelimuseoon Tampereelle](https://muropaketti.com/pelit/peliuutiset/kehutun-noita-pelin-kehityksesta-kertova-nayttely-saapuu-pelimuseoon-tampereelle/) | 2021-08-31 | full | No — exhibition dates, "two playable development versions", no content |
+| S2299-13 | Muropaketti, [The Finnish Game Awards palkitsi parhaat suomalaiset pelit…](https://muropaketti.com/pelit/the-finnish-game-awards-palkitsi-parhaat-suomalaiset-pelit/) | 2020-08-18 | full | No — the 2019-games ceremony; the string "Noita" does not occur |
+| S2299-14 | Muropaketti, [Tampereen peliskene voi hyvin…](https://muropaketti.com/pelit/peliuutiset/tampereen-peliskene-voi-hyvin-vierailulla-suomen-toiseksi-suurimmassa-pelitapahtumassa/) | 2024-10 | full | No — a LAN-party visit; Purho appears only in a sidebar link |
+| S2299-15 | Gamereactor Suomi, [Kotimainen Noita saapuu 15. lokakuuta](https://www.gamereactor.fi/uutiset/786633/Kotimainen+Noita+saapuu+15+lokakuuta/) | 2020-09 | full | No — two sentences and the release date |
+| S2299-16 | Gamereactor Suomi, [Noita (arvio)](https://www.gamereactor.fi/arviot/793433/Noita/) | 2020-10/11 | full | No — and states "the game contains no followable plot at all" |
+| S2299-17 | V2.fi, Miikka Lehtonen, [V2.fi pelasi: Noita (PC)](https://www.v2.fi/artikkelit/pelit/2849/V2fi-pelasi-Noita-PC/) plus its 3 reader comments | 2019-10-01 | full | No — "a mad chemist's playground"; the reviewer's own "83 attempts" is a run count, not a property (recorded here so no later step reads it as one) |
+| S2299-18 | V2.fi, Manu Pärssinen, [Ylistetyiltä suomalaisilta indiepelitekijöiltä tulee seuraavaksi Noita](https://www.v2.fi/uutiset/pelit/28225/Ylistetyilta-suomalaisilta-indiepelitekijoilta-tulee-seuraavaksi-Noita/) | 2017-07-25 | full | No |
+| S2299-19 | V2.fi, Manu Pärssinen, [Noita rajahtaa, sulaa ja murenee pikseli kerrallaan](https://www.v2.fi/uutiset/pelit/26933/Noita-rajahtaa-sulaa-ja-murenee-pikseli-kerrallaan/) | 2018-03-23 | full | No — relays a Polygon interview |
+| S2299-20 | Neogames Finland, [The Finnish Game Awards 2021 winners](https://neogames.fi/fga21winners/) | 2021 | full | No — the award list, no citations about design |
+| S2299-27 | Steam, [Noita store page in the Finnish locale](https://store.steampowered.com/app/881100/?l=finnish&cc=fi) | live | full | **No — and the page has no Finnish developer text**: the Finnish locale shows Steam's own heading "Tietoa pelistä" over the English "About this game" body |
+
+Six further Finnish-language bodies in the same archives were opened and are **not** counted because they are the
+earlier games' territory (2290/2293): Pelaaja's "Swapper – Seuraava suomalainen hittipeli?", Muropaketti's Swapper
+review and three Swapper news notes, and V2's 2019 "Noita" homonym hits (Knights Contract, Square Enix's engine
+demo, *Hannu ja Kerttu – Noitajahti*). A seventh, Muropaketti's 2020 committee report, was read and holds no Noita
+sentence at all.
+
+**What the Finnish press says about how these makers work.** All five Finnish reviews of the finished game — Pelit
+2021 (held), Pelaaja 2021, Muropaketti 2020, Gamereactor 2020, and V2's 2019 early look — describe the game as
+systems, physics, wands and difficulty, and none describes a story, a script, an inscription or a hidden text; one
+of them states outright that the game has no followable plot. Only Pelit's reviewer records being asked to withhold
+the story (F2150-7), and **no other Finnish review of the same window mentions such a request or a withheld
+story**, so the non-disclosure was a per-outlet, informal arrangement rather than a general embargo (F2299-11).
+No Finnish-language interview with the makers exists in any of these outlets' reachable archives: Pelit's search
+returns five Noita articles, three of them notices and one a review, and none an interview (F2299-10).
+
+## Stage 4 — Finnish-language maker posts (gate: Stage 3 done)
+
+The makers' own accounts were screened by language tag rather than by eye, which is exact where the tag exists:
+
+| Account | Items with a language field | Finnish |
+| --- | --- | --- |
+| Hempuli, Mastodon (480-status slice, 2023-11-04 → 2026-12-03) | en 394, none 84, sv 2 | **0** |
+| Olli Harjola, Mastodon (all 98 statuses) | en 82, none 14, fr 1, de 1 | **0** |
+| Petri Purho, Mastodon (315 of 358, 2022-11-04 → 2026-11-15) | none 143, en 166, sv 2, **fi 4** | **4** |
+| Hempuli, Bluesky (228 items scanned) | en 196, none 2, sv 1, ja 1 | **0** |
+| Petri Purho, Bluesky (2 items) | en 2 | **0** |
+| `@noitagame` (24) and `@nollagames` (2), Bluesky | en 26 | **0** |
+
+The four Finnish statuses are all replies to other users on 2024-02-24 and 2026-08-15, about Finnish games policy,
+studio ownership and funding, and a covid news link — industry politics, not design, not text, not the panels. So
+the makers have **no Finnish-language post about Noita or about writing anywhere** in their public archives, and the
+one Finnish-language maker speech of length (the museum's 2021 creator interview, 6,963 s) is audio with no caption
+track and is out of scope by rule (F2299-9).
+
+## Stage 5 — this lane's own delta, 2026-12-08 03:31 UTC → 05:10 UTC
+
+| Surface | Held value (2296, 03:29) | This read | Result |
+| --- | --- | --- | --- |
+| Hempuli Mastodon | 2026-12-03, 796 statuses | 05:06 UTC | unchanged |
+| Hempuli Bluesky | 2026-12-07 12:46 | 05:06 UTC | unchanged ("Haha, this is a sweet method!") |
+| Harjola Mastodon | 2026-12-07, 98 | 05:06 UTC | unchanged |
+| Purho Mastodon | 2026-11-15, 358 | 05:06 UTC | unchanged |
+| Studio Bluesky, both feeds | 2025-07-07 / 2025-03-14 | 05:08 UTC | unchanged |
+| Hempuli blog | "Monthly update: November 2026" (ruleid 688) | 05:07 UTC | unchanged |
+| Steam news API, app 881100 | newest maker item 2025-01-25 | 05:06 UTC | unchanged (the only 2026 item is still the Russian fan-port story) |
+| itch devlog feed | 2025-01-25 | 05:07 UTC | unchanged |
+| Nolla YouTube feed | 15 entries, head 2022-03-31 | 05:09 UTC | unchanged (15 entries) |
+| Release-notes register, storefront build list | 2025-01-25 | not re-hit | held by the same feed as the Steam row (○) |
+
+Nine surfaces, every one dated, **nothing published**: about ninety-nine minutes of holiday-morning silence, which
+is the expected value for a studio that has not shipped since January 2025.
+
+## Sources
+
+| ID | Source | Read |
+| --- | --- | --- |
+| S2299-1…-7 | Pelaaja.fi: the review and six news notes listed in the Stage 3 table | 2026-12-08 04:15–04:40 UTC |
+| S2299-8 | Pelit: "Noita-roguelite valjastaa luonnonvoimat" | 04:22 UTC |
+| S2299-9…-14 | Muropaketti: two reviews, the award note, the exhibition note, the awards report, the LAN report | 04:26–04:44 UTC |
+| S2299-15…-16 | Gamereactor Suomi: the 1.0 news note and the review | 04:33–04:58 UTC |
+| S2299-17…-19 | V2.fi: the hands-on and two news notes | 04:36–05:04 UTC |
+| S2299-20 | Neogames Finland FGA 2021 winners page | 05:02 UTC |
+| S2299-21 | Mastodon API, `mastodon.gamedev.place`: account lookup, 12 status pages, status 111605931086346445, its `/context`, and `/accounts/352` | 04:03–04:12 UTC |
+| S2299-22 | Wayback Machine: the one capture of the reply page (2023-12-25) and the 68-row CDX list of Nifflas's status URLs plus the 2022-11-04 profile capture | 04:06–04:12 UTC |
+| S2299-23 | Wayback CDX enumerated listings: `v2.fi/artikkelit/pelit/*` (3,000 rows, `noita` filter), `dome.fi` (`swapper`, `noita`, `environmental` filters) | 04:36, 05:00, 05:12 UTC |
+| S2299-24 | Site search endpoints used as indexes: Pelaaja and Muropaketti `wp-json/wp/v2/search`, Pelit `?search_query=`, Vapriikki `?s=` | 04:18–05:00 UTC |
+| S2299-25 | Finnish Wikipedia API: the game article's wikitext, its 6-row revision list, the talk page, four maker-title lookups, `list=search` for three Finnish phrases | 05:00–05:04 UTC |
+| S2299-26 | The delta endpoint set of Stage 5 (Mastodon, Bluesky `getAuthorFeed`, Steam `ISteamNews`, blog index, itch RSS, YouTube RSS) | 05:06–05:10 UTC |
+
+## Information
+
+| ID | Statement | Basis |
+| --- | --- | --- |
+| F2299-1 | **The diary-cipher post is `mastodon.gamedev.place/@Hempuli/111605931086346445`, 2023-12-19T07:36:00.570Z, and its metadata is `replies_count 0`, `reblogs 0`, `favourites 7`, `in_reply_to_id null`, `in_reply_to_account_id 352`.** The brief's "four replies" is the hedge 2296 wrote, not a figure in any record; the thread measures empty. | S2299-21 |
+| F2299-2 | **The post it answers is unrecoverable.** Its author's gamedev.place account no longer resolves and is not a `moved` redirect; his other known account is a Twitter bridge that stopped 2023-05-07; his own instance no longer resolves; his other Mastodon account holds ten 2022 statuses; the archive's 68 captured statuses stop short of December 2023; his site is dead. So the diary sentence is the whole of the first-party cipher conversation that survives. | S2299-21, -22 |
+| F2299-3 | **Pelaaja.fi's only Noita body is a review the record did not hold** — Miikka Lehtonen, 2021-01-18, 8/10, first printed in issue 217 (December 2020) — plus six short news notes from 2017 to 2024. None of the seven mentions secrets, eyes, glyphs, writing or a hidden text. | S2299-1…-7 |
+| F2299-4 | **Muropaketti published two Finnish Noita reviews and neither mentions the story, a secret or a script**: the 2019 Early-Access "Tulipahan pelattua" and the full 2020 review at 4½/5, whose fifteen paragraphs cover physics, wands, flight, kicking, difficulty and audio only. | S2299-9, -10 |
+| F2299-5 | **V2.fi's only hands-on (2019-10-01) reads the game as "a mad chemist's playground"** and its two news notes are a 2017 reveal relay and a 2018 Polygon relay; the outlet has no Noita review in its article archive (3,000-row CDX enumeration, `noita` filter: two hits, one a homonym). | S2299-17…-19, -23 |
+| F2299-6 | **Gamereactor Suomi's review states the game "contains no followable plot at all"** and confines the whole body to physics, combat, look and sound — an independent Finnish critic's reading that the game's substance is systemic rather than narrative. | S2299-16 |
+| F2299-7 | **The Finnish-language press describes Noita the same way everywhere**: five reviews across four outlets, from 2019 to 2021, and not one names a script, an inscription, a hidden text, a glyph or the eyes. | S2299-1, -9, -10, -16, -17 + held S2250-43 |
+| F2299-8 | **The makers' public record has no Finnish-language post about Noita or about writing.** By language tag: 0 of 480 Hempuli Mastodon statuses, 0 of 98 Harjola, 4 of Purho's 315 — and all four are industry-politics replies (2024-02-24; 2026-08-15 ×3). Bluesky: 0 Finnish among 228 Hempuli items, 2 Purho, 26 studio. | S2299-21, S2299-26 |
+| F2299-9 | **The one Finnish-language maker speech of length is unreadable by rule, not absent**: the museum's 2021 creator interview runs 6,963 s, has no caption track in its served page, and no Finnish transcript exists publicly; the museum's mini-documentary likewise. | held DEVELOPER_AUDIO_ACCESS_20261016, YLE_AUDIO_ACCESS_20261016 |
+| F2299-10 | **No Finnish-language interview with the makers exists in these outlets' reachable archives.** Pelit's own search returns five Noita articles (three notices, one review, one update note) and no interview; Pelaaja, Muropaketti and V2 return none; the only interview-shaped Finnish item is a 2014 lecture *report* already held. | S2299-24, S2299-8 |
+| F2299-11 | **The Pelit reviewer's "at the developers' request I won't open the story" is unique among Finnish reviews of the same window.** Pelaaja (8/10), Muropaketti (4½/5), Gamereactor and V2's hands-on neither repeat the request nor mention a withheld story, so the non-disclosure was arranged per outlet and informally. | S2299-1, -9, -10, -16, -17 vs F2150-7 |
+| F2299-12 | **The Finnish encyclopedia holds nothing to read**: no article on Nolla Games, Purho, Harjola or Teikari; no Environmental Station Alpha article; no talk page for "Noita (videopeli)"; the game article is a 2.2-KB stub with six revisions (created 2021-01-02 by Onsilla) whose edit summaries are logo, template and link fixes, none touching secrets; and the Finnish search term *silmäviesti* returns zero hits. | S2299-25 |
+| F2299-13 | **Dome.fi cannot hold a Noita body**: the host does not resolve, and its archive's game coverage stops before 2019 (its only Swapper rows are a 2013–14 review and its subject page), so the outlet closed before Noita was announced. | S2299-23 |
+| F2299-14 | **Nothing was published on this lane's nine surfaces between 03:31 and 05:10 UTC**, with each surface's dated value in Stage 5; the newest official note, build and devlog entry remain 2025-01-25 and the newest maker post 2026-12-07 12:46. | S2299-26 |
+| F2299-15 | **The makers ship no Finnish-language description of their own game.** On the Steam store page in the Finnish locale the only Finnish is Steam's interface heading ("Tietoa pelistä"); the whole "About this game" text is the English developer copy, and the page carries no Finnish-language sentence written by Nolla. | S2299-27 |
+| F2299-16 | **The Finnish developers' association has no maker profile to read either**: its site search returns an empty result page of identical size for `noita` and for `nolla`, with no member profile and no article, which extends 2287's `?s=nolla` negative to the game's own name. | S2299-24 |
+
+## Ideas
+
+**None.** Nine ideas were considered and rejected against the brief's own test — every idea must predict something
+about the published glyphs or about how they were made, and a method note or a rule for judging a reading is not an
+idea. The three that came closest, and why they fail:
+
+- *"The makers hid the panels from the Finnish press, so the entry is an in-world object"* — predicts placement, not
+  the glyphs, and placement is already held by the console trace (2211) and the island record (2250).
+- *"Finnish critics found no plot, so the eyes are not on the critical path"* — a claim about critics' coverage, and
+  the reachability fact it would predict is the same held placement record.
+- *"The diary cipher is a hand habit, so the panels are probably hand-drawn too"* — a claim about the maker's
+  method that predicts no observable difference in the published labels; the hand-drawn/alphabet question is
+  already the subject of I2292-1 and I2294-2, which are better framed and unrun.
+
+A fourth, "a practice cipher implies a letter inventory rather than a symbol set", is the same failure as the third:
+the eyes' own label behaviour is what distinguishes those families, and nothing in a diary habit predicts a partition.
+
+## Refusals and dated negatives
+
+- **Yle**, 2026-12-08 04:46–04:48 UTC: `/haku?query=`, `/search?query=`, `/uutiset/haku?query=`, `/aihe/noita`,
+  `/api/search?query=` and `/haku/?haku=` all return the site's 404 page (10,859 B); `/uutiset?query=noita` returns
+  the 632-KB news front page with the query ignored. Yle's text archive cannot be addressed anonymously from here;
+  this is a **route refusal**, not an absence of coverage, and matches 2287's pair of 404s.
+- **Google News RSS**, 04:50 UTC: four queries (`noita`, `noita yle`, `noita site:v2.fi`, `noita site:pelaaja.fi`)
+  each return **zero `<item>` elements** — the endpoint is not serving this client, so it is not a date-scoped
+  negative and is not counted as one.
+- **Wayback Machine**, throughout 04:05–05:12 UTC: the CDX API returned `504 Gateway Time-out` on four broad
+  queries and the "Internet Archive services are temporarily offline" page on six narrower ones; the queries that
+  did answer are the ones cited (S2299-22, -23). Retries are not new sources.
+- **Dome.fi**, 04:44 UTC: no response on either scheme (`curl` 000, exit 28) — the host is gone, not walled.
+- **Gamereactor Suomi search**, 04:52 UTC: `/haku/?search=noita` and `/etsi/?q=noita` both 404; the two bodies were
+  reached through the Finnish Wikipedia's citations instead.
+- **Vapriikki site search**, 05:00 UTC: `?s=noita` serves the results shell but no Noita result rows; the held
+  exhibition page is reachable and unchanged.
+- **Mastodon anonymous status search** on gamedev.place returns zero statuses (held limitation, unchanged); **Bluesky
+  `searchPosts`** was not retried after 2296's 403.
+- **Paywalls and logins not bypassed:** Helsingin Sanomat (held), Instagram, Facebook, Steam post history (all held).
+
+## Summary
+
+The Finnish corner of this puzzle's record is now read out: twenty-two Finnish-language texts the record did not hold
+— Pelaaja.fi's review and six news notes, Pelit's 2017 reveal note, five Muropaketti pieces, two Gamereactor Suomi
+pieces, three V2.fi pieces, the industry body's award page, a podcast page and the game's own Steam store page in the
+Finnish locale — were read, and not one of them writes *eye*,
+*glyph*, *alphabet*, *cipher*, *rune* or *symbol*, describes a hidden text, or says anything about how the game's
+writing was designed, hidden or made. The four Finnish reviews of the finished game that this step could read all
+treat Noita as systems and physics, one of them saying outright that it has no followable plot, and only the already
+held Pelit review records a request to withhold the story — a request no other Finnish outlet repeats, which makes it
+a private arrangement rather than an embargo. The diary-cipher conversation turned out to be a single surviving
+sentence: the maker's 2023-12-19 reply is now recovered with its URL and read in full, its metadata reports zero
+replies rather than the four the brief expected, and the post it answers is gone past recovery because the person who
+wrote it left the fediverse and his instance no longer exists. The makers themselves write nothing in Finnish about
+their work — four statuses by one of them, all about industry politics — and the one Finnish-language maker speech of
+length is audio that this step may not read. Nothing readable appeared, nothing was tested, and the only new facts
+are about the record's shape: which Finnish bodies exist, that they are silent on all five named properties, and that
+the one thread the lane still owed was empty.
