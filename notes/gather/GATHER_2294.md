@@ -1,7 +1,8 @@
 # Step 2294 — the ledger's unread remainder: the 58 reports 2291 left out
 
 Lane 3, gathering only. Start **2026-12-08 00:18 UTC**; hard limit 3 h; minimum 120 min of reading.
-No test, count, formula, fit, script, simulation or arithmetic at the eyes' parameters (83, 1,027, the
+Continuation session **01:10–01:35 UTC** after the earlier session stopped at 01:08. No test, count,
+formula, fit, script, simulation or arithmetic at the eyes' parameters (83, 1,027, the
 window lengths, the panel counts); no image read; no run of the ledger's own code. Builds on
 `notes/gather/GATHER_2291.md` and its receipts in `results/gather_2291_20261208/`.
 
@@ -14,11 +15,23 @@ the 58 at all (one summarised in 2291's after-draft, one in `bodies_read_cont.tx
 never-read set is therefore **42** by slug, and **38** once four that earlier gathers read through the
 lab's evidence-file route are removed. Of those, **28 are mechanism-family, provenance or control work**
 with no statement about the opening, the windows, the labels or the band order, and the seven that do
-touch a named property do so in a side remark. I counted **ten new bodies** (read in full, plus the two
-`repeat-*` sub-bodies that carry their tables: 12 accepted sources) and **eleven information items**; none contradicts a counted fact, two **correct** standing numbers in the record
+touch a named property do so in a side remark. I counted **eleven new bodies** (read in full, plus the
+two `repeat-*` sub-bodies that carry their tables) and **twelve information items** with thirteen
+accepted sources; none contradicts a counted fact, two **correct** standing numbers in the record
 and one repairs a number in 2291's own source row. **Recommend closing the ledger line**: the live
 carrier has been read out on the properties this loop tracks, and what remains is a solver ledger's
 own development history.
+
+**Continuation session (01:10–01:35 UTC).** The lab's live site still serves revision `30e08d0b`
+with the same 224-slug index, so no body was added after 4 December and there is nothing new to
+screen. The last commit's sub-reports were re-opened: the `symbol`, `space`, `play` and research-note
+bodies were **already read in full at 2288** (S2288-27 lists their byte counts), so their rows —
+the 0/6,806 delimiter exclusion, the 39-eye West 4/East 5 strip fit, the 0/102 shifted-row test and
+the ≥13/≥23 latent-colour bound — are one held fact, not new material. The five remaining sub-files
+(`ENDING-FOLLOWUP.md`, `ZIPPER-READ.md`, `SEAM.md`, `CUTOFFS.md`, `BLIND-NULL.md`) are a plan and
+refinements of F2288-25/-27, and add no statement the record lacks. One **new reference met** outside
+the ledger, cited by the `symbol` body, does yield a label-numbering fact (F2294-12). The close-out
+recommendation is unchanged and firmer.
 
 ## Stage 0 — the exact unread screen: 58 by receipts, 42 never read
 
@@ -237,6 +250,48 @@ reference the record does not hold — the lab's `research-notes.md` — repeats
 a new claim. I read the two `repeat-*` sub-bodies because the parent's six-row table mixed two
 quantities.
 
+### Continuation: the last commit's sub-files, the live revision, and one outside reference
+
+The 4 December commit added sub-files to three already-read reports. I fetched and read them; the
+control rule was to check each against S2288-27's byte list before counting anything.
+
+| Sub-file | Status | Verdict |
+|---|---|---|
+| `seventeen-quick-tests…/symbol/REPORT.md` | **already read at 2288** (4,899 B in S2288-27) | Its delimiter row (0/6,806 ordered pairs balance on all nine; best pair seven walls) is the parent's row 23 and already inside F2288-27. |
+| `seventeen-quick-tests…/space/REPORT.md` | **already read at 2288** (3,490 B) | Single-focus, shifted-row (0/102) and jigsaw rows are F2288-27; the jigsaw's 39-eye rows and eight out-of-range shapes are there. |
+| `seventeen-quick-tests…/play/REPORT.md` | **already read at 2288** (5,195 B) | Sun-stone, orb-chart, word-length and the **≥13 / ≥23 latent-colour** bound are the parent's rows; held. |
+| `…/ENDING-FOLLOWUP.md` (876 B) | new, 2026-12-04 | A follow-up plan, not results: "the unbroken run of different shapes at the very end may distinguish compass sides". A method note; earns nothing. |
+| `…/space/ZIPPER-READ.md` (1,434 B) | new, 2026-12-04 | The join glyphs are exactly **30, 83** (West 4 upright) and **41, 90** (East 5 upright), eight out-of-alphabet triangles each; the 83/90 pair and the eight are F2288-27, the 30/41 detail is new but decides nothing beyond it. |
+| `where-east-three…/SEAM.md` (2,117 B) | new, 2026-12-02 | Refines F2288-25: the 90/91 boundary cannot be repaired from either side while the references are fixed, and glyph 6 at raw 109 is the sole one-glyph extension. Already the fact's "predicts 6 where E3 prints 79". |
+| `where-east-three…/CUTOFFS.md` (1,881 B) | new, 2026-12-02 | The 46-cell join is unique for cutoffs 2–58; at cutoffs 0–1 rival East 3 seams at raw 95 and 96 tie at 33 cells; it dies at 59. A robustness detail of the held join. |
+| `where-east-three…/BLIND-NULL.md` (1,967 B) | new, 2026-12-02 | 1/255 coherent band rotations preserve the join, 0/255 joint shuffles. A null control for the held join. |
+| `finding-the-28…/research-notes.md` (4,945 B) | new, 2026-12-02 | Method and phase control for S2294-1: components E1/E2, E3/E4/E5/W4 and three isolated walls; 999 registrations give max support 1/2/3 at 286/660/53. Method only. |
+
+**Live check.** `https://noita-research-lab.cee.wtf/data.js` still reports revision
+`30e08d0baf842d5b380d37438573293ae7faf917` (the 2291 snapshot's revision) and the site still lists
+the same index ending at 2026-12-04, so the ledger has published no new body in the four days since
+2288. That is a record check, not a source.
+
+**One outside reference met and read.** The `symbol` body cites mvelzel's *Sixteenth wide horizon*
+(2026-07-24) for the community's six-symbol and rotor experiments. The record does not hold it, and
+its first section states a label-numbering fact the record does not carry: the 82 nonzero glyph
+values land on **all 31 projective rays** of `F5^3` (17 rays with two representatives, 8 with three,
+6 with all four), and the 42 unused values are exactly the missing scalar representatives. Its
+projective-homophone, header-Dyck, rotor and `P1(F25)` row-code consumers all close on the corpus
+(the seven projected context maps lose functionality or injectivity; the 31-ray language tape gives
+tails .065967 and .148926). The decomposition survives as an inventory fact; no cipher use does.
+Lymm's wiki *Isomorphs (Gap Patterns)* page was also opened in full for control (8,729 B): it is the
+teaching page behind the `A.B.CB.AC` pattern, gives the three opening occurrences in **1-based trigram
+numbers** (E1 41, W1 41, E2 46, distances 28/30/35) and the seven `A.B..B.A` instances. That is the
+shared-sections material the record already holds; the only caution worth keeping is the numbering
+offset (the wiki counts trigrams from 1, our coordinates count raw glyphs from 0).
+
+The lab's own strategy board (held, S2291-110) was read through its "What the newest results change"
+section as a final cross-check: every named-property sentence there restates a counted fact — the
+E1/W1 rejoin at 37–49, the East 3 seam and its 6-at-109 prediction, the 97,344-route left-to-right
+band order, and the 79/38 homophone bounds. It adds nothing, which is the expected shape of a held
+body.
+
 
 ### Held-body cross-check for stages 2–4
 
@@ -278,6 +333,8 @@ dates are the first-add dates in `ledger_index.tsv` (2288's dates differ by a da
 | S2294-12 | [`gaze-input-braids-and-frame-differences`](https://tangled.org/cee.wtf/noita-research-lab/raw/main/ledger/contributions/gaze-input-braids-and-frame-differences/REPORT.md) | 2026-11-06 | six centre gazes in a row on E4/W4/E5; 171 reciprocal pairs / 342 eyes; 41.4–80.4% frame differences | **new, counted** |
 | S2294-13…-28 | the 16 slugs already read at 2288 (listed in Stage 0) | 2026-11-06…-12-05 | their content is F2288-25…-36, as cited above | **held, not counted** |
 | S2294-29…-60 | the 32 remaining opened-to-first-paragraph bodies | 2026-11-02…-12-04 | affine/progressive development, viewer and source audits, practice provenance, reading follow-ups, audio | **skimmed, not counted** |
+| S2294-61 | [mvelzel, *Sixteenth wide horizon — exceptional structures before depth*](https://raw.githubusercontent.com/mvelzel/eye-vibe/0ba8ca9ed4660d74f68abafa3e4743935222e885/docs/sixteenth-wide-exceptional-structures-horizon-2026-07-24.md) | 2026-07-24 | 31-ray projective inventory of the 82 nonzero labels (17×2, 8×3, 6×4; 42 missing); `P1(F25)` 26; S6 outer action; all four first-batch consumers and three second-batch consumers close | **new, counted** |
+| S2294-62…-70 | the nine sub-files of held reports read in the continuation (`symbol`, `space`, `play`, `ENDING-FOLLOWUP`, `ZIPPER-READ`, `SEAM`, `CUTOFFS`, `BLIND-NULL`, 28-window `research-notes`) | 2026-12-02…-12-04 | four were full bodies at 2288 (S2288-27); five are plans, method or robustness detail of F2288-25/-27 | **held / detail, not counted** |
 
 Two date discrepancies worth keeping: `east-three-fifth-band-seams` is dated **2026-12-02** in the
 index but 2288 calls it undated (it cites a November figure); `seventeen-quick-tests-on-the-playable-eyes`
@@ -300,8 +357,8 @@ Only statements the record does not hold. Each was grepped by subject against `n
 | F2294-8 | **No surviving passage supplies the six known replacement runs, and the only material they share is `5, 49` at positions 2–3 of the six shared openings.** Native pose searches also give 0; a 24-glyph continuation still mispredicts at index 25 (69 against 80 and 29). | S2294-8 | 2026-11-23 | **No** — F2291-2 holds the openings' difference runs, not the `5,49` pair or the negative paste search |
 | F2294-9 | **The exact GAK body distance for E1/W1 is 8 (9 with primers), two more than the aligned lower bound of 6, because the top already showing before the first shared move is related too.** E4/W4 8, E4/E5 9; 32 scrambled controls give 9–14. | S2294-10…-11 | 2026-12-02 | **Partly** — F2291-10 holds 8 and 9 for E4/W4 and E4/E5; E1/W1's 8 and the primer correction are not in the record |
 | F2294-10 | **Only 13 of the 36 body pairs require more relaxed edits than their length gap, and the six-row summary commonly quoted mixes aligned and indel columns.** E1/W1 is 7 aligned but 6 indel; the matrix (K, d) is the authoritative form. | S2294-11 | undated (index 2026-11-06) | **Partly** — F2288-31/F2291-10 hold the 13-pair count; the column-mixing caution is new |
-
 | F2294-11 | **Three walls each carry a run of six centre gazes in physical row order** (E4, W4, E5), so any "centre emits the current key" reading forces six identical outputs there; the panels contain 171 reciprocal gaze pairs covering 342 eyes. | S2294-12 | 2026-11-06 | **No** — the record holds the gaze totals (451 centre etc.) but not the three six-runs or the reciprocal-pair count |
+| F2294-12 | **The 82 nonzero glyph values cover all 31 projective rays of `F5^3`.** With each value read as a base-five trigram and normalised by its first nonzero coordinate, 17 rays carry two visible representatives, 8 carry three and 6 carry all four (`17·2+8·3+6·4 = 82`); the 42 unused values are exactly the missing scalar representatives. The decomposition is exact, but every consumer tested on it closes: the seven projected context maps lose functionality or injectivity, and the 31-ray language tape's corrected tails are .065967 and .148926. | S2294-61 | 2026-07-24 | **No** — DIGITMAP1740 (EYE_FACTS 67) excludes affine maps on the raw base-five vectors, not the scalar-ray coverage; no gather note names PG(2,5) or the ray inventory |
 
 ## Ideas
 
@@ -330,6 +387,10 @@ rows only** (title, date, no body), so no catalogue row was treated as a read bo
 - `ledger/contributions/finding-the-28-glyph-pattern-on-two-walls/research-notes.md`,
   `census.py`, `verify.py`, `results.json`, `blind_null.json`, `orientations.json`, `seam.json` —
   method and receipts for S2294-1; not needed for the claim.
+- mvelzel's `sixteenth-first-batch-results-2026-07-24.md` (7,723 B) and
+  `sixteenth-second-batch-results-2026-07-24.md` — the receipts behind S2294-61. The first was read
+  through its alphabet decomposition, positive controls, projected-context table and language tails;
+  the second is summarised in the parent. No further claim was taken from them.
 - `ledger/contributions/repeat-pattern-aligned-and-edit-bounds/VERIFY.md` and
   `edit-bound/REVIEW.md` — verification notes; the matrices were read instead.
 - The lab's `docs/owner-review.md` and `docs/architecture.md` — authority statements, already
@@ -342,27 +403,34 @@ rows only** (title, date, no body), so no catalogue row was treated as a read bo
 The unread remainder claimed by 2291 is 58 slugs, but sixteen of them were already read in full at
 2288 and two more are in 2291's own lists, so only 42 had never been read. Those 42 are the lab's
 solver-development history plus viewer, practice-cipher and source audits, and twenty-eight of them
-say nothing about the opening, the windows, the labels or the band order. Ten new bodies were read
-in full and eleven statements were accepted: the strongest are a two-wall re-finding of the 28-passage
-with a single deciding flank cell, exact fixed-reading edit minima with two word fragments, and a
-per-panel *Turba* witness that weakens source matching. Nothing contradicts a counted fact, two
-numbers are refined (E1/W1's exact 8 edits; the 7-aligned-versus-6-indel column mix) and no new
-band-order, orientation or label count appears. The plain-language result is that the ledger's
-remaining pages describe how its own solvers were built and tested, not new properties of the nine
-murals, so the live community carrier can be closed out.
+say nothing about the opening, the windows, the labels or the band order. Eleven new bodies were read
+in full and twelve statements were accepted: the strongest are a two-wall re-finding of the 28-passage
+with a single deciding flank cell, exact fixed-reading edit minima with two word fragments, a
+per-panel *Turba* witness that weakens source matching, and the 82 labels' coverage of all 31
+projective rays of `F5^3`. Nothing contradicts a counted fact, two numbers are refined (E1/W1's exact
+8 edits; the 7-aligned-versus-6-indel column mix), no new band-order, orientation or label count
+appears, and the continuation found the ledger unchanged at revision `30e08d0b` with its last four
+sub-reports already read at 2288. The plain-language result is that the ledger's remaining pages
+describe how its own solvers were built and tested, not new properties of the nine murals, so the
+live community carrier can be closed out.
 
 ## Counts and limits
 
 - **Screened:** 58 slugs from a 224-row index; screen reproducible from four receipts and the note's
-  stage 0. **Genuinely unread:** 42 by slug, 38 after four evidence-file reads. **Read in full:** 10 new bodies + 2 sub-bodies + 14 of the 16
-  held bodies re-read. **Accepted sources:** 12. **Accepted information:** 11. **Ideas:** 4.
+  stage 0. **Genuinely unread:** 42 by slug, 38 after four evidence-file reads. **Read in full:** 11 new bodies + 2 sub-bodies + 14 of the 16
+  held bodies re-read, plus 9 sub-files and 1 outside reference in the continuation. **Accepted sources:** 13. **Accepted information:** 12. **Ideas:** 4.
 - **Not counted:** the 16 held-at-2288 bodies (no new source), 32 first-paragraph-only bodies, the
-  ○ pause notice, catalogue rows, and every statement whose answer the record already holds.
+  ○ pause notice, catalogue rows, the four `seventeen-quick-tests` sub-bodies and the five later
+  sub-files (held or detail), the follow-up plan, and every statement whose answer the record already
+  holds. **Live check:** the ledger's site still serves revision `30e08d0b` and the same index, so no
+  body was added after 4 December.
 - **Limits:** title classification is mine and coarse; the two sub-body matrices were read but not
   independently recomputed; the 42-body split after first paragraphs could hide a named-property
   remark deeper in a partly-read body — the keyword screen (opening/header/66/band/window/label)
   over every unread body found only the reports treated above; no image, no code, no eye-parameter
   count, no arithmetic at 83/1,027/window lengths/panel counts.
 - **Access:** 58 REPORT.md bodies and 2 sub-bodies fetched from `tangled.org` with 1–2 s spacing,
-  one rate-limit refusal retried after 3 s; no account, post, comment, vote, login, Steam page or
-  audio download. Refusal logged once, recovered the same session.
+  one rate-limit refusal retried after 3 s; the continuation fetched 9 sub-files from the same raw
+  route, the lab's live `data.js` (revision check only) and two public GitHub raw documents (mvelzel
+  *Sixteenth wide horizon* and Lymm's wiki *Isomorphs* page), all with 2 s spacing; no account, post,
+  comment, vote, login, Steam page or audio download. Refusal logged once, recovered the same session.
