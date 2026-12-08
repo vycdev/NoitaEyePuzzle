@@ -29,7 +29,7 @@ about the published glyphs?
    Korean.
 4. `notes/pending/step2330_IDEAS_ROWS.md` did not exist.
 
-**Two sittings.** The first sitting (21:48–22:27 UTC) built everything above. A continuation sitting
+**The first two sittings.** The first sitting (21:48–22:27 UTC) built everything above. A continuation sitting
 (22:28 UTC onward) re-opened the note, did **not** re-read any listed source, and swept the places the
 first sitting had left: the Steam hub with a second set of Turkish and Portuguese words, the Workshop's
 own full-text search, GitHub's repository search in both languages, the remaining Turkish and Brazilian
@@ -45,7 +45,8 @@ the corner therefore closes on the same one fact as before.
 listed source, and read twelve more rows (S2330-63 … S2330-74): the two languages' patch-site layer, Brazil's
 largest fan-translation index and its walkthrough paths, a full `insource` sweep of the Turkish Wikipedia,
 the wiki.gg host, the Brazilian thesis portal, the Turkish and Brazilian question-and-answer venues, four
-secret-word YouTube searches with two new descriptions, and a widened GitHub query. It too **accepted no new
+secret-word YouTube searches (whose only Turkish hits turned out to be re-reads and were not counted), the
+hub's forum list, and a widened GitHub query. It too **accepted no new
 fact and no idea**; §6 below is its record, and the corner closes on the same single fact.
 
 **What "read" required here.** Both corners turned out to be *venue* corners more than *text* corners: the
