@@ -1,18 +1,18 @@
 id	docket_cell	ledger_cell_after	authoritative_figure	source_note_and_row	action
 I2237-9	about 1 h	20–30 min plus a shuffled-label null (IDEAS.md:2400)	20–30 min plus a shuffled-label null	GATHER_2237.md:954	update docket cell to 20–30 min plus a shuffled-label null
-I2240-12	20 min	20 min, literature comparison (IDEAS.md:2013)	20 min, literature comparison	GATHER_2240.md:1262	keep, resolved by pointer
+I2240-12	20 min	20 min, arithmetic on published numbers (IDEAS.md:2013)	20 min, literature comparison (GATHER_2240.md:1262)	GATHER_2240.md:1262	keep, resolved by pointer; the paste and the note agree on 20 min and differ in wording
 I2294-2	10 min	10 min: read four cells (IDEAS.md:236)	no figure printed	GATHER_2294.md:519	unresolved, no printed figure; ledger cell left byte-identical
 I2237-11	15-20 min	15–20 min, no solver (IDEAS.md:2402)	15–20 min, no solver	GATHER_2237.md:956	keep, resolved by pointer
 I2242-7	0.5 h	0.5 h: both receipts exist; no eye input (new row, step 2320)	0.5 h: both receipts exist; no eye input	GATHER_2242.md:295	keep, new row folded
 I2278-5	25 min	25 min, positions only (IDEAS.md:622)	25 min, positions only	GATHER_2278.md:562	keep, resolved by pointer
 I2258-1	~15 min	15 min (IDEAS.md:1378)	~15 min including a hand re-count of the printed support	GATHER_2258.md:259	keep, same figure; unit and wording only
 I2251-4	30 min	~20 min (cost from its own gather row, step 2320)	~20 min	GATHER_2251.md:860	update docket cell to ~20 min
-I2278-1	30 min	30 min, positions and lengths only (IDEAS.md:618)	30 min, positions and lengths only	GATHER_2278.md:558	keep, resolved by pointer
+I2278-1	30 min	30 min, positions and lengths only (IDEAS.md:618)	30 min, positions and lengths only	GATHER_2278.md:558	keep, resolved by pointer (source cell cites 2305 rank 3; the step's printed table has I2278-1 at rank 5 and I2278-3 at rank 3)
 I2295-4	about 1 h	1 h, read off existing gap tables; no key, no search (cost from its own gather row, step 2320)	1 h (the note prints a bare 1)	GATHER_2295.md:1005	keep: docket and corrected ledger now agree
 I2288-7	30 min	30 min, needs an image read (forbidden here) (IDEAS.md:365)	~30 min, no cipher work	GATHER_2288.md:309	keep, same figure; the docket should carry the no-image block
 I2277-10	30 min	One multiplicity count at the first non-shared position (IDEAS.md:652)	no figure printed	GATHER_2277.md:220	unresolved, no printed figure; ledger cell left byte-identical
 I2237-10	30-45 min	no ledger row; pasted block at IDEAS.md:2401	struck; the note prints 30–45 min, bookkeeping only	GATHER_2237.md:955 + ## Iteration 2237 result	strike the docket cell: the test was struck at 2237
-I2237-4	30 min	20–30 min, bookkeeping (IDEAS.md:2395)	20–30 min, bookkeeping	GATHER_2237.md:953	update docket cell to 20–30 min, bookkeeping
+I2237-4	30 min	20–30 min, bookkeeping (IDEAS.md:2395)	20–30 min, bookkeeping	GATHER_2237.md:949	update docket cell to 20–30 min, bookkeeping (source pointer corrected 953→949: 953 is I2237-8's row)
 I2274-20	45 min	45 min, published images only, deferred (IDEAS.md:859)	45 min, published images only, deferred by this step's rules	GATHER_2274.md:428	keep, resolved by pointer
 I2298-6	about 1 h	1 h (cost from its own gather row, step 2318) (IDEAS.md:162)	1 (positions only; no key, no search), read as 1 h	GATHER_2298.md:638	keep, resolved by pointer
 I2281-1	25 min	45 min, positions and counts only (IDEAS.md:528)	45 min, published positions and counts only	GATHER_2281.md:661	update docket cell to 45 min; its 'row states 25 min' citation is wrong
@@ -23,10 +23,10 @@ I2270-4	60 min	1 h (IDEAS.md:940)	1 h	GATHER_2270.md:549	keep, same figure; unit
 I2295-3	about 1 h	1 h: label-frequency and neighbour pass (IDEAS.md:241)	1 (label-rate and position profile; no key), read as 1 h	GATHER_2295.md:1004	keep, resolved by pointer
 I2288-9	45 min	45 min (IDEAS.md:367)	~45 min	GATHER_2288.md:311	keep, same figure; unit only
 I2256-6	60 min	1 h, naming-free (IDEAS.md:1530)	1 h, naming-free	GATHER_2256.md:721	keep, same figure; unit only
-I2244-17	about 1 h	no ledger row	struck	GATHER_2244.md:566 + ## Iteration 2244 result	strike the docket cell: the test was struck at 2244
+I2244-17	about 1 h	no ledger row	struck	GATHER_2244.md:578 + ## Iteration 2244 result	strike the docket cell: the test was struck at 2244
 I2248-1	45 min	~20–30 min, no key fitting, published text only (cost from its own gather row, step 2320)	~20–30 min, no key fitting, published text only	GATHER_2248.md:299	update docket cell to ~20–30 min
-F2288-26	15 min	no ledger row (fact)	no figure printed	GATHER_2288.md (fact table)	not a ledger idea; the docket's 15 min has no source row
-I2237-18	20-30 min	20–30 min, bookkeeping; no solver, no fit (IDEAS.md:2411)	20–30 min, bookkeeping; no solver, no fit	GATHER_2237.md:963	keep, resolved by pointer
+F2288-26	15 min	no ledger row (fact)	no figure printed	GATHER_2288.md:271 (fact table)	not a ledger idea; the docket's 15 min has no source row
+I2237-18	20-30 min	20–30 min, a few thousand integer comparisons, no cell table, no solver (IDEAS.md:2411)	20–30 min, bookkeeping; no solver, no fit	GATHER_2237.md:963	keep, resolved by pointer; the paste and the note agree on 20–30 min and differ in wording
 I2281-5	30 min	30 min, published positions only (IDEAS.md:532)	30 min, published positions only	GATHER_2281.md:665	keep, resolved by pointer
 I2301-9	60 min	1 h, positions only (IDEAS.md:53)	1, read as 1 h	GATHER_2301.md:1300	keep, same figure; unit only
 I2234-1	30 min	30 min (IDEAS.md:2481)	30 min	GATHER_2234.md:567	keep, identical

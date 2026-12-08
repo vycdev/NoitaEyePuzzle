@@ -8,14 +8,14 @@ def split(line):
     s = line.replace("\\|", "\x00")
     return [c.replace("\x00", "\\|") for c in s.split("|")]
 
-def git_show(path):
-    return subprocess.run(["git", "-C", ROOT, "show", f"HEAD:{path}"],
+def git_show(path, rev="HEAD"):
+    return subprocess.run(["git", "-C", ROOT, "show", f"{rev}:{path}"],
                           capture_output=True, text=True, check=True).stdout.split("\n")
 
-def main(path="notes/IDEAS.md"):
-    old = git_show(path)
+def main(path="notes/IDEAS.md", rev="HEAD"):
+    old = git_show(path, rev)
     new = open(f"{ROOT}/{path}", encoding="utf-8").read().split("\n")
-    print(f"{path}: old lines {len(old)} new lines {len(new)}")
+    print(f"{path}: old lines {len(old)} new lines {len(new)} (old = {rev})")
     # align by difflib on ids / bare lines
     import difflib
     sm = difflib.SequenceMatcher(None, old, new, autojunk=False)

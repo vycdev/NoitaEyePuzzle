@@ -166,3 +166,241 @@ and were left alone.
   adding a duplicate, which the 2312 gate forbids this step from doing.
 - Two docketed costs stay unresolved because no owning note prints a figure; the docket's `10 min` and
   `30 min` there are estimates by 2305, not quotes.
+
+## Continuation of the same step (second session, same 2-hour limit)
+
+**Clock.** The first session ran 16:17:01–16:35:35 UTC and committed `fd6de37a6` with every stage
+closed. This session reads `date -u` at 16:36:32 UTC, re-verified that record, and keeps reading
+until the 110-minute wall mark from 16:16 UTC (18:06 UTC). Nothing was re-run: the repair was
+already complete, so the continuation is a verification and reading pass on top of it.
+
+**What was read.** `git log -3`; this note; all eight receipts; `notes/IDEAS.md` and
+`notes/GATHER_SHORTLIST.md` for the touched rows; `~/eyeloop/RESEARCH_STATE.md` (lane 1's
+not-yet-visited list); the journal headings for all forty docketed ids; and the single gather row each
+receipt cites. Reading stayed inside our own record; see the limit at the end.
+
+### New check A — the journal screen widened from twelve ids to forty (`continuation/journal_screen.tsv`)
+
+2318 and the first session screened the twelve orphans only. This session screened **all forty**
+docketed ids: `journal_scan.py` reads `~/eyeloop/journal.md` once and records every line that names
+an id with an id boundary, giving **84 hits** over 40 ids (`continuation/journal_hits.tsv`).
+Verdicts are read from each id's own iteration result, not from a keyword search, because the
+journal writes strike lists as shorthand ranges (`-3`, `-10`) that a per-id search cannot see.
+
+- **2 docketed ids are struck**: `I2237-10` (`## Iteration 2237 result`: "-10 (a pooling audit of our
+  own record, not a test of the eyes)") and `I2244-17` (`## Iteration 2244 result`: "I2244-17 (an
+  audit of how the record states fact 11, predicting a wording correction rather than anything about
+  the glyphs)"). Both are the first session's findings; no new strike turned up.
+- **38 are live**, each absent from its iteration's strike list; for the five `I2237` ids with no
+  exact-id hit the same result's stand-list names them individually ("The 13 that stand are
+  I2237-2, -4, -6, -9, -11, -12, -13, -14, -15, -16, -17, -18 and -20").
+- **No docketed id's journal verdict conflicts with its ledger status**: every canonical row reads
+  `unrun`, and the docket's three non-plain statuses (`I2274-20` and `I2270-4` "blocked by the image
+  rule", `I2234-1` "live (calibration half struck by 2304)") are not strikes of the test.
+- The defect the brief names is therefore **live and docketed exactly once**: `I2237-10` is struck
+  in the journal, reads `live` in the docket (row 13) and appears in `notes/IDEAS.md` only inside a
+  pasted pending-row block (`:2401`) that says nothing about the strike. Worse for a fold gate, it has
+  **0 exact-id hits in the journal** — the strike exists only as `-10` in a shorthand list, so the
+  cheapest possible screen (grep the id) misses it too. `I2244-17` has 1 exact hit and describes its
+  own strike in the same line.
+
+### New check B — pointers (`continuation/verify.tsv`)
+
+Each receipt row cites a `GATHER_nnnn.md:<line>`. Reading that one line and testing whether the id
+is its first cell found **3 wrong pointers in 40+28 rows**: `I2237-4` cited `:953` (that is
+`I2237-8`'s row; the id's row is `:949`), `I2244-17` cited `:566` (that is `I2244-5`; the id's row is
+`:578`), and `F2288-26` cited "the fact table" with no line (the fact is `:271`). All three are
+corrected in `docket_align.tsv`; after the fix the check is **68/68 first cell**.
+
+### New check C — the quoted figures
+
+For every alignment row the script reads the cited line and tests the printed figure against it:
+**55/68 exact or dash-normalised**. The other thirteen are accounted for, not unexplained:
+
+| cause | rows |
+|---|---|
+| receipt deliberately prints "no figure printed" | 5 (`I2294-2` ×2, `I2277-10` ×2, `F2229-17`) |
+| row records a strike, so the figure cell is prose | 2 (`I2237-10`, `I2244-17`) |
+| note prints a bare number, receipt spells the reading out | 4 (`I2295-4`, `I2298-6`, `I2295-3`, `I2301-9`; every one discloses the bare number) |
+| receipt's pointer was wrong | 1 (`I2237-4`, fixed above) |
+| pointer is a table name, no line | 1 (`F2288-26`, fixed above) |
+
+So no price claim rests on a line that does not print it. The four bare-number readings are the
+2315/2318 convention, disclosed per row.
+
+### New check D — two pasted cells were quoted from the note instead of the ledger
+
+`check_pasted.py` compares each quoted ledger cell with the pasted block it cites. Two differed in
+wording: `I2240-12`'s paste reads "20 min, arithmetic on published numbers" (the note reads
+"literature comparison") and `I2237-18`'s reads "20–30 min, a few thousand integer comparisons, no
+cell table, no solver" (the note reads "bookkeeping; no solver, no fit"). The **figures** agree
+(20 min, 20–30 min), so no price changes; the receipt now quotes the paste and names the difference.
+The Stage 2 sentence "each pasted cost cell already matches its gather row verbatim" is **corrected
+to: 7/7 carry the same figure, 5/7 verbatim**.
+
+### New check E — a structural defect in a docketed row
+
+`I2258-1` (`notes/IDEAS.md:1378`) has **four cells, not five**: id, hypothesis, prediction, `15 min`.
+There is no status cell, so a status scan cannot see the row at all, and a fold that edits "field 5"
+would edit its cost. Recorded here; not edited, since this step may change cost cells only.
+
+### Where the record now stands
+
+The controls were re-run at close and all five pass: (a) 40 docket rows; (b) 3 / 25 / 12;
+(c) **605** ledger rows; (d) `notes/pending/` absent; (e) `I2298-8` begins `1 h` (`:162`) and
+`I2298-4` begins `2 h` (`:161`). `fielddiff.py notes/IDEAS.md HEAD~1` reproduces the audit: 4
+replaced lines, **each changed field index 4 (the fifth pipe field)**, and two inserted blocks of 2
+and 16 lines — 22 added / 4 removed. The shortlist diff is one line, rank 9, cost only; the twenty
+keep their order and nothing was added or promoted. No lane-2 or lane-3 note, and not the docket,
+was touched: the commit touches `notes/IDEAS.md`, `notes/GATHER_SHORTLIST.md`, this note and
+`results/gather_2320_20261208/` only.
+
+### Why no public source was opened
+
+The continuation's reading order names lane 1's not-yet-visited list. That list says every territory
+"is read out and no outside corner remains on a named eye property" and that lane 1's delta sweep is
+"not before 2026-12-11 03:30 UTC". A sweep now would break the 72-hour rule and repeat read-out
+ground, so the reading stayed on our own record and on the gather rows each receipt cites. **Counts
+for the whole step remain 0 sources, 0 information items, 0 ideas.**
+
+### Limits
+
+- The journal screen reads verdicts from each iteration's result paragraph; where a result lists
+  strikes only as ranges, a verdict depends on reading the range, not on an exact-id hit.
+- The pointer and quote checks test one line per row. They cannot detect a row that prints the right
+  figure for the wrong test.
+- `I2237-10`'s strike is not visible in the docket or in the pasted ledger block and only as `-10`
+  in the journal. Canonicalising or striking that pasted row is a status edit, which this step does
+  not make; it goes to lane 2 in `docket_align.tsv` and to the next lane-1 fold.
+
+### New check F — how many docket cells name a figure their own note does not print
+
+Comparing each docket cost cell with the figure the owning note prints (`cost_alignments.tsv`, now
+re-read): **11 of the 40 docket cells need a change**. Ten print a different figure or a different
+kind of price — `I2237-9` (about 1 h vs 20–30 min), `I2237-4` (30 vs 20–30 min), `I2251-4` (30 vs
+~20 min), `I2251-2` (1 h vs ~30 min), `I2248-1` (45 vs ~20–30 min), `I2281-1` (25 vs 45 min),
+`I2290-10` (40 min vs 1 h), `I2247-8` (bookkeeping vs 30 min), `I2274-19` (30 vs 45 min),
+`I2274-18` (unpriced vs 45 min) — and `I2240-16` says "unpriced" where the note prints 30 min. A
+further **2 docket cells carry an estimate the note does not support** (`I2294-2` 10 min,
+`I2277-10` 30 min: no figure printed), **2 fact rows carry a price with no source** (`F2229-17`
+2–3 h, `F2288-26` 15 min), and **2 are struck tests** (`I2237-10`, `I2244-17`). The other 23 keep
+their cell. This is the same 11 + 2 + 2 + 2 + 23 = 40 split the action column carries; the count is
+stated here because the owner reads the docket, not the ledger, when choosing a sitting.
+
+### New check G — the folded row's columns
+
+`I2242-7`'s gather row has five cells in the order id, hypothesis, **sources**, prediction, cost;
+the ledger row is id, hypothesis, prediction, cost, status. The fold is verbatim **by column name**
+(hypothesis 166 characters, prediction 327, cost 40, all equal to the note's cells, 3/3), and the
+sources cell is not carried because the ledger row has no such column. A positional cell-by-cell
+compare fails on cells 2 and 3 for exactly this reason, so the audit states the comparison by
+column name rather than by index. No docketed id has two canonical rows; the eleven with none are
+the 7 pasted pointers, the 2 struck ids and the 2 facts.
+
+### New check H — the 2312 fold gate, applied by hand to `I2242-7`
+
+| check | result |
+|---|---|
+| G0 pending step has a result entry | `## Iteration 2242 result` greps **1** |
+| G1 id fileable | `I2242-7`, its own step 2242 |
+| G2 owning step vs heading | heading says step 2320, its paragraph states "from `GATHER_2242.md:295`", so the owning step is named |
+| G3 exactly one pending file | **no pending file**: the step's lane duty forbids one and the row is folded from its gather row, the exception this step's brief states |
+| G4 source note exists | `notes/gather/GATHER_2242.md` exists (test -f) |
+| G5 heading names the owning step | pass, in the fold paragraph |
+| G6 verdict from the owning result | `Ideas: 28 claimed, 26 stand` greps **1**; only `-5` and `-3` are struck, so the id is live |
+| G7 duplicate check | `grep -cE '^\| *I2242-7 *\|'` = **0** at HEAD~1, **1** now |
+| G8 cell shape | 5-column table, status cell present |
+| G9 filed by id, not heading | pass |
+| G10 re-run | this table is the re-run |
+
+The one exception is G3: the row has no pending file because it was never pasted into `notes/pending/`;
+the brief folds such a test directly from its gather row, so the gate's "a row with no pending file is
+a fold error" does not apply to this route. The other ten checks pass unchanged.
+
+### Two counts worth stating precisely
+
+- The Stage 0 correction says "**758** rows of that shape". That is the exact `| <date> / Tier1 / <id> |`
+  shape; **2,099** lines carry the broader `| <date> / <field> / … |` paste shape. Both numbers are
+  greps, not estimates, and neither is visible to the id-anchored count at control (c).
+- The action column after the continuation's fixes totals **11 update / 23 keep / 2 unresolved /
+  2 not-a-ledger-idea / 2 strike = 40**, recounted from the file, not from the earlier summary.
+
+### New check I — reconciling with 2318's stage 4
+
+2318's stage 4 (`notes/gather/LEDGER_2318.md:110`) gives the same **3 / 25 / 12**, the same four
+named figure conflicts and the same orphan list; nothing there is contradicted. Two differences are
+worth recording. (1) Its sentence "each exists only in its gather note" is the premise Stage 0
+corrects above: seven of the twelve are in pasted pending-row blocks in `notes/IDEAS.md`. (2) Its
+"10 non-numeric costs, named" flags a different set from the cells that are actually wrong: **4 of
+this step's 11 docket updates sit on that list** (`I2237-9`, `I2240-16`, `I2247-8`, `I2274-18`),
+while **7 had plain numeric cells that contradict their note** (`I2251-4`, `I2251-2`, `I2248-1`,
+`I2281-1`, `I2290-10`, `I2274-19`, `I2237-4`) and so were invisible to a non-numeric filter. The
+three "identical" pairs are `I2288-9`, `I2248-1`, `I2234-1`; one of them, `I2248-1`, was identical
+and wrong.
+
+### New check J — the docket's source citations
+
+Each docket row cites a rank in a citing step (`2303`/`2304`/`2305`). Resolved in the ranking the
+step actually printed, **39 of 40 name the docketed id**; one does not: `I2278-1` cites `2305 rank 3`,
+where the printed table has `I2278-3` at 3 and `I2278-1` at 5. Two rows cite `2305 pass 2` with no
+rank (`I2240-16`, `I2274-18`), which resolves to nothing precise. The 2305 note's printed list and
+that step's `results/…/ranking.tsv` are differently ordered (the receipt orders by rate), so a reader
+who follows the docket's citation into the receipt will land on a different test; the note's printed
+table is the one the docket quotes. Recorded for lane 2; the docket is not edited.
+
+### New check K — the shortlist, current block
+
+The current twenty each still have exactly one ledger row, every one reads `unrun`, and their costs
+agree with the ledger cell except where this step changed it. The file contains **40 numbered rows**
+because a superseded refresh block remains below the current one; that is historical, and only the
+current block was touched (rank 9, cost only). The historical block still shows `I2295-4` at
+`30 min` and `I2298-8` unpriced, exactly as it stood when superseded.
+
+### New check L — the cost cells, counted from git rather than from the prose
+
+Over the **28** canonical rows the receipts check (the 3 "identical" plus the 25 differences):
+**24 cost cells are byte-identical and 4 changed**, one field each, fourth-pipe-field = cost. Inside
+the declared 25 the split is **20 unchanged + 3 corrected + 2 unresolved = 25**; the fourth
+correction is `I2248-1`, one of the three "identical" pairs, disclosed outside the 25. The Stage 3
+sentence "20 left byte-identical" is therefore exact for the 25 and needs the 24 figure to be read
+against all 28 — both are stated here so neither can be quoted as the other.
+
+### Verdict — the brief's question, answered
+
+**37 of the 40 docketed ids are findable by `grep -F` in `notes/IDEAS.md`**: 29 canonical rows,
+7 pasted pending-row pointers, and the one row this step folded. The other **3 are deliberately not
+there**: `F2229-17` and `F2288-26` are published facts, not ideas, and `I2244-17` was struck at 2244.
+For those three the ledger has nothing to point at, and `docket_align.tsv` carries the pointer and the
+reason for lane 2. Of the 37, **35 carry a price their own note prints** (or for four of them a
+disclosed bare-number reading); two print no figure at all (`I2294-2`, `I2277-10`) and their cells are
+left byte-identical with the conflict recorded. Every docketed id that is a live idea is therefore
+findable in the ledger; the only two whose price stays unresolved are those two, and both say so.
+
+### New check M — do the seven pasted pointers point at the right test?
+
+Reading each pasted hypothesis against its gather row: **7/7 name the same test**, and **2/7 agree
+word for word** over the first seventy characters (`I2237-4`, `I2237-18`). The other five are reworded
+transcriptions of the same row — `I2237-11`'s paste omits "instead of a flat reference"; `I2240-16`'s
+paste keeps a longer explanatory clause where the note's row was condensed; `I2237-9`, `I2237-15` and
+`I2240-12` differ only in clause order — so a sitter who greps the id lands on the right test with the
+right price, but the sentence is not always the note's current sentence. The **cost figure agrees
+7/7** (already recorded). No pointer needed moving.
+
+### New check N — what the docket promises about itself, and where it is short
+
+`notes/gather/TEST_DOCKET_20261208.md:68` says "each cost is the row's own figure or is labelled an
+estimate by the note that ranked it", and `:43` counts "40 tests are docketed (38 runnable live and 2
+image-blocked)". Both promises are short:
+
+- **Costs.** 11 cells do not carry the owning row's figure (ten different figures plus one "unpriced"
+  where the note prints 30 min), and 2 carry an estimate the note does not support. The 39th and 40th
+  promises hold: 23 cells keep their figure and 2 are labelled estimates with no source.
+- **Status.** The two struck tests (`I2237-10` row 13, `I2244-17` row 25) both read `live` in the
+  docket's status column and both cite a 2304 rank. Counting the statuses as printed gives 37 `live`,
+  1 `live (calibration half struck by 2304)` and 2 `blocked by the image rule`; counting them against
+  the journal gives **35 fully live, 1 half-struck, 2 image-blocked and 2 struck**. A sitter working
+  from the docket's "38 runnable live" therefore has two dead tests in the list.
+
+That is the owner-facing cost of the defect this step repairs: not that a test is missing, but that a
+docketed test can be struck, and a docketed price can be an estimate, without the ledger or the docket
+saying so. Both are now recorded in `docket_align.tsv` for the lane that owns the docket.

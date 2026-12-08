@@ -22,3 +22,33 @@ tests run	0
 network requests	0	
 image reads	0	
 Eye input reads	0	
+CONTINUATION (second session, same step)
+journal ids screened	40	journal_scan.py over ~/eyeloop/journal.md (the first session screened the 12 orphans only)
+journal lines naming a docketed id	84	exact-id boundary match, continuation/journal_hits.tsv
+docketed ids struck in the journal	2	I2237-10, I2244-17; verdicts read from each iteration's result, not a keyword search
+docketed ids live in the journal	38	each absent from its own iteration's strike list
+journal-vs-ledger status conflicts	0	every canonical docketed row reads unrun; the docket's 3 non-plain statuses are not strikes
+struck id invisible to an exact-id grep	1	I2237-10: 0 exact hits; the strike exists only as "-10" in a shorthand list
+alignment pointers checked	68	40 docket_align + 28 cost_alignments rows, one cited line each
+alignment pointers wrong before	3	I2237-4 :953->:949, I2244-17 :566->:578, F2288-26 table->:271
+alignment pointers wrong after	0	continuation/verify.tsv, section pointer
+quoted figures checked	68	same 68 cited lines
+quoted figures exact or dash-normalised	55	verify_quotes.py
+quoted figures explained otherwise	13	5 no-figure rows, 2 strike rows, 4 bare-number readings, 2 pointer errors (fixed)
+pasted ledger cells checked	7	docket_align pointers into pasted pending-row blocks
+pasted cells carrying the same figure	7	all seven
+pasted cells verbatim	5	I2240-12 and I2237-18 differ in wording only; receipt corrected
+docketed rows with no status cell	1	I2258-1 at notes/IDEAS.md:1378 has four cells; recorded, not edited
+diff re-derived at HEAD~1	22 added / 4 removed	fielddiff.py notes/IDEAS.md HEAD~1; 4 replaced lines, each changed field index 4
+controls at close	5/5	40 rows / 3-25-12 / 605 rows / pending absent / 1 h and 2 h
+public sources opened in the continuation	0	RESEARCH_STATE: lane 1's delta sweep not before 2026-12-11 03:30 UTC
+Eye-derived files opened	0	none; journal and our own notes only
+docketed ids findable by grep -F in IDEAS.md	37	29 canonical + 7 pasted pointers + 1 folded; the 2 facts and I2244-17 are deliberately absent
+docketed live ideas with a printed price	35	of the 37; I2294-2 and I2277-10 print no figure and stay unresolved
+canonical cost rows checked	28	3 identical + 25 differ
+cost cells byte-identical	24	git HEAD~1 vs HEAD, fourth pipe field
+cost cells changed	4	I2251-4, I2295-4, I2251-2, I2248-1
+cost cells changed inside the declared 25	3	20 unchanged + 3 corrected + 2 unresolved = 25
+docket source citations resolving to the id	39/40	I2278-1 cites 2305 rank 3, which is I2278-3; its own row is rank 5
+shortlist current block	20 rows, all unrun	one cost line changed (rank 9); a historical block below is untouched
+fold gate applied by hand	10 pass, 1 disclosed exception	G3 (no pending file) because this route folds straight from the gather row
