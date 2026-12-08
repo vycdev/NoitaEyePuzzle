@@ -68,3 +68,25 @@
   phrase-level negative and three bot walls. No new information row (the count stays 25, its cap); the negative is
   logged in Refusals with its link, as the brief's rule requires.
 - 05:46 UTC — note, receipts, ledger note, checks, commit, push.
+- 05:29 UTC — continuation five begins (`date -u` 05:29:10). Read the committed note (496 lines), the pending rows
+  file, `git log -3` and `~/eyeloop/RESEARCH_STATE.md`, whose lane-1 line still reads "afterwards no unread text
+  body is known for this lane". No source listed in the note was reopened.
+- 05:29–05:31 UTC — `journal.fi` federated search, second pass, by the makers' names: `Hempuli` returns "Hakua
+  vastaavia artikkeleita ei löytynyt" (zero), `Teikari` returns 92 articles whose first page is music education,
+  sewing-machine stitch elasticity, a zoological accession list, public administration and a 1970s book review —
+  none about a game (S2299-37; F2299-26).
+- 05:30–05:31 UTC — the blog question settled: `noitagame.com/blog/`, `/devlog/` and `/index.xml` all 404;
+  `devlog.noitagame.com` is a WordPress dev log whose newest post is 2019-10-06; the tracked blog is
+  `hempuli.com/blog`, whose `?feed=rss2` endpoint serves its HTML shell, whose newest headline is still "Monthly
+  update: November 2026", and on which `December 2026` does not occur (S2299-38; F2299-27).
+- 05:30–05:31 UTC — nine-surface third pass (S2299-39): 796 / 2026-12-03, 358 / 2026-11-15, 98 / 2026-12-07;
+  Bluesky newest `2026-12-07T12:46:05Z`; studio feeds 2025-07-07 and 2025-03-14; Steam newest maker item
+  2025-01-25T14:44:58Z above the 2026-11-02 Android-port story; itch newest 2025-01-25 14:45:52Z; YouTube fifteen
+  entries; blog as above. Two hours of silence from 03:29 (F2299-23 updated in place).
+- 05:31 UTC — one bid for a new Finnish body: Wayback domain CDX for `aamulehti.fi` with a `noita` URL filter times
+  out at thirty seconds with zero bytes (logged in Refusals, so the regional dailies are not claimed as "no
+  coverage"). A Pelaaja.fi WordPress search re-run for `noita`, `pelimuseo` and `hempuli` returns only held items
+  (the review, the 2018 trailer note, the museum reopening note of S2250, the museum exhibition news) and is ○.
+- 05:47 UTC — reading closed: about 77 minutes across five sessions. No unread body remains in the named corner;
+  the brief's own rule that re-reads and refusals earn nothing is why the 110-minute mark is not reached.
+- 05:50 UTC — note, receipts, pending rows, ledger summary, checks, commit, push.

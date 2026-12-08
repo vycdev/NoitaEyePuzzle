@@ -35,6 +35,17 @@ The note's counts stand at thirty-five source rows, twenty-five information rows
 about seventy minutes across the four sessions, short of the 120-minute floor for the reason the note gives: no
 unread body exists and re-reads earn nothing.
 
+## Continuation five (2026-12-08 05:29–05:47 UTC) — no change to the rows either
+
+This session read no new Finnish body: it put the makers' own names into the Finnish scholarly-journal index
+(`Hempuli` zero articles; `Teikari` 92, all unrelated fields — F2299-26), settled what "the blog" in the delta tables
+is (a personal blog at `hempuli.com/blog`; every studio blog address 404s and the studio dev log is frozen at
+2019-10-06 — F2299-27), and ran the nine surfaces a third time at 05:30–05:31 UTC for a fresh dated value, extending
+F2299-23 to two hours of silence with nothing published. One Wayback domain query for the largest regional daily
+timed out with no bytes and is logged in the note's Refusals. Final counts: **thirty-nine source rows, twenty-seven
+information rows, no ideas**; reading figure about 77 minutes across five sessions, with the count of Finnish bodies
+read for credit unchanged at twenty-two.
+
 ## Idea rows
 **None.** This is a zero-row file. The nine candidates considered and the reason each fails are listed under "Ideas"
 in `notes/gather/GATHER_2299.md`; in short, they predict either placement (already held by the console trace and the

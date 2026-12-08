@@ -19,11 +19,16 @@ archive's sixty-eight captured posts from that account stop short of December 20
 in October 2024, so every route was tried and named and none can recover it; Yle is likewise closed, since its own
 search endpoints return 404 and its indexed corpus contains only the children's character and witches, not the game.
 What comes next is none of the four rows folded from earlier steps: the Finnish record is read out and contributes no
-idea, and the only new facts are about the record's shape — twenty-five information rows and no ideas — which are entered
-as information rather than as tests.
+idea, and the only new facts are about the record's shape — the makers' own names also appear in no Finnish scholarly
+article, and the blog the record tracks is a personal one because every studio blog address is gone — which are
+entered as information rather than as tests, twenty-seven rows of it and no ideas.
+
+Reading figure and scope for the gather itself: thirty-nine source rows and twenty-seven information rows over about
+seventy-seven minutes of source reading in five sessions (`notes/gather/GATHER_2299.md`, receipts in
+`results/gather_2299_20261208/`); twenty-two Finnish-language bodies read for credit and no idea, because no Finnish
+body or maker post predicts anything about the published glyphs.
 
 ## Step 2299 fold — the 2294 and 2295 review rows, kept and struck
-
 Folded by lane 1 at step 2299 from `notes/gather/GATHER_2294.md`'s Ideas table (the pending file held prose, not
 rows) and `notes/pending/step2295_IDEAS_ROWS.md`. Per direction: **I2294-1, -2, -3, -5, -6 are kept** and **I2294-4
 is struck**; **I2295-2, -3, -4, -5 are kept** and **I2295-1 is struck**. None of the nine has been run.

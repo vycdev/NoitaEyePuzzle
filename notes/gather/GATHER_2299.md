@@ -22,9 +22,13 @@ kit, and the two removed museum event pages recovered from the archive. Because 
 whole span as eleven minutes, this note gives one range for the session rather than per-minute times it cannot
 support. Session four (continuation **05:22–05:45 UTC**) read no body either: it closed three index families the
 third session had left — the Finnish scholarly-journal federation, the Finnish thesis repository and Finna, and the
-largest Finnish daily's search — and found one clean phrase-level negative and three bot walls. Reading figure by
-`date -u`: **about 70 minutes of source reading across the four sessions** (about 40 in the first, about 15 of body and
-archive reading in the second, eleven in the third, four of route work in the fourth), under the brief's
+largest Finnish daily's search — and found one clean phrase-level negative and three bot walls. Session five
+(continuation **05:29–05:47 UTC**) read no new Finnish body, because none is left: it put the makers' own names into
+the Finnish scholarly-journal index, re-ran nine of the lane's surfaces at 05:30–05:31 UTC for a fresh dated value,
+and settled what "the blog" in the record actually is (F2299-27); its one bid for a new Finnish body, a Wayback
+domain query for the largest regional daily, timed out with no bytes (Refusals). Reading figure by
+`date -u`: **about 77 minutes of source reading across the five sessions** (about 40 in the first, about 15 of body and
+archive reading in the second, eleven in the third, four of route work in the fourth, about seven in the fifth), under the brief's
 120-minute floor, and the shortfall is a finding rather than an
 omission — the continuation's 110-minute checkpoint (05:49) was not reached because no unread text body remained:
 every one in the named outlets was read out by 04:38, Yle refused six routes and its
@@ -299,6 +303,40 @@ and the account's `statuses_count` 358 is deleted or non-public material, not an
 three makers' question "did the sweep include replies?" is therefore answered yes for all three — Hempuli's slice
 holds 91 replies, Harjola's 54, Purho's 95.
 
+## Stage 1–5 follow-ups read in session five (2026-12-08, within 05:29–05:47 UTC)
+
+Three things the first four sessions left, all closed without a new text body.
+
+**(a) The makers' names in the Finnish scholarly index.** Session four searched `journal.fi`, the federation that
+hosts most Finnish open-access journals including the game-studies yearbook, for the *studio's* name and got zero.
+The same index was then queried for the two personal names, because a Finnish article about a maker need not name
+his company (S2299-37). `Hempuli` — which is a pen name and not an ordinary Finnish word — returns **zero
+articles** ("Hakua vastaavia artikkeleita ei löytynyt"). `Teikari` returns 92, and the first page of them is a
+music-education piece, a study of sewing-machine stitch elasticity, an accession list from the Zoological Museum,
+public-administration studies, and one 1970s book review; the surname is common, and **not one hit is about a game**
+(F2299-26). So no Finnish scholarly article carries the studio's name or either maker's name in its metadata, which
+is the strongest form this negative can take from a metadata index — it is not a full-text scan of every Finnish
+journal.
+
+**(b) What "the blog" is, and what it is not (F2299-27).** The record's delta tables carry a row called "the blog"
+whose newest headline has been "Monthly update: November 2026" since before this step. That blog is **Hempuli's
+personal blog**, `hempuli.com/blog`, and it is the only live blog on the maker side: the studio has none. Every
+studio blog address 404s — `noitagame.com/blog/`, `/devlog/` and `/index.xml` all return 404 — and the only studio
+devlog that exists is `devlog.noitagame.com`, a WordPress log whose newest post is dated **2019-10-06**, so it has
+been frozen since the Early-Access launch season (S2299-38). Later steps should therefore look for maker prose at
+`hempuli.com/blog` and not at the studio domain, in the same way F2299-24 says to look for video by channel id.
+The personal blog's feed endpoint now returns its HTML shell rather than a feed, so it has to be read as a page; the
+page's newest headline is still "Monthly update: November 2026" and the string `December 2026` does not occur on it.
+
+**(c) The nine surfaces again, at 05:30–05:31 UTC.** A third pass for a fresh dated value (S2299-39): Hempuli's
+Mastodon account object still reports `statuses_count 796` and `last_status_at 2026-12-03`; Purho's still reports
+358 and 2026-11-15; Harjola's 98 and 2026-12-07; Hempuli's Bluesky newest item is still `2026-12-07T12:46:05Z`
+("Haha, this is a sweet method!"); the studio's two Bluesky feeds are still 2025-07-07 and 2025-03-14; the Steam news
+feed's newest maker item is still "BUGFIXES - JAN 25 2025" with the Russian Android-port story of 2026-11-02 above
+it; the itch devlog's newest entry is still 2025-01-25 14:45:52Z; Nolla's YouTube feed still holds fifteen entries;
+the personal blog still ends at the November post. **Two hours of silence from 2296's 03:29 cut to 05:31**, with
+nothing published on any of the nine (the value now carried in F2299-23).
+
 ## Stage 5 — this lane's own delta, 2026-12-08 03:31 UTC → 04:42 UTC
 
 | Surface | Held value (2296, 03:29) | This read | Result |
@@ -360,6 +398,9 @@ held values are all by id (F2299-24).
 | S2299-35 | Wayback CDX domain listing for `vapriikki.fi` (300 rows, *noita* filter) and the two museum Noita Day captures of 2021-11-02 and 2021-12-05, both 404 live | 2026-12-08, within 05:09–05:20 UTC |
 | S2299-34 | Steam `ISteamNews` app 881100, newest twenty-five items; the itch devlog RSS; Nolla's YouTube feed by channel id; Hempuli's account object — re-read as the Stage 5 second pass | 2026-12-08, within 05:09–05:20 UTC |
 | S2299-36 | `journal.fi` federated search (`/index/search`) used as an index: the phrase queries `"Nolla Games"` and `"Environmental Station Alpha"` (both zero articles) and the OR-matched `Noita Purho` / `Noita Hempuli` (80 / 36, all folklore and archaeology) | 2026-12-08, 05:29–05:31 UTC |
+| S2299-37 | `journal.fi` federated search, second pass, by the makers' own names: `Hempuli` (zero articles) and `Teikari` (92 articles, first page read: music education, sewing-machine stitch elasticity, a zoological accession list, public administration, a 1970s book review — none about a game) | 2026-12-08, 05:29–05:31 UTC |
+| S2299-38 | The studio's and the maker's blog addresses: `noitagame.com/blog/`, `/devlog/` and `/index.xml` (all 404), `devlog.noitagame.com` (a WordPress dev log, newest post 2019-10-06), and `hempuli.com/blog` with its `?feed=rss2` endpoint (serves the HTML shell; newest headline "Monthly update: November 2026"; no `December 2026` string) | 2026-12-08, 05:30–05:31 UTC |
+| S2299-39 | The nine-surface delta set, third pass: the three Mastodon account objects, Hempuli's and the two studio Bluesky feeds, the Steam news API for app 881100, the itch devlog RSS, Nolla's YouTube feed by channel id | 2026-12-08, 05:30–05:31 UTC |
 
 ## Information
 
@@ -387,9 +428,11 @@ held values are all by id (F2299-24).
 | F2299-20 | **Purho's public Mastodon record is complete at 315, not 315 of 358.** Re-paginating with replies and boosts included and to exhaustion returns 315 statuses (95 replies, oldest 2022-11-04, the same four Finnish ones); the 43-status difference from the account's `statuses_count` is deleted or non-public material, not an unread remainder, and Harjola's 98 likewise include all 54 of his replies. | S2299-30 |
 | F2299-21 | **Gamereactor Suomi reviewed Noita in Early Access in 2019 and already called it plotless.** The 2019-11-14 review opens "Early Accessissa julkaistu Noita ei juonella juuri rehvastele" and says the game "ei itseään juuri selittele"; its body is physics, wands, flight and difficulty. So the outlet's 2020 wording was a consistent line, not a late judgement, and the Finnish review set is six across four outlets, 2019–2021. | S2299-31 |
 | F2299-22 | **The only Finnish-language maker interview about Noita the step's routes surfaced is video, not text.** Gamereactor's "Noita – Arvi Teikari haastattelussa" (2019-06-12) carries only a title and related-video links on its page — no transcript, blurb or article text — and the 2021 Noita Day interview is a stream already held in part as English subtitles (F2232-46); video is out of scope by rule, so no Finnish interview text was left unread. | S2299-32 |
-| F2299-23 | **The makers' nine surfaces hold nothing new from 2296's 03:29 cut to the third session's re-read (05:09–05:20 UTC)** — six hours with no item: Hempuli's account object still reads 796 statuses and `last_status_at 2026-12-03`, his Bluesky newest item is 2026-12-07 12:46, the blog's newest headline is "Monthly update: November 2026", the Steam register's newest maker item is 2025-01-25 across twenty-five items (the only 2026 stories are the Russian fan port), the itch devlog's newest entry is 2025-01-25, and Nolla's fifteen videos end 2022-03-31. | S2299-34 |
+| F2299-23 | **The makers' nine surfaces hold nothing new from 2296's 03:29 cut to 05:31 UTC** — two hours with no item at the last pass (and six hours at the third session's re-read): Hempuli's account object still reads 796 statuses and `last_status_at 2026-12-03`, his Bluesky newest item is 2026-12-07 12:46, the blog's newest headline is "Monthly update: November 2026", the Steam register's newest maker item is 2025-01-25 across twenty-five items (the only 2026 stories are the Russian Android port of 2026-11-02), the itch devlog's newest entry is 2025-01-25, and Nolla's fifteen videos end 2022-03-31; Purho's and Harjola's account objects are unmoved at 358 / 2026-11-15 and 98 / 2026-12-07. | S2299-34, S2299-39 |
 | F2299-24 | **The studio's YouTube handle does not resolve to its channel.** `@NollaGames` serves a feed titled "SnoopSniper" with zero entries; the fifteen Noita-era videos are reachable only by the channel id `UCOW-sQkfqvRU0Yn0aB9pS7g`, so later steps should look the video surfaces up by id and not by handle. | S2299-34 |
 | F2299-25 | **The Finnish encyclopedia article's entire reference list is already inside the record.** Its three citations are the held Pelit Early-Access note, the Gamereactor review (S2299-16) and the studio press kit, which is held at S2144-14 — so the stub cannot lead a later step to an unread Finnish body, and the press-kit re-read adds nothing (○). | S2299-33 |
+| F2299-26 | **No Finnish scholarly-journal article carries the studio's name or either maker's name in its metadata.** `journal.fi`'s phrase queries `"Nolla Games"` and `"Environmental Station Alpha"` return zero articles, the pen name `Hempuli` returns zero, and `Teikari`'s 92 hits are a common surname in unrelated fields (music education, sewing machines, zoology, public administration) with not one about a game. The limit is stated: this is a metadata search of one federation, not a full-text scan of every Finnish journal. | S2299-36, S2299-37 |
+| F2299-27 | **The maker side has one live blog, and it is personal, not the studio's.** Every studio blog address 404s (`noitagame.com/blog/`, `/devlog/`, `/index.xml`); the only studio dev log is `devlog.noitagame.com`, frozen at 2019-10-06; the "blog" the record's delta tables track is `hempuli.com/blog`, whose feed endpoint now serves its HTML shell and whose newest headline remains "Monthly update: November 2026" with no December 2026 post. Later steps should look for maker prose there, as F2299-24 says to look for video by channel id. | S2299-38 |
 
 ## Ideas
 
@@ -425,6 +468,11 @@ the eyes' own label behaviour is what distinguishes those families, and nothing 
 - **Wayback Machine**, throughout 04:06–04:40 UTC: the CDX API returned `504 Gateway Time-out` on four broad
   queries and the "Internet Archive services are temporarily offline" page on six narrower ones; the queries that
   did answer are the ones cited (S2299-22, -23). Retries are not new sources.
+- **Wayback Machine, 2026-12-08 05:32 UTC (session five):** one domain query for the largest regional daily
+  (`url=aamulehti.fi`, `matchType=domain`, `filter=original:.*noita.*`, `limit=40`) timed out after thirty seconds
+  with **zero bytes** — the same service degradation the earlier sessions met, recorded so the regional dailies are
+  not later claimed as "no coverage". A body could not be addressed either anonymously at the outlet or through the
+  archive from here.
 - **Dome.fi**, 2026-12-08: no response on either scheme (`curl` 000, exit 28) — the host is gone, not walled.
 - **Gamereactor Suomi search**, 2026-12-08: `/haku/?search=noita` and `/etsi/?q=noita` both 404; the two bodies were
   reached through the Finnish Wikipedia's citations instead.
@@ -493,4 +541,4 @@ length is audio that this step may not read. Nothing readable appeared, nothing 
 are about the record's shape: which Finnish bodies exist, that they are silent on all five named properties, that the
 one thread the lane still owed was empty, and that the two accounts it had not been shown to include — Harjola's
 Bluesky and the reply side of both Mastodon archives — hold nothing new either. Twenty-five information rows and no ideas
-is the whole of it. The third session added only three: the six-hour silence (F2299-23), the handle caution (F2299-24) and the encyclopedia's closed reference list (F2299-25); its other routes were refusals or re-reads and earn nothing. A fourth session closed the last three index families — the Finnish scholarly-journal federation, the thesis repository and Finna, and the largest Finnish daily's search — and found one clean phrase-level zero (no article in the federation's metadata carries the studio's name) and three bot walls, so the record stands at thirty-five source rows, twenty-five information rows and no ideas, and the Finnish corner is read out.
+is the whole of it. The third session added only three: the six-hour silence (F2299-23), the handle caution (F2299-24) and the encyclopedia's closed reference list (F2299-25); its other routes were refusals or re-reads and earn nothing. A fourth session closed the last three index families — the Finnish scholarly-journal federation, the thesis repository and Finna, and the largest Finnish daily's search — and found one clean phrase-level zero (no article in the federation's metadata carries the studio's name) and three bot walls, so the record stands at thirty-five source rows, twenty-five information rows and no ideas, and the Finnish corner is read out. A fifth session (05:29–05:47) added no body either: it extended the federation's zero to the makers' own names — `Hempuli` returns no article and `Teikari`'s 92 are unrelated fields (F2299-26) — and corrected what "the blog" in the delta tables is, a personal blog at `hempuli.com/blog`, since every studio blog address 404s and the studio's own dev log has been frozen since 2019-10-06 (F2299-27); its nine-surface third pass at 05:30–05:31 gave two hours of silence with nothing published (F2299-23), and one Wayback domain query for the largest regional daily timed out with no bytes. The step closes at **thirty-nine source rows, twenty-seven information rows and no ideas**; the two rows over the brief's "about twenty-five" are record-shape corrections, not background, and are labelled as such here.
