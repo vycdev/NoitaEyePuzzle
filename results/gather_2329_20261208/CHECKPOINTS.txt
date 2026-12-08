@@ -87,3 +87,58 @@ four-device summary, the proper-name sentence, the circumflex heading, "50 ambas
 
 No quote in the note comes from a search-engine summary; every one was read in the fetched body and re-checked
 before this file was written.
+
+## D. Continuation sitting (same step, same day)
+
+Every time below is `date -u` output copied from the terminal.
+
+| When | `date -u` | What it marks |
+| --- | --- | --- |
+| 11 | 2026-12-08 22:04:31 | resume; first sitting's note and receipts re-read, no body re-read |
+| 12 | 2026-12-08 22:05:20 | first Internet Archive queries (Italian titles) |
+| 13 | 2026-12-08 22:06:41 | French titles query |
+| 14 | 2026-12-08 22:07:39 | Sacco, Zanotti, Delastelle, Jacob text layers saved |
+| 15 | 2026-12-08 22:09:48 | Wikisource: Trévoux and Encyclopédie entries |
+| 16 | 2026-12-08 22:16:39 | quote verification pass 1 (35 fragments) |
+| 17 | 2026-12-08 22:18:15 | Benucci 1873 read and its fragments verified |
+
+**Reading time for the whole step: about 44 minutes measured at the last reading above** (21:32:37 →
+22:04:31 for the first sitting, 30 minutes; 22:04:31 → 22:18:15 for the second, 14 minutes of reading plus
+verification), against the sitting's 110-minute mark and the task's 120-minute floor. The shortfall is recorded
+here and in the note's header and is not disguised. Coverage, not time, is what the corner can claim: every
+named place is either read, dated as a route negative, or named under Limits with what would be needed.
+
+### Fetches, second sitting
+
+Kept only inside the ignored `generated/g2329/` and deleted after the commit; nothing kept.
+
+| Body | URL | Bytes | Type |
+| --- | --- | --- | --- |
+| S2329-16 | archive.org `il-primato-italiano-di-crittografia-testo_djvu.txt` | 108,025 | text |
+| S2329-17 | archive.org `ZanottiCrittografia_djvu.txt` | 190,604 | text |
+| S2329-18 | archive.org `8VSUP3207_djvu.txt` | 363,730 | text |
+| S2329-19 | archive.org `lacryptographie00jacogoog_djvu.txt` | 236,933 | text |
+| S2329-20 | fr.wikisource.org API `parse` of the Trévoux « CHIFFRE » page | 10,085 rendered chars | html→text |
+| S2329-21 | archive.org `bub_gb_G-e5nUesRVgC_djvu.txt` | 15,081 | text |
+
+Screened and not counted, each opened: Larousse « chiffre » (Wikisource render, 38,891 chars), *Encyclopédie*
+« Cryptographie » (2,023), Trévoux « Cryptographie » (703), Cartier 1938 (457,576 — read only as far as its
+subject, the Shakespeare–Bacon biliteral, then put down as a famous-puzzle body). Givierge's IA item
+`french-colonel-marcel-givierges-1925-book-...` is the 1934 **English** War Department translation (517,032
+chars) — opened, language-checked, not counted. `crittologia.eu/critto/` index returned 0 bytes (dated
+negative, as in the first sitting).
+
+### Quote verification, second sitting
+
+Normalisation: whitespace collapsed, curly apostrophes mapped to `'`, spaces removed before `, ; . : ! ?`
+(the Wikisource render prints a space before some commas). Line-break hyphens are **left in place**, so quotes
+print them as the layer reads and bracket the repair in the note.
+
+| Source | Fragments | Result |
+| --- | --- | --- |
+| S2329-16 | 14 | 14 found after the apostrophe/space map; "cifrario pagi- nato" and "ci- frario" required the note's quote to keep the layer's hyphen breaks |
+| S2329-17 | 5 | 5 found (including "compilata mediante sorteggio" and "decitrante") |
+| S2329-18 | 5 | 5 found ("ii défaut", "Convention" kept as the layer reads) |
+| S2329-19 | 7 | 7 found ("inu- tiles", "seoMid", "mèrûe" kept as the layer reads) |
+| S2329-20 | 4 | 4 found after the space-before-comma map |
+| S2329-21 | 14 | 14 found; the sentence around "attergato IL" is split by interleaved table columns, so the note quotes it with ellipses and says so |

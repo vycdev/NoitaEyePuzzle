@@ -1,14 +1,17 @@
 # Step 2329 — Tier 1 rows for lane 1 to fold into `notes/IDEAS.md`
 
 Lane 2, step 2329, 2026-12-08. Reading only; no test was run, so both rows are **unrun** and both carry a cost.
-Report: `notes/gather/GATHER_2329.md`.
+Report: `notes/gather/GATHER_2329.md` (21 bodies, 38 facts: 26 on the 83-label order, 12 on adjacent repeats).
 
-**Two-sentence summary (plain English).** I read nine French and Italian books, articles and encyclopedia
-entries about how old cipher keys were laid out and how their makers stopped the same symbol appearing twice in
-a row. Two of them show that a key's numbers can be read off their neighbours — one French archive says the
-numbers between two known words can only mean the words alphabetically between them, and an Italian encyclopedia
-says a whole cipher can be opened by how far each group sits from the front of the book — but none of them
-describes a genuinely new way of preventing two equal symbols from touching.
+**Two-sentence summary (plain English).** I read twenty-one French and Italian books, articles, dictionary
+entries and encyclopedia entries about how old cipher keys were laid out and how their makers stopped the same
+symbol appearing twice in a row. Several show that a key's numbers can be read off their neighbours — a French
+archive says the numbers between two known words can only mean the words alphabetically between them, an Italian
+encyclopedia opens a whole cipher by how far each group sits from the front of the book, and a 1581 Italian key
+actually solved in 1873 labels its ten alphabets in letter-pairs so the key letter picks the row — but none of
+them describes a genuinely new way of preventing two equal symbols from touching, and the primary sources say
+why: Alberti told writers never to double a letter and to vary the sign, and a 1581 solver treats a repeated
+sign as proof of a compound cipher rather than a doubled letter.
 
 | # | Date | Tier | Idea | Hypothesis and expected observation | Test and cost | Status |
 | --- | --- | --- | --- | --- | --- | --- |
