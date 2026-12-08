@@ -23,10 +23,28 @@ final pass closed the bodies that are neither newest pages nor archives — both
 empty, one eleven tool demos ending in 2019), the Noita forum's pinned maker-written technical FAQ and the forums'
 own threads (where the maker answers mechanics and a plain December 2024 question about the lettered pillars got no
 reply at all), the studio's and the maker's other Reddit accounts with their update threads and comments, and the
-GOG changelog, which stops in April 2021 — and they are silent on the same points. So the record gains no maker-side
+GOG changelog, which stops in April 2021, the blog's three-emoji reaction tally (eight anonymous taps on the port
+post, and the "one comment" an earlier step saw is one of them), the maker's itch shelf, which has no stations-game
+page at all, the second maker's dead personal domain, the 2026 item that turns out to be a fan-made Android port, and
+the official site's missing statement pages, whose account heads were still unchanged six and a half hours after the
+cut — and they are silent on the same points. So the record gains no maker-side
 statement about the first glyph (label 66), its splits, the 83-label set or the East/West sets, nothing readable
 appeared, and the next useful step in this lane is to run this same short delta again once new material exists rather
 than open a new field here.
+
+### Record corrections from step 2296 (not ideas)
+
+- **"No comment facility" on the maker's blog means a reaction tally, not silence.** Every post carries a "React to
+  this piece" form with three emoji and counts — eight taps in total on the 2024 port post — and no reply box exists;
+  the "one comment" 2287 saw on the newest post's index is one of those counts (F2296-37).
+- **2207's "zero developer posts" is a badge-screen fact, not a hub fact.** The Noita hub holds a pinned thread
+  authored by maker account NollaOlli (2019-09-25) with a maker reply in it; no developer post appears on the badge
+  feed, and none of the maker's hub text touches content (F2296-30).
+- **The record's Reddit line covered only `gummikana`.** The studio account `u/nollagames` (29 submissions, 19
+  comments, three update threads and two promo threads with no maker reply) and Arvi's `u/hempuli` (100 comments) were
+  unheld and are now read; both are silent on the panels (F2296-31/-32).
+- **The register's only 2026 item is press syndication about a fan Android port**, not an official note; the newest
+  maker item remains 2025-01-25 (F2296-39).
 
 ## Folded from step 2292 (lane 2) — six rows kept, three struck, none run
 

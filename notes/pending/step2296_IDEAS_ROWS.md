@@ -1,34 +1,46 @@
 # Step 2296 — pending IDEAS rows (lane 1, gathering only)
 
-**None accepted; no row to fold.** The step read a five-hour delta on the makers' and the game's own surfaces, the
-comment threads under the 2024 ESA port announcement, the 2026 "Version 1.C3" note, the twelve itch devlog entries
-and the 2024-10-23 blog post, and then the bodies that are neither heads nor archives: both remaining personal video
-feeds, the two games' forum threads, the studio's and Arvi's other Reddit accounts, and GOG's changelog body. It found
+**None accepted; no row to fold.** The step read a six-and-a-half-hour delta on the makers' and the game's own
+surfaces, the comment threads under the 2024 ESA port announcement, the 2026 "Version 1.C3" note, the twelve itch
+devlog entries and the 2024-10-23 blog post, then the bodies that are neither heads nor archives: both remaining
+personal video feeds, the two games' forum threads, the studio's and Arvi's other Reddit accounts, GOG's changelog
+body, and — in the third continuation — the blog's reaction widget, the maker's itch shelf, the second maker's dead
+personal domain, the register's 2026 item body, the official site's own pages and the closing delta check. It found
 no maker or porter statement about the added letters, the circles, new content, the eyes, the 83-label set, the first
 glyph (label 66), its splits or the East/West sets, so there is nothing that predicts a new property of the published
 glyphs. Full argument, sources and the three rejected candidates: `notes/gather/GATHER_2296.md`.
 
 ## Two-sentence summary for the ledger
 
-Every maker and game surface the record already holds was unchanged five hours after the 2287 cut, the comment
-threads nobody had opened contain no maker reply about content at all — the only maker posts in the whole itch record
-answer fan art and a save bug, the 2024-10-23 blog post has no comment facility, and the makers' forum threads answer
-mechanics and not meaning — and the makers' whole posting archives (1,288 Mastodon posts, 788 Bluesky items, 677 image
-descriptions), the maker's whole blog (391 posts, 2009–2026), the studio's 114-post dev log, both personal video
-feeds, the Noita hub's pinned maker-authored FAQ, the ESA hub's thread corpus, the studio's and Arvi's newly found
-Reddit accounts and GOG's 2021-frozen changelog found the same silence, its only cipher being the maker's own diary.
+Every maker and game surface the record already holds was unchanged six and a half hours after the 2287 cut, the
+comment threads nobody had opened contain no maker reply about content at all — the only maker posts in the whole
+itch record answer fan art and a save bug, the 2024-10-23 blog post has no comment box (its only widget is a
+three-emoji reaction tally), and the makers' forum threads answer mechanics and not meaning — and the makers' whole
+posting archives (1,288 Mastodon posts, 788 Bluesky items, 677 image descriptions), the maker's whole blog (391
+posts, 2009–2026), the studio's 114-post dev log, both personal video feeds, the Noita hub's pinned maker-authored
+FAQ, the ESA hub's thread corpus, the studio's and Arvi's newly found Reddit accounts and GOG's 2021-frozen changelog
+found the same silence, its only cipher being the maker's own diary.
 The territory is therefore current as of 2026-12-08, nothing readable appeared and nothing was tested; the lane's next
 move is to run this same short delta again when new material exists, not to open a new field.
 
 ## Record corrections (not ideas)
 
+- **The maker's blog has a response widget, and it is not a comment box.** Each post carries a "React to this piece"
+  form with three emoji and counts (2/3/3 on the 2024-10-23 port post, 0/1/0 on the 2026-12-05 post); the string
+  "comment" occurs nowhere. The port post's whole public response is eight anonymous taps. This corrects 2287's "the
+  index reports one comment" and the "no reaction widget" phrasing of F2296-7, while leaving F2296-7's conclusion
+  (no thread exists) unchanged.
 - **2207's "zero developer posts" is a badge-screen fact, not a hub fact.** The Noita hub holds a pinned thread
   authored by maker account NollaOlli (2019-09-25) with a maker reply in it (S2296-39); what remains true is that no
-  developer post appears on the hub's developer-badge feed, and that none of the maker's hub text touches content. The
-  badge-screen scope in 2207 and 2287 should be read that way.
+  developer post appears on the hub's developer-badge feed, and that none of the maker's hub text touches content.
 - **The record's Reddit line covered only `gummikana`.** The studio account `u/nollagames` (29 submissions, 19
   comments) and Arvi's `u/hempuli` (100 comments) were unheld and are now read; both are silent on the panels
   (S2296-41/-42).
+- **The register's only 2026 item is press syndication about a fan Android port** (`noitadroid` 0.1.0, static
+  recompilation), naming no maker and announcing no build; the newest maker item is still 2025-01-25 (F2296-39).
+- **No ESA devlog exists on itch.** The maker's shelf has 88 game links and no stations-game page (`esa3` only), so
+  the itch devlog class is Noita's alone (F2296-38). Harjola's personal domain is a dead GitHub Pages site
+  (F2296-40).
 
 ## Why no row
 
@@ -49,3 +61,12 @@ move is to run this same short delta again when new material exists, not to open
   placement record is the console trace line (2211). Route note, not an idea.
 - *The maker's public voice is a help-desk voice, so a direct question about the eyes would get mechanics, not
   meaning.* Predicts a reply style, not a property of the published glyphs; rejected after S2296-38/-39.
+- *A body's public reception is measurable from its reaction tally, so the port's silence could be a reception fact.*
+  Predicts a count of taps, not anything about the glyphs; the tally (eight taps) is recorded as information only.
+
+## Lane note
+
+`notes/pending/step2292_IDEAS_ROWS.md` and `notes/pending/step2293_IDEAS_ROWS.md` were folded/struck and deleted by
+the earlier session of this step. `notes/pending/step2294_IDEAS_ROWS.md` is **not** folded (2294 has no journal
+entry). `notes/pending/step2295_IDEAS_ROWS.md` is **not** folded either: `~/eyeloop/RESEARCH_STATE.md` still lists
+2295's and 2296's pending files as staying "until their steps are reviewed", and lane 2 may still be appending to it.

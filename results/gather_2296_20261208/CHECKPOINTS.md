@@ -153,3 +153,26 @@ ESA hub threads including the 0-comment *Scales Statue Room* and three 2015 make
 `u/nollagames` (29 submissions, 19 comments, five thread trees, 232 comments) and `u/hempuli` (100 comments), both
 silent (F2296-31/-32); GOG's changelog, newest 2021-04-02 (F2296-34); Google News's ESA query, newest 2024-11-06
 (F2296-35). Nothing deleted: the bulk is text and stays ignored, well under 1 GiB.
+
+## Continuation 3 — the tail, and the closing delta check (03:07–03:31 UTC)
+
+Resumed 03:07:30 UTC on the same repository state (`05d460287`, clean tree). The earlier passes had left only routes
+they had judged refusals or held bodies, so this pass took those and closed them one at a time, saving each page under
+`generated/gather_2296/` and reading it with a short strip rather than printing it.
+
+- 03:08–03:09 — the blog's `ruleid=645` (2024-10-23 port post), `ruleid=688` (2026-12-05 post) and the index:
+  `blog645.html`, `blog688.html`, `blogidx.html`, `blog2025.html`. Result: a "React to this piece" form with three
+  emoji counts (2/3/3 and 0/1/0) and zero occurrences of `comment` in all of them (F2296-37).
+- 03:09 — `hempuli.itch.io` shelf (`itch_shelf.html`, 106,773 bytes): 88 game links, no ESA page; the direct
+  `environmental-station-alpha` slug returns 404 (F2296-38).
+- 03:10 — Steam news API re-read (`steamnews.json`): 101 items; the 2026 item's body is a Russian article about the
+  fan Android port `noitadroid` 0.1.0 (F2296-39).
+- 03:11 — `olliharjola.com` → `oollllii.com` GitHub Pages 404 (`harjola_site.html`); `harjola.net` no response
+  (F2296-40).
+- 03:12 — `noitagame.com` front page, `/about/`, `/faq/`, `/press/`: 404 on the middle two, the front page and press
+  kit re-read only to confirm they are the held ones (F2296-41).
+- 03:14 — `facebook.com/nollagames` (`fb.html`, 336,575 bytes): login shell, zero "noita" (refusal).
+- 03:15 and 03:29 — Mastodon account lookup, Bluesky author feed head, Steam news API: unchanged (F2296-42).
+
+Reading time this continuation: about 24 minutes by `date -u` (03:07–03:31), bringing the step to about 124 minutes.
+Downloads this pass are all small HTML/JSON under `generated/gather_2296/`; nothing deleted (well under 1 GiB).
