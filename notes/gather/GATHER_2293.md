@@ -1,7 +1,7 @@
 # GATHER 2293 — the maker's own blank slots: the 2024 ESA stands and their unread record
 
 Lane 1, step 2293, gathering mode, no boost. Start **2026-12-07 23:28 UTC**; close **2026-12-08
-00:30 UTC**; wall **62 minutes**, of which about **54 minutes of reading** by `date -u` —
+00:33 UTC**; wall **65 minutes**, of which about **56 minutes of reading** by `date -u` —
 **below the 120-minute floor**: the object's unread bodies were exhausted by about 00:20, and every
 remaining named route was a refusal (wiki.gg, PCGamingWiki, SteamDB, NamuWiki, TV Tropes, Reddit, the
 Wayback Machine) or a held re-read, so the shortfall is stated rather than filled with unrelated pages.
