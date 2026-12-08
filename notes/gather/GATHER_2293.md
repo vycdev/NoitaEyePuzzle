@@ -1,14 +1,17 @@
 # GATHER 2293 — the maker's own blank slots: the 2024 ESA stands and their unread record
 
 Lane 1, step 2293, gathering mode, no boost. Start **2026-12-07 23:28 UTC**; close **2026-12-08
-01:11 UTC**; wall **103 minutes**, of which about **92 minutes of reading** by `date -u` —
+01:15 UTC**; wall **107 minutes**, of which about **95 minutes of reading** by `date -u` —
 **below the 120-minute floor**: the object's unread bodies were exhausted by about 00:20, and every
-remaining named route was a refusal (wiki.gg, PCGamingWiki, SteamDB, NamuWiki, TV Tropes, Reddit, the
-Wayback Machine) or a held re-read, so the shortfall is stated rather than filled with unrelated pages.
+remaining named route was a refusal (wiki.gg, PCGamingWiki, SteamDB, NamuWiki, Reddit, the
+Wayback Machine) or a held re-read, so the shortfall is stated rather than filled with unrelated pages;
+the second session's four minutes went to retrying two refusals once the archive returned.
 Read only: no posting, comment,
 vote, account, login, contact, purchase, game launch, download or image read; no Steam client.
 
-Counts: **14 sources**, **14 information items**, **2 ideas**. Nothing was tested, counted, fitted or
+Counts: **15 sources**, **15 information items**, **2 ideas**. A second session (2026-12-08 01:09–01:13 UTC,
+after the continuation prompt) added S2293-17/F2293-15 — the TV Tropes page, which had refused the first
+session, read through a Wayback capture — and completed the ledger fold; see "Continuation" below. Nothing was tested, counted, fitted or
 measured; no arithmetic at 83, 1,027, the window lengths or the panel counts; the eye panels were not
 re-examined and no image was opened. The one question: what does the 2024–26 record establish about
 the eight letter-bearing pillars and their empty circles beside ESA's scales statue, and does any body
@@ -18,7 +21,10 @@ S2290-72, -73 and -82?
 **Answer in one line.** The record establishes the object, its date and its spellings, and then stops:
 no post-port source I could reach states the column order of the letters, a direction, a slot-filling
 or a solved reading; the maker and the port author published nothing about the added letters (the maker's
-only statement about the room, in 2015, called its six then-blank pillars "just decoration"); the two
+only statement about the room, in 2015, called its six then-blank pillars "just decoration"); the one
+published reading that gives pillars a function is a trope-wiki line calling a Mwyah statue's four
+surrounding pillars a hint "at what must be done to summon them", i.e. a positional diagram, and its
+count does not match the stands; the two
 ESA wikis have no page for the room, one of them because it stopped before the port and the other
 because it is an actively edited sibling wiki that still never wrote one; and the only new community material
 is a zero-reply question, one enumerated list of the game's real keyboard spots with a failed attempt
@@ -81,7 +87,9 @@ the scales room.
 
 What the record already holds from S2290-72/-73/-82 is the letter string in site order, the pillars'
 circles/slots, the six-to-eight change, the `tileset17alt.png` claim, and the community's spellings
-(MWYA, ESA, CROWN, and Organist's pillar numbering that yields `C_ON`); no unheld body improves on it.
+(MWYA, ESA, CROWN, and Organist's pillar numbering that yields `C_ON`); no unheld body improves on it
+as to the letters' order or values — the one unheld reading that gives pillars a use (F2293-15, added in
+the second session) is positional and may name another statue.
 The only unheld *arrangement* claims are negative or hypothetical: a **held** 2016 thread, whose 28-02
 passage and two answers are read here for the first time (S2290-6 is held, so the passage is ○ but the
 fact may stand), calls the room "Statue holding a scale; pillars in background… or just decoration?"
@@ -167,6 +175,37 @@ NamuWiki page refused (403), and the wiki.gg wiki sits behind a JavaScript chall
 The Wayback Machine was **temporarily offline** (503) for every query this run, so archived copies of
 the wiki.gg pages and of TV Tropes could not be read.
 
+## Continuation (second session, 2026-12-08 01:09–01:13 UTC)
+
+The first session ended at 01:11 with the object's unread bodies exhausted and every remaining route refused
+by a host. The continuation prompt asked for reading until 01:17. In that window the Wayback Machine — which
+had answered 503 to every query in the first session — was reachable again, so the two refusals most likely
+to have changed the answer were retried rather than new ground opened:
+
+1. **TV Tropes now reads.** A capture of the game's main trope page from **2026-11-09** was available and was
+   read (S2293-17). Its *Foreshadowing* entry is the one published third-party reading that gives the pillars a
+   **function**: "Among the statues of Mwyah, there's one on the volcano area just outside the temple that is
+   surrounded by four pillars, which hints at what must be done to summon them" (F2293-15). Two cautions are
+   recorded with it: the entry says **four** pillars where the stands had six before the port and eight after,
+   so it need not describe this room at all (the temple itself holds several Mwyah statues); and its reading is
+   **positional** — the pillars as a diagram of a ritual — which is compatible with, but not evidence for, a
+   reading of the letters. Nothing else on the page bears on the room: `scale`, `letter` and `circle` occur only
+   in unrelated entries.
+2. **wiki.gg is not in the archive at all.** The availability API returns no snapshot for
+   `env-station-alpha.wiki.gg`, `esa.wiki.gg` or `environmentalstationalpha.wiki.gg`, and the CDX index for the
+   domain was intermittently offline; the wiki.gg page therefore stays *found, not read*, now for a second
+   reason (never captured, not merely refused). The TV Tropes *Headscratchers* and *WMG* subpages have no
+   captures either; the *Trivia* page has one (2025-11-13), was read, and holds only a cut bomb weapon and a
+   pointer to Hempuli's 2016 Game Developer postmortem — no stand, pillar or letter (read, feeds no item).
+
+Ledger work in this session (Stage 0 close-out, not reading time): the 2288, 2289 and 2290 folds were already
+in `notes/IDEAS.md` from the first session, with `I2290-10`'s recurrence clause removed and the three pending
+files deleted; the still-owed **2291** fold was then made (keep `I2291-2`, strike -1 and -3 to -8, carry the
+seven record corrections) and its pending file deleted. `step2292_IDEAS_ROWS.md` is left in place: its note is
+not yet reviewed in the journal, so its nine rows have no accept/strike decision to fold. Nothing struck appears
+in `notes/GATHER_SHORTLIST.md` (the current list is the twenty refreshed at step 2287, which predates these rows),
+so nothing was dropped there.
+
 ## Sources (S2293-n) — all read, with link and date
 
 | # | Source | Date | What it contains |
@@ -185,6 +224,7 @@ the wiki.gg pages and of TV Tropes could not be read.
 | S2293-14 | [Steam discussion, "Fuller Course Achievement (edit: solved)"](https://steamcommunity.com/app/350070/discussions/0/595155000271864304/) | 2025-07-19 | A 199%→201% completion chase; the missing 2% came from a pre-teleporter cutscene, not the stands; one comment. |
 | S2293-15 | [Steam discussion, "Any way to play older versions?"](https://steamcommunity.com/app/350070/discussions/0/595154189866279928/) | 2025-07-10 | How to fetch the last pre-port build through a depot manifest (`download_depot 350070 350071 6718298598737953408`) and run it beside the current build. |
 | S2293-16 | [MP2 Games, Mastodon account archive](https://mastodon.gamedev.place/@mp2games) | 99 posts, 2023-08-02 → 2026-12-03 | The studio's own timeline: project announcements and screenshots; no post, alt text or content warning mentions ESA, the port or Hempuli. |
+| S2293-17 | [TV Tropes, *Environmental Station Alpha*](https://tvtropes.org/pmwiki/pmwiki.php/VideoGame/EnvironmentalStationAlpha), via [Wayback capture](http://web.archive.org/web/20261109162611/https://tvtropes.org/pmwiki/pmwiki.php/VideoGame/EnvironmentalStationAlpha) | capture 2026-11-09; read 2026-12-08 | Trope page; *Foreshadowing* entry names a Mwyah statue "on the volcano area just outside the temple … surrounded by four pillars, which hints at what must be done to summon them"; no other entry on the room, its letters or its circles. |
 
 ○ Re-reads that earn nothing: **S2290-6** (the held 2016 thread; its 28-02 passage and the two answers
 are read here for the first time and feed F2293-6, but the source row earns nothing), **S2290-48**
@@ -224,6 +264,7 @@ the Wayback Machine (503 all run).
 | F2293-12 | S2293-13, S2213-17/S2238-29 ○ | Across 160 maker posts from 2024-07 to 2026-12 and a November 2024 interview transcript, the only ESA items are the port announcement (2024-10-11), ESA 2 development and the game's release/maintenance history; **no post, reply or interview mentions the letters, the room or a hint**. | The record holds the maker's 2024-10-23 blog post and his 2016 statements; it did not hold a dated sweep of his post-port social record; the interview transcript is held and is re-read here, not counted. |
 | F2293-13 | S2290-48 ○ (held; new passage) | A May 2015 player's numbered questions include "What about the statue in 28-02? (below the warp to the b/w maze area)"; the replies answer questions 4 and 6 and leave the statue unanswered. | The record read only posts #8–#13 of that thread; this post is on a later page and shows the statue was an open question from 2015, not only from 2016. |
 | F2293-14 | S2290-49 ○ (held; new passage) | A June 2015 player asks whether "the 6 pillars in the top right room" are "just red herrings"; Hempuli [developer] answers "1. The pillars are just decoration." | The record quotes this same reply for the Z rune and "MYSTERY PRESERVED!!" but not for the pillars; it is the maker's only statement about the room and it dates the blank six-pillar state to a first-party answer, not only to players' recollection. |
+| F2293-15 | S2293-17 | The only published third-party reading that gives the pillars a **function**: the Mwyah statue "on the volcano area just outside the temple" is "surrounded by four pillars, which hints at what must be done to summon them" — a positional diagram, not text. | The record's pillar material is the maker's "decoration" line and players' letter-spellings; no unheld body offered a function for the pillars, and this one frames the arrangement as an instruction with places. Its count (four) does not match the stands (six, then eight), so it may name another statue. |
 
 ## Ideas (I2293-n)
 
@@ -237,10 +278,11 @@ is distinct from the struck 2290 rows (which restated I2262-4, I2259-16, I2272-7
 
 ## Refusals and limits
 
-The wiki.gg wiki, PCGamingWiki, SteamDB, NamuWiki, TV Tropes and Reddit all refused this host, and the
-Wayback Machine was offline for the whole run, so the one line the search index shows from TV Tropes
-(the statue's pillars as a hint at summoning Mwyah) and the SteamDB file list for the 2024-10-11 build
-are **found, not read**. No image was read, so the letters' actual shapes, the circles' size and the
+The wiki.gg wiki, PCGamingWiki, SteamDB, NamuWiki and Reddit all refused this host, and
+the Wayback Machine was offline for the whole first session, so the SteamDB file list for the 2024-10-11 build
+stays **found, not read**. In the second session the Wayback Machine returned, which let TV Tropes be read
+(S2293-17); wiki.gg, however, has **no capture at all** under three guessed hostnames, so it remains found, not
+read for a different reason, and the TV Tropes *Headscratchers* and *WMG* subpages likewise have no captures. No image was read, so the letters' actual shapes, the circles' size and the
 pillars' spacing are outside this note; the letters are quoted as the community transcribed them. No
 maker statement about the added letters exists in any body I could read, and I did not infer one from
 the absence. The two wikis' silence is dated to their edit feeds, not to a claim that no page could
@@ -250,11 +292,13 @@ exist behind the JavaScript challenge on wiki.gg.
 
 1. I read what the public record says about the eight letter-bearing pillars and the empty circles
    that the 2024 ESA port added beside the scales statue, from the game's two wikis, the port's notes
-   and achievements, Steam guides and discussions from 2015 to 2026, the maker's own posts and the
-   port studio's site.
+   and achievements, Steam guides and discussions from 2015 to 2026, the maker's own posts, the
+   port studio's site, and a trope-wiki page that had refused the first session.
 2. The object is documented as to date, place, letters and slots, and nowhere as to arrangement: no
-   source states a column order, a direction, a slot-filling or a solved reading, and the one question
-   thread about the room has no answer.
+   source states a column order, a direction, a slot-filling or a solved reading, the one question
+   thread about the room has no answer, and the single reading that gives the pillars a function (a
+   Mwyah statue "surrounded by four pillars, which hints at what must be done to summon them") is
+   positional, counts four pillars where the stands had six and then eight, and may name another statue.
 3. The maker added the inscription without announcing it, has not mentioned it in 160 posts across the two
 years since, and his only words about the room are a 2015 answer that its six pillars are "just decoration";
    the studio that made the port does not list the game at all.
@@ -266,7 +310,8 @@ years since, and his only words about the room are a 2015 answer that its six pi
 
 ## Receipts
 
-`results/gather_2293_20261208/`: `sources.tsv` (17 rows: the 14 counted sources plus the three held
+`results/gather_2293_20261208/`: `sources.tsv` (18 rows: the 15 counted sources plus the three held
 re-reads, with id, url, date, bytes, sha256 and standing), `refusals.tsv`, `screen.txt` (the `grep -il`
-output), `quotes.txt` (the passages used, verbatim). Raw pages stay under the ignored
-`generated/gather_2293/` (6.7 MB).
+output), `quotes.txt` (the passages used, verbatim, including the TV Tropes lines added in the second
+session). Raw pages stay under the ignored `generated/gather_2293/` (6.7 MB) and
+`generated/gather_2293b/` (the Wayback captures, 0.2 MB); both are deleted at close.

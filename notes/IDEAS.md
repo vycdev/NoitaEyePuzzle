@@ -66,6 +66,30 @@ I2290-10 is kept **without** its panel-inventory-recurrence clause, which restat
 | I2290-9 | **A glyph can serve as a being's emblem** (Mwyah's true form wears the alien M on its forehead), so label 66 may be an owner's emblem or name at the head rather than its first letter. | 66 also occurs as a lone mark outside the message bodies in the same shape, and a tag reading aligns the rest better than spelling it; a 66 never seen alone weakens it. | shape and placement only | unrun |
 | I2290-10 | **A diegetic panel shows a visible seam**: the script is in-world alien text and its obscurity was tuned late in both directions, so panels made the same way should show a seam between an early obscure layer and later-added hints. | One subset of the nine bodies shows a changed convention (more familiar shapes, a different hand or spacing) marking the hint layer; unique, uniform panels weaken it. | shape and placement only | unrun |
 
+## Folded from step 2291 (lane 3) — one row kept, seven struck, none run
+
+Folded 2026-12-08 by lane 1 from `notes/pending/step2291_IDEAS_ROWS.md` (now deleted), on the fold decision
+recorded in `~/eyeloop/RESEARCH_STATE.md` ("Lane 1 owes four folds": 2291 keep **-2**, strike -1 and -3 to -8).
+Provenance: [GATHER_2291](gather/GATHER_2291.md). Nothing was run. **I2291-1 is struck as incoherent** (the
+seven shared labels are not shown to be alternate spellings at all, so "score their preference" has no
+referent), and **I2291-3 to -8 are struck as method notes or restatements**: -3 and -4 assume a model schedule
+the record does not hold, -5 is a counting rule without a proposed reading, -6 restates the no-double fact,
+-7 needs a third family that the step itself reports does not exist, and -8 restates the Finnish/English
+null calibration.
+
+The step's **record corrections** are carried (they are corrections, not ideas): (a) the lab registry is 13
+windows plus 67/504 and a four-wall 28, not our eighteen S3 windows; (b) one three-way same-index agreement
+(index 20), not three, survives the lab's own recount under the Korean branch definition; (c) ten edits
+reproduce the late trio's summary features, so its low score alone is weak evidence; (d) the E4/E5 changed
+glyphs are 21, 22, 23, 24, 28, 32, 33, 34, 36, 37, 41; (e) no copy fork exists outside the two familiar pairs;
+(f) one glyph at raw 71 cannot read both *w* and *b*, so a transcription must be global or the addresses
+incomparable; (g) no-double is null-calibrated (0.087% Finnish, 11.58% English), not an unconditional design
+fact.
+
+| ID | Hypothesis | Prediction about the published glyphs | Rough cost | Status |
+| --- | --- | --- | --- | --- |
+| I2291-2 | **The East 1 repeat at distance 28 is a repeated word**, so every reading must agree at the six pairs that distance imposes. | Any proposed East 1 suffix carries the same letter at 40/68, 42/70, 44/72, 45/73, 47/75 and 48/76; a candidate differing at any of the six is excluded under the repeated-word reading. | 20 min against an existing candidate text, positions only | unrun |
+
 <!-- Step 2287, lane 1, 2026-12-07, lane-1 delta sweep (gathering): 43 sources, 25 information items, 0 ideas;
 note: notes/gather/GATHER_2287.md. Reading only: no test, score, fit or measurement was run. -->
 
