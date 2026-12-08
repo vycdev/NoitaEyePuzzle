@@ -60,7 +60,7 @@ One cell changed per row; `results/gather_2315_20261208/rulings.tsv` holds the b
   `## Iteration 2230 result`, the same corrected ground and the same live carrier; the trailing `none` cell is
   untouched, and the row still parses as a six-column row with its Result cell in the same place.
 
-**One transcription, disclosed.** `I2228-3`'s strike exists on record — `acceptance.tsv` marks it `struck` against the
+**One transcription, disclosed.** `I2228-3`'s strike exists on record — `results/gather_2306_20261208/acceptance.tsv` marks it `struck` against the
 2228 entry, and that entry says "**I2228-3** is struck as already covered" — but its own status cell still read
 `unrun`, because the 2228 fold states the strike only in the journal and its table carries no strike paragraph (which
 is why 2310's section-based audit could not see it). Writing the existing strike into the cell is a transcription of a
@@ -119,6 +119,23 @@ running. The ranked twenty stand exactly as printed, same ids, same order, same 
 - `python scripts/check_artifact_budget.py`, `python scripts/build_research_map.py` and
   `node tests/test_research_map.cjs` were run on the staged changes; their output is appended to `COUNTS.txt` when it
   differs from the expected PASS/332-node/11-test result.
+
+## Continuation (17) verification — the committed fold re-audited, nothing added
+
+The earlier session's fold was already committed at `aeee99ffa` and present on `origin/main` when this continuation
+began at 14:59 UTC (the artifact the continuation calls `GATHER_2315.md` is this `LEDGER_2315.md`), so this session
+re-read only that session's output — this note and `results/gather_2315_20261208/` — and `git log`, as ordered, and did
+not start over. Every acceptance check was re-run against the commit rather than trusted: controls (a)–(d), the
+per-file gate receipt, the two folded rows cell-by-cell against the deleted pending file at `aeee99ffa^` (8/8 content
+cells byte-identical), the six ids at one row start each, the journal clause greps, the heading counts, the 604-row
+inventory (601 + 3) and the `notes/IDEAS.md` 15/3 diff shape. All pass. Two receipt details were corrected without
+touching any ledger row: the strike's source receipt is now named in full
+(`results/gather_2306_20261208/acceptance.tsv`, not a bare `acceptance.tsv`), and `audit.tsv`'s out-of-ledger line now
+states the measured diff (+6/−3 across the two files; it had said "4 lines replaced / 3 added net"). The
+continuation's reading list names no source absent from this note — 2312's gate, the three pending files, the
+synthesis, the spec, the research state and the 2309 entry are all already summarised above — and this is a record
+step with no reading floor and a count of 0 sources / 0 information items / 0 ideas, so nothing new was read. Lane 3's
+2313 sheet and its pending rows file were not opened.
 
 ## Limits
 

@@ -24,3 +24,17 @@ check_artifact_budget.py: "Staged results: 6 files; new 8,579 bytes; largest 2,2
 "PASS: artifact budget (metadata only; historical unchanged blobs not inspected)."
 build_research_map.py: {"status": "PASS", "nodes": 332, "routes": 7, "scoped_exclusions": 105}
 test_research_map.cjs: tests 11, pass 11, fail 0.
+
+Continuation (17), 2026-12-08 14:59-15:20 UTC.  The fold was already committed at aeee99ffa and
+present on origin/main, so the session re-audited it rather than redoing it.  Controls (a)-(d),
+the gate, the 8/8 verbatim folded cells, the six one-hit ids, the journal clause greps, the
+604-row inventory and the 15/3 ledger diff all pass.  Two receipt details corrected, no ledger
+row touched: the strike's source path is now results/gather_2306_20261208/acceptance.tsv, and
+the out-of-ledger diff is stated as 6 added / 3 removed.  No source was read again; counts
+remain 0 sources / 0 information items / 0 ideas.
+
+Checks re-run on the staged continuation changes (2026-12-08, after 15:15 UTC):
+check_artifact_budget.py: "Staged results: 1 files; new 0 bytes; largest 2,232 bytes." then
+"PASS: artifact budget (metadata only; historical unchanged blobs not inspected)."
+build_research_map.py: {"status": "PASS", "nodes": 332, "routes": 7, "scoped_exclusions": 105}
+test_research_map.cjs: tests 11, pass 11, fail 0.
