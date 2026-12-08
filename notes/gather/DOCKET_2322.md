@@ -378,3 +378,24 @@ early close is correct once the edit, receipts and audit are committed. `notes/p
 absent, as lane 1 requires at close, because there were no rows to fold. Nothing was run, computed
 or fetched; the numbers touched are row counts and hashes. Files touched: this note only. Nothing
 readable appeared.
+
+**Continuation 12 (18:21 UTC, `date -u`).** Resumed after continuation 11's push; local `main`
+equals `origin/main` at `6b08d7e42`, working tree clean, so nothing was left to redo. Read only this
+note, the four receipts, the docket note and `git log -3`; opened no source. One independent check at
+that HEAD, by `shasum`, `awk`, `grep` and `diff` only:
+
+- all four hashes in `hashes.tsv` reproduce byte for byte — `docket.tsv` `256e25b3…` (40 data rows),
+  `protocols.tsv` `79c88b2b…`, `inputs.tsv` `436a3c69…`, `docket_after.tsv` `e1e5a915…` (43 data
+  rows);
+- `diff` of `docket_after.tsv`'s first 40 rows, cut to eleven columns, against `docket.tsv` reports
+  no difference; rows 41–43 are the three new numbers, each naming its 2317 source row (T1, T3, T4);
+- the docket note carries the two corrected counts ("43 are docketed", "43 tests are docketed"), the
+  seventh sitting row with the 245/95-minute figures, the "not 4 h 5 min of lawful work" flag and the
+  changelog, and no live "top 20 only";
+- `audit.tsv` holds 58 data rows: 57 `PASS` and the one recorded `PARTIAL` (control (b)).
+
+The continuation text again asks for new sources until 110 minutes past 17:40 UTC; declined for the
+task's own reason — this is a record step counting **0 sources, 0 information items, 0 ideas**, and
+its early close is correct once the edit, receipts and audit are committed. Nothing was run, computed
+or fetched; the numbers touched are row counts and hashes. Files touched: this note only. Nothing
+readable appeared.
