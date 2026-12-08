@@ -5,7 +5,7 @@ from another lane. Four idea rows, none tested. The full argument, the Stage 0/1
 items and one held-body item are in `notes/gather/GATHER_2295.md`; the reading receipts are in
 `results/gather_2295_20261208/`. A second session (02:28 UTC onward) read six more bodies — Kopal 2019, the Poor
 Clares anagram, a 1649 Portuguese homophonic pair, a columnar crib-size study, an 86-symbol 1580s league letter
-and the Zodiac Z340 solution — and added I2295-4 and three information items; a third session (02:47–03:13 UTC)
+and the Zodiac Z340 solution — and added I2295-4 and three information items; a third session (02:47–03:00 UTC)
 read the Cryptologia paper behind the label-count numbers (Dhavare, Low & Stamp 2013) and the Spanish Strip
 challenge sheet, adding four information items but **no idea** — see the note at the end. No source already listed was re-read.
 
@@ -50,7 +50,7 @@ nomenclator of thirteen words with three substitutions each, and states that a s
 shift "the entire system" — so polyphony is not the mechanism there, and an error at one position would break
 every later alignment.
 
-**Third session (02:47–03:13 UTC): two information items, deliberately no idea.** The Dhavare–Low–Stamp
+**Third session (02:47–03:00 UTC): four information items, deliberately no idea.** The Dhavare–Low–Stamp
 Cryptologia paper behind the label-count numbers was read from the authors' copy (S2295-32). It adds two items and
 strengthens an existing row rather than adding a fifth:
 
