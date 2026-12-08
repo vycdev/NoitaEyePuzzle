@@ -30,8 +30,10 @@ routes our notes record as blocked.**
    nothing to the four bodies: it proved the Tieba front page has **no capture after 2024-12-27**, and
    it walled 5ch at three more host names (`itest`, `mao`, `zinc`). The fourth sitting added two
    public **reader proxies** for 5ch — `r.jina.ai` answers its own `403 Forbidden`, `allorigins`
-   answers Cloudflare's `522` — so the thread is now unread through nine address shapes, and the
-   Zhihu **domain-wide** query answered `504` a fourth time.
+   answers Cloudflare's `522` — so the thread is now unread through nine address shapes. The Zhihu
+   **domain-wide** query answered `504` four times and a fifth time the archive itself was
+   `503 Temporarily Offline`, and a new shape — an archived Zhihu *search results* page, the one body class
+   that would print the question ids the login wall hides — is `404` for both the English and Chinese query.
 2. **A tool the record did not have makes three closed venues answer.** Bilibili's article search and
    article-view APIs work from here with a `buvid3` taken from `/x/frontend/finger/spi` (the record
    logged `412` for both); **`ff5ch.syoboi.jp`**, a public 5ch *thread-title* index, answers with dated
@@ -51,7 +53,9 @@ routes our notes record as blocked.**
 4. **The corner's most useful product is a size, not a claim.** The Japanese long-form scene is real
    and complete-indexed (27 Noita-titled notes on note.com; 6 entries in the whole Hatena `Noita` tag;
    0 Togetter compilations; 16 AUTOMATON posts) and every one of those bodies is about wands, streaks,
-   physics death or multiplayer. The Japanese *discussion* venue is two small threads. So the honest
+   physics death or multiplayer. The Japanese *discussion* venue is two small threads, and the two largest
+   Japanese blog platforms (Ameblo, livedoor) answer `404` or a redirect to a dead search, so Hatena and
+   note.com were not merely the two we happened to try. So the honest
    statement is a bound: **the Japanese and Chinese long-form record is, body for body, silent on the
    eyes**, and the only place a Japanese or Chinese reader discusses them at length is the Chinese
    2021 column and its comment thread, both already held. The wiki layer closes the same way: wiki.gg's
@@ -61,9 +65,9 @@ routes our notes record as blocked.**
    line below rather than padded: nothing here decides a named eye property, and nothing here forces a
    prediction about the published glyphs. No readable text appeared; nothing was decoded, fitted or
    counted at an eye parameter; the ledger repair the record has parked (613 versus 598) was not made.
-   The four sittings between them put **about 85 minutes into reading** against the step's 120-minute
-   floor; the shortfall is recorded here rather than padded with screening time, and the fourth
-   sitting stopped when every remaining place had answered with a wall, a 404 or an empty index.
+   The five sittings between them put **about 85 minutes into reading** against the step's 120-minute
+   floor; the shortfall is recorded here rather than padded with screening time, and each sitting stopped
+   when every remaining place had answered with a wall, a 404 or an empty index.
 
 ## Stage 1 — screen: domains, thread ids, `cv` ids, titles
 
@@ -379,6 +383,55 @@ unread. `chuapp.com` (触乐, a Chinese long-form games outlet) does not resolve
 stays at sixteen and the accepted counts stay 0 / 0.** The sitting's product is the closure of the
 Bilibili column layer (twelve of twelve read) and four more dated route shapes.
 
+## Stage 3e — the fifth session (21:13–21:22): the archive lever re-tried, and six venues the record had not named
+
+Resumed at **21:13:30 UTC** with `date -u`, `git log -3`, this note, the four receipt files and
+`~/eyeloop/RESEARCH_STATE.md` read back. Every URL, `cv` id and title already in the Sources table and every
+body named in the stage-3 paragraphs was skipped by name before any request; nothing already read was fetched
+again and no new body was read, so the source count stays at sixteen and the accepted counts stay 0 / 0.
+
+**The Zhihu domain-wide query is offline at the service, fifth time.** Wayback's CDX, asked for any
+`zhihu.com` URL whose origin contains "noita" (`matchType=domain`, `filter=original:.*[Nn]oita.*`,
+`collapse=urlkey`, limit 40), answers its own **503 "Internet Archive: Temporarily Offline"** page (11,832
+bytes) in well under the 45-second limit — the same failure as the three attempts in stages 3b–3d and the
+`503`/`504` of stage 3b, i.e. a service-side shed, not a permissions answer. The one shape that could name an
+unseen Zhihu answer is still unrun, and this is dated.
+
+**A new shape for Zhihu, and the archive has no capture of it: the *search results* page.** Zhihu's own search
+page, if a capture existed, would print the question ids the login wall hides. Both
+`web.archive.org/web/2023id_/https://www.zhihu.com/search?type=content&q=Noita` and the same URL with
+`q=诺伊塔` answer **404** (2,089 / 2,111 bytes, "not archived"). A capture of a search page is the one body
+class that would convert "no question id recoverable" into a list of ids, and it does not exist.
+
+**5ch, re-confirmed empty on the one thread id.** CDX for `egg.5ch.io/test/read.cgi/game/1771885293/`
+answers **`200` with an empty listing** (20-byte body) — the firm form of the negative, matching stage 3b's
+clean `[]`. No new host shape was tried beyond the nine already dated.
+
+**Six venues this corner had not named, and all six are walls or shells.** They were tried because each is a
+Chinese or Japanese *long-form* platform rather than a forum the record already covers:
+
+- **WeChat public-account articles** (`weixin.sogou.com/weixin?type=2&query=诺伊塔 眼睛`): `200` with a
+  **0-byte** body. Chinese game writing of essay length lives largely in WeChat public accounts, and this is the
+  only index of them Sogou exposes to a guest; it answers empty.
+- **Douban** (`www.douban.com/search?q=Noita`): `200`, 4,931 bytes, but the page is a JavaScript shell —
+  the result list is built client-side (`window.BYWATER.search.resultConfig`), and the rendered text is the
+  site chrome only. Douban's 小组 threads and 日记 essays are unreadable from here.
+- **NGA on two further hosts**: `nga.178.com/thread.php?key=Noita` answers `301` with no body;
+  `ngabbs.com/thread.php?key=Noita` answers `200` but the GBK page reads 「注册用户/请登录后才能使用搜索」
+  ("registered users only — log in to use search"), the same wall stage 2 found on `bbs.nga.cn`;
+  `bbs.ngacn.cc` fails TLS (expired certificate). Three hosts, one wall.
+- **Ameblo** (`search.ameblo.jp/search?q=Noita`): `301` to `ameblo.jp/search/`, which answers **404** with
+  **0** occurrences of problem; **livedoor Blog** (`blog.livedoor.com/search?q=Noita`) answers **404**. The two
+  largest Japanese blog platforms therefore have no reachable Noita index from here, which widens the
+  Japanese-blog bound in point 4 of the summary beyond Hatena and note.com.
+- **indienova**'s own article search (`indienova.com/search?q=Noita`): **405 Method Not Allowed** (1,167
+  bytes). Its game page already answered "no such game" (stage 3c), so the Chinese indie-game essay venue is
+  closed at both ends.
+
+**Nothing in this sitting is a source row.** Its product is five dated route shapes (the Zhihu CDX shed, the
+Zhihu search-page 404, the 5ch re-confirmation, and the six venues above) and the statement that the corner's
+remaining places answer the same way they did in the first four sittings.
+
 ## Sources
 
 | ID | Body, language, date | What it actually contains |
@@ -526,3 +579,8 @@ eighteen minutes ahead of its 21:03:54 commit; the fourth sitting's rows are all
 | Stage 3d (b) | 21:05–21:08 | reader proxies `r.jina.ai` (403) and `allorigins` (522); `hatenablog.com/search` (301 to portal, ignores query); Zhihu domain-wide CDX (504, fourth attempt); `wikiwiki.jp/noita` 404; `gamerch.com/noita` 404; `d.hatena` ノイタ tag absent; Togetter ノイタ 0 compilations; Tieba thread `7788938931` CDX `[]`; `chuapp.com` unresolved |
 | Writing 3 | 21:10–21:22 | stage 3d, summary points 1/3/5, the limits and found-not-read lines, receipts, the pending file, the owed fold of `step2325_IDEAS_ROWS.md`, checks and commit |
 | Reading total, whole step | 19:32–21:10 | **about 85 minutes of reading** across four sittings; screening and archive probes took the rest. The 120-minute floor was not reached and is recorded, not padded; the fourth sitting stopped because every remaining place had answered |
+| Resume 4 | 21:13:30 | `date -u`; note, `git log -3`, the four receipt files and `RESEARCH_STATE.md` read back; every held URL and title skipped by name |
+| Stage 3e (a) | 21:13–21:14 | Wayback CDX `zhihu.com` domain filtered to `[Nn]oita` (`503 Temporarily Offline`); CDX 5ch Part55 (`200`, empty listing); archived Zhihu search pages for `Noita` and `诺伊塔` (`404` each) |
+| Stage 3e (b) | 21:14–21:16 | six new venues: Sogou WeChat article search (`200`, 0 bytes), Douban search (JS shell), NGA `nga.178.com` `301` / `ngabbs.com` login wall / `bbs.ngacn.cc` expired TLS, Ameblo search (`301`→`404`), livedoor Blog search (`404`), indienova search (`405`) |
+| Writing 4 | 21:16–21:24 | stage 3e, summary points 1/4/5, this table, receipts, pending file and ledger summary; checks and one commit |
+| Reading total, whole step | 19:32–21:16 | **about 85 minutes of reading** across five sittings (the fifth read no new body — every place answered with a wall); screening, archive probes and route negatives took the rest. The 120-minute floor was not reached and is recorded, not padded |

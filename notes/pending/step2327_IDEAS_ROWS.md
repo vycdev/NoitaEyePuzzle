@@ -49,3 +49,17 @@ resolve. **Still 0 information items and 0 ideas**, and the corner stays closed.
 The fold owed by `RESEARCH_STATE.md` was taken here: `step2325_IDEAS_ROWS.md` (step 2325 has its
 result entry and the file declares zero rows) was read and deleted. The step's own file stays for a
 later lane-1 fold.
+
+## Fifth sitting (21:13–21:22 UTC)
+
+No new body and no row. The sitting re-tried the one archive shape that could name an unseen Chinese
+answer and found the service itself down: the Zhihu domain-wide Wayback query answered `503
+"Internet Archive: Temporarily Offline"` (fifth attempt at that shape on 2026-12-08). Two new shapes were
+recorded as dated negatives — an archived Zhihu *search results* page (`404` for both `Noita` and
+`诺伊塔`), which is the one body class that would print the question ids the login wall hides, and a
+clean `200`/empty CDX re-confirmation for 5ch Part55. Six venues this corner had not named were also
+tried and all six are walls: Sogou's WeChat article index (`200`, zero bytes), Douban's site search (a
+client-side JavaScript shell), NGA on three further hosts (`301`; a GBK 「请登录」 login wall on
+`ngabbs.com`; an expired certificate on `bbs.ngacn.cc`), Ameblo search (`301`→`404`), livedoor Blog
+search (`404`) and indienova's article search (`405`). **Still 0 information items and 0 ideas**, and the
+corner stays closed.

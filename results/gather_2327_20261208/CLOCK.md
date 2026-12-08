@@ -84,3 +84,18 @@ answered with a wall, a 404 or an empty index; the rest of the window went to wr
 | Stage 3d (b) | 21:05–21:08 | `r.jina.ai` (403), `allorigins` (522); `hatenablog.com/search` (301, ignores query); Zhihu domain CDX (504, fourth); `wikiwiki`/`gamerch` 404; Hatena tag ノイタ absent; Togetter ノイタ 0; Tieba `7788938931` `[]`; `chuapp` unresolved |
 | Writing 3 | 21:10–21:22 | stage 3d, summary 1/3/5, limits, found-not-read, receipts, pending file, owed fold of `step2325_IDEAS_ROWS.md`, checks and commit |
 | Reading total, whole step | 19:32–21:10 | **about 85 minutes of reading** in four sittings; 120-minute floor not reached, recorded not padded |
+
+## Fifth sitting (resume 4)
+
+Resumed at **21:13:30** under the continuation's mark of **21:22** (110 minutes since 19:32:37), with
+`date -u`, `git log -3`, the note, the four receipt files and `RESEARCH_STATE.md` read back and every held
+URL and title skipped by name. **No new body was read**; the sitting produced five dated route shapes and
+six newly named venues, all walls or shells.
+
+| Stretch | UTC | What happened |
+| --- | --- | --- |
+| Resume 4 | 21:13:30 | `date -u`; note, receipts, `RESEARCH_STATE.md`; held URLs skipped by name |
+| Stage 3e (a) | 21:13–21:14 | Zhihu domain CDX (503 offline, fifth); 5ch Part55 CDX (200, empty); archived Zhihu search pages `Noita` / `诺伊塔` (404 each) |
+| Stage 3e (b) | 21:14–21:16 | WeChat/Sogou (0 B), Douban (JS shell), NGA ×3 hosts (301 / login wall / expired TLS), Ameblo (404), livedoor (404), indienova (405) |
+| Writing 4 | 21:16–21:24 | stage 3e, summary 1/4/5, clock, receipts, pending file, ledger summary, checks, one commit |
+| Reading total, whole step | 19:32–21:16 | **about 85 minutes of reading** across five sittings; the fifth read no body. 120-minute floor not reached, recorded not padded |
