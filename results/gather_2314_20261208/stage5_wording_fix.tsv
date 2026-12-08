@@ -1,0 +1,12 @@
+field	before	after	changed
+file	results/gather_2311_20261208/sittings_ready.tsv	results/gather_2311_20261208/sittings_ready.tsv	no
+column_header	one_input_short	one_input_short_quoted	yes - one clarifying word
+clarifying_word	-	quoted	the column counts quote-only rows; "short" does not mean blocked
+data_rows	6 sitting rows	6 sitting rows	no
+counts	0/3/3/4/0/0 held and 0/2/1/1/0/0 short by sitting	identical bytes	no
+statuses	0 blocked in S1/S2/S4/S6, 1 in S3, 1 image in S5	identical bytes	no
+sitting_cells	tests, cost and can_start_today cells	identical bytes	no
+sheet_read_at_commit	029a0f06b (working tree read before the edit)	-	-
+prepared_at_utc	2026-12-08T14:07:23Z	-	-
+fix_commit	none	the stage-5 checkpoint commit that adds this receipt	named in stage6_audit.tsv, since a commit cannot cite its own hash
+knock_on	step 2311's results/gather_2311_20261208/verify_2311.py reads the old key one_input_short	receipt untouched, no script edited	recorded, not repaired; a re-run of that historical verifier needs the one-key rename
