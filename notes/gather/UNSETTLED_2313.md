@@ -472,6 +472,31 @@ Closed under the step's own rule ("stop when the sheet and its receipts are comm
 unread source remains in any of the three orders. No category, test, cost or count changed in this
 session.
 
+### Continuation log (same step, tenth session)
+
+Clock at resumption: 2026-12-08 14:46 UTC. Checked the three live documents for anything posted after
+the ninth session closed at 14:39: `~/eyeloop/journal.md` (last modified 14:11 UTC) still ends at
+`## Iteration 2315 plan`, with `## Iteration 2312 result` as its last result entry; no result entry
+exists for 2313, 2314 or 2315, so those are named by number only and their notes and receipts stay
+unread by this step's rule; `~/eyeloop/RESEARCH_STATE.md` (14:12 UTC) still shows this lane's "Not yet
+visited" section empty, no delta sweep due before 2026-12-11 06:58 UTC and 2313 in flight; and
+`~/eyeloop/STATUS.md` (14:13 UTC) is the same run log read in the ninth session. The named places in
+the task, the lane's not-yet-visited list and the references already screened therefore hold no unread
+source, and this session added none rather than re-reading the record to fill a clock.
+
+- **Checks re-run on the committed receipts.** `unsettled_audit.tsv` 17 data rows with 17 distinct
+  `key` values and both `L6` spellings (`2303-L6-M15`, `2305-L6`); entry, kind, source-row and why
+  cells compared cell-for-cell against `results/gather_2307_20261208/unsettled.tsv` (four columns,
+  zero differences); category tally 6 (a), 2 (b), 5 (c), 4 (d); all seventeen one-hit phrases re-grepped
+  in the 2307 sheet at one hit each; `proposed_tests.tsv` 6 data rows; `docket_overlap.tsv` 27 data
+  rows; `notes/pending/step2313_IDEAS_ROWS.md` still declares zero rows with its two refused pairs.
+- **Information.** None: no document changed since the ninth session. **Ideas.** None admitted;
+  counts stay **0 sources, 0 information items, 0 idea rows**.
+
+Closed under the step's own rule ("stop when the sheet and its receipts are committed"); the
+continuation's reading order is exhausted and no source exists to read. No category, test, cost or
+count changed in this session.
+
 ## Limits
 
 This is a docket of designs. No test was run, no null was drawn, no count was taken and no cell was
