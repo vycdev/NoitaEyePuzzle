@@ -23,8 +23,9 @@ Struck with a pointer to the 2301 result entry:
 - `notes/IDEAS.md`: the step-2302 table row is marked **struck** with a pointer to the 2302 result entry; a short
   "Step 2302 strike" section records that the row was folded early at `3f60daf11`, before any journal entry, and
   that this corrects it.
-- `notes/GATHER_SHORTLIST.md`: I2302-1 removed from the 2302 refresh and from the tail; the 2305 refresh says it
-  does not return.
+- `notes/GATHER_SHORTLIST.md`: I2302-1 is dropped from eligibility in the 2305 refresh, and the places the 2302
+  refresh still mentions it now read as strike notes (four occurrences remain, none an eligible entry); the 2305
+  refresh says it does not return.
 - `notes/pending/step2302_IDEAS_ROWS.md` deleted.
 
 ## Not folded
@@ -35,3 +36,13 @@ no journal entry yet. This step's own rows are in `notes/pending/step2305_IDEAS_
 ## Shortlist
 
 New "Step 2305 refresh" section at the top; the 2302 refresh is marked superseded. No other section edited.
+
+## Verified in the second sitting (08:26–)
+
+- `notes/pending/step2301_IDEAS_ROWS.md` and `notes/pending/step2302_IDEAS_ROWS.md` are gone; `notes/pending/`
+  now holds only 2303, 2304 and this step's own 2305 file.
+- `notes/IDEAS.md` carries the 2301 fold (14 kept, 6 struck, each struck row with its pointer) and the 2302 strike
+  section; `I2302-1`'s table row reads **struck** with the pointer to the 2302 result entry.
+- `notes/GATHER_SHORTLIST.md` has the 2305 refresh at the top, the superseded 2302 refresh below it, and no
+  eligible I2302-1 entry; its test count was corrected from 29 to 59 after pass 2.
+- 2303's and 2304's pending files were left untouched, as required: neither step has a journal entry yet.

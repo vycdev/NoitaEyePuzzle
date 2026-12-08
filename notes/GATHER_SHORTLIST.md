@@ -5,13 +5,15 @@
 Refreshed by lane 1 at the 2305 synthesis. Fourteen 2301 rows enter the ledger and are eligible; six 2301 rows and
 **I2302-1** are struck (**I2302-1 dropped below**). Nothing here is run and none is a plan.
 
-The 2305 synthesis of the first glyph (label 66), the splits at 2, 5, 9, 20, 24 and the makers' habits ranked 29
-named tests by plausibility per hour. It changes this shortlist in one way: the split and head rows now have
-concrete cheap tests behind them. Entering near the top: **I2294-2** (four cells decide whether positions 2–3 are a
-header field, 10 min), **I2301-20** (adjacent equalities at the splits, 30 min), **I2301-9** (successor dependence
-of label 66 against a within-body shuffle, 1 h, the sharpest form of I2292-1), **I2298-8** (edge-pair mutual
-information at the splits, 1 h) and **I2301-2** (the same with the recurrence embargo). **I2302-1** does not
-return: it is struck.
+The 2305 synthesis of the first glyph (label 66), the splits at 2, 5, 9, 20, 24 and the makers' habits ranked 61
+named tests by plausibility per hour (29 in pass 1, 32 in pass 2). It changes this shortlist in one way: the split
+and head rows now have concrete cheap tests behind them. Entering near the top: **I2294-2** (four cells decide
+whether positions 2–3 are a header field, 10 min), **I2301-20** (adjacent equalities at the splits, 30 min),
+**I2301-9** (successor dependence of label 66 against a within-body shuffle, 1 h, the sharpest form of I2292-1),
+**I2298-8** (edge-pair mutual information at the splits, 1 h), **I2301-2** (the same with the recurrence embargo)
+and, from pass 2, **I2274-23** (does a head run reappear at another message's tail, 30 min), **I2290-6** (does label
+66 behave like a maker's flag, 30 min), **I2240-16** (block periodicity above 2, 30 min) and **I2277-10** (does the
+slot after the shared run carry a recurring grouping value, 30 min). **I2302-1** does not return: it is struck.
 
 Waiting in the tail from the 2301 fold, one line each on why:
 
