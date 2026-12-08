@@ -23,7 +23,7 @@ every I-row in `GATHER_2260`–`GATHER_2302` was compared with `source_rows.tsv`
 name the head, the splits or a maker habit were read. It found **31 live rows** the earlier screens had missed (the whole second half of the 2274 index family,
 plus 2266, 2267, 2275, 2276, 2277, 2284, 2288 rows), of which two came from a sweep of `GATHER_2140`–`GATHER_2255`
 (`I2140-2`, `I2256-15`). Three claims (M35, M36, M37), three contradictions (C23–C25) and 29 ranked tests follow.
-The table is now **180 rows** and the ranked list **117 tests**. `~/eyeloop/RESEARCH_STATE.md` records that every territory is read out and no outside corner remains,
+The table is now **180 rows** and the ranked list **117 tests** after five sittings; a sixth sitting screened the one place the task names that the earlier screens had not used as a list, `notes/GATHER_SHORTLIST.md`, and added six rows, three claims, one contradiction, one limit and five tests. `~/eyeloop/RESEARCH_STATE.md` records that every territory is read out and no outside corner remains,
 so the continuation's "sources not yet in the note" cannot exist; no new source was opened. No network fetch, no test, no
 formula evaluated, no arithmetic at 83, 1,027, the window lengths or the panel counts, no Eye input read or
 hashed, no image read. No research code was written or run: two no-op `print` statements earlier in the step and a
@@ -31,7 +31,7 @@ handful of plain text substitutions and text-matching commands (one `perl -pi`, 
 to list and dedupe ids and row lines) were issued, none of which computed a statistic or read an input. `ORCHESTRATOR.md` is not in this clone, so the sixth-pass
 review is used only as the brief quotes it; the album-ring rows and the maker records are used as already quoted
 in `GATHER_2262`, `GATHER_2265`, `GATHER_2268`, `GATHER_2287`, `GATHER_2296`, `GATHER_2299` and `GATHER_2302`,
-not re-read at source. Receipts: `results/gather_2305_20261208/` (eighteen files). No scratch was created.
+not re-read at source. Receipts: `results/gather_2305_20261208/` (twenty files). No scratch was created.
 Runner counts: **0 sources, 0 information items, 0 tests**; five ideas, each new reasoning from named rows
 (I2305-1…-5 in `notes/pending/step2305_IDEAS_ROWS.md`).
 
@@ -39,8 +39,8 @@ Runner counts: **0 sources, 0 information items, 0 tests**; five ideas, each new
 
 The record says the nine bodies share **exactly one glyph, label 66**, and then fork at body positions **2, 5, 9,
 20 and 24**; it does **not** say what the glyph or the splits mean, and the two things it says most often about
-them are incompatible. One hundred and seventy-two live accepted rows bear on one of the three parts (two
-of them method rows) and merge into thirty-seven claims (pass 1 found 72; pass 2 widened the terms and added 36, which is a correction: pass 1's claim
+them are incompatible. One hundred and eighty-six live accepted rows bear on one of the three parts (two
+of them method rows) and merge into forty claims (pass 1 found 72; pass 2 widened the terms and added 36, which is a correction: pass 1's claim
 to have listed every such row was wrong, because whole analogy families — chancery frames, incipits, signal and
 file heads — had only been sampled; pass 3 added 38 more from the rhetoric, codicology, annotation and
 maker-provenance vocabulary, pass 4 three more from apparatus and stemmatics, and pass 5 twenty-three more
@@ -64,7 +64,7 @@ appeared and nothing was run.
 
 1. **What was done:** screened the Information and Ideas tables of `GATHER_2161`–`GATHER_2302`, plus `EYE_FACTS`,
    `IDEAS` and `DEV_STATEMENTS`, for every row that names the head, label 66, the splits at 2, 5, 9, 20 and 24, or
-   a maker's hiding habit; 180 live rows survive, merge into 37 claims and yield 25 contradictions, and 36 struck
+   a maker's hiding habit; 186 live rows survive, merge into 40 claims and yield 26 contradictions, and 36 struck
    or answered rows met by the same terms are listed separately.
 2. **What the record says:** one shared glyph, label 66, then forks at 2, 5, 9, 20, 24; the head is either a fixed
    entry or pooled text; the splits are either maker edges or furniture; and no row measures either.
@@ -74,7 +74,7 @@ appeared and nothing was run.
 4. **What the makers add:** a keyed, 1:1, short-text habit (album rings, altar runes, ESA stands) that predicts a
    readable sentence with a source, and a total public silence on the panels that leaves that prediction unchecked;
    the analogy stops at the eyes' 83 labels and no adjacent repeats.
-5. **What comes next:** one hundred and seventeen named tests ranked by plausibility per hour; the top three are unchanged at
+5. **What comes next:** one hundred and twenty-two named tests ranked by plausibility per hour; the top three are unchanged at
    I2294-2 (10 min), I2278-5 (25 min) and I2278-3 (30 min), with I2301-20 fourth, and
    I2301-9 still first by consequence. Four tests pass 2 ranked are struck rows and have been removed. Nothing
    readable appeared.
@@ -100,7 +100,7 @@ answered or merged — 23 of them, listed in `status_corrections.tsv` — so the
 right even though its count was not. Third, 36 rows are live and were missing; they are appended to
 `source_rows.tsv`. The table was then 55 head, 33 splits and 20 maker; the third sitting brings it to 77 head,
 44 splits, 23 maker and 2 neither, the fourth to 78 head, 46 splits, 23 maker and 2 neither, and the fifth
-to 102 head, 52 splits, 23 maker and 3 neither (180 rows). The inclusion rule is unchanged but now
+to 102 head, 52 splits, 23 maker and 3 neither (180 rows), and the sixth to 105 head, 55 splits, 23 maker and 3 neither (186). The inclusion rule is unchanged but now
 applied to live rows only: a struck, answered or merged row is a status correction, not a claim.
 
 Two negative results worth recording. `DEV_STATEMENTS.md` contains **no** developer statement naming the first
@@ -211,7 +211,7 @@ if one exists; it does not raise the probability that one does.
 
 Twenty-nine tests were named in pass 1; pass 2 adds thirty-two more, pass 3 twenty-nine, pass 4 three and pass 5
 twenty-one, minus four struck rows
-removed, for one hundred and seventeen, ours and the lab's as quoted,
+removed, for one hundred and seventeen, ours and the lab's as quoted, plus five from the sixth sitting for one hundred and twenty-two,
 each traced to its id (`ranking.tsv`, `ranking_pass2.tsv`, `ranking_pass3.tsv` and `ranking_pass4.tsv`). Ordered by plausibility per
 hour (the row's own
 cost where stated, an estimate marked in the receipt where not), the top three after the fourth sitting are
@@ -381,13 +381,13 @@ separates two *kinds* of material.
 **The table is a sample, not a census.** Each screen found live rows the previous one missed, and the last term
 check (86 ids met by "shared opening", "first glyph", "divergence", "prefix fork") still left ids untriaged, most
 of them geometry or cipher-family rows that do not name one of the three parts but some of which may. The honest
-statement is: 180 live rows found by five term sets and an id diff, merged into 37 claims; no reader should treat the absence of
+statement is: 186 live rows found by five term sets, an id diff and a ledger screen, merged into 40 claims; no reader should treat the absence of
 a row from the table as evidence that the record does not contain it.
 
 **Spot check.** Ten more rows were re-read against their source note (`correctness_check_pass3.tsv`): four kept
 (`I2278-5`, `I2278-3`, `I2270-4`, `I2274-20`), three maker (`I2268-3`, `I2268-7`, `I2290-10`) and three struck
 (`I2274-11`, `I2290-1`, `I2302-1`). Id, step and claim matched in all ten; `I2290-10`'s wording was already the
-trimmed form the fold records. This brings the step's spot check to 33 rows; the fourth sitting adds three more
+trimmed form the fold records. This brings the step's spot check to 33 rows (a sixth sitting adds ten more, I2266-14, I2281-10, I2300-3, I2298-7, I2271-10 struck again, I2274-22, I2262-4 and I2265-4 maker, I2284-4 and I2290-9, all matched id, step and claim, for fifty-six in all); the fourth sitting adds three more
 (36 in all, in `correctness_check_pass4.tsv`) and the fifth ten more — `I2274-2`, `I2274-8`,
 `I2274-16`, `I2275-15`, `I2275-16`, `I2267-12`, `I2288-1`, `I2288-4`, `I2284-3` and `I2277-4`, all kept, all
 matched id, step and claim (`correctness_check_pass5.tsv`) — for forty-six in all. No code was written or run.
@@ -507,6 +507,47 @@ were compared only by keyword, not as rows. The statement "the table is a sample
 measured rate: five screens found 36, 38, 9, 3 and 23 live rows, and the second triage added eight more, so the
 yield has not decayed and no reader should treat 180 as a census.
 
+## Pass 6 — the shortlist, the one named place not yet screened (sixth sitting, 09:38 UTC)
+
+The task names `notes/GATHER_SHORTLIST.md` among the places to read, and the earlier sittings had used it only
+as the file they *edit* (the fold), never as a list to screen. It is a derived ledger — every entry quotes an
+accepted row — so it was screened by id, not by term: its 329 entries were matched against the id column of
+`source_rows.tsv`, and every unseen entry whose own line names the head, a split or a maker habit was read.
+Nineteen entries qualify. Eleven are outside the property (`I2301-7`, `I2301-19`, `I2228-1` are window rows;
+`I2300-2` and `I2300-5` are the checksum order and the manifest; `I2263-8`, `I2244-6` are cipher-family and
+Turing-odds rows; `I2300-3`'s neighbour `I2298-7` is a power caveat, see below). Six are live and were missing:
+**I2266-14** (the letter doctrine's obligatory opening and dispensable close — it was already *cited* in C12 but
+never listed as a row, a bookkeeping gap of the same kind as the 2274 family), **I2281-10** (two originals from one
+register: agreement highest over an interior stretch, lower at opening and close, no donor body), **I2300-3**
+(five labels stay family-exclusive across six follower tails), **I2256-3** (nesting as the mark-versus-script
+inventory test), **I2298-7** (per-label successor counts may be too small to separate the pools) and **I2297-2**
+(cooldown widths as third-axis branch classes predicted from header digits).
+
+**Three claims.** M38: agreement may peak over an interior operative stretch and fall at both ends, with no donor
+body (`I2281-10`). M39: the two copied openings may share one alphabet, with five labels family-exclusive
+(`I2300-3`). M40: the head may be a numbering channel whose digits predict the body's branch class (`I2297-2`),
+kept as gate-adjacent because its arithmetic sits on the marker grid and stays unevaluated. `I2256-3` joins M25
+(the inventory-shape family) rather than making a new claim, and `I2298-7` becomes limit **L22**: the successor
+test that M4 rests on may have no power per label.
+
+**One contradiction, C26.** `I2281-10` puts agreement highest over the interior and lower at the opening and
+close; `I2266-8` and `I2266-14` put it highest at the ends (the charter's eschatocol, or the letter's obligatory
+opening against a loose close), and `I2291-7` reads same-position forks as copying. One equality profile by
+position separates them, and neither side is withdrawn.
+
+**Five tests, none displacing the top three.** `I2300-3` (45 min, 2/h) is the cheapest row of this sitting and
+the only one that tests the copied openings as one shared alphabet; `I2281-10` (1 h, 2/h) prices C26;
+`I2266-14` (1 h, 1/h) is the tail's own test, which the 2302 strike had removed from the cheap list but not from
+the record; `I2256-3` (1.5 h, 0.7/h) is shape-only; `I2297-2` (1.5 h, 0.7/h) stays gate-adjacent. The shortlist
+screen also confirms the fold: no shortlist entry names a row the note has struck without the strike pointer.
+
+**Distinctions kept.** M38 asks where agreement sits along the body, which M18 (copy-rate forks) and M31 (one-slot licence) do not; M39 asks whether the two copied openings share one alphabet, which M37 (positions 20/22/24 as plaintext furniture) does not; M40 asks whether header digits predict a body class, which M36 (slot order) does not. None duplicates an earlier claim.
+
+**What this pass changes.** The table is a ledger-derived sample too, not a census, and this sitting's yield
+(six rows in one id diff) again shows it: the honest count is 186 live rows, 40 claims, 26 contradictions,
+22 limits and 122 tests. The top three are unchanged, because nothing here asks a cheaper question than four
+cells at positions 2–3.
+
 ## Stage 9 — limits of this synthesis
 
 This is a merge of our own record, not new evidence: it inherits every conditional in the rows it merges. The
@@ -517,7 +558,7 @@ I2268-1/-10/-11) loses four rows and no claim. The maker evidence is artefactual
 Pass 2's own limits: the 36 added rows are analogy rows, so they raise the number of *named kinds* of head, not
 the amount of *evidence* about this one; a reviewer who strikes every analogy family (2266, 2273–2278, 2281–2285)
 loses M13–M16 and M18 but keeps M1–M12 and M17. The count changed between sittings (72 → 108 live rows, 12 → 18
-claims, 11 → 15 contradictions; pass 3 makes them 146, 32 and 21, pass 4 149, 34 and 22, and pass 5 180, 37 and 25) because the first pass's term list was too narrow, not because the record grew;
+claims, 11 → 15 contradictions; pass 3 makes them 146, 32 and 21, pass 4 149, 34 and 22, pass 5 180, 37 and 25, and pass 6 186, 40 and 26) because the first pass's term list was too narrow, not because the record grew;
 `status_corrections.tsv` records the 23 rows the same terms met that are already struck or answered.
 
 Pass 3's own limits: its fourteen claims are even more analogy-heavy — M19–M32 rest on rhetoric, codicology,
