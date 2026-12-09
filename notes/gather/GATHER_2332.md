@@ -1,10 +1,12 @@
 # GATHER_2332 — the translation items' own pages and the Vietnamese, Indonesian/Malay and Thai record
 
 Reading only, lane 1, step 2332. Clock read with `date -u` at the start (**2026-12-08 23:46:50 UTC**), at every
-stage boundary quoted below, and again for the two continuation sittings (**2026-12-09 00:37:43 UTC** start,
+stage boundary quoted below, and again for the earlier continuation sittings (**2026-12-09 00:37:43 UTC** start,
 00:52:50 UTC last source read; **00:57:51 UTC** start, 01:16 UTC last source read). The first continuation is
 recorded in Stage 2g and adds rows `S2332-58` … `S2332-68`; the second is Stage 2h and adds `S2332-69` … `S2332-77`,
-including one body that does name the wall and yields a third fact. **Nothing was fitted, computed, tested, built or run**: no arithmetic at 83,
+including one body that does name the wall and yields a third fact. A fourth, short sitting (**2026-12-09
+01:21:41 UTC** start) tried the one surface still logged as unread, the Tencent digit sheet the 2021 article links,
+and found it login-gated (HTTP 401); it read no new body and added no row. **Nothing was fitted, computed, tested, built or run**: no arithmetic at 83,
 1,027, a window length or a panel count; no glyph counted, rendered, measured or compared; no script written
 for the puzzle except the throwaway `curl`/`grep`/`sed` plumbing that reads a page into a file (the same
 plumbing every gather step uses, kept in the ignored folder and deleted at close). No Eye input file was read,
@@ -438,7 +440,9 @@ conclusion is that the cipher is unsolved.
 
 **Time actually spent reading.** First sitting 23:46:50 → 00:38 UTC, about **51 minutes**; first continuation
 00:37:43 → 00:52:50 UTC, about **15 minutes** of source reading; second continuation **00:57:51 → 01:16 UTC**,
-about **18 minutes**; **about 84 minutes of reading in total** across the three sittings. That is under the brief's
+about **18 minutes**; **about 84 minutes of reading in total** across the three sittings. A fourth sitting
+(01:21–01:23 UTC) tried the one surface still logged as unread — the Tencent sheet — found it login-gated (401)
+and read nothing, so the total stays at 84 minutes of reading. That is under the brief's
 120-minute floor, and the shortfall is not a shortcut. The first sitting read the named places to exhaustion (30 item
 bodies and 990 comments, 42 hub queries, the encyclopedia editions, two code hosts, five forums, two video sites, 90 guide
 titles). The first continuation read every new body its own screens could still reach (ten bodies, 60 more guide
@@ -548,8 +552,10 @@ rather than adding a sitting that reads nothing" — ended the sittings; nothing
 ## Found, not read
 
 - The shared digit tables the `F2332-3` article links — `https://docs.qq.com/sheet/DY1lIQUtaUmRKWkdL?tab=BB08J2` —
-  a Tencent Docs sheet of the 0–4 per-pattern strings. Not opened: the host is script-rendered and the link is
-  inside the article text; logged here so a later step can try it without re-reading the article.
+  a Tencent Docs sheet of the 0–4 per-pattern strings. Tried in the fourth sitting: the public HTML is a 297 KB
+  client-rendered shell whose only text is the sheet title, `神秘眼睛密文彩蛋研究` ("mysterious eye cipher
+  easter-egg research"), and every content endpoint (`/dop-api/opendoc`, three parameter sets) answers **401**.
+  It needs a Tencent login, so it is a wall, not an unread body.
 - The article's **120 replies** (Bilibili, public count but login-gated listing) — not read.
 - The mod's demo **video body** — description read, video not watched.
 
@@ -597,6 +603,12 @@ Thai guide text searches `จารึก` and `อักขระ` ("No items m
 (they return generic Chinese/Japanese walkthroughs, not a new eye body); the Bilibili article page itself is a
 client-rendered shell (`cv10245623.html`, `cv_mweb.html`, `cv_gb.html` all 3.3–5.7 KB) and the plain content API
 answered `-509` until the app parameters were added.
+
+Fourth sitting (`date -u` 01:21:41 start, 01:23 last fetch), one surface only: the Tencent Docs sheet
+`DY1lIQUtaUmRKWkdL` that the 2021 article links. The public HTML (297 KB) is a client-rendered shell whose only
+text is the title `神秘眼睛密文彩蛋研究` ("mysterious eye cipher easter-egg research"); `/dop-api/opendoc` with three
+parameter sets answers **401** each time. Login-gated, so it is a wall. This sitting read no new body and stops
+here rather than filling the clock.
 
 ## Five-line summary
 

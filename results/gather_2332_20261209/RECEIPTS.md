@@ -94,3 +94,10 @@ Counts added: **7 counted bodies** (3 threads, 1 author page, 1 video page, 2 re
 The content API answered `-509` ("too frequent") on the plain query; adding `mobi_app=iphone&platform=ios&build=1`
 returned `code:0` with the article body. The shared digit-table sheet the article links
 (`docs.qq.com/sheet/DY1lIQUtaUmRKWkdL?tab=BB08J2`) was **not opened** and is logged as "Found, not read".
+
+## Fourth sitting (2026-12-09 01:21–01:23 UTC)
+
+| # | URL | Status | Bytes | SHA-256 |
+|---|-----|--------|-------|---------|
+| R-4.1 | https://docs.qq.com/sheet/DY1lIQUtaUmRKWkdL?tab=BB08J2 | 200 (client-rendered shell; title 神秘眼睛密文彩蛋研究) | 299306 | fbdc1c589147dfcab8656b00f73fb9f6ecc389de2bedaf409d552c543fdea9d3 |
+| R-4.2 | https://docs.qq.com/dop-api/opendoc?id=DY1lIQUtaUmRKWkdL (three parameter sets) | 401 ×3 | 0 | — |

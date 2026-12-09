@@ -64,3 +64,15 @@ brief's continuation rule bars padding a sitting.
 Time by the clock: **00:57:51 → 01:16**, about **18 minutes of source reading**, plus note-writing and checks.
 Whole step: **about 84 minutes of reading** across three sittings; under the 120-minute floor for the reason
 recorded in the note (every reachable body read; the remaining surfaces are walls or login-gated).
+
+Fourth sitting (the Mac resumed the step; `git log` shows the note commit `726b0df69`):
+
+| UTC | Event |
+|-----|-------|
+| 2026-12-09 01:21:41 | resume; `date -u` read; note and receipts re-read |
+| 01:22 | Tencent Docs sheet `DY1lIQUtaUmRKWkdL` public HTML fetched (200, 297 KB shell) |
+| 01:22–01:23 | `/dop-api/opendoc` three parameter sets: 401 each (login-gated) |
+| 01:23–01:30 | note routes/found-not-read and the time paragraph edited; checks; commit |
+
+Fourth sitting read **no new body**, so it adds zero sources and zero minutes of source reading; the step total
+stays **about 84 minutes** of reading, under the 120-minute floor for the reason the note records.
