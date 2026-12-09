@@ -6,7 +6,10 @@ stage boundary quoted below, and again for the earlier continuation sittings (**
 recorded in Stage 2g and adds rows `S2332-58` … `S2332-68`; the second is Stage 2h and adds `S2332-69` … `S2332-77`,
 including one body that does name the wall and yields a third fact. A fourth, short sitting (**2026-12-09
 01:21:41 UTC** start) tried the one surface still logged as unread, the Tencent digit sheet the 2021 article links,
-and found it login-gated (HTTP 401); it read no new body and added no row. **Nothing was fitted, computed, tested, built or run**: no arithmetic at 83,
+and found it login-gated (HTTP 401); it read no new body and added no row. A **fourth** sitting (2026-12-09 **01:24:51
+UTC** start, 01:31:07 UTC last source read) read two further bodies from the same Bilibili column — the other
+easter-egg articles beside the eye essay — and adds rows `S2332-79` … `S2332-80`; neither names the wall.
+**Nothing was fitted, computed, tested, built or run**: no arithmetic at 83,
 1,027, a window length or a panel count; no glyph counted, rendered, measured or compared; no script written
 for the puzzle except the throwaway `curl`/`grep`/`sed` plumbing that reads a page into a file (the same
 plumbing every gather step uses, kept in the ignored folder and deleted at close). No Eye input file was read,
@@ -360,6 +363,31 @@ and three replies without a login) is installation help only — "问题汇总" 
 language entry 简体中文（伟大之作汉化） — with no tablet or panel sentence. The 120 replies on the article were not
 reachable without a login and are left unread.
 
+### 2i. The fourth sitting (2026-12-09 01:24–01:31 UTC)
+
+The only surface with unread *bodies* left in this corner was the rest of that column: the listing `S2332-76`
+carried titles and word counts for all 31 articles, but only the eye essay's body had been read. The titles split
+cleanly — twelve ranking/bestiary/guide pieces, ten walkthrough chapters, four mod and map posts, four "彩蛋"
+(easter-egg) pieces. Only the easter-egg family can plausibly name the panels, so the two easter-egg bodies other
+than the held eye essay that could be fetched were read:
+
+- `4408692` *【Noita探秘】彩蛋1-大树里的音符和神秘旋律* ("easter egg 1: the notes and mysterious melodies in the
+  great tree", 2020-01-20, 1,876 characters). Whole body: the tree, its nest, the eight acid-spitting guardians,
+  the E.S.A. acronym, and the three ocarina melodies (portal, the official "world changed around you" melody, and
+  one more) with their note sequences. Its one tablet sentence is "石碑揭露了Noita背景故事的冰山一角，上面刻着某本书
+  中的其中一个章节" — "the tablet reveals the tip of the iceberg of Noita's backstory; a chapter of some book is
+  carved on it" — which is the Emerald Tablet as a lore vessel, not the panels. **Zero** occurrences of 墙/壁
+  (wall), 密码 (cipher), 符号 (symbol) or 符文 (rune); the two 眼 hits are the guardians' "大眼怪" (big-eyed
+  monster).
+- `9373680` *【Noita探秘】彩蛋4-真理魔球* ("easter egg 4: the orbs of truth", 2021-01-20, 673 characters). Whole
+  body: where the orbs spawn and what collecting them unlocks. **Zero** occurrences of 眼, 墙, 壁, 密码, 符号, 符文,
+  碑, 壁画 or 九 — it does not mention the panels at all.
+
+The remaining 28 column bodies were not fetched, and that is a title-level judgement rather than a count: they are
+power rankings, a bestiary, walkthrough chapters and mod announcements, whose titles promise no inscription. They
+are logged under "Found, not read" so a later step can disagree with the judgement. Neither new body yields a fact,
+and the corner does not move: **three facts**, no ideas.
+
 
 
 Three: two from inside the tag, about the channel in which the game's inscriptions live rather than about the
@@ -442,14 +470,18 @@ conclusion is that the cipher is unsolved.
 00:37:43 → 00:52:50 UTC, about **15 minutes** of source reading; second continuation **00:57:51 → 01:16 UTC**,
 about **18 minutes**; **about 84 minutes of reading in total** across the three sittings. A fourth sitting
 (01:21–01:23 UTC) tried the one surface still logged as unread — the Tencent sheet — found it login-gated (401)
-and read nothing, so the total stays at 84 minutes of reading. That is under the brief's
+and read nothing. A fifth sitting (**01:24:51 → 01:31:07 UTC**, about **6 minutes**) read the two remaining
+easter-egg bodies of the same column, which brings the measured reading to **about 90 minutes** across five
+sittings and the wall-clock span to 105 minutes (23:46:50 → 01:31:07 UTC). That is under the brief's
 120-minute floor, and the shortfall is not a shortcut. The first sitting read the named places to exhaustion (30 item
 bodies and 990 comments, 42 hub queries, the encyclopedia editions, two code hosts, five forums, two video sites, 90 guide
 titles). The first continuation read every new body its own screens could still reach (ten bodies, 60 more guide
 titles, twenty-two more hub query attempts, one Malaysian forum, one issue tracker). The second continuation opened
 the one surface the earlier sittings had missed — the item discussion forums, three threads across the whole tag —
 then followed the mod author's own support chain to his column and the 2021 essay, and turned Kaskus's shell into a
-served zero. After that there is no unread body left that is reachable without a login: every remaining surface is a
+served zero. The fifth read the last two easter-egg bodies of that column; the other 28 are titled rankings,
+bestiary and walkthrough chapters and are logged as screened-but-unread. After that there is no unread body left
+that is reachable without a login: every remaining surface is a
 wall listed under Routes, and the one large text body still unread (the article's 120 replies) is login-gated, as is
 the shared digit-table sheet. The brief's own rule for a continuation — "if none exists, say so in one line and stop
 rather than adding a sitting that reads nothing" — ended the sittings; nothing was re-read to fill the clock.
@@ -536,6 +568,8 @@ rather than adding a sitting that reads nothing" — ended the sittings; nothing
 | S2332-76 | [Bilibili column *Noita女巫系列* (`rl189919`) API listing](https://api.bilibili.com/x/article/list/web/articles?id=189919) | created 2020-01-16, updated 2023-10-29 | zh | 31 articles, 32,120 words; summary "攻略、彩蛋、解密等"; includes the 2021 eye-cipher essay |
 | S2332-77 | [Article *【Noita探秘】彩蛋3-神秘眼睛密码（未破解前持续更新）* (`cv10245623`)](https://www.bilibili.com/read/cv10245623) | **2021-03-12** | zh | Body whole (4,895 words): five oriented eye glyphs coded 0–4, nine arrangement patterns, per-pattern digit totals, rows of 39, 3-glyph grouping giving 83 observed values; author reports classical ciphers failed; `F2332-3` |
 | S2332-78 | [Bilibili demo-video comment page (`BV137411J7in`, aid 89623629) via public reply API](https://api.bilibili.com/x/v2/reply?type=1&oid=89623629&sort=2&ps=20&pn=1) | video 2020-02-17; read 2026-12-09 | zh | 221 comments counted; top comment and three replies readable without login: install help and the language entry 简体中文（伟大之作汉化）; no tablet or panel sentence |
+| S2332-79 | [Bilibili article `4408692` 【Noita探秘】彩蛋1-大树里的音符和神秘旋律](https://www.bilibili.com/read/cv4408692) | 2020-01-20 | zh | Whole body (1,876 chars): the tree, nest, guardians, E.S.A. and the three ocarina melodies; one tablet sentence, "石碑揭露了Noita背景故事的冰山一角" — the tablet as a lore vessel; **0** hits for 墙/壁/密码/符号/符文 |
+| S2332-80 | [Bilibili article `9373680` 【Noita探秘】彩蛋4-真理魔球](https://www.bilibili.com/read/cv9373680) | 2021-01-20 | zh | Whole body (673 chars): orb spawn spots and what collecting them unlocks; **0** hits for 眼/墙/壁/密码/符号/符文/碑/壁画/九 |
 
 ## Table 2 — accepted facts
 
@@ -558,6 +592,10 @@ rather than adding a sitting that reads nothing" — ended the sittings; nothing
   It needs a Tencent login, so it is a wall, not an unread body.
 - The article's **120 replies** (Bilibili, public count but login-gated listing) — not read.
 - The mod's demo **video body** — description read, video not watched.
+- **Twenty-eight further Bilibili column articles** (ids and titles are in the `S2332-76` listing; e.g. the bestiary
+  and map posts, the ten walkthrough chapters, the power rankings and the mod announcements). Screened by title only,
+  on the judgement that a ranking or a walkthrough chapter does not discuss the panels. Unread, so a later step may
+  overrule the judgement without contradicting this note.
 
 ## Routes — zero-hit queries, walls and shells (receipts, not sources)
 

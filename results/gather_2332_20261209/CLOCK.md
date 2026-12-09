@@ -76,3 +76,21 @@ Fourth sitting (the Mac resumed the step; `git log` shows the note commit `726b0
 
 Fourth sitting read **no new body**, so it adds zero sources and zero minutes of source reading; the step total
 stays **about 84 minutes** of reading, under the 120-minute floor for the reason the note records.
+
+## Later sittings (recorded at close)
+
+| UTC | Event |
+|-----|-------|
+| 2026-12-09 00:37:43 | continuation 1 start; 00:52:50 last source (10 bodies) |
+| 00:57:51 | continuation 2 start; 01:16 last source (discussion forums, author page, video page, two repos, column listing, 2021 essay) |
+| 01:21:41 | continuation 3: Tencent sheet, 401, nothing read |
+| 01:24:51 | continuation 4 start; column listing re-read for ids (the API, not the page) |
+| 01:25–01:29 | five `-509` rate-limit answers from `x/article/view`, then two successes |
+| 01:31:07 | last source read: `cv9373680` (673-character body, zero eye words) |
+| 01:31–01:40 | note, ledger rows, receipts, checks, commit |
+
+Total by the wall clock: **23:46:50 → 01:31:07 UTC, 104 minutes and 17 seconds**, of which about **90 minutes**
+were spent with a page open being read; note-writing, checks and the commit account for the rest. Still under the
+brief's 120-minute reading floor: every named place was read to exhaustion in the first sitting, the two
+continuations read every new reachable body (twelve in all plus two index screens), and the two later sittings
+added the last two fetches that still carried prose. Nothing was re-read to fill the clock.

@@ -101,3 +101,16 @@ returned `code:0` with the article body. The shared digit-table sheet the articl
 |---|-----|--------|-------|---------|
 | R-4.1 | https://docs.qq.com/sheet/DY1lIQUtaUmRKWkdL?tab=BB08J2 | 200 (client-rendered shell; title 神秘眼睛密文彩蛋研究) | 299306 | fbdc1c589147dfcab8656b00f73fb9f6ecc389de2bedaf409d552c543fdea9d3 |
 | R-4.2 | https://docs.qq.com/dop-api/opendoc?id=DY1lIQUtaUmRKWkdL (three parameter sets) | 401 ×3 | 0 | — |
+
+## Fifth sitting (2026-12-09 01:24:51–01:31:07 UTC) — the column's other easter-egg bodies
+
+| # | URL | Status | Bytes | SHA-256 |
+|---|-----|--------|-------|---------|
+| R-5.1 | https://api.bilibili.com/x/article/list/web/articles?id=189919 | 200 | 21411 | 22a80856c1bd8798b5b20c0ae685dcf6ede18fbd8e1f78b2cd93e6b310406bdb |
+| R-5.2 | https://api.bilibili.com/x/article/view?id=4408692 | 200 (first two attempts `-509`) | 55970 | 40318ace7ed7d203acb9ba07f9353106398c8f9f4bde988d19100bab3f39dc5b |
+| R-5.3 | https://api.bilibili.com/x/article/view?id=9373680 | 200 (third attempt; `-509` twice) | 23593 | 2bc08575f2716c4cf83d00d2b01742fbcae39058cf641396331007979a67acd6 |
+
+The article page itself (`https://www.bilibili.com/read/cv9373680`) is a 3,326-byte client-rendered shell with no
+body text, so the API route was the only one that carries prose. The `-509` ("请求过于频繁") answers are recorded as
+a route, not a source; each succeeded after 40–75 s. Keyword greps quoted in the note were run on the decoded
+`content` field of R-5.2 and R-5.3. All three files were deleted after the note was committed.
