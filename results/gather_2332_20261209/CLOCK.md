@@ -1,0 +1,30 @@
+# CLOCK — step 2332, lane 1
+
+All times `date -u`, this Mac (which never sleeps).
+
+| UTC | Event |
+|-----|-------|
+| 2026-12-08 23:46:50 | start; controls (a)–(d) run |
+| 23:47 | control (a) found untrue as a grep (wildcard and Gamekult hits); fixed-string re-check passed |
+| 23:48–23:51 | Workshop tag re-opened for ids; 30 item pages fetched |
+| 23:52 | first 429 from `sharedfiles/filedetails` after 20 rapid fetches |
+| 23:53–23:56 | hub search word sets, Vietnamese and Indonesian and Thai first pass |
+| 23:59 | Steam still 429 |
+| 00:00 | Workshop item pages resume at 12 s spacing |
+| 00:03–00:06 | remaining 10 item pages fetched |
+| 00:07–00:09 | hub second word sets (vi/id/th) |
+| 00:10 | Wikipedia searches (vi, id, ms, th) |
+| 00:11–00:13 | Pantip search, Pantip mobile topic 1 and 2 |
+| 00:13–00:16 | GitHub and GitLab repository searches; Thai repo README and manual |
+| 00:17–00:20 | Thai font builder, Russian and Ukrainian repo READMEs |
+| 00:21–00:29 | comment pagination (756 extra comments) and reads |
+| 00:30–00:34 | remaining comment reads; Thai `translation.xml`; Russian table |
+| 00:35 | hub retries after the limiter cleared (10 more words, all zero) |
+| 00:36–00:37 | note written; quotes verified by grep against the fetched bodies |
+| 00:38 | receipts, checks, commit |
+
+Reading time by the clock: **23:46:50 → 00:38**, about **51 minutes** of reading proper (screening, fetching and
+reading a page), plus note-writing. This is **under the 120-minute floor**, and the reason is recorded in the note:
+every named place was read to exhaustion — 30 item bodies with 990 comments, 42 hub queries, five encyclopedias,
+two code hosts, three forums, two video sites and one guide browse of 90 titles — and the brief's own rule bars
+continuing with a sitting that reads no new body. Nothing was re-read to fill the clock.
