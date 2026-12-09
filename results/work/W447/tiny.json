@@ -1,0 +1,157 @@
+{
+  "utc_start": "2026-12-09T21:45:31Z",
+  "utc_end": "2026-12-09T21:47:02Z",
+  "elapsed_seconds": 90.877098541,
+  "rows": [
+    {
+      "sites": 2,
+      "counts": {
+        "clock_checks": 228,
+        "zero_reader_clocks": 192,
+        "raw_guard_equals_head_clocks": 84,
+        "head_support_2": 84,
+        "pair_cases": 84
+      },
+      "intersecting_swap_witness": null
+    },
+    {
+      "sites": 3,
+      "counts": {
+        "clock_checks": 9432,
+        "zero_reader_clocks": 5604,
+        "raw_guard_equals_head_clocks": 2184,
+        "head_support_2": 2184,
+        "pair_cases": 3276,
+        "head_support_3": 1092,
+        "second_fork_full_support_intersection_3": 240
+      },
+      "intersecting_swap_witness": null
+    },
+    {
+      "sites": 4,
+      "counts": {
+        "clock_checks": 230688,
+        "zero_reader_clocks": 105840,
+        "raw_guard_equals_head_clocks": 39312,
+        "head_support_2": 39312,
+        "pair_cases": 78624,
+        "head_support_3": 39312,
+        "second_fork_full_support_intersection_3": 3672,
+        "second_fork_full_support_intersection_2": 11016
+      },
+      "intersecting_swap_witness": {
+        "base": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "left": [
+          1,
+          0
+        ],
+        "right": [
+          2,
+          3
+        ],
+        "reader_pairs": [
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            3
+          ]
+        ],
+        "head_support": [
+          0,
+          1,
+          2
+        ],
+        "branch_support": [
+          0,
+          1,
+          3
+        ],
+        "relative_after_head": [
+          1,
+          2,
+          0,
+          3
+        ],
+        "relative_after_branch": [
+          3,
+          1,
+          0,
+          2
+        ]
+      }
+    },
+    {
+      "sites": 5,
+      "counts": {
+        "clock_checks": 4622400,
+        "zero_reader_clocks": 1726560,
+        "raw_guard_equals_head_clocks": 624960,
+        "head_support_2": 624960,
+        "pair_cases": 1562400,
+        "head_support_3": 937440,
+        "second_fork_full_support_intersection_3": 44928,
+        "second_fork_full_support_intersection_2": 269568,
+        "second_fork_full_support_intersection_1": 134784
+      },
+      "intersecting_swap_witness": {
+        "base": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "left": [
+          1,
+          0
+        ],
+        "right": [
+          2,
+          3
+        ],
+        "reader_pairs": [
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            3
+          ]
+        ],
+        "head_support": [
+          0,
+          1,
+          2
+        ],
+        "branch_support": [
+          0,
+          1,
+          3
+        ],
+        "relative_after_head": [
+          1,
+          2,
+          0,
+          3,
+          4
+        ],
+        "relative_after_branch": [
+          3,
+          1,
+          0,
+          2,
+          4
+        ]
+      }
+    }
+  ]
+}
