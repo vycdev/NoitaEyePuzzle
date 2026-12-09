@@ -174,3 +174,34 @@ case-insensitive variant of the same screen, and `2272` was found by the separat
 5d, not by this screen at all. Every hit in the other eighteen notes was maker-side, press-side, a community
 corner or a row already held. An earlier
 version of this paragraph said "eleven notes"; the count was re-run and corrected before the commit.
+
+## 6. Third sitting: the held-work check and the quote controls
+
+Every command is a literal `grep -c` against the cited note; none evaluates an expression.
+
+```
+grep -c "The ~210 unphotographed pages"        notes/gather/GATHER_2218.md   -> 1
+grep -c "the donation is 81 loose pages plus 146" notes/gather/GATHER_2218.md -> 1
+grep -c "the only one that keeps Lymm's January eight-glyph pattern" notes/gather/GATHER_2288.md -> 1
+grep -c "the glyph printed"                    notes/gather/GATHER_2288.md   -> 1
+grep -c "the corpus's own lead ledger"         notes/gather/GATHER_2297.md   -> 1
+grep -c "a corpus index/lead list, not a report" notes/gather/GATHER_2294.md -> 1
+```
+
+**Held-work check that withdrew `open-leads.md`.** The two statements above are the contradiction: 2294 says
+the file is "not opened beyond its size", 2297 says it was read "in full for the header, `!Fi`-echo and `BEXIT`".
+The file is therefore partly opened and is not counted as a route. Eight further candidate routes fell in the
+third sitting: four to the closed corners named in `RESEARCH_STATE.md` (chancery/devise, signal procedure), two
+to a maker-side or press-side subject, and two to a later note's statement that the body had been read.
+
+**Duplicate control for the one struck candidate — it fired.**
+
+```
+grep -n "raw 130\|band order" notes/IDEAS.md  -> 1 hit, line 497:
+| I2288-7 | One glyph decides East 3's band order ... the three orders predict different values after raw 129.
+         | ... 30 min, needs an image read (forbidden here) | unrun |
+```
+
+So the candidate is already on the ledger, at `I2288-7`, in almost the same words, and the strike is a genuine
+duplicate rather than a rule decision. That is the noun-grep control working as the brief intends; the note's
+Struck table was corrected to cite `I2288-7` after this grep.

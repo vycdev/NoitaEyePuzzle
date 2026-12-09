@@ -79,3 +79,28 @@ or `If ` and its statement contains a property noun.
 
 Not opened in either sitting: `notes/gather/GATHER_2329.md`, `GATHER_2332.md`, any other lane's pending file,
 `scratch/`, and every Eye input or answer artifact.
+
+## Third sitting (second continuation, 02:34:17–02:40:25 UTC)
+
+Nothing in the tables above was re-opened. "Walls" means the note's own *Found, not read* section; "table"
+means its Information/Ideas table.
+
+| Closed at (`date -u`) | File | Form | What was taken from it |
+| --- | --- | --- | --- |
+| 2026-12-09 02:34:44 | `~/eyeloop/RESEARCH_STATE.md` | re-read, state section only | the closed corners (chancery, devise, signal procedure) and the lane's not-yet-visited list; no new route |
+| 02:35:20 | `results/gather_2333_20261209/READ_FILES.md` + `ls notes/gather/` | diff | the notes neither sitting had opened, i.e. 2161–2302 except those listed |
+| 02:35:49 | `GATHER_2206`, `2218`, `2222`, `2225`, `2235`, `2249` | walls | one property-bearing route (R15, 2218); the rest maker-side, press-side or method |
+| 02:35:49 | `GATHER_2255`, `2258`, `2259`, `2260`, `2262`, `2265` | walls | the `neocities-eyesofnoita.zip` route (2258) checked and left as the record has it; music, museum and metadata walls with no property link |
+| 02:36:05 | `GATHER_2280` | table, prediction-word rows | F2280-2, -5, -10, -13, -21, -23, -24, -26, -27, -34, -36, -37, -42, -43, -44, -53, all answered by `I2280-1`…`-7` |
+| 02:36:05 | `GATHER_2290` | Ideas table | `I2290-1`…`-10`, all on the ledger |
+| 02:36:05 | `GATHER_2302` | header + answer | one idea row, no statement about a property |
+| 02:36:29 | 22 unread notes | grep (`nobody has`, `has not been`, `would settle`, `would distinguish`) | no new unclaimed implication; the hits were method statements or held rows |
+| 02:37:33 | `GATHER_2288` stage text, `GATHER_2289` stage text | prose | the East 3 band-order discriminator (struck candidate 19) and the missing repeat null (method, barred) |
+| 02:37:53 | `GATHER_2288` rows `F2288-30`…`-36` | table | the band-order fact and its neighbours |
+| 02:38:38 | `GATHER_2282`, `2285`, `2289`, `2291`, `2292`, `2293`, `2294`, `2298`, `2301` | walls | `open-leads.md` named at 2294 and read at 2297: the route withdrawn; no other property-bearing wall |
+| 02:39:19 | `GATHER_2209`–`2214` | header + `GATHER_2209` order rows, `GATHER_2212` Ideas | 2209's order-by-structure is `I2284-4`'s subject; 2212's six ideas are held |
+| 02:38:55 | `GATHER_2266`, `2267`, `2270`, `2277`, `2279`, `2301` | walls | chancery, diplomatic-formula and signal-procedure bodies — closed corners |
+| 02:40:03 | Seven quote controls | grep | all 1 hit, in `QUOTES.tsv` |
+
+Not opened in this sitting: `notes/gather/GATHER_2329.md`, `GATHER_2332.md`, any other lane's pending file,
+`scratch/`, and every Eye input or answer artifact.

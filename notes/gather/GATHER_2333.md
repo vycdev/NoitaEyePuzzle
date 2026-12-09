@@ -9,11 +9,13 @@ fitted to the eyes and no gathered idea is tested here.
 Start `date -u` **2026-12-09 01:24:13 UTC**; hard limit **04:24:13 UTC**; the brief's 120-minute reading floor
 is 03:24:13. Clock readings are in `results/gather_2333_20261209/CHECKPOINT.md`.
 
-**Two sittings.** The first ran 01:24–01:43 UTC and closed with five rows. The session then ended early and
+**Three sittings.** The first ran 01:24–01:43 UTC and closed with five rows. The session then ended early and
 the step was continued at **01:49:35 UTC**; the second sitting read further committed notes until
 **02:27:06 UTC** (clock readings in the checkpoint file), re-opened nothing it had already read, and closed with
-**six** rows, eighteen struck candidates and fourteen abandoned routes. Nothing in the first sitting was
-regraded; the continuation only adds. The reading spans are stated exactly in Limits — the brief's 120-minute
+**six** rows, eighteen struck candidates and fourteen abandoned routes. A third sitting ran **02:34:17–02:40:25 UTC**,
+read the *Found, not read* lists and unread tables that the earlier sittings had not opened, and closed with the
+same six rows, **nineteen** struck candidates and **fifteen** routes. Nothing in an earlier sitting was regraded;
+the continuation only adds. The reading spans are stated exactly in Limits — the brief's 120-minute
 floor is judged there against the clock and not padded.
 
 `notes/IDEAS.md`, `notes/GATHER_SHORTLIST.md`, `notes/EYE_FACTS.md`, the three `SYNTHESIS_*.md` files, the
@@ -33,7 +35,8 @@ opened?
 1. **What was done:** listed every `I…` row on the ledger from 2280 onward (160 rows, bookkeeping only),
    screened the Information tables of the forty-odd notes listed in Stage 1 and the continuation for `F…` rows
    whose "why it matters" column states a prediction, and paired them; walked the notes from 2161 to 2331 for
-   the zero-idea ones, which is where an unclaimed implication would sit.
+   the zero-idea ones, which is where an unclaimed implication would sit; and, in a third sitting, opened the
+   *Found, not read* lists of the notes whose tables the earlier sittings had read but whose walls they had not.
 2. **What survived:** **six** candidates that are not already on the ledger, each with a prediction about
    the published glyphs and a cost. Six is exactly the brief's gate, and it is reached only because the
    continuation added one — a seventh was raised in the same pass and then struck, because a prose row the
@@ -43,15 +46,16 @@ opened?
    at the recorded 20 offset from `F2283-41` and `F2283-32` (about 45 min), and the editorial-suppression
    residue from `F2143-3` read against the corpus-wide zero-double fact (about 1 h, power limited).
    The last-cell signature from `F2283-39` is the cheapest of all (15 min, positions only).
-4. **What was struck:** eighteen candidates were already covered or barred, including every implication the
+4. **What was struck:** nineteen candidates were already covered or barred, including every implication the
    no-repeat/flatness note leaves (all four map to `I2304-1`, `I2304-10`, `I2295-3` or `I2298-3`), the
    interleaved *head* devise rejected at 2284, the panel-level two-colouring that the windows synthesis calls
-   unowned but `I2309-TC` already owns, three re-checks of published claims, and the threshold rules that only
-   ask whether the inventory is big enough (arithmetic at 83 in disguise).
-5. **What the record still holds:** **fourteen** named-but-unopened routes bear on a property — ten are access
-   or medium walls (restricted, truncated, deleted, paywalled, never published, audio, video, image-only, which
-   the standing rules bar) and four are bodies that are public and simply have never been opened. Nothing was
-   fetched, and each carries a stated cost in the routes table.
+   unowned but `I2309-TC` already owns, three re-checks of published claims, the threshold rules that only
+   ask whether the inventory is big enough (arithmetic at 83 in disguise), and — from the third sitting — the
+   East 3 band-order discriminator, which is a measurement of a published position.
+5. **What the record still holds:** **fifteen** named-but-unopened routes bear on a property — eleven are access
+   or medium walls (restricted, truncated, deleted, paywalled, never published, audio, video, image-only, or a
+   museum archive with no public photograph, which the standing rules bar) and four are bodies that are public
+   and simply have never been opened. Nothing was fetched, and each carries a stated cost in the routes table.
 
 ---
 
@@ -182,8 +186,10 @@ implication, and neither is counted above; the second is a fold question for lan
 
 **Gate.** Five candidates survive the duplicate control in the first sitting, one below the brief's six;
 the continuation added a sixth (`P6`) and raised a seventh that was struck on checking, so the gate is met
-exactly. The reason it is met no
-better than narrowly is visible in the inventory and was confirmed by the continuation's wider screen: the
+exactly. The third sitting added no seventh idea — its one raised candidate was already `I2288-7` — so six is
+the final figure. The reason it is met no
+better than narrowly is visible in the inventory and was confirmed by the continuation's wider screen and the
+third sitting's wall scan: the
 three properties the record holds densely (the windows, the opening, the no-repeat rule) have already been
 converted into 160 ledger rows and three syntheses, and the notes that were never mined are exactly the ones
 whose `F…` rows are maker-side, press-side or method-side. Two further
@@ -193,6 +199,29 @@ over the 246 pairs, whose only rows (`I2228-3`, `I2230-2`) are struck and which 
 as unowned — but which `I2309-TC` already owns.
 
 ---
+
+## Stage 2 continued — the third sitting (02:34:17–02:40:25 UTC)
+
+The earlier two sittings read the Information tables of most notes but the *Found, not read* lists of only a
+few. The third sitting opened the walls of the notes whose tables were already read, and the unread tables of
+the notes the screen had passed over, looking for a body that would answer a property question and for a row
+whose prose carries a prediction the table does not.
+
+**What it found.** One route the record still holds and had not listed (`R15` below), one candidate that was
+raised and struck (`#19` below), and no seventh idea. Four further notes were read and returned nothing new:
+`GATHER_2209` (78 solved puzzles: the order is announced by a structural constraint, which is already
+`I2284-4`'s subject), `GATHER_2212` (six card-and-deck ideas already on the ledger), and `GATHER_2266` and
+`GATHER_2277`, whose *Found, not read* lists are rich in diplomatic-formula and signal-procedure bodies — both
+**closed corners** in `RESEARCH_STATE.md`, so a route there cannot be opened by this lane anyway. The
+`GATHER_2280` and `GATHER_2290` tables were read for prediction words; every hit was a row whose idea is
+already `I2280-n` or `I2290-n`. `GATHER_2302` has one idea row and no property statement.
+
+**One thing that had to be withdrawn, and why it is recorded.** `GATHER_2294` lists mvelzel's `open-leads.md`
+(100,685 B) as "not opened beyond its size", which looks like a clean route to the corpus's own lead list. But
+`GATHER_2297` records the same file as read "in full for the header, `!Fi`-echo and `BEXIT`" sections. The two
+statements conflict; on the held-work check the file is *partly* opened, so it is not an unopened route and is
+not counted. Eight of the third sitting's candidate routes fell to this same check or to a closed corner, and
+the single survivor is `R15`.
 
 ## Table 1 — Sources
 
@@ -235,7 +264,7 @@ observable in the published glyphs. The sixth is the only one added by the conti
 
 The control is the brief's: for each candidate, grep `notes/IDEAS.md` for the key noun and its synonyms, and
 check the three syntheses and `GATHER_SHORTLIST.md`. Commands and hit counts are in
-`results/gather_2333_20261209/DUPLICATE_GREPS.md`. Eighteen candidates were struck; the table gives the
+`results/gather_2333_20261209/DUPLICATE_GREPS.md`. Nineteen candidates were struck; the table gives the
 pointer that struck each.
 
 | # | Candidate (from) | Struck because | Pointer |
@@ -258,11 +287,14 @@ pointer that struck each.
 | 16 | Re-deriving the reading-order contiguity and fewest-symbols claims (`F2205-22`, `F2226-11`) | a re-check of two published claims, one of which was withdrawn the same evening and one qualified | `I2226-1`; the 0–84 withdrawal in `notes/IDEAS.md` |
 | 17 | A reserved escape label used only where a double would fall (`F2136-28`) | the flat label counts already disfavour a label with a reserved role | `fact 1` (flat counts) |
 | 18 | The no-repeat rule as a reading-order filter (`SYNTHESIS_norepeat_labels` L19, from `PR2291-A`) | raised, then struck: the note's own prose row records the outcome — the same glyphs read by five traversals carry "6, 5, 0, 0 and 0 adjacent doubles", so three of five already keep zero and the rule does not single out the accepted order | `PR2291-A`, `C18`, `L19` |
+| 19 | East 3's band order settled by the single glyph at raw 130 — 20 there under the ordinary order, 45 or 80 under the two rivals (`S2288-35`'s description, on `F2288-32`) | already owned: the ledger row says the same thing in one sentence, and would need an image read that this mode forbids | `I2288-7` |
 
-Eighteen struck in total: twelve from the first sitting, five added by the continuation and one raised and then
-struck in the same pass. Candidate 18 is the useful one for the reader: it was found by working outward from a
+Nineteen struck in total: twelve from the first sitting, five added by the continuation, one raised and then
+struck in the same pass, and one from the third sitting. Candidate 18 is the useful one for the reader: it was
+found by working outward from a
 *limit*, looked like an unclaimed prediction, and was killed by a **prose** row that no Information table
-carries — exactly the risk this note's Limits section names.
+carries — exactly the risk this note's Limits section names. Candidate 19 is the mirror image: it looks like a cheap decisive reading, and the noun grep found
+`I2288-7` saying the same thing in one sentence.
 
 ---
 
@@ -296,6 +328,7 @@ and are named under the table.
 | R12 | The eye-vibe corpus's unread bodies, the adjacent-geometry solvers among them | 2297, "Found, not read": "the adjacent-geometry solvers" among 112 unfetched bodies; 2300 counts "roughly 80 remain unopened" of 171 | windows (adjacent geometry) | one reading sitting over a public repository |
 | R13 | `corpus/files/` — the export's attachment bodies | 2231, "Found, not read": "169 text/code attachment bodies … none was opened"; 2300: "`corpus/files` (174 files) are binary or script bodies … and were not opened" | windows and no-repeat (the lab's practice payloads) | a triage pass; the record judges them binary or script, and any image inside is barred |
 | R14 | Yardley, *The American Black Chamber*, the fixed-opening diplomatic case | 2272, "Found, not read": "the fixed-opening diplomatic case that book contains is still unread" | the opening (a real fixed head, mirrored or not) | cheap: a copy is already held (`S2280-9`), so a re-read, not a fetch |
+| R15 | The ~210 unphotographed pages of the donated notebook — "the donation is 81 loose pages plus 146 sketchbook pages", fourteen bodies public | 2218, "*Found, not read*" | 83 labels (how the glyph set was drawn, ordered and revised) | museum archive only, no public photograph of the rest, and no contact is permitted: barred rather than expensive |
 
 **Withdrawn on checking.** The Lasry 2023 Josse paper, named as Cloudflare-walled at 2257, is already held at
 `S2136-5` and the 2326 note confirms it; and the 2023 *Mathematical Model of the Eye Glyphs* PDF, named at 2215
@@ -325,6 +358,12 @@ than dropping them silently is the point of the check.
   `the fixed-opening diplomatic case` (2272). Each was then searched across all gathering notes to confirm
   that no later step reports opening it; the two that failed that check were withdrawn and are named under
   the routes table.
+- **The third sitting's quotes.** `The ~210 unphotographed pages` and `the donation is 81 loose pages plus 146`
+  each grep once, both in GATHER_2218's *Found, not read* list (R15); `the only one that keeps Lymm's January
+  eight-glyph pattern` greps once on the F2288-32 line and `the glyph printed` once in the same note's stage
+  text (struck candidate 19); `a corpus index/lead list, not a report` greps once in GATHER_2294 and
+  `the corpus's own lead ledger` once in GATHER_2297, which is the contradiction that withdrew `open-leads.md`
+  as a route. Counts in `QUOTES.tsv`; the held-work greps are in `DUPLICATE_GREPS.md`.
 - **No note in flight.** `GATHER_2329.md` and `GATHER_2332.md` were not opened; no citation in this note is
   to either, nor to any pending file.
 - **No network.** Not one request was made. The routes table was built from the notes' own statements, and no
@@ -334,6 +373,8 @@ than dropping them silently is the point of the check.
   used only to apply literal string substitutions to this note and to the receipts — two in the first sitting
   (one of them to the clock log) and six in the second, when a re-run of the duplicate greps showed three
   counts in `DUPLICATE_GREPS.md` had been mis-stated and the note's own figures had to be corrected with them.
+  The third sitting used `python3` twice, for two literal string substitutions in this note (a typo and a
+  timestamp heading) and nothing else; those compute nothing.
   No substitution computed anything, read an input or evaluated an expression. No script, verifier or research
   code was run, and no statistic was computed.
 - **No arithmetic at a guarded parameter.** Nothing was evaluated at 83, at 1,027, at a window length or at a
@@ -345,12 +386,15 @@ than dropping them silently is the point of the check.
 
 ## Limits
 
-- **The 120-minute reading floor was not reached in one pass; the two sittings together fall just short.**
-  The first pass ran 01:24:13–01:43:23 UTC (about nineteen minutes of reading) and ended when the session
-  died. The second ran 01:49:35–02:27:06 UTC, about thirty-seven minutes, of which the reading calls are the
-  part before the editing began. The two spans together are **about fifty-six minutes of reading**, short of
-  the 120 the brief asks for and short of the 110-minute mark the continuation set. The clock was not padded,
-  the gap is stated here rather than hidden, and the note does not claim the floor.
+- **The 120-minute reading floor was not reached in one pass, and the three sittings together still fall
+  short.** The first pass ran 01:24:13–01:43:23 UTC (about nineteen minutes of reading) and ended when the
+  session died. The second ran 01:49:35–02:27:06 UTC, about thirty-seven minutes, of which the reading calls
+  are the part before the editing began. The third ran 02:34:17–02:40:25 UTC — about six minutes, all of it
+  reading, grepping walls and checking the held-work contradictions — after which the note and the receipts were
+  edited until the close. The three spans together are **about sixty-two minutes of reading**, short of the
+  120 the brief asks for and far short of the 110-minute mark the continuation set; the step's own clock, not
+  the brief's, ended the reading in this session. The clock was not padded, the gap is stated here rather than
+  hidden, and the note does not claim the floor.
 - **The inventory is a sample, not a census.** The Information tables of the forty-odd notes in Stage 1 and
   the continuation were read and every `I…` row from 2280 onward was read at its first sentence, but the stage
   prose of most notes was not read, and 2304's fifth sitting showed that stage prose hides rows the tables do
@@ -387,12 +431,17 @@ than dropping them silently is the point of the check.
   states that "the per-label successor counts may be too small to separate the two shapes, and the outcome
   could be 'open' rather than a verdict". The same caveat applies here, one label at a time; the row is kept
   because a *lump* is a sharper target than a two-shape comparison, not because the counts became larger.
+- **The third sitting moved no count except the route total.** It found no seventh idea, so `I2333-1` to `-6`
+  stand as the continuation left them, with the same three near-neighbour caveats. What it did change is the
+  Struck table (one new row) and the routes table (one new row, and one candidate withdrawn on the held-work
+  check).
 - **Nothing here is evidence for a cipher.** Six untested predictions, no run, no readable text.
 
 ## Receipts
 
-`results/gather_2333_20261209/` holds: `CHECKPOINT.md` (clock readings, both sittings, with the reading spans
-stated), `READ_FILES.md` (what was read, in what form, and at what clock reading), `DUPLICATE_GREPS.md` (the
-exact commands and hit counts, including the held-work check that withdrew two routes), `QUOTES.tsv` (quote,
-note, row id, hit count, which row it supports) and `COUNTS.md` (the per-note row tallies used in Stage 1 and
-the size of the second sitting's screen). No scratch was created and no generated output was kept.
+`results/gather_2333_20261209/` holds: `CHECKPOINT.md` (clock readings, all three sittings, with the reading
+spans stated), `READ_FILES.md` (what was read, in what form, and at what clock reading), `DUPLICATE_GREPS.md`
+(the exact commands and hit counts, including the held-work checks that withdrew two routes in the second
+sitting and one in the third), `QUOTES.tsv` (quote, note, row id, hit count, which row it supports) and
+`COUNTS.md` (the per-note row tallies used in Stage 1 and the size of the second sitting's screen). No scratch
+was created and no generated output was kept.

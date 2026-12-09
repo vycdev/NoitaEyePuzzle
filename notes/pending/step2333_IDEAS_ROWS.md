@@ -8,7 +8,7 @@ duplicate control and the routes table is `notes/gather/GATHER_2333.md`.
 **Two-sentence summary (plain English).** I went back through the record's own accepted statements looking
 for things a fact implies but no idea has ever claimed; six survived after a second, wider reading pass, and
 the strongest is that labels sharing the same set of followers must belong to one letter's class, which is
-cheap to check. The seam is thin — six, and an eighteenth candidate was struck on checking — because the
+cheap to check. The seam is thin — six, and a nineteenth candidate was struck on checking — because the
 three properties the record holds most densely have already been turned into ideas, and the notes that were
 never mined are about makers, press or method.
 

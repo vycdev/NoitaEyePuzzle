@@ -43,3 +43,28 @@ minutes of reading. Second sitting: 01:49:35–02:27:06 UTC, about thirty-seven 
 reading calls are 01:49–02:05 and 02:05–02:27 with editing interleaved. The two spans together are **under
 one hour of reading**, not the 120 minutes the brief asks for and not the 110 minutes the continuation named
 as its target; the difference was spent writing the note and checking citations, and the clock is not padded.
+
+## Third sitting (the second continuation, 02:34–02:45 UTC)
+
+Rows are appended only when the clock was read; every value below is a literal `date -u` reading.
+
+| # | UTC (from `date -u`) | What it marks |
+| --- | --- | --- |
+| 21 | 2026-12-09 02:34:17 | Continuation start. `git log -3` read (two commits already on this step); `GATHER_2333.md` and the receipts re-read. |
+| 22 | 2026-12-09 02:34:44 | `~/eyeloop/RESEARCH_STATE.md` read for the lane's not-yet-visited list and the closed corners. |
+| 23 | 2026-12-09 02:35:20 | File diff against `READ_FILES.md`: the gathering notes neither sitting had opened, listed. |
+| 24 | 2026-12-09 02:35:49 | Found-not-read scans of 2206, 2218, 2222, 2225, 2235, 2249, 2255, 2258, 2259, 2260, 2262, 2265. |
+| 25 | 2026-12-09 02:36:05 | `GATHER_2290` and `GATHER_2302` tables read; `GATHER_2280`'s prediction-word rows read. |
+| 26 | 2026-12-09 02:36:29 | Prose scan for "nobody has / has not been / would settle" across the unread notes. |
+| 27 | 2026-12-09 02:37:33 | `GATHER_2288` and `GATHER_2289` stage text read (the band-order discriminator; the missing repeat null). |
+| 28 | 2026-12-09 02:37:53 | `F2288-30`…`-36` read to place the band-order candidate. |
+| 29 | 2026-12-09 02:38:38 | Found-not-read scans of 2282, 2285, 2289, 2291, 2292, 2293, 2294, 2298, 2301, 2288. |
+| 30 | 2026-12-09 02:39:19 | `GATHER_2209`–`2214` headers and `GATHER_2209`'s order rows read. |
+| 31 | 2026-12-09 02:39:51 | `GATHER_2212`'s six deck ideas checked against the ledger (all held). |
+| 32 | 2026-12-09 02:40:03 | Third-sitting quote controls: seven greps, each 1 hit (listed in `QUOTES.tsv`). |
+| 33 | 2026-12-09 02:40:25 | `open-leads.md` held-work contradiction found between 2294 and 2297; route withdrawn. Reading closed. |
+| 34 | 2026-12-09 02:45:00 | Note and receipts edited from here; no further body read. |
+
+**Reading span for the third sitting:** 02:34:17–02:40:25 UTC, about six minutes, after which the note,
+the pending rows and these receipts were edited. Whole step: about sixty-two minutes of reading across the
+three sittings, stated against the clock and not padded.

@@ -48,3 +48,15 @@ Bookkeeping only; nothing here is measured on the glyphs. Command in `DUPLICATE_
 this step (`2205`, `2226`), one was reached with a case-insensitive variant (`2198`), and one route (`2272`)
 came from the separate Found-not-read scan. Idea-row counts read for the same range in the first sitting are
 above and are unchanged.
+
+## Third sitting: walls screened and the control that fired
+
+Bookkeeping only. Notes whose *Found, not read* sections were read in the third sitting: 2206, 2218, 2222,
+2225, 2235, 2249, 2255, 2258, 2259, 2260, 2262, 2265, 2266, 2267, 2270, 2277, 2279, 2282, 2285, 2289, 2291,
+2292, 2293, 2294, 2298, 2301 (26 notes). Tables read: 2280 (prediction-word rows), 2290 (Ideas), 2302
+(header), 2209 (order rows), 2212 (Ideas), 2288 (`F2288-30`…`-36`).
+
+Candidate routes raised in the third sitting: 9. Withdrawn: 8 (four closed corners, two maker/press-side, two
+already read by a later note). Surviving: 1 (`R15`).
+
+Candidate implications raised: 1; struck: 1 (`I2288-7` on the noun grep). Net idea count unchanged at six.
