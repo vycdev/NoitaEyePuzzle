@@ -1,7 +1,9 @@
 # GATHER_2332 — the translation items' own pages and the Vietnamese, Indonesian/Malay and Thai record
 
-Reading only, lane 1, step 2332. Clock read with `date -u` at the start (**2026-12-08 23:46:50 UTC**) and at
-every stage boundary quoted below. **Nothing was fitted, computed, tested, built or run**: no arithmetic at 83,
+Reading only, lane 1, step 2332. Clock read with `date -u` at the start (**2026-12-08 23:46:50 UTC**), at every
+stage boundary quoted below, and again for the continuation sitting (**2026-12-09 00:37:43 UTC** start, 00:52:50 UTC
+last source read). The continuation is recorded in Stage 2g and adds rows `S2332-58` … `S2332-68` without changing
+the two facts. **Nothing was fitted, computed, tested, built or run**: no arithmetic at 83,
 1,027, a window length or a panel count; no glyph counted, rendered, measured or compared; no script written
 for the puzzle except the throwaway `curl`/`grep`/`sed` plumbing that reads a page into a file (the same
 plumbing every gather step uses, kept in the ignored folder and deleted at close). No Eye input file was read,
@@ -13,11 +15,15 @@ bodies, hold a dated, checkable statement naming the eye wall — a claimed read
 count, the East/West split — or a statement that the panels sit in the untranslatable image channel; and does
 any of it predict something testable about the published glyphs?
 
-**Answer in one line.** No Vietnamese, Indonesian, Malay or Thai body names the wall at all (thirty-seven
-in-language hub queries, one article search and one insource search per encyclopedia, the guides' own language
+**Answer in one line.** No Vietnamese, Indonesian, Malay or Thai body names the wall at all (sixty-four
+in-language hub query attempts, one article search and one insource search per encyclopedia, the guides' own language
 filter, the code hosts, two Pantip threads and one Thai repository: all silent), and the thirty translation
 items — whose bodies and **990** comments were read here for the first time — never mention the panels either;
 two of them do, however, describe the *inscription* channel from the inside, and that is what this step accepts.
+The continuation sitting (00:37–00:53 UTC) read ten further bodies and one index screen — a Vietnamese `voz.vn`
+thread, two Russian guides, a Chinese test item, a Chinese mod patch, two Ukrainian localisation guides, two
+English guides and the one public Thai repository's issue tracker — and none names the wall either; the corner
+stays closed at two facts.
 
 ## Controls, run before reading
 
@@ -194,6 +200,71 @@ community** ("This item has been removed… violates Steam Community & Content G
 paragraphs survive, and its own translations are the held ones (TELEPORT, ETERNAL LIFE, RUBEDO, REFRESHING, SEEK
 THE ONE).
 
+### 2g. The continuation sitting (2026-12-09 00:37–00:53 UTC)
+
+The first sitting closed every named place; this one read only bodies not already in this note, in the brief's
+order, and then the references it had met. Nothing was re-fetched for a second count.
+
+**The one new Vietnamese body.** `voz.vn`'s search is walled (see Routes), but the thread index is not: a search
+for `noita` on a general engine that still answers returned one `voz.vn` thread, *"Game hay nhưng ít Vozer chơi
+hoặc biết thì post vào đây"* (`185174`). Its pages 1–6 were read through the reader proxy (the direct host answers
+403). Noita appears **once**, in post #81: a recommendation that calls it "Game phiêu lưu khám phá hầm ngục…
+Game khá giống Hades, chết sẽ mất hết" ("a dungeon-exploration adventure… quite like Hades, you lose everything
+when you die"), followed by a YouTube link. Pages 1–3 and 6 contain no other occurrence; page 4 repeats post #81
+at the page break. No reply discusses the game's writing. The thread is dated 2020-11-28 in the engine snippet.
+
+**Two Russian guides met on the guide screen.** The first, `3342349099` *"как понять сюжет ноиты?"* (3 Oct
+2024), advertises in its own one-line description "сюжет, шифр глаз и котел" — "the plot, the cipher of the eyes
+and the cauldron" — and its entire body is a spaghetti recipe; its six comments are jokes. It is the only guide
+in the record whose blurb promises an eye cipher, and it contains no claim. The second, `2584607680` *"Самый
+полный и подробный Гайд по NOITA"* (28 Aug 2021, updated 27 Dec 2025), is the long secrets guide: its `шифр`
+section describes the **music-hall glyph inscriptions** that give lore when the pools are filled, and its `глаз`
+hits are the snow eye and the hourglass eye rooms. It does not mention the panel wall, the nine messages, a count
+or an East/West split. Both are new bodies; neither yields a fact.
+
+**Two Chinese item pages.** `3032547335` *喵体中文（测试版）* (8 Sep 2023) is the test branch of the stable item
+already read: one description line ("某肥猫的个人中文翻译。Another Simplified Chinese translation.") and one
+comment, "the picture is the absolute best", about the thumbnail. `3809733603` *模组汉化补丁 (Noita Mod Chinese
+Patch)* is an AI-written patch that rewrites 45 other mods' strings before load; its description lists the mods
+and contains no eye, tablet or glyph word. Neither mentions the wall.
+
+**Two Ukrainian localisation guides.** `3007878135` *Українізатор Noita* (21 Jul 2023) and `2940395774`
+*Українська локалізація Noita* (28 Feb 2023) are install guides for the Ukrainian pack. Their bodies and all
+seventeen comments contain no tablet, rune, glyph or eye sentence; they add nothing to `F2332-2`.
+
+**Two English guides met on the same screen.** `1884956662` *"Useless" Noita Facts* (9 Oct 2019) and `3669157865`
+*The Sky Temple Quest* (posted 19 Feb, year not shown) were checked for eye words: the first has one "Eye" (the
+All-Seeing Eye perk) and no panel; the second has one "Evil Eye" (a spell used to drain poison) and no panel. Both
+are new bodies and neither names the wall.
+
+**The Thai repository's tracker.** `tonnum004/NoitaThai` has **0 issues** (open or closed) and 26 tracked files;
+its tree is the README, the two manuals, the three font sheets with their XML, four build/compare/preview tools
+and the three translation files already held. No discussion body exists there.
+
+**The screens that stayed empty.** The guide browse pages 5–6 add **60 more titles** to the 90 screened earlier:
+Russian, Polish, Japanese and English; no Vietnamese, Indonesian, Malay or Thai title.
+The guide text search returns "No items matching" for `mắt`, `ตา` and 眼睛, and `mata` returns only Spanish guides.
+A guide search for `eye`/`cipher`/`glyph`/`шифр`/`символ`/`глаз` surfaces the held *Symbols, Glyphs, Cryptography*
+and the removed alphabet guide, not a new eye-wall body.
+
+**What was zero and what was walled.** Twenty-two further hub query attempts in the three languages came back empty or folded to English:
+Vietnamese `chữ khắc`, `tường đá`, `mắt thần`, `bảng chữ`, `hình khắc`, `bia`, `chín`; Thai `อักขระ`, `ภาพวาด`,
+`ผนังถ้ำ`, `ลายแทง`, `จารึก`; Indonesian `prasasti`, `huruf`, `tulisan`, `gambar`, `kode rahasia`; Malay `rahsia`,
+`lukisan`, `kod`, `sembilan` — with **two accent-fold traps read in full**:
+`kod` returned an English "ko'd" post and `chín` six English posts containing "chin". Pantip's search for
+`โนอิต้า` (69), `โนอิตะ` (11) and `noita ดวงตา` (0) returned only football, Buddhist and travel threads, every
+topic title checked. The Malaysian forum `mforum.cari.com.my` answers through the reader proxy and returns
+**"Found 0 thread(s) related to 'noita'"**. The remaining surfaces are walls: `forum.lowyat.net` (Cloudflare),
+`gamevn.com` (403 through the proxy), `droidsans.com` (Cloudflare), `overclockzone.com` (search redirects to the
+home page), `indogamers.com` (404), `bloggang.com` (no server-side search), Kaskus's Next.js data route (i18n
+shell only), and every general search engine tried for site-restricted queries (Brave 429 after one answered
+query, Bing 200 with unrelated results, Google a redirect shell, Qwant 403, four SearXNG instances 429 or
+captcha).
+
+**Why the corner does not move.** Ten new bodies, all read whole or scanned for every eye, wall, panel, glyph and
+cipher word in five scripts, produce no sentence that names the published glyphs. The two facts stand as the
+step's only accepted rows.
+
 ## Stage 3 — facts
 
 Two, both from inside the tag, both about the channel in which the game's inscriptions live rather than about the
@@ -258,16 +329,21 @@ is therefore written with zero rows and nothing was folded: per the brief, the 2
 
 **Two accepted facts, so fewer than three: the corner closes.** No Vietnamese, Indonesian, Malay or Thai body
 names the wall, in any of the six places the brief ordered, and the thirty translation items — the last unread
-bodies of the community-language layer — do not name it either. With 2325, 2327, 2328, 2330 and 2331, the
-community-language layer is now **read out**: the remaining lanes are technical literature, not players writing
-in their own language.
+bodies of the community-language layer — do not name it either. The continuation added ten bodies and a 60-title
+guide screen from outside the original six places and found the same silence. With 2325, 2327, 2328, 2330 and
+2331, the community-language layer is now **read out**: the remaining lanes are technical literature, not players
+writing in their own language.
 
-**Time actually spent reading.** 23:46:50 → 00:38 UTC, about **51 minutes**. That is under the brief's
-120-minute floor, and the reason is not a shortcut: the named places were read to exhaustion (30 item bodies and
-990 comments, 42 hub queries, five encyclopedias, two code hosts, five forums, two video sites, 90 guide titles),
-and the only way to fill the remaining hour would have been to re-open held pages, which the brief's own rule for a
-continuation sitting forbids ("if none exists, say so in one line and stop rather than adding a sitting that reads
-nothing"). The shortfall is recorded rather than padded.
+**Time actually spent reading.** First sitting 23:46:50 → 00:38 UTC, about **51 minutes**; continuation
+00:37:43 → 00:52:50 UTC, about **15 minutes** of source reading; **about 66 minutes in total**, plus note-writing and checks. That is
+under the brief's 110-minute continuation mark and its 120-minute floor, and the shortfall is not a shortcut. The
+first sitting read the named places to exhaustion (30 item bodies and 990 comments, 42 hub queries, five
+encyclopedias, two code hosts, five forums, two video sites, 90 guide titles). The continuation then read every
+new body its own screens could still reach (ten bodies, 60 more guide titles, twenty-two more hub query attempts, one
+Malaysian forum, one issue tracker). After that there was no unread body left: every remaining surface is a wall
+listed under Routes, and every remaining text is already held. The brief's own rule for a continuation — "if none
+exists, say so in one line and stop rather than adding a sitting that reads nothing" — is what ended the sitting;
+nothing was re-read to fill the clock.
 
 ## Table 1 — sources read (counted)
 
@@ -330,6 +406,17 @@ nothing"). The shortfall is recorded rather than padded.
 | S2332-55 | [Guide `3639118171` "Translating the Noita alphabet"](https://steamcommunity.com/sharedfiles/filedetails/?id=3639118171) | posted 4 January, year not shown | en | **Removed** from the community; only the intro and the held translations (TELEPORT, ETERNAL LIFE, RUBEDO, REFRESHING, SEEK THE ONE) are visible |
 | S2332-56 | YouTube: [`UfX3hnkQvJQ`](https://www.youtube.com/watch?v=UfX3hnkQvJQ) and two HQRUS Thai videos (`SovW5gSUeCo`, `BvBqqsNTkIw`) | 2023-09-01 / 2024-10-12, 2024-10-26 | vi/th | Descriptions only: a subscribe-and-buy line, and "สติหลุด" — no inscription; no video watched |
 | S2332-57 | `lowyat.net` search, `gamevn.com` search, `forum.cari.com.my`, `dek-d.com/search`, `modthai.com` | read 2026-12-09 | ms/vi/th | 403, 403, host gone, 404, empty shell — no body obtained |
+| S2332-58 | [voz.vn thread `185174`, "Game hay nhưng ít Vozer chơi…"](https://voz.vn/t/game-hay-nhung-it-vozer-choi-hoac-biet-thi-post-vao-%C4%91ay.185174/page-5) pages 1–6 | 2020-11-28 | vi | One Noita mention (post #81): "Game phiêu lưu khám phá hầm ngục… khá giống Hades, chết sẽ mất hết"; no reply, no eye word |
+| S2332-59 | [Guide `3342349099` "как понять сюжет ноиты?"](https://steamcommunity.com/sharedfiles/filedetails/?id=3342349099) | 2024-10-03 | ru | Blurb promises "сюжет, шифр глаз и котел"; the whole body is a spaghetti recipe; six joking comments; no claim |
+| S2332-60 | [Guide `2584607680` "Самый полный… Гайд по NOITA"](https://steamcommunity.com/sharedfiles/filedetails/?id=2584607680) | 2021-08-28, upd. 2025-12-27 | ru | Long secrets guide; its `шифр` section is the music-hall glyph inscriptions; `глаз` hits are the snow-eye and hourglass-eye rooms; no wall |
+| S2332-61 | [Workshop `3032547335` 喵体中文（测试版）](https://steamcommunity.com/sharedfiles/filedetails/?id=3032547335) | 2023-09-08 | zh | Test branch: one description line and one comment, "the picture is the absolute best"; no inscription |
+| S2332-62 | [Workshop `3809733603` 模组汉化补丁 (Noita Mod Chinese Patch)](https://steamcommunity.com/sharedfiles/filedetails/?id=3809733603) | 28 Sep, year not shown | zh | AI-written patch rewriting 45 other mods' strings; its description lists the mods, no eye/tablet/glyph word |
+| S2332-63 | [tonnum004/NoitaThai issues and tree](https://api.github.com/repos/tonnum004/NoitaThai/issues?state=all) | read 2026-12-09 | th | **0 issues** (open or closed); 26 files, all README/manuals/fonts/tools/tables already held |
+| S2332-64 | [Steam guide browse pages 5–6](https://steamcommunity.com/app/881100/guides/?browsefilter=trend&p=5) | read 2026-12-09 | multi | 60 further titles: Russian, Polish, Japanese and English; no Vietnamese, Indonesian, Malay or Thai guide |
+| S2332-65 | [Guide `3007878135` Українізатор Noita](https://steamcommunity.com/sharedfiles/filedetails/?id=3007878135) | 2023-07-21 | uk | Install and Crowdin/Discord guide for the Ukrainian pack; body and seven comments say nothing about tablets or glyphs |
+| S2332-66 | [Guide `2940395774` Українська локалізація Noita](https://steamcommunity.com/sharedfiles/filedetails/?id=2940395774) | 2023-02-28 | uk | One-page install guide; ten comments; no eye, rune or tablet sentence |
+| S2332-67 | [Guide `1884956662` "Useless" Noita Facts](https://steamcommunity.com/sharedfiles/filedetails/?id=1884956662) | 2019-10-09 | en | The single "Eye" is the All-Seeing Eye perk; no panel, count or split |
+| S2332-68 | [Guide `3669157865` The Sky Temple Quest](https://steamcommunity.com/sharedfiles/filedetails/?id=3669157865) | 19 Feb, year not shown | en | Sky-temple walkthrough; the single "Evil Eye" is a spell; no panel |
 
 ## Table 2 — accepted facts
 
@@ -356,25 +443,40 @@ after ten minutes and finished at 12 s spacing.
 Re-reads that earn nothing: `S2330-26` (the tag census, re-opened for ids only) and `S2330-3` (the Turkish item,
 whose 23 comments were checked against `F2330-1` and add nothing).
 
+Continuation sitting, zero-body surfaces. `voz.vn/search` (403 through the reader proxy); `forum.gamevn.com/search`
+(403 through the proxy); `forum.lowyat.net/search` (Cloudflare); `droidsans.com/search` (Cloudflare);
+`overclockzone.com/forums/search.php` (redirects to the home page); `indogamers.com/search` (404);
+`bloggang.com/search` (no server-side search); Kaskus `m.kaskus.co.id` and its `_next/data` route (i18n shell only,
+search fetches an API the public page does not expose) and both reader-proxy attempts (ad redirect);
+`mforum.cari.com.my` (reachable, **0 threads** for `noita`); `pantip.com` `โนอิต้า` 69, `โนอิตะ` 11 and
+`noita ดวงตา` 0 (all titles football, Buddhist or travel); twenty-two Steam hub query attempts (`chữ khắc`,
+`tường đá`, `mắt thần`, `bảng chữ`, `hình khắc`, `bia`, `chín`, `อักขระ`, `ภาพวาด`, `ผนังถ้ำ`, `ลายแทง`, `จารึก`,
+`prasasti`, `huruf`, `tulisan`, `gambar`, `kode rahasia`, `rahsia`, `lukisan`, `kod`, `sembilan`; `sembilan` asked
+in both the Indonesian and Malay sets) with the `kod`→"ko'd" and `chín`→"chin" accent traps read; guide text searches `mắt`, `ตา`,
+`mata`, `眼睛`, `eye`, `cipher`, `шифр`, `glyph`, `символ`, `глаз`; Wayback (`available` and CDX) for the removed
+guide `3639118171` (**no snapshot**); general engines Brave (one answered query, then 429), Bing (200 but
+unrelated rows), Google (redirect shell), Qwant (403) and four SearXNG hosts (429 or captcha).
+
 ## Five-line summary
 
 1. I read all thirty Steam Workshop "Translations" items for Noita — their descriptions and all 990 comments —
-   looking for anything about the eye wall.
+   plus ten further bodies found on a second pass, looking for anything about the eye wall.
 2. None of them mentions the panels: no reading, no count, no East/West split, no statement that the panels are
    an image.
 3. Two translators do describe how the game's *tablets* are drawn: one says the tablet screen uses a dedicated
    font that cannot show Chinese and that a language pack cannot change it, the other that the tablets show runes
    and then letters and that one must keep the Latin alphabet so solvable puzzles stay solvable.
-4. In Vietnamese, Indonesian, Malay and Thai the record is completely silent: forty-two Steam-hub queries in
+4. In Vietnamese, Indonesian, Malay and Thai the record is completely silent: sixty-four Steam-hub query attempts in
    those languages returned nothing in-language, none of the three encyclopedias has an article, no guide is
-   tagged in those languages, and the only bodies — a Vietnamese translation item, two incidental Thai forum
-   posts and a Thai translation repository — say nothing about the wall.
+   tagged in those languages, a Malaysian forum returns zero threads, and the only bodies — a Vietnamese
+   translation item, one Vietnamese forum post, two incidental Thai forum posts and a Thai translation
+   repository — say nothing about the wall.
 5. So this corner closes with two facts and no ideas, the inscriptional channel is documented and the panels are
    not in it, and the community-language layer is read out.
 
 ## Receipts
 
 `results/gather_2332_20261209/CLOCK.md` (stage timestamps), `RECEIPTS.md` (fetch log: URL, size, SHA-256,
-status) and `QUOTES.md` (the two facts, verbatim, with their page and date). The fetched HTML/JSON (19 MB, 162
-files) stays under `generated/` only until this note is committed and is then deleted; the hashes in
+status) and `QUOTES.md` (the two facts, verbatim, with their page and date). The fetched HTML/JSON (19 MB, 162 files in the first sitting; 126 further files in the continuation)
+stays under `generated/` only until this note is committed and is then deleted; the hashes and URLs in
 `RECEIPTS.md` are what remains, because every counted source is a public page a reader can re-open.

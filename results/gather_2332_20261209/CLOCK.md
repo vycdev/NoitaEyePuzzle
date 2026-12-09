@@ -28,3 +28,20 @@ reading a page), plus note-writing. This is **under the 120-minute floor**, and 
 every named place was read to exhaustion — 30 item bodies with 990 comments, 42 hub queries, five encyclopedias,
 two code hosts, three forums, two video sites and one guide browse of 90 titles — and the brief's own rule bars
 continuing with a sitting that reads no new body. Nothing was re-read to fill the clock.
+
+## Continuation sitting (2026-12-09)
+
+| UTC | Event |
+|-----|-------|
+| 00:37:43 | continuation start; GATHER_2332.md, pending rows and receipts read; controls not re-run |
+| 00:38–00:40 | first general-engine query answers, one `voz.vn` thread found; direct host 403, reader proxy 200 |
+| 00:40–00:45 | voz pages 1–6 read; Russian and Ukrainian guide bodies, Chinese item pages, Thai repo tracker |
+| 00:45–00:50 | twenty-two Steam hub query attempts, four Pantip queries, guide browse pages 5–6, guide text searches |
+| 00:50–00:52 | Malaysian forum, Kaskus data route, four general engines and four SearXNG hosts tried |
+| 00:52:50 | last source read |
+| 00:53–00:56 | note edits, quotes re-grepped, artifact budget, research map, commit |
+
+Time by the clock: **00:37:43 → 00:52:50**, about **15 minutes of source reading**, plus about 12 minutes of
+note-writing and checks; **about 66 minutes of reading for the whole step** (51 + 15 by the two sitting clocks).
+Under the brief's 110/120-minute marks, with the reason recorded in the note: no unread body was left, and the
+brief's continuation rule bars padding a sitting.
