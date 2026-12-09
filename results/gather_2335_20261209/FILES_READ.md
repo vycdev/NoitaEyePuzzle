@@ -34,3 +34,30 @@ served); `ddg1.html` (bot challenge); `tmp.html` (catalogue search shell). None 
 **Catalogues queried (not bodies).** `archive.org/advancedsearch.php` title queries for "cifra", "scritture in
 cifra", "traict des chiffres", "recueil instructions ambassadeurs"; `api.archives-ouvertes.fr` for
 hal-04071043; `googleapis.com/books/v1` (quota 429).
+
+## Continuation, 2026-12-09 02:39:35 UTC onward
+
+All times are `date -u` readings; downloads live under `generated/raw/` (ignored) and are deleted after the
+note is committed. Hash prefixes are SHA-256, 16 hex characters.
+
+| File | URL | Fetched (UTC reading) | Bytes | SHA-256 (16) | Used for |
+| --- | --- | --- | --- | --- | --- |
+| palatino1556.txt | https://archive.org/download/bub_gb_4kbx4WdMLTEC/bub_gb_4kbx4WdMLTEC_djvu.txt | between 02:40:03 and 02:45:52 | 58,293 | c753b92ded255ff3 | S2335-4; F2335-13..F2335-16 |
+| palatino.txt | https://archive.org/download/bub_gb_TM7Y4eNQfcMC/bub_gb_TM7Y4eNQfcMC_djvu.txt | between 02:40:03 and 02:45:52 | 52,865 | 006e6e5ac08ddf6c | 1548 copy, corroboration of the same rule |
+| vigenere.txt | https://archive.org/download/TraictDesChiffresOuSecretes...VigenreBlaiseBpt6k94009991/…_djvu.txt | between 02:40:03 and 02:45:52 | 1,131,447 | 2c6d448bd28f39df | held Vigenère; F2335-17 |
+| somogyi.txt | (re-extract of the held S2329-4 PDF) | between 02:40:03 and 02:45:52 | 46,595 | 1126ab3b196f1444 | held Somogyi; F2335-18 |
+| vito.txt | https://www.nam-sism.org/…/VITO%20La%20crittografia…pdf | between 02:49:54 and 02:51:08 | 61,118 | 46e915ca6ae7b2cb | held Vito; F2335-19 |
+| sacco.txt | https://archive.org/download/il-primato-italiano-di-crittografia-testo/…_djvu.txt | between 02:57:09 and 02:57:54 | 108,025 | 1c0013a94b0d1160 | held Sacco, re-read for Alberti's homophone rule (already F2329-23/-24) |
+| parisi.txt | https://press.uniurb.it/…/254?inline=1 | between 02:57:09 and 02:57:54 | 55,570 | c01bea42833d2ab1 | held Parisi, re-read; no repeat rule beyond F2329-9 |
+| aem471153.html | https://archivesetmanuscrits.bnf.fr/ark:/12148/cc471153 | between 02:40:03 and 02:45:52 | 17,633 | 30868eadbac5b7ec | BnF Archives et manuscrits record for fr.17538; exact contents note and physical description |
+
+**Refused (continuation route negatives).** `hal04071043.pdf` and `desenclos.pdf` from
+`enc.hal.science`, `hal.science/hal-04071043/document`, and the direct file URL all returned the Anubis
+"Making sure you're not a bot" shell (HTTP 200, text/html, 12,504 or 12,506 bytes); `halshs.archives-ouvertes.fr`
+returned HTTP 500. `api.semanticscholar.org` returned HTTP 429. `heritages.cyu.fr` served a 1-page PDF
+(549,109 bytes), not the chapter. Gallica's `.texteBrut` and `/f1.texteBrut` returned 403; the IIIF manifests
+were already 403 in the first session. None supplied a quote.
+
+**Record, not body.** `catalogue.bnf.fr` SRU returned 872 hits for "Brulart" and 0 for the combined query; the
+Archives et manuscrits record above is the only fr.17538 description reached. Persée's Brûlart hits were a
+1588–1590 league journal and an 1884 parliamentary report, both unrelated.

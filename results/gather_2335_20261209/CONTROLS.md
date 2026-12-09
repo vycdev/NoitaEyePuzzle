@@ -36,3 +36,27 @@ No such file or directory
 
 **Post-write rerun.** `grep -ril "17538" notes/` and the same for "brulart" now return `GATHER_2335.md` and
 `pending/step2335_IDEAS_ROWS.md` in addition to `GATHER_2329.md`; that is expected and is not a control failure.
+
+## Continuation (2026-12-09 02:39:35 UTC)
+
+The (a)–(e) controls above were run before the first session's reads; the continuation added no new candidate
+whose author was not already screened, with one exception recorded below. Author greps were run again after
+the continuation's reads to audit duplicates (2026-12-09 02:57:54 UTC):
+
+| Author / term | Post-read hits in `notes/` | Verdict |
+| --- | --- | --- |
+| Palatino | `GATHER_2335.md` only (this note) | **new author**; see the screening-order miss below |
+| Vigenère | GATHER_2211, -2163, -2132, -2157, -2244, -2215 (+ this note) | held author; new section only |
+| Somogyi | GATHER_2329 (+ this note) | held; new section only |
+| Vito | GATHER_2329, -2295 (+ this note) | held; new section only |
+| Desenclos | GATHER_2292, -2295, -2329 | held/English exclusion; the French HAL preprint was blocked, not read |
+
+**Screening-order miss, disclosed.** Palatino was a genuinely new author, and the grep for him was run
+immediately after the first page was read, not before it. The post-read grep returns only this step's own file,
+so no earlier treatment was duplicated and no fact overlaps a held row; but the required order (screen, then
+read) was not followed, and it is reported here rather than hidden. The 2329 Bellaso miss is the precedent for
+recording this class of error.
+
+**Post-write rerun.** `grep -ril "17538" notes/` and `grep -ril "brûlart\|brulart" notes/` now return
+`GATHER_2335.md` and `pending/step2335_IDEAS_ROWS.md` in addition to `GATHER_2329.md`, as expected; the
+pre-read control output above is unchanged.
