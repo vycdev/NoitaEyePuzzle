@@ -104,3 +104,23 @@ means its Information/Ideas table.
 
 Not opened in this sitting: `notes/gather/GATHER_2329.md`, `GATHER_2332.md`, any other lane's pending file,
 `scratch/`, and every Eye input or answer artifact.
+
+## Fourth sitting (third continuation, 02:50:16–02:55:46 UTC)
+
+Nothing in the tables above was re-opened. "Walls" means the note's own *Found, not read* or "Places dead"
+section; "table" means its Information/Ideas table.
+
+| Closed at (`date -u`) | File | Form | What was taken from it |
+| --- | --- | --- | --- |
+| 2026-12-09 02:51:00 | `~/eyeloop/RESEARCH_STATE.md` | state + not-yet-visited sections | lane 3's only open item is this step; no additional route from the lane list |
+| 02:51:45 | `GATHER_2326` lines 140–200 ("Places read, places dead") | walls + prose | five walls (kryptografie.de homophone page, Tübingen script, Kyoto Shannon PDF, Russian decipherment study, tsar-telegram shell) and the 42-part Japanese course (R16) |
+| 02:51:56 | `GATHER_2326` lines 118–146 ("Why zero") | prose | confirmation that every construction met there is `C07`, `I2295-1` or barred as arithmetic at 83 |
+| 02:52:08 | `GATHER_2327`, `GATHER_2328` | grep (`found, not read`, `unread`, `no body`) | wall lines only |
+| 02:52:22 | `GATHER_2327` *Found, not read* and Limits | walls + prose | community-layer bodies only; the note states the corner does not touch the repeat rule, the windows or the East/West sets |
+| 02:53:23 | `GATHER_2161`, `2162`, `2163`, `2167`, `2190`, `2192`, `2193`, `2210`, `2211`, `2213`, `2214` | header lines | picking an unopened on-property note; 2167 chose itself |
+| 02:53:37 | `GATHER_2167` Information table, `F2167-1`…`-9` | table | the nine practice-side rows; `F2167-9`'s class-specific action struck on `C07` |
+| 02:53:52 | Four quote controls | grep | all 1 hit, in `QUOTES.tsv` |
+
+Not opened in this sitting: `notes/gather/GATHER_2329.md`, `GATHER_2332.md` (both barred by this step's brief;
+one filename-level `grep -l` listed 2329 as containing the word "Tübingen" and its content was **not** read),
+any other lane's pending file, `scratch/`, and every Eye input or answer artifact.

@@ -30,4 +30,7 @@ class) and `I2257-18` (a device that replaces doubles). Each is stated in the no
 reader might prefer it. The duplicate greps are in `results/gather_2333_20261209/DUPLICATE_GREPS.md`.
 
 No fold is due from this file inside its own step; lane 1 folds it at its next fold window and may strike any
-row it judges a restatement.
+row it judges a restatement. **The later sittings added no row:** the third opened the wall sections of notes
+whose tables were already read and the fourth opened the stage prose of the two newest on-property notes and one
+older note about edited copies; both struck every candidate they raised, so the count remains six and this file
+is unchanged in substance.

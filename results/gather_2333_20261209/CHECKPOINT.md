@@ -68,3 +68,29 @@ Rows are appended only when the clock was read; every value below is a literal `
 **Reading span for the third sitting:** 02:34:17–02:40:25 UTC, about six minutes, after which the note,
 the pending rows and these receipts were edited. Whole step: about sixty-two minutes of reading across the
 three sittings, stated against the clock and not padded.
+
+## Fourth sitting (third continuation, 02:50:16–02:55:46 UTC)
+
+Rows are appended only when the clock was read; every value below is a literal `date -u` reading.
+
+| # | UTC (from `date -u`) | What it marks |
+| --- | --- | --- |
+| 35 | 2026-12-09 02:50:16 | Continuation start. `git log -3` read (three commits already on this step); `notes/gather/GATHER_2333.md` and the five receipts re-read in full. No source already listed was re-opened. |
+| 36 | 2026-12-09 02:51:00 | `~/eyeloop/RESEARCH_STATE.md` re-read (state, not-yet-visited, closed corners): lane 3's only open item is this step. |
+| 37 | 2026-12-09 02:51:18 | Sizes of the five recent corner notes read (`wc -l`), to choose the two whose stage prose had not been opened. |
+| 38 | 2026-12-09 02:51:45 | `GATHER_2326` "Places read, places dead", first half (German and Russian walls). |
+| 39 | 2026-12-09 02:51:56 | `GATHER_2326` same section, Japanese and Chinese part — the 42-part course named and its walls. |
+| 40 | 2026-12-09 02:52:08 | Wall greps over `GATHER_2327` and `GATHER_2328`. |
+| 41 | 2026-12-09 02:52:22 | `GATHER_2327` *Found, not read* section read in full. |
+| 42 | 2026-12-09 02:52:37 | `GATHER_2326` "Why zero" paragraph read (every construction met there already held or barred). |
+| 43 | 2026-12-09 02:52:51 | Held-work grep for the two candidate routes (`基礎暗号学`, `Tübingen`) across the gathering notes: the first in one note only. |
+| 44 | 2026-12-09 02:53:09 | This step's own pending file, `COUNTS.md` and `QUOTES.tsv` re-read before editing. |
+| 45 | 2026-12-09 02:53:23 | Headers of eleven older notes never opened by any sitting, to pick one on-property note. |
+| 46 | 2026-12-09 02:53:37 | `GATHER_2167` Information table read (edited copies and visible agreement; nine rows). |
+| 47 | 2026-12-09 02:53:52 | Four quote controls grepped, each **1** hit; F2167-8's decimation wording checked and not used. |
+| 48 | 2026-12-09 02:55:46 | Reading closed; note, pending rows and receipts edited from here. |
+
+**Reading span for the fourth sitting:** 02:50:16–02:55:46 UTC, about five and a half minutes, most of it
+reading and the last part editing. **Whole step across four sittings: about sixty-eight minutes of reading**,
+against the brief's 120-minute floor and the continuation's 110-minute mark; the clock is not padded and the
+floor is not claimed.

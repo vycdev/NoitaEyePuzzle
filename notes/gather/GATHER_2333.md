@@ -9,14 +9,16 @@ fitted to the eyes and no gathered idea is tested here.
 Start `date -u` **2026-12-09 01:24:13 UTC**; hard limit **04:24:13 UTC**; the brief's 120-minute reading floor
 is 03:24:13. Clock readings are in `results/gather_2333_20261209/CHECKPOINT.md`.
 
-**Three sittings.** The first ran 01:24–01:43 UTC and closed with five rows. The session then ended early and
+**Four sittings.** The first ran 01:24–01:43 UTC and closed with five rows. The session then ended early and
 the step was continued at **01:49:35 UTC**; the second sitting read further committed notes until
 **02:27:06 UTC** (clock readings in the checkpoint file), re-opened nothing it had already read, and closed with
 **six** rows, eighteen struck candidates and fourteen abandoned routes. A third sitting ran **02:34:17–02:40:25 UTC**,
 read the *Found, not read* lists and unread tables that the earlier sittings had not opened, and closed with the
-same six rows, **nineteen** struck candidates and **fifteen** routes. Nothing in an earlier sitting was regraded;
-the continuation only adds. The reading spans are stated exactly in Limits — the brief's 120-minute
-floor is judged there against the clock and not padded.
+same six rows, **nineteen** struck candidates and **fifteen** routes. A fourth sitting ran **02:50:16–02:55:46 UTC**,
+opened the wall sections and stage prose of the recent community-corner notes and of one older note about edited
+copies, and closed with the same six rows, nineteen struck candidates and **sixteen** routes. Nothing in an
+earlier sitting was regraded; each continuation only adds. The reading spans are stated exactly in Limits — the
+brief's 120-minute floor is judged there against the clock and not padded.
 
 `notes/IDEAS.md`, `notes/GATHER_SHORTLIST.md`, `notes/EYE_FACTS.md`, the three `SYNTHESIS_*.md` files, the
 docket files and other lanes' notes were **read only**. `notes/gather/GATHER_2329.md` and
@@ -52,9 +54,9 @@ opened?
    unowned but `I2309-TC` already owns, three re-checks of published claims, the threshold rules that only
    ask whether the inventory is big enough (arithmetic at 83 in disguise), and — from the third sitting — the
    East 3 band-order discriminator, which is a measurement of a published position.
-5. **What the record still holds:** **fifteen** named-but-unopened routes bear on a property — eleven are access
+5. **What the record still holds:** **sixteen** named-but-unopened routes bear on a property — eleven are access
    or medium walls (restricted, truncated, deleted, paywalled, never published, audio, video, image-only, or a
-   museum archive with no public photograph, which the standing rules bar) and four are bodies that are public
+   museum archive with no public photograph, which the standing rules bar) and five are bodies that are public
    and simply have never been opened. Nothing was fetched, and each carries a stated cost in the routes table.
 
 ---
@@ -223,6 +225,37 @@ statements conflict; on the held-work check the file is *partly* opened, so it i
 not counted. Eight of the third sitting's candidate routes fell to this same check or to a closed corner, and
 the single survivor is `R15`.
 
+## Stage 2 continued — the fourth sitting (02:50:16–02:55:46 UTC)
+
+The third sitting read most walls but not the *stage prose* of the two newest on-property notes and not one older
+note about edited copies whose table no sitting had opened. This sitting took those, in the order the brief sets:
+the brief's own list first, then the lane's not-yet-visited entry, then the most promising reference met so far.
+
+**GATHER_2326, stage prose** (the note whose Information table supplied `I2333-1`). Its walls are named and
+several are theoretical: `kryptografie.de`'s homophone page (TLS refused, and no homophone page in its index),
+the Tübingen lecture script (a homophonic key with equal-size pools, both mirrors a 5 KB shell), a Kyoto
+Shannon PDF (a JavaScript shell), a Russian decipherment study and the tsar-telegram article (146-byte shells).
+Its own "Why zero" paragraph confirms that every construction it met is already `C07`, `I2295-1` or barred as
+arithmetic at 83 — so no idea, and the one wall that bears on a property is **R16**.
+
+**GATHER_2327, *Found, not read*** (read for the first time in this step's record): the walls are community-layer
+bodies — the 5ch Part55/56 posts, the two uncaptured Tieba threads, Zhihu/Baike/NGA, the Tencent sheet — and the
+note itself states that nothing in the corner touches "the repeat rule, the aligned windows or the East/West
+sets" (`GATHER_2327.md`, its stage-3 paragraph). It adds no route and no implication; the one held column stays
+as `R7`.
+
+**GATHER_2167** (older, nine `F…` rows, one deferred idea, never opened by any sitting; its subject is edited
+copies and visible agreement, which is the windows property's own ground). Its rows are practice-side: Lymm's
+one-observation start correction (`F2167-1`), DeckLab's event-order patch (`F2167-2`), three rival explanations
+for a short East 3 example (`F2167-3`), a binomial proxy (`F2167-4`), two filename/seed leads (`F2167-5`,
+`-6`), the annotation-conflict article (`F2167-7`), the visible-pattern match with either a source change or a
+shared input (`F2167-8`) and consonant/vowel-position matching so "a class-specific action could stay the same"
+(`F2167-9`). The last one is the only prediction-shaped row, and its prediction — a two-class action — is the
+bipartite transition test the record already ran as `C07` and got NOTHING on; so it is struck on the same
+ground as struck candidate 8, not accepted.
+
+**Outcome: no seventh idea, one route.** The seam stays at six and the gate is still met exactly.
+
 ## Table 1 — Sources
 
 **No `S2333-n` row is accepted, and none is written.** This step opened no body: it read this repository's
@@ -330,6 +363,22 @@ and are named under the table.
 | R14 | Yardley, *The American Black Chamber*, the fixed-opening diplomatic case | 2272, "Found, not read": "the fixed-opening diplomatic case that book contains is still unread" | the opening (a real fixed head, mirrored or not) | cheap: a copy is already held (`S2280-9`), so a re-read, not a fetch |
 | R15 | The ~210 unphotographed pages of the donated notebook — "the donation is 81 loose pages plus 146 sketchbook pages", fourteen bodies public | 2218, "*Found, not read*" | 83 labels (how the glyph set was drawn, ordered and revised) | museum archive only, no public photograph of the rest, and no contact is permitted: barred rather than expensive |
 
+### Added by the fourth sitting
+
+One route only, from the wall section of the newest on-property note; every other wall opened in this sitting
+was a community-layer body the note itself rules out of bearing on a property.
+
+| # | Place | Named by (step, row/section) | Property it could bear on | Cost to open |
+| --- | --- | --- | --- | --- |
+| R16 | The 42-part Japanese course 「基礎暗号学」 (*数理科学*, 1978–1982), whose named parts cover 連接特徴 ("adjacency characteristics", parts 7–8), 反復 ("repetition", 9–12) and 破壊防止 ("defences against breaking", inside 15–19) | 2326, "Places read, places dead": "No body is served: the items are print-magazine records and the CiNii pages answer 202 with no content. … none of them could be read." | no-repeat (a systematic classical treatment of adjacency and repetition in single-form substitution) and the 83 labels (the defences part) | print-magazine issues only; CiNii holds metadata, no body, so a library or a Japanese interlibrary copy is the route. Not fetchable and therefore not fetchable here |
+
+**Checked and not counted in this sitting.** Two walls were weighed and left out. The Tübingen homophonic
+lecture script — "both accessible mirrors returned a 5 KB shell instead of the body, so it stays **found, not
+read**" (2326) — would bear on the label property (equal-size homophone pools), but one note this step may not
+open also names it, so its held-work state cannot be confirmed and it is not listed; the note does not cite
+that barred note. The Kyoto 「C. E. シャノンの暗号理論」 PDF (2326) is secrecy theory with no statement about a
+glyph property, so it is not a route.
+
 **Withdrawn on checking.** The Lasry 2023 Josse paper, named as Cloudflare-walled at 2257, is already held at
 `S2136-5` and the 2326 note confirms it; and the 2023 *Mathematical Model of the Eye Glyphs* PDF, named at 2215
 as unrecoverable, is the Chris Mzz document held at `S2258-7`. Neither is a route. Recording them here rather
@@ -364,6 +413,12 @@ than dropping them silently is the point of the check.
   text (struck candidate 19); `a corpus index/lead list, not a report` greps once in GATHER_2294 and
   `the corpus's own lead ledger` once in GATHER_2297, which is the contradiction that withdrew `open-leads.md`
   as a route. Counts in `QUOTES.tsv`; the held-work greps are in `DUPLICATE_GREPS.md`.
+- **The fourth sitting's quotes.** `the items are print-magazine records`, `No body` and `none of them could be
+  read` each grep **once** in GATHER_2326's "Places read, places dead" section (R16); `a class-specific action
+  could stay the same` greps once on the F2167-9 line of GATHER_2167 (struck on `C07`); and the 2327 statement
+  that the corner does not touch the repeat rule, the windows or the East/West sets was read in place. Each place
+  was then searched across every gathering note for a later report of its having been opened: `基礎暗号学`
+  occurs in **one** note only (GATHER_2326), so R16 stands. Counts in `QUOTES.tsv`.
 - **No note in flight.** `GATHER_2329.md` and `GATHER_2332.md` were not opened; no citation in this note is
   to either, nor to any pending file.
 - **No network.** Not one request was made. The routes table was built from the notes' own statements, and no
@@ -435,13 +490,21 @@ than dropping them silently is the point of the check.
   stand as the continuation left them, with the same three near-neighbour caveats. What it did change is the
   Struck table (one new row) and the routes table (one new row, and one candidate withdrawn on the held-work
   check).
+- **The fourth sitting also moved only the route total, and it did not reach the continuation's reading mark.**
+  It read from 02:50:16 to 02:55:46 UTC — about five minutes — and stopped short of the continuation's
+  110-minute mark (03:14:13 UTC) because the note, the receipts and the commit lay ahead. Four
+  sittings together are **about sixty-eight minutes of reading**, still short of the brief's 120-minute floor;
+  the number is stated rather than hidden, and the note does not claim the floor.
+- **The fourth sitting's one route is an admission, not a discovery.** R16 was named by the record in 2326 and
+  simply never carried into the routes table; its own note says no part of the course could be read. A reader
+  should treat it as a print-library item, not as a lead with a fetch in front of it.
 - **Nothing here is evidence for a cipher.** Six untested predictions, no run, no readable text.
 
 ## Receipts
 
-`results/gather_2333_20261209/` holds: `CHECKPOINT.md` (clock readings, all three sittings, with the reading
+`results/gather_2333_20261209/` holds: `CHECKPOINT.md` (clock readings, all four sittings, with the reading
 spans stated), `READ_FILES.md` (what was read, in what form, and at what clock reading), `DUPLICATE_GREPS.md`
 (the exact commands and hit counts, including the held-work checks that withdrew two routes in the second
 sitting and one in the third), `QUOTES.tsv` (quote, note, row id, hit count, which row it supports) and
-`COUNTS.md` (the per-note row tallies used in Stage 1 and the size of the second sitting's screen). No scratch
-was created and no generated output was kept.
+`COUNTS.md` (the per-note row tallies used in Stage 1, the size of the second sitting's screen and the fourth
+sitting's wall counts). No scratch was created and no generated output was kept.

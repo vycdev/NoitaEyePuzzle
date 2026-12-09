@@ -60,3 +60,13 @@ Candidate routes raised in the third sitting: 9. Withdrawn: 8 (four closed corne
 already read by a later note). Surviving: 1 (`R15`).
 
 Candidate implications raised: 1; struck: 1 (`I2288-7` on the noun grep). Net idea count unchanged at six.
+
+## Fourth sitting: walls opened, and the route count
+
+Bookkeeping only; nothing here is measured on the glyphs. Note sections read: `GATHER_2326` lines 118–200,
+`GATHER_2327` *Found, not read* + Limits, `GATHER_2167` Information table, and eleven older note headers.
+Candidate routes raised: 3 (the Japanese 42-part course; the Tübingen script; the Kyoto Shannon PDF).
+Withdrawn: 2 (the Tübingen script, because its held-work state cannot be confirmed under this step's
+prohibitions; the Kyoto PDF, secrecy theory with no glyph property). Surviving: 1 (`R16`).
+Candidate implications raised: 1 (`F2167-9`'s class-specific action); struck: 1 (on `C07`, the bipartite
+transition test the record already ran). Net idea count unchanged at six; routes 15 → 16.
