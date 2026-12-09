@@ -1,0 +1,12 @@
+--- grade.py
++++ grade_checked.py
+@@ -116,5 +116,8 @@
+     assert len(shorts) <= MOVE_CAP and len(full) <= FULL_CAP and trials == shorts + full
+     assert [t['move_order'] for t in shorts] == list(range(1, len(shorts)+1))
+     assert all(t['requested_cpu_s'] == 7 for t in shorts)
+-    ranked = sorted((t for t in shorts if t['depth'] is not None),
++    selected = continuation['selected']
++    # A successful short offer returns before it can enter the full-repair queue.
++    ranked_shorts = shorts[:-1] if selected and selected['stage'] == 'short' else shorts
++    ranked = sorted((t for t in ranked_shorts if t['depth'] is not None),
+                     key=lambda t: (-t['depth'], t['template'], t['local']))[:FULL_CAP]
