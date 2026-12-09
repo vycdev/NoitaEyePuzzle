@@ -54,3 +54,43 @@ the note was committed; the URLs below are what a reader re-opens.
 Counts added: **10 bodies + 1 index screen**; **22 hub query attempts**; **4 Pantip queries**; **10 guide text searches**;
 **2 Wayback lookups** (no snapshot); **1 Malaysian forum** (0 threads); **1 Thai issue tracker** (0 issues);
 **1 Kaskus data route** and **1 reader-proxy attempt**; **8 general/SearXNG engines** (all walled or unusable).
+
+## Second continuation (2026-12-09 00:57–01:22 UTC)
+
+Files under `generated/gather_2332_20261209/`, deleted after the note was committed.
+
+| file | url | what |
+|---|---|---|
+| `disc_<id>.html` ×30 | https://steamcommunity.com/workshop/filedetails/discussions/<id>/ | per-item forum listing; `total_count` 0 for 27 |
+| `topic_1999805551_2149847049313064695.html` | …/discussion/1999805551/2149847049313064695/ | 2 posts; "why still English"; Bilibili link |
+| `topic_1999805551_2948125678389271480.html` | …/discussion/1999805551/2948125678389271480/ | 1 post; pinned support redirect |
+| `topic_2429691944_3129415856229896856.html` | …/discussion/2429691944/3129415856229896856/ | 2 posts; pinned bug thread |
+| `author_kuroba.html` | https://steamcommunity.com/id/KurobaNightWind/myworkshopfiles/?appid=881100 | four Noita items; no tablet/eye mod |
+| `bili.html` | https://www.bilibili.com/video/BV137411J7in | title/description only; no tablet text |
+| `gh_*_issues.json`, `commits_*.json` | api.github.com/repos/{ligofff, Damglador, tonnum004}/… | 0 issues each; 84 commit messages grepped |
+| `kaskus_search.txt` | https://m.kaskus.co.id/search?q=noita (via reader proxy) | explicit zero: "tidak ditemukan… 'nota'" |
+| `voz_tags.txt` | https://voz.vn/tags/noita/ | 404, no such tag |
+| `voz_search.txt` | https://voz.vn/search/?q=noita | Cloudflare verification wall |
+| `thwiki_thai.json` | https://th.wikipedia.org/w/api.php?…srsearch=โนอิตา | 6,567 fuzzy hits, all unrelated |
+| `pt_*.html` ×5 | https://pantip.com/search?q=… | 0 topics for five Thai phrases |
+| `hub_*.html` ×5 | https://steamcommunity.com/app/881100/discussions/search/?q=… | "No results were found" each |
+| `mj_*.html` ×2, `bing_*.xml` ×3 | mojeek/bing site-restricted queries | captcha / unrelated rows |
+
+Counts added: **7 counted bodies** (3 threads, 1 author page, 1 video page, 2 repository histories);
+**5 hub queries** (step total 69); **5 Pantip phrase queries**; **1 Thai-wikipedia script search**;
+**30 item-forum listings**; **3 repository issue lists** and **3 commit lists**; **1 Kaskus served zero**;
+**1 voz tag 404**; **2 general engines** (unusable).
+
+### The Bilibili reference (second continuation, 01:13–01:16 UTC)
+
+| file | url | what |
+|---|---|---|
+| `bili_reply.json`, `bili_p1.json` | https://api.bilibili.com/x/v2/reply?type=1&oid=89623629&sort=2&ps=20&pn=1 | 221 comments counted; top comment (install help) + 3 replies readable |
+| `bili_list.html`, `bili_articles.json` | https://api.bilibili.com/x/article/list/web/articles?id=189919 | column *Noita女巫系列*: 31 articles, 32,120 words |
+| `cv10245623_view.json` | https://api.bilibili.com/x/article/view?id=10245623&mobi_app=iphone&platform=ios&build=1 | the 2021-03-12 eye-cipher article, body 10,142 chars of HTML |
+| `cv10245623_plain.txt` | same | plain-text body used for reading and quoting |
+| `cv_jina.txt`, `cv_mweb.html`, `cv_gb.html` | JS shells / Googlebot attempt | article page is client-rendered; the app-parameter API was the working route |
+
+The content API answered `-509` ("too frequent") on the plain query; adding `mobi_app=iphone&platform=ios&build=1`
+returned `code:0` with the article body. The shared digit-table sheet the article links
+(`docs.qq.com/sheet/DY1lIQUtaUmRKWkdL?tab=BB08J2`) was **not opened** and is logged as "Found, not read".

@@ -45,3 +45,22 @@ Time by the clock: **00:37:43 → 00:52:50**, about **15 minutes of source readi
 note-writing and checks; **about 66 minutes of reading for the whole step** (51 + 15 by the two sitting clocks).
 Under the brief's 110/120-minute marks, with the reason recorded in the note: no unread body was left, and the
 brief's continuation rule bars padding a sitting.
+
+## Second continuation sitting (2026-12-09)
+
+| UTC | Event |
+|-----|-------|
+| 00:57:51 | continuation start; note, receipts and `git log -3` read; nothing re-fetched |
+| 00:58–01:00 | Workshop `searchtext=黑羽/汉化/石板` screens (no new eye/tablet mod) |
+| 01:00–01:02 | the 30 item discussion-forum listings fetched; `total_count` read; 27 zero, 3 threads |
+| 01:02–01:05 | the three threads fetched and read whole; author page; Bilibili page metadata |
+| 01:05–01:08 | GitHub issue and commit lists for the Russian, Ukrainian and Thai repositories |
+| 01:08–01:12 | Kaskus mobile search through the reader proxy; voz tag page; th.wikipedia Thai-script search |
+| 01:12–01:15 | Pantip five phrase queries (all zero); five Steam-hub queries (all zero); Malay guide filter |
+| 01:13–01:16 | Bilibili reply API and the mod author's 31-article column listing; the 2021 eye-cipher article read whole |
+| 01:16 | last source read |
+| 01:16–01:35 | note edits, quotes re-grepped, artifact budget and research-map checks, commit |
+
+Time by the clock: **00:57:51 → 01:16**, about **18 minutes of source reading**, plus note-writing and checks.
+Whole step: **about 84 minutes of reading** across three sittings; under the 120-minute floor for the reason
+recorded in the note (every reachable body read; the remaining surfaces are walls or login-gated).

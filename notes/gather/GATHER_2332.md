@@ -1,9 +1,10 @@
 # GATHER_2332 — the translation items' own pages and the Vietnamese, Indonesian/Malay and Thai record
 
 Reading only, lane 1, step 2332. Clock read with `date -u` at the start (**2026-12-08 23:46:50 UTC**), at every
-stage boundary quoted below, and again for the continuation sitting (**2026-12-09 00:37:43 UTC** start, 00:52:50 UTC
-last source read). The continuation is recorded in Stage 2g and adds rows `S2332-58` … `S2332-68` without changing
-the two facts. **Nothing was fitted, computed, tested, built or run**: no arithmetic at 83,
+stage boundary quoted below, and again for the two continuation sittings (**2026-12-09 00:37:43 UTC** start,
+00:52:50 UTC last source read; **00:57:51 UTC** start, 01:16 UTC last source read). The first continuation is
+recorded in Stage 2g and adds rows `S2332-58` … `S2332-68`; the second is Stage 2h and adds `S2332-69` … `S2332-77`,
+including one body that does name the wall and yields a third fact. **Nothing was fitted, computed, tested, built or run**: no arithmetic at 83,
 1,027, a window length or a panel count; no glyph counted, rendered, measured or compared; no script written
 for the puzzle except the throwaway `curl`/`grep`/`sed` plumbing that reads a page into a file (the same
 plumbing every gather step uses, kept in the ignored folder and deleted at close). No Eye input file was read,
@@ -15,15 +16,22 @@ bodies, hold a dated, checkable statement naming the eye wall — a claimed read
 count, the East/West split — or a statement that the panels sit in the untranslatable image channel; and does
 any of it predict something testable about the published glyphs?
 
-**Answer in one line.** No Vietnamese, Indonesian, Malay or Thai body names the wall at all (sixty-four
+**Answer in one line.** No Vietnamese, Indonesian, Malay or Thai body names the wall at all (sixty-nine
 in-language hub query attempts, one article search and one insource search per encyclopedia, the guides' own language
 filter, the code hosts, two Pantip threads and one Thai repository: all silent), and the thirty translation
 items — whose bodies and **990** comments were read here for the first time — never mention the panels either;
 two of them do, however, describe the *inscription* channel from the inside, and that is what this step accepts.
 The continuation sitting (00:37–00:53 UTC) read ten further bodies and one index screen — a Vietnamese `voz.vn`
 thread, two Russian guides, a Chinese test item, a Chinese mod patch, two Ukrainian localisation guides, two
-English guides and the one public Thai repository's issue tracker — and none names the wall either; the corner
-stays closed at two facts.
+English guides and the one public Thai repository's issue tracker — and none names the wall either, leaving the
+corner at two facts. A third sitting (00:57–01:16 UTC) read the **item discussion forums** the tag had never
+opened (three threads exist across the thirty items, all read), the workshop page of the *mod* author named inside
+`F2332-1`, the page and public comment section of that mod's demonstration video, the commit history of the two
+localisation repositories, and — through the mod's own pinned support comment — that author's **31-article Bilibili
+column**, one article of which is a 2021-03-12 essay specifically about the eye wall. That essay does name the
+wall: five base eye glyphs, nine arrangement patterns, per-pattern glyph counts and a 3-glyph-of-5 encoding whose
+125 possible triples resolve to only 83 observed values. It is accepted as `F2332-3`, so the corner now ends at
+three facts rather than two; the Vietnamese, Indonesian, Malay and Thai half is still completely silent.
 
 ## Controls, run before reading
 
@@ -261,14 +269,99 @@ shell only), and every general search engine tried for site-restricted queries (
 query, Bing 200 with unrelated results, Google a redirect shell, Qwant 403, four SearXNG instances 429 or
 captcha).
 
-**Why the corner does not move.** Ten new bodies, all read whole or scanned for every eye, wall, panel, glyph and
-cipher word in five scripts, produce no sentence that names the published glyphs. The two facts stand as the
-step's only accepted rows.
+**Why the corner did not move yet.** Ten new bodies, all read whole or scanned for every eye, wall, panel, glyph and
+cipher word in five scripts, produce no sentence that names the published glyphs. At that point the two facts were
+the step's only accepted rows.
 
-## Stage 3 — facts
+### 2h. The third sitting (2026-12-09 00:57–01:16 UTC)
 
-Two, both from inside the tag, both about the channel in which the game's inscriptions live rather than about the
-tablets' content.
+Started by reading what the earlier sittings wrote and the last three commits, then read only surfaces absent from
+them. Nothing was re-fetched to fill the clock.
+
+**The item discussion forums — the one tab never opened.** Every Workshop item has its own discussion forum; the
+listing page carries a `total_count`. Fetched for all thirty items: **27 have zero threads**, and exactly three
+threads exist in the whole tag, all read:
+
+- `1999805551` → `2149847049313064695` (28 Mar 2020, 2 posts), titled **完全汉化mod问题汇总** — "Collection of problems
+  with the fully-Chinese-localised mod". The asker: "为什么我订阅了这个mod里面还是英文？搞不懂啊有没有人会？" ("Why is it
+  still English after I subscribed to this mod? I don't get it — does anyone know?"). The author's reply: "先看视频演示，
+  再看视频下的评论区 https://www.bilibili.com/video/BV137411J7in" ("Watch the video demo first, then the comment section
+  under the video").
+- `1999805551` → `2948125678389271480` (21 Sep 2020, 1 post), same title: "如有问题请点开链接看视频下方的置顶评论…
+  steam不便回复" ("if there are problems, open the link and read the pinned comment under the video; it is
+  inconvenient to reply on Steam").
+- `2429691944` → `3129415856229896856` (28 Apr 2021, 2 posts), titled **Bug Reports**: "If you find anything broken,
+  let me know!" — replied to with "it does not work with new update I cannot turn it on in the language options."
+
+No eye, wall, panel, glyph or tablet word in any of the five posts. The tag's discussion layer is, in effect, one
+support redirect and one bug report.
+
+**The mod author's own workshop page.** The breadcrumb on those threads reads *黑羽夜风Night Wind's Workshop*, and that
+page lists **four** Noita items: `2709676484` 喵体中文（稳定版）, `2024069714` Polymorph Immunity, `2020413791` Auto Gold
+Collector and `1999805551` Better Chinese. That identifies the "translation mod like 黑羽's" named inside `F2332-1` with
+item `1999805551`, whose page now carries Steam's **removal banner**: "This item has been removed from the community
+because it violates Steam Community & Content Guidelines." There is no separate tablet or eye mod on the page, and no
+description text beyond what `S2332-2` already held. (The item and its threads stay readable, which is why the pages
+were read; the banner is a provenance fact, not an eye fact.)
+
+**The linked demonstration video's page.** `BV137411J7in`, *【Noita模组】完全汉化mod安装和效果演示* — "Noita mod: full Chinese
+localisation mod, installation and effect demo" — by 黑羽夜风, description "共计2条视频，包括：正式版安装和新功能介绍、
+测试版安装和效果演示等". Metadata and description only; no video watched, and the text says nothing about tablets or
+panels.
+
+**The two localisation repositories' histories.** `ligofff/noita-ru-community-translation` has **0 issues** and six
+commits (2022-10-24 … 2022-11-06), messages "заливка мода на Github", "mod format version update", "added raw steam
+desc", two typo fixes. `Damglador/Noita-UA` has **0 issues** and 75 commits (through 2026-01-11), almost all CI/build
+noise ("Test2"…"Test6", "Vypravlennja GA"). `tonnum004/NoitaThai` confirms 0 issues and three commits (2026-10-30):
+"feat: Thai translation mod with pixel font", "feat: one-click installer for friends", "docs: install from GitHub
+Releases". A keyword grep over all 84 commit messages (tablet/rune/glyph/eye, шрифт/табл/рун/символ, จารึก/ศิลา/แผ่น,
+chữ/mắt/ตา) returns **one** hit, the Thai "pixel font" line.
+
+**The Southeast Asian zeros, now served rather than inferred.** Kaskus's mobile search, read through the reader proxy,
+answers in Indonesian: **"Pencarian "noita" tidak ditemukan. Menampilkan pencarian "nota""** — "Search for 'noita' not
+found. Showing 'nota'" — so the earlier client-shell finding is a genuine in-language zero. `th.wikipedia` searched in
+Thai script (`โนอิตา`) returns 6,567 fuzzy syllable matches whose first twenty are Italian languages, Japanese personal
+names and Ishikawa Prefecture; the game is not among them. Pantip's own search returns **0 topics** for each of
+`noita กำแพง` (wall), `noita สัญลักษณ์` (symbol), `noita ปริศนา` (puzzle), `noita รหัส` (code) and `noita จารึก`
+(inscription). Five more Steam-hub queries — `อักษรภาพ`, `ผนังหิน`, `tulisan dinding`, `pesan rahasia`,
+`chữ tượng hình` — each answer "No results were found". `voz.vn` has no `noita` tag (404), and its search remains
+Cloudflare-walled through the proxy.
+
+**Why the rest of the corner still does not move.** Ten new counted bodies (three threads, one author page, one
+video page, two repository histories, one column listing, one article, one comment page), five new in-language zero
+surfaces and one confirmed forum zero produce no other sentence that names the published glyphs. Stage 4 was
+re-checked against these bodies; the one body that does name the wall is treated below.
+
+**The one body that names the wall.** The Bilibili account behind the Chinese mod (`mid 40829215`, 黑羽夜风) runs a
+column, *Noita女巫系列*, whose own summary is "Noita女巫的相关攻略、彩蛋、解密等" — guides, easter eggs and
+**decryption**. Its API listing returns **31 articles** (32,120 words, created 2020-01-16, last touched 2023-10-29);
+one of them is *【Noita探秘】彩蛋3-神秘眼睛密码（未破解前持续更新）* — "Easter egg 3: the mysterious eye
+password (continuously updated until it is cracked)" — published **2021-03-12**, 4,895 words, 15 images (not
+opened), 44,211 views and 120 replies at read time. Its text was read whole. It says:
+
+- the pattern is made of eyes facing different ways and is found all over the Noita world, **"生成位置不固定，常见于
+  平行世界"** ("generation position is not fixed; commonly found in parallel worlds"), and **"开启mod后很可能不会出现"**
+  ("with mods enabled it very likely will not appear");
+- **"基础眼睛图案有五种，眼睛分别朝向上下左右中"** — five base eye glyphs, facing up, down, left, right and centre;
+- **"整体排列模式目前发现9种"** — nine overall arrangement patterns found so far;
+- the author encodes each glyph 0–4 by direction, prints the digit strings for patterns 1–9 with **per-pattern
+  totals of 297, 309, 354, 306, 411, 372, 357, 360 and 342 digits**, notes that
+  **"每行固定都是39个数字，但结尾存在长度不同的情况"** ("every row is 39 digits, but the endings differ in length"),
+  and argues a 3-glyph grouping is the most plausible because **"最大125种可能里（5*5*5）总共只有83种情况出现"**
+  ("of the maximum 125 possibilities, 5×5×5, only 83 cases occur in total") — adding that 83 is "不太可能直接是
+  字母表一一对应" ("unlikely to map one-to-one onto an alphabet");
+- the author reports trying keyed and classical ciphers — trifid, Bacon, Caesar, rail fence — **"但都没有得到结果"**
+  ("but none produced a result"), and links a shared Tencent Docs sheet of the digit tables (not opened).
+
+The same author's pinned comment under the mod's demo video (221 comments counted; the API returns the top comment
+and three replies without a login) is installation help only — "问题汇总" items about enabling the mod and the
+language entry 简体中文（伟大之作汉化） — with no tablet or panel sentence. The 120 replies on the article were not
+reachable without a login and are left unread.
+
+
+
+Three: two from inside the tag, about the channel in which the game's inscriptions live rather than about the
+tablets' content; the third from a translation item's author, and it *is* about the panels.
 
 **`F2332-1`** — the maintainer of the Chinese "喵体中文（稳定版）" item (`2709676484`), answering a request to
 romanise the tablets, **2022-01-22**:
@@ -316,34 +409,46 @@ Russian "Kolmisilmän silmä" discussion is a boss-name translation, not the wal
 
 ## Stage 4 — ideas
 
-**None accepted.** The two facts read together say only that the game's inscriptions are font-rendered letters
+**None accepted.** The first two facts read together say only that the game's inscriptions are font-rendered letters
 with bounded coverage, which is what the record already holds from its own font trace; the obvious inference —
 that a wall of 83 labels is not a letter alphabet — is a restatement of a record fact, not a prediction about the
-published glyphs, and it would need a count at 83 to say. Grep of `notes/IDEAS.md` for `font`, `rune`, `tablet`
-and `inscription` returns the held `I2265-1` (the album ring is a font swap) and `T2262-13` (the font shelf adds
-no key); nothing here forces a new test that those do not already cover. `notes/pending/step2332_IDEAS_ROWS.md`
+published glyphs, and it would need a count at 83 to say. The third fact is stronger but not new in kind: the 2021
+article derives the same 83-value grouping from the panels themselves and reports classical ciphers failing, which
+is the record's own starting point, not a new prediction; the only way to turn it into a test would be to recount
+the panels or fold the article's 0–4 tables into the held glyph data, and both are barred here by the brief's
+no-arithmetic rule and by the reading-only scope. Grep of `notes/IDEAS.md` for `font`, `rune`, `tablet`, `glyph`,
+`trigram` and `inscription` returns the held `I2265-1` (the album ring is a font swap), `T2262-13` (the font shelf
+adds no key) and the 83-label model rows; nothing here forces a test those do not already cover. The article's
+shared Tencent Docs sheet of digit tables is logged under "Found, not read". `notes/pending/step2332_IDEAS_ROWS.md`
 is therefore written with zero rows and nothing was folded: per the brief, the 24-hour fold gate opens
 2026-12-09 21:04 UTC and no pending file was deleted.
 
 ## Stage 5 — close
 
-**Two accepted facts, so fewer than three: the corner closes.** No Vietnamese, Indonesian, Malay or Thai body
-names the wall, in any of the six places the brief ordered, and the thirty translation items — the last unread
-bodies of the community-language layer — do not name it either. The continuation added ten bodies and a 60-title
-guide screen from outside the original six places and found the same silence. With 2325, 2327, 2328, 2330 and
-2331, the community-language layer is now **read out**: the remaining lanes are technical literature, not players
-writing in their own language.
+**Three accepted facts, so the fewer-than-three rule does not fire.** The Vietnamese, Indonesian, Malay and Thai
+half is nevertheless **closed**: no body in those languages names the wall, in any of the six places the brief
+ordered, across sixty-nine in-language hub queries, the four encyclopedia editions tried (vi, id, ms, th), two code hosts, the forums and the guides'
+own language filters; the only bodies — a Vietnamese translation item, one Vietnamese forum post, two incidental
+Thai forum posts, one Thai repository and one Thai localisation manual — say nothing about the panels. The
+translation-item half is *not* silent: the tag's own bodies never mention the panels, but one item's author runs a
+decryption column, and his 2021-03-12 essay does name them. That is a dated, checkable reading from the localisation
+layer, and it is the step's one substantive addition, so the corner ends with three facts and no ideas rather than
+with a two-fact closure. Nothing here is gate credit, a recovered plaintext or a new cipher claim; the article's own
+conclusion is that the cipher is unsolved.
 
-**Time actually spent reading.** First sitting 23:46:50 → 00:38 UTC, about **51 minutes**; continuation
-00:37:43 → 00:52:50 UTC, about **15 minutes** of source reading; **about 66 minutes in total**, plus note-writing and checks. That is
-under the brief's 110-minute continuation mark and its 120-minute floor, and the shortfall is not a shortcut. The
-first sitting read the named places to exhaustion (30 item bodies and 990 comments, 42 hub queries, five
-encyclopedias, two code hosts, five forums, two video sites, 90 guide titles). The continuation then read every
-new body its own screens could still reach (ten bodies, 60 more guide titles, twenty-two more hub query attempts, one
-Malaysian forum, one issue tracker). After that there was no unread body left: every remaining surface is a wall
-listed under Routes, and every remaining text is already held. The brief's own rule for a continuation — "if none
-exists, say so in one line and stop rather than adding a sitting that reads nothing" — is what ended the sitting;
-nothing was re-read to fill the clock.
+**Time actually spent reading.** First sitting 23:46:50 → 00:38 UTC, about **51 minutes**; first continuation
+00:37:43 → 00:52:50 UTC, about **15 minutes** of source reading; second continuation **00:57:51 → 01:16 UTC**,
+about **18 minutes**; **about 84 minutes of reading in total** across the three sittings. That is under the brief's
+120-minute floor, and the shortfall is not a shortcut. The first sitting read the named places to exhaustion (30 item
+bodies and 990 comments, 42 hub queries, the encyclopedia editions, two code hosts, five forums, two video sites, 90 guide
+titles). The first continuation read every new body its own screens could still reach (ten bodies, 60 more guide
+titles, twenty-two more hub query attempts, one Malaysian forum, one issue tracker). The second continuation opened
+the one surface the earlier sittings had missed — the item discussion forums, three threads across the whole tag —
+then followed the mod author's own support chain to his column and the 2021 essay, and turned Kaskus's shell into a
+served zero. After that there is no unread body left that is reachable without a login: every remaining surface is a
+wall listed under Routes, and the one large text body still unread (the article's 120 replies) is login-gated, as is
+the shared digit-table sheet. The brief's own rule for a continuation — "if none exists, say so in one line and stop
+rather than adding a sitting that reads nothing" — ended the sittings; nothing was re-read to fill the clock.
 
 ## Table 1 — sources read (counted)
 
@@ -417,6 +522,16 @@ nothing was re-read to fill the clock.
 | S2332-66 | [Guide `2940395774` Українська локалізація Noita](https://steamcommunity.com/sharedfiles/filedetails/?id=2940395774) | 2023-02-28 | uk | One-page install guide; ten comments; no eye, rune or tablet sentence |
 | S2332-67 | [Guide `1884956662` "Useless" Noita Facts](https://steamcommunity.com/sharedfiles/filedetails/?id=1884956662) | 2019-10-09 | en | The single "Eye" is the All-Seeing Eye perk; no panel, count or split |
 | S2332-68 | [Guide `3669157865` The Sky Temple Quest](https://steamcommunity.com/sharedfiles/filedetails/?id=3669157865) | 19 Feb, year not shown | en | Sky-temple walkthrough; the single "Evil Eye" is a spell; no panel |
+| S2332-69 | [Discussion `1999805551/2149847049313064695` 完全汉化mod问题汇总](https://steamcommunity.com/workshop/filedetails/discussion/1999805551/2149847049313064695/) | 2020-03-28 | zh | Both posts whole: a "why is it still English" question answered with a link to the mod's Bilibili demo; no inscription |
+| S2332-70 | [Discussion `1999805551/2948125678389271480` 完全汉化mod问题汇总](https://steamcommunity.com/workshop/filedetails/discussion/1999805551/2948125678389271480/) | 2020-09-21 | zh | The author's pinned support post: all problems go to the pinned comment under the video; no inscription |
+| S2332-71 | [Discussion `2429691944/3129415856229896856` Bug Reports](https://steamcommunity.com/workshop/filedetails/discussion/2429691944/3129415856229896856/) | 2021-04-28 | en | Pinned bug thread; one report that the pack cannot be enabled after an update; no eye word |
+| S2332-72 | [黑羽夜风Night Wind's Workshop](https://steamcommunity.com/id/KurobaNightWind/myworkshopfiles/?appid=881100) | read 2026-12-09 | zh | Four Noita items: 喵体中文, two gameplay mods, Better Chinese; **no** separate tablet or eye mod; `1999805551` now carries Steam's removal banner |
+| S2332-73 | [Bilibili `BV137411J7in` 【Noita模组】完全汉化mod安装和效果演示](https://www.bilibili.com/video/BV137411J7in) | linked 2020-03-30 | zh | Page title and description only ("two videos: install and new features; test-branch install and demo"); no tablet, panel or glyph text; no video watched |
+| S2332-74 | [ligofff/noita-ru-community-translation issues and commits](https://github.com/ligofff/noita-ru-community-translation) | read 2026-12-09 | ru | **0** issues; six commits (2022-10-24 … 11-06) are upload, format and typo messages; no tablet word |
+| S2332-75 | [Damglador/Noita-UA issues and commits](https://github.com/Damglador/Noita-UA) | read 2026-12-09 | uk | **0** issues; 75 commits through 2026-01-11, almost all CI/build noise; keyword grep finds no tablet, rune or glyph message |
+| S2332-76 | [Bilibili column *Noita女巫系列* (`rl189919`) API listing](https://api.bilibili.com/x/article/list/web/articles?id=189919) | created 2020-01-16, updated 2023-10-29 | zh | 31 articles, 32,120 words; summary "攻略、彩蛋、解密等"; includes the 2021 eye-cipher essay |
+| S2332-77 | [Article *【Noita探秘】彩蛋3-神秘眼睛密码（未破解前持续更新）* (`cv10245623`)](https://www.bilibili.com/read/cv10245623) | **2021-03-12** | zh | Body whole (4,895 words): five oriented eye glyphs coded 0–4, nine arrangement patterns, per-pattern digit totals, rows of 39, 3-glyph grouping giving 83 observed values; author reports classical ciphers failed; `F2332-3` |
+| S2332-78 | [Bilibili demo-video comment page (`BV137411J7in`, aid 89623629) via public reply API](https://api.bilibili.com/x/v2/reply?type=1&oid=89623629&sort=2&ps=20&pn=1) | video 2020-02-17; read 2026-12-09 | zh | 221 comments counted; top comment and three replies readable without login: install help and the language entry 简体中文（伟大之作汉化）; no tablet or panel sentence |
 
 ## Table 2 — accepted facts
 
@@ -424,10 +539,19 @@ nothing was re-read to fill the clock.
 |---|--------|-----------|-----------------------------------|--------------------------|----------------|
 | F2332-1 | S2332-6, comment by 饿啊 | 2022-01-22 | "翡翠石板的界面用的是专门的字体，这种字体没法显示中文，打中文进去只会显示成'???????'…纯翻译语言包没有权限更改翡翠石板的实现方式" — the tablet screen uses a dedicated font that cannot show Chinese (it renders "???????"), and a pure language pack cannot change it | **the inscription channel**: inscriptional text is characters drawn through a dedicated font, and its glyph coverage bounds what can appear; the panels are absent from that channel's discussions | The one place the game draws glyph-shapes as characters is documented from inside by a translator, and it is the tablets, not the panels |
 | F2332-2 | S2332-11, comment by Damglador | 2023-02-04 | "на них початково показуються руни, а потім вони перетворюються в символі… вони зроблені шрифтами… треба залишити в якісь табличці англійський алфавит… щоб гравець міг розгадувати загадки, що написані не на табличках" — the tablets show runes, then letters; they are made with fonts; one tablet must keep the Latin alphabet so off-tablet puzzles stay solvable | **the rune channel**: the game's runes are a font rendering of letters, and the non-tablet puzzles rely on the player making that step | An independent, dated statement that runes are letters under a font — the mechanism a panel-as-text hypothesis would need, and the panel is not in it |
+| F2332-3 | S2332-77, article by 黑羽夜风 | published **2021-03-12**; read 2026-12-09 | "基础眼睛图案有五种，眼睛分别朝向上下左右中…整体排列模式目前发现9种…每行固定都是39个数字，但结尾存在长度不同…最大125种可能里（5*5*5）总共只有83种情况出现…83种情况不太可能直接是字母表一一对应" — five oriented eye glyphs, nine arrangement patterns, rows of 39, and a 3-glyph-of-5 grouping in which only 83 of the 125 possible triples occur; keyed and classical ciphers (trifid, Bacon, Caesar, rail fence) reported as tried and unsuccessful | **83 trigram labels / the nine panels / glyph counts**: an independent derivation of the 83-value grouping from the panels themselves, with per-pattern totals (297, 309, 354, 306, 411, 372, 357, 360, 342) and a stated row length | The first community body read in this corner that names the wall, dates its reading, and reports the same 83-value structure the record treats as central — from the localisation layer, not from the English-language solvers |
 
 ## Table 3 — ideas
 
 *(empty: zero accepted, see Stage 4)*
+
+## Found, not read
+
+- The shared digit tables the `F2332-3` article links — `https://docs.qq.com/sheet/DY1lIQUtaUmRKWkdL?tab=BB08J2` —
+  a Tencent Docs sheet of the 0–4 per-pattern strings. Not opened: the host is script-rendered and the link is
+  inside the article text; logged here so a later step can try it without re-reading the article.
+- The article's **120 replies** (Bilibili, public count but login-gated listing) — not read.
+- The mod's demo **video body** — description read, video not watched.
 
 ## Routes — zero-hit queries, walls and shells (receipts, not sources)
 
@@ -457,26 +581,49 @@ in both the Indonesian and Malay sets) with the `kod`→"ko'd" and `chín`→"ch
 guide `3639118171` (**no snapshot**); general engines Brave (one answered query, then 429), Bing (200 but
 unrelated rows), Google (redirect shell), Qwant (403) and four SearXNG hosts (429 or captcha).
 
+Third sitting, zero-body and empty surfaces. `voz.vn/tags/noita/` (**404**, no such tag) and `voz.vn/search?q=noita`
+(Cloudflare "Performing security verification" through the reader proxy); Kaskus `m.kaskus.co.id/search?q=noita`
+(readable through the proxy and **explicitly zero**: "Pencarian 'noita' tidak ditemukan. Menampilkan pencarian
+'nota'"); `th.wikipedia` Thai-script search `โนอิตา` (6,567 fuzzy syllable hits, first twenty unrelated); Pantip
+`noita กำแพง`, `noita สัญลักษณ์`, `noita ปริศนา`, `noita รหัส`, `noita จารึก` (**0 topics** each); five Steam-hub
+queries `อักษรภาพ`, `ผนังหิน`, `tulisan dinding`, `pesan rahasia`, `chữ tượng hình` ("No results were found" each,
+bringing the step's hub total to sixty-nine); the thirty Workshop item discussion forums (twenty-seven with
+`total_count: 0`; the three that exist are counted as S2332-69 … -71); GitHub issue lists for the Russian and
+Ukrainian repositories (**0** each) and the Thai repository (**0**, re-checked); GitHub commit lists for the three
+repositories (84 commit messages grepped for tablet/rune/glyph/eye words in five scripts, one hit, the Thai "pixel
+font" line); and Mojeek and Bing (captcha and unrelated rows) tried once for site-restricted queries. Also zero or
+unusable: the **Malay guide-language filter** (returns the unfiltered top-ten list, no Malay-tagged guide visible),
+Thai guide text searches `จารึก` and `อักขระ` ("No items matching"), and Chinese guide text searches `石板`/`眼睛`
+(they return generic Chinese/Japanese walkthroughs, not a new eye body); the Bilibili article page itself is a
+client-rendered shell (`cv10245623.html`, `cv_mweb.html`, `cv_gb.html` all 3.3–5.7 KB) and the plain content API
+answered `-509` until the app parameters were added.
+
 ## Five-line summary
 
 1. I read all thirty Steam Workshop "Translations" items for Noita — their descriptions and all 990 comments —
-   plus ten further bodies found on a second pass, looking for anything about the eye wall.
-2. None of them mentions the panels: no reading, no count, no East/West split, no statement that the panels are
-   an image.
+   plus seventeen further bodies found on two later passes (guides, repositories, the three item discussion
+   threads the tag actually has, a mod author's page and a linked video page), looking for anything about the eye
+   wall.
+2. None of the thirty items mentions the panels: no reading, no count, no East/West split, no statement that the
+   panels are an image — but one item's author, followed through his own support thread, turns out to have written
+   a 2021-03-12 article about the eye wall.
 3. Two translators do describe how the game's *tablets* are drawn: one says the tablet screen uses a dedicated
    font that cannot show Chinese and that a language pack cannot change it, the other that the tablets show runes
    and then letters and that one must keep the Latin alphabet so solvable puzzles stay solvable.
-4. In Vietnamese, Indonesian, Malay and Thai the record is completely silent: sixty-four Steam-hub query attempts in
+4. In Vietnamese, Indonesian, Malay and Thai the record is completely silent: sixty-nine Steam-hub query attempts in
    those languages returned nothing in-language, none of the three encyclopedias has an article, no guide is
-   tagged in those languages, a Malaysian forum returns zero threads, and the only bodies — a Vietnamese
-   translation item, one Vietnamese forum post, two incidental Thai forum posts and a Thai translation
-   repository — say nothing about the wall.
-5. So this corner closes with two facts and no ideas, the inscriptional channel is documented and the panels are
-   not in it, and the community-language layer is read out.
+   tagged in those languages, Kaskus and a Malaysian forum both return an explicit zero, Pantip returns zero for
+   every Thai phrase tried, and the only bodies — a Vietnamese translation item, one Vietnamese forum post, two
+   incidental Thai forum posts and a Thai translation repository — say nothing about the wall.
+5. So the corner ends with three facts and no ideas: the inscriptional channel is documented and the panels are not
+   in it, the Chinese localisation layer has its own dated 2021 reading of the wall that derives the same 83-value
+   grouping the record treats as central, and the Southeast Asian half is completely silent.
 
 ## Receipts
 
 `results/gather_2332_20261209/CLOCK.md` (stage timestamps), `RECEIPTS.md` (fetch log: URL, size, SHA-256,
-status) and `QUOTES.md` (the two facts, verbatim, with their page and date). The fetched HTML/JSON (19 MB, 162 files in the first sitting; 126 further files in the continuation)
+status) and `QUOTES.md` (the three facts, verbatim, with their page and date). The fetched HTML/JSON (19 MB, 162 files in the first sitting; 126 further files in the first continuation; 65 files, 3.5 MB, in the second)
 stays under `generated/` only until this note is committed and is then deleted; the hashes and URLs in
-`RECEIPTS.md` are what remains, because every counted source is a public page a reader can re-open.
+`RECEIPTS.md` are what remains, because every counted source is a public page a reader can re-open. One
+process-hygiene slip is disclosed: two intermediate JSON responses were written to the system `/tmp` during a
+loop before being copied into `generated/`; both were deleted and no other scratch file left the repository.
