@@ -1,0 +1,3750 @@
+{
+  "start": "2026-12-09T19:24:21Z",
+  "end": "2026-12-09T19:24:50Z",
+  "wall_seconds": 28.80748925,
+  "cpu_seconds": 28.730857,
+  "cpu_cap": 300,
+  "protocol_sha256": "e993e0446f75c4ff1e3b9d69e737709f633b58a189eef05156751cc273c9d76e",
+  "code": {
+    "path": "scripts/work/W436/packing.py",
+    "bytes": 10462,
+    "sha256": "608ad4a8abc1a3b8bc093aa3647b428cb934560c88c3c0331b9d7d34b9dde879"
+  },
+  "literal_receipt": {
+    "path": "results/work/W436/literal.json",
+    "bytes": 104658,
+    "sha256": "2b5573d0d99cc6941073d6f47e19d9465b5426ad4a7564713d184253acedfe58"
+  },
+  "regenerate": "python3 -B scripts/work/W436/packing.py",
+  "qualification": {
+    "disjoint_conflicts": 2,
+    "reduced_cases": 96,
+    "reduced_masks": 7128,
+    "tight_reduced": 96,
+    "improved_over_unit_reduced": 3,
+    "known_weight_23": 16
+  },
+  "eye": {
+    "unit_caps": [
+      32,
+      32,
+      28,
+      35,
+      26,
+      38,
+      27,
+      31,
+      35
+    ],
+    "group_caps": [
+      32,
+      32,
+      26,
+      35,
+      26,
+      38,
+      27,
+      30,
+      33
+    ],
+    "panels_below_weight_23": [],
+    "trace": {
+      "east1": [
+        {
+          "sign": -1,
+          "reset": "pair",
+          "held_counts": false,
+          "unit_cap": 31,
+          "group_cap": 29,
+          "pair_conflicts": 2,
+          "capped_triples": 0,
+          "certified_groups": [
+            [
+              1,
+              [
+                5,
+                23
+              ],
+              [
+                [
+                  [
+                    5,
+                    23
+                  ],
+                  92
+                ]
+              ]
+            ],
+            [
+              1,
+              [
+                17,
+                18
+              ],
+              [
+                [
+                  [
+                    17,
+                    18
+                  ],
+                  70
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "sign": -1,
+          "reset": "pair",
+          "held_counts": true,
+          "unit_cap": 32,
+          "group_cap": 31,
+          "pair_conflicts": 1,
+          "capped_triples": 0,
+          "certified_groups": [
+            [
+              1,
+              [
+                5,
+                23
+              ],
+              [
+                [
+                  [
+                    5,
+                    23
+                  ],
+                  92
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "sign": -1,
+          "reset": "panel",
+          "held_counts": false,
+          "unit_cap": 32,
+          "group_cap": 30,
+          "pair_conflicts": 2,
+          "capped_triples": 0,
+          "certified_groups": [
+            [
+              1,
+              [
+                1,
+                33
+              ],
+              [
+                [
+                  [
+                    1,
+                    33
+                  ],
+                  92
+                ]
+              ]
+            ],
+            [
+              1,
+              [
+                34,
+                35
+              ],
+              [
+                [
+                  [
+                    34,
+                    35
+                  ],
+                  81
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "sign": -1,
+          "reset": "panel",
+          "held_counts": true,
+          "unit_cap": 30,
+          "group_cap": 27,
+          "pair_conflicts": 3,
+          "capped_triples": 0,
+          "certified_groups": [
+            [
+              1,
+              [
+                7,
+                39
+              ],
+              [
+                [
+                  [
+                    7,
+                    39
+                  ],
+                  92
+                ]
+              ]
+            ],
+            [
+              1,
+              [
+                12,
+                13
+              ],
+              [
+                [
+                  [
+                    12,
+                    13
+                  ],
+                  55
+                ]
+              ]
+            ],
+            [
+              1,
+              [
+                40,
+                41
+              ],
+              [
+                [
+                  [
+                    40,
+                    41
+                  ],
+                  81
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "sign": 1,
+          "reset": "pair",
+          "held_counts": false,
+          "unit_cap": 30,
+          "group_cap": 30,
+          "pair_conflicts": 0,
+          "capped_triples": 0,
+          "certified_groups": []
+        },
+        {
+          "sign": 1,
+          "reset": "pair",
+          "held_counts": true,
+          "unit_cap": 32,
+          "group_cap": 32,
+          "pair_conflicts": 0,
+          "capped_triples": 0,
+          "certified_groups": []
+        },
+        {
+          "sign": 1,
+          "reset": "panel",
+          "held_counts": false,
+          "unit_cap": 29,
+          "group_cap": 29,
+          "pair_conflicts": 0,
+          "capped_triples": 0,
+          "certified_groups": []
+        },
+        {
+          "sign": 1,
+          "reset": "panel",
+          "held_counts": true,
+          "unit_cap": 27,
+          "group_cap": 27,
+          "pair_conflicts": 0,
+          "capped_triples": 0,
+          "certified_groups": []
+        }
+      ],
+      "west1": [
+        {
+          "sign": -1,
+          "reset": "pair",
+          "held_counts": false,
+          "unit_cap": 28,
+          "group_cap": 27,
+          "pair_conflicts": 1,
+          "capped_triples": 0,
+          "certified_groups": [
+            [
+              1,
+              [
+                2,
+                40
+              ],
+              [
+                [
+                  [
+                    2,
+                    40
+                  ],
+                  52
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "sign": -1,
+          "reset": "pair",
+          "held_counts": true,
+          "unit_cap": 29,
+          "group_cap": 28,
+          "pair_conflicts": 1,
+          "capped_triples": 0,
+          "certified_groups": [
+            [
+              1,
+              [
+                2,
+                40
+              ],
+              [
+                [
+                  [
+                    2,
+                    40
+                  ],
+                  52
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "sign": -1,
+          "reset": "panel",
+          "held_counts": false,
+          "unit_cap": 28,
+          "group_cap": 26,
+          "pair_conflicts": 2,
+          "capped_triples": 0,
+          "certified_groups": [
+            [
+              1,
+              [
+                2,
+                40
+              ],
+              [
+                [
+                  [
+                    2,
+                    40
+                  ],
+                  52
+                ]
+              ]
+            ],
+            [
+              1,
+              [
+                34,
+                35
+              ],
+              [
+                [
+                  [
+                    34,
+                    35
+                  ],
+                  81
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "sign": -1,
+          "reset": "panel",
+          "held_counts": true,
+          "unit_cap": 28,
+          "group_cap": 26,
+          "pair_conflicts": 3,
+          "capped_triples": 0,
+          "certified_groups": [
+            [
+              1,
+              [
+                8,
+                46
+              ],
+              [
+                [
+                  [
+                    8,
+                    46
+                  ],
+                  52
+                ]
+              ]
+            ],
+            [
+              1,
+              [
+                28,
+                40
+              ],
+              [
+                [
+                  [
+                    28,
+                    40
+                  ],
+                  81
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "sign": 1,
+          "reset": "pair",
+          "held_counts": false,
+          "unit_cap": 32,
+          "group_cap": 32,
+          "pair_conflicts": 0,
+          "capped_triples": 0,
+          "certified_groups": []
+        },
+        {
+          "sign": 1,
+          "reset": "pair",
+          "held_counts": true,
+          "unit_cap": 31,
+          "group_cap": 31,
+          "pair_conflicts": 0,
+          "capped_triples": 0,
+          "certified_groups": []
+        },
+        {
+          "sign": 1,
+          "reset": "panel",
+          "held_counts": false,
+          "unit_cap": 26,
+          "group_cap": 26,
+          "pair_conflicts": 0,
+          "capped_triples": 0,
+          "certified_groups": []
+        },
+        {
+          "sign": 1,
+          "reset": "panel",
+          "held_counts": true,
+          "unit_cap": 25,
+          "group_cap": 25,
+          "pair_conflicts": 0,
+          "capped_triples": 0,
+          "certified_groups": []
+        }
+      ],
+      "east2": [
+        {
+          "sign": -1,
+          "reset": "pair",
+          "held_counts": false,
+          "unit_cap": 28,
+          "group_cap": 26,
+          "pair_conflicts": 1,
+          "capped_triples": 1,
+          "certified_groups": [
+            [
+              1,
+              [
+                20,
+                32
+              ],
+              [
+                [
+                  [
+                    20,
+                    32
+                  ],
+                  72
+                ]
+              ]
+            ],
+            [
+              2,
+              [
+                2,
+                40,
+                41
+              ],
+              [
+                [
+                  [
+                    2,
+                    40,
+                    41
+                  ],
+                  26
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "sign": -1,
+          "reset": "pair",
+          "held_counts": true,
+          "unit_cap": 27,
+          "group_cap": 24,
+          "pair_conflicts": 2,
+          "capped_triples": 1,
+          "certified_groups": [
+            [
+              1,
+              [
+                20,
+                32
+              ],
+              [
+                [
+                  [
+                    20,
+                    32
+                  ],
+                  72
+                ]
+              ]
+            ],
+            [
+              1,
+              [
+                22,
+                34
+              ],
+              [
+                [
+                  [
+                    22,
+                    34
+                  ],
+                  99
+                ]
+              ]
+            ],
+            [
+              2,
+              [
+                2,
+                40,
+                41
+              ],
+              [
+                [
+                  [
+                    2,
+                    40,
+                    41
+                  ],
+                  26
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "sign": -1,
+          "reset": "panel",
+          "held_counts": false,
+          "unit_cap": 25,
+          "group_cap": 23,
+          "pair_conflicts": 2,
+          "capped_triples": 0,
+          "certified_groups": [
+            [
+              1,
+              [
+                20,
+                32
+              ],
+              [
+                [
+                  [
+                    20,
+                    32
+                  ],
+                  72
+                ]
+              ]
+            ],
+            [
+              1,
+              [
+                23,
+                34
+              ],
+              [
+                [
+                  [
+                    23,
+                    34
+                  ],
+                  33
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "sign": -1,
+          "reset": "panel",
+          "held_counts": true,
+          "unit_cap": 26,
+          "group_cap": 24,
+          "pair_conflicts": 2,
+          "capped_triples": 0,
+          "certified_groups": [
+            [
+              1,
+              [
+                26,
+                38
+              ],
+              [
+                [
+                  [
+                    26,
+                    38
+                  ],
+                  72
+                ]
+              ]
+            ],
+            [
+              1,
+              [
+                29,
+                40
+              ],
+              [
+                [
+                  [
+                    29,
+                    40
+                  ],
+                  33
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "sign": 1,
+          "reset": "pair",
+          "held_counts": false,
+          "unit_cap": 26,
+          "group_cap": 26,
+          "pair_conflicts": 0,
+          "capped_triples": 0,
+          "certified_groups": []
+        },
+        {
+          "sign": 1,
+          "reset": "pair",
+          "held_counts": true,
+          "unit_cap": 26,
+          "group_cap": 26,
+          "pair_conflicts": 0,
+          "capped_triples": 0,
+          "certified_groups": []
+        },
+        {
+          "sign": 1,
+          "reset": "panel",
+          "held_counts": false,
+          "unit_cap": 21,
+          "group_cap": 21,
+          "pair_conflicts": 0,
+          "capped_triples": 0,
+          "certified_groups": []
+        },
+        {
+          "sign": 1,
+          "reset": "panel",
+          "held_counts": true,
+          "unit_cap": 21,
+          "group_cap": 21,
+          "pair_conflicts": 0,
+          "capped_triples": 0,
+          "certified_groups": []
+        }
+      ],
+      "west2": [
+        {
+          "sign": -1,
+          "reset": "pair",
+          "held_counts": false,
+          "unit_cap": 31,
+          "group_cap": 28,
+          "pair_conflicts": 3,
+          "capped_triples": 0,
+          "certified_groups": [
+            [
+              1,
+              [
+                24,
+                25
+              ],
+              [
+                [
+                  [
+                    24,
+                    25
+                  ],
+                  17
+                ]
+              ]
+            ],
+            [
+              1,
+              [
+                30,
+                31
+              ],
+              [
+                [
+                  [
+                    30,
+                    31
+                  ],
+                  97
+                ]
+              ]
+            ],
+            [
+              1,
+              [
+                46,
+                47
+              ],
+              [
+                [
+                  [
+                    46,
+                    47
+                  ],
+                  30
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "sign": -1,
+          "reset": "pair",
+          "held_counts": true,
+          "unit_cap": 31,
+          "group_cap": 28,
+          "pair_conflicts": 3,
+          "capped_triples": 0,
+          "certified_groups": [
+            [
+              1,
+              [
+                24,
+                25
+              ],
+              [
+                [
+                  [
+                    24,
+                    25
+                  ],
+                  41
+                ]
+              ]
+            ],
+            [
+              1,
+              [
+                30,
+                31
+              ],
+              [
+                [
+                  [
+                    30,
+                    31
+                  ],
+                  97
+                ]
+              ]
+            ],
+            [
+              1,
+              [
+                46,
+                47
+              ],
+              [
+                [
+                  [
+                    46,
+                    47
+                  ],
+                  30
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "sign": -1,
+          "reset": "panel",
+          "held_counts": false,
+          "unit_cap": 28,
+          "group_cap": 26,
+          "pair_conflicts": 1,
+          "capped_triples": 1,
+          "certified_groups": [
+            [
+              1,
+              [
+                18,
+                19
+              ],
+              [
+                [
+                  [
+                    18,
+                    19
+                  ],
+                  30
+                ]
+              ]
+            ],
+            [
+              2,
+              [
+                4,
+                15,
+                16
+              ],
+              [
+                [
+                  [
+                    4,
+                    15,
+                    16
+                  ],
+                  61
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "sign": -1,
+          "reset": "panel",
+          "held_counts": true,
+          "unit_cap": 28,
+          "group_cap": 26,
+          "pair_conflicts": 1,
+          "capped_triples": 1,
+          "certified_groups": [
+            [
+              1,
+              [
+                24,
+                25
+              ],
+              [
+                [
+                  [
+                    24,
+                    25
+                  ],
+                  30
+                ]
+              ]
+            ],
+            [
+              2,
+              [
+                10,
+                21,
+                22
+              ],
+              [
+                [
+                  [
+                    10,
+                    21,
+                    22
+                  ],
+                  61
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "sign": 1,
+          "reset": "pair",
+          "held_counts": false,
+          "unit_cap": 35,
+          "group_cap": 35,
+          "pair_conflicts": 0,
+          "capped_triples": 0,
+          "certified_groups": []
+        },
+        {
+          "sign": 1,
+          "reset": "pair",
+          "held_counts": true,
+          "unit_cap": 31,
+          "group_cap": 31,
+          "pair_conflicts": 0,
+          "capped_triples": 0,
+          "certified_groups": []
+        },
+        {
+          "sign": 1,
+          "reset": "panel",
+          "held_counts": false,
+          "unit_cap": 28,
+          "group_cap": 28,
+          "pair_conflicts": 0,
+          "capped_triples": 0,
+          "certified_groups": []
+        },
+        {
+          "sign": 1,
+          "reset": "panel",
+          "held_counts": true,
+          "unit_cap": 30,
+          "group_cap": 30,
+          "pair_conflicts": 0,
+          "capped_triples": 0,
+          "certified_groups": []
+        }
+      ],
+      "east3": [
+        {
+          "sign": -1,
+          "reset": "pair",
+          "held_counts": false,
+          "unit_cap": 26,
+          "group_cap": 26,
+          "pair_conflicts": 0,
+          "capped_triples": 0,
+          "certified_groups": []
+        },
+        {
+          "sign": -1,
+          "reset": "pair",
+          "held_counts": true,
+          "unit_cap": 25,
+          "group_cap": 25,
+          "pair_conflicts": 0,
+          "capped_triples": 0,
+          "certified_groups": []
+        },
+        {
+          "sign": -1,
+          "reset": "panel",
+          "held_counts": false,
+          "unit_cap": 19,
+          "group_cap": 19,
+          "pair_conflicts": 0,
+          "capped_triples": 0,
+          "certified_groups": []
+        },
+        {
+          "sign": -1,
+          "reset": "panel",
+          "held_counts": true,
+          "unit_cap": 17,
+          "group_cap": 17,
+          "pair_conflicts": 0,
+          "capped_triples": 0,
+          "certified_groups": []
+        },
+        {
+          "sign": 1,
+          "reset": "pair",
+          "held_counts": false,
+          "unit_cap": 25,
+          "group_cap": 25,
+          "pair_conflicts": 0,
+          "capped_triples": 0,
+          "certified_groups": []
+        },
+        {
+          "sign": 1,
+          "reset": "pair",
+          "held_counts": true,
+          "unit_cap": 25,
+          "group_cap": 25,
+          "pair_conflicts": 0,
+          "capped_triples": 0,
+          "certified_groups": []
+        },
+        {
+          "sign": 1,
+          "reset": "panel",
+          "held_counts": false,
+          "unit_cap": 21,
+          "group_cap": 21,
+          "pair_conflicts": 0,
+          "capped_triples": 0,
+          "certified_groups": []
+        },
+        {
+          "sign": 1,
+          "reset": "panel",
+          "held_counts": true,
+          "unit_cap": 20,
+          "group_cap": 20,
+          "pair_conflicts": 0,
+          "capped_triples": 0,
+          "certified_groups": []
+        }
+      ],
+      "west3": [
+        {
+          "sign": -1,
+          "reset": "pair",
+          "held_counts": false,
+          "unit_cap": 38,
+          "group_cap": 38,
+          "pair_conflicts": 0,
+          "capped_triples": 0,
+          "certified_groups": []
+        },
+        {
+          "sign": -1,
+          "reset": "pair",
+          "held_counts": true,
+          "unit_cap": 37,
+          "group_cap": 37,
+          "pair_conflicts": 0,
+          "capped_triples": 0,
+          "certified_groups": []
+        },
+        {
+          "sign": -1,
+          "reset": "panel",
+          "held_counts": false,
+          "unit_cap": 35,
+          "group_cap": 34,
+          "pair_conflicts": 1,
+          "capped_triples": 0,
+          "certified_groups": [
+            [
+              1,
+              [
+                21,
+                22
+              ],
+              [
+                [
+                  [
+                    21,
+                    22
+                  ],
+                  80
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "sign": -1,
+          "reset": "panel",
+          "held_counts": true,
+          "unit_cap": 36,
+          "group_cap": 35,
+          "pair_conflicts": 1,
+          "capped_triples": 0,
+          "certified_groups": [
+            [
+              1,
+              [
+                27,
+                28
+              ],
+              [
+                [
+                  [
+                    27,
+                    28
+                  ],
+                  80
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "sign": 1,
+          "reset": "pair",
+          "held_counts": false,
+          "unit_cap": 29,
+          "group_cap": 29,
+          "pair_conflicts": 0,
+          "capped_triples": 0,
+          "certified_groups": []
+        },
+        {
+          "sign": 1,
+          "reset": "pair",
+          "held_counts": true,
+          "unit_cap": 29,
+          "group_cap": 29,
+          "pair_conflicts": 0,
+          "capped_triples": 0,
+          "certified_groups": []
+        },
+        {
+          "sign": 1,
+          "reset": "panel",
+          "held_counts": false,
+          "unit_cap": 23,
+          "group_cap": 23,
+          "pair_conflicts": 0,
+          "capped_triples": 0,
+          "certified_groups": []
+        },
+        {
+          "sign": 1,
+          "reset": "panel",
+          "held_counts": true,
+          "unit_cap": 23,
+          "group_cap": 23,
+          "pair_conflicts": 0,
+          "capped_triples": 0,
+          "certified_groups": []
+        }
+      ],
+      "east4": [
+        {
+          "sign": -1,
+          "reset": "pair",
+          "held_counts": false,
+          "unit_cap": 25,
+          "group_cap": 23,
+          "pair_conflicts": 3,
+          "capped_triples": 0,
+          "certified_groups": [
+            [
+              1,
+              [
+                2,
+                14
+              ],
+              [
+                [
+                  [
+                    2,
+                    14
+                  ],
+                  86
+                ]
+              ]
+            ],
+            [
+              1,
+              [
+                17,
+                39
+              ],
+              [
+                [
+                  [
+                    17,
+                    39
+                  ],
+                  114
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "sign": -1,
+          "reset": "pair",
+          "held_counts": true,
+          "unit_cap": 25,
+          "group_cap": 22,
+          "pair_conflicts": 3,
+          "capped_triples": 0,
+          "certified_groups": [
+            [
+              1,
+              [
+                2,
+                14
+              ],
+              [
+                [
+                  [
+                    2,
+                    14
+                  ],
+                  86
+                ]
+              ]
+            ],
+            [
+              1,
+              [
+                17,
+                39
+              ],
+              [
+                [
+                  [
+                    17,
+                    39
+                  ],
+                  114
+                ]
+              ]
+            ],
+            [
+              1,
+              [
+                20,
+                32
+              ],
+              [
+                [
+                  [
+                    20,
+                    32
+                  ],
+                  20
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "sign": -1,
+          "reset": "panel",
+          "held_counts": false,
+          "unit_cap": 25,
+          "group_cap": 23,
+          "pair_conflicts": 2,
+          "capped_triples": 0,
+          "certified_groups": [
+            [
+              1,
+              [
+                23,
+                45
+              ],
+              [
+                [
+                  [
+                    23,
+                    45
+                  ],
+                  114
+                ]
+              ]
+            ],
+            [
+              1,
+              [
+                30,
+                42
+              ],
+              [
+                [
+                  [
+                    30,
+                    42
+                  ],
+                  86
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "sign": -1,
+          "reset": "panel",
+          "held_counts": true,
+          "unit_cap": 24,
+          "group_cap": 22,
+          "pair_conflicts": 2,
+          "capped_triples": 0,
+          "certified_groups": [
+            [
+              1,
+              [
+                1,
+                29
+              ],
+              [
+                [
+                  [
+                    1,
+                    29
+                  ],
+                  114
+                ]
+              ]
+            ],
+            [
+              1,
+              [
+                36,
+                48
+              ],
+              [
+                [
+                  [
+                    36,
+                    48
+                  ],
+                  86
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "sign": 1,
+          "reset": "pair",
+          "held_counts": false,
+          "unit_cap": 25,
+          "group_cap": 25,
+          "pair_conflicts": 0,
+          "capped_triples": 0,
+          "certified_groups": []
+        },
+        {
+          "sign": 1,
+          "reset": "pair",
+          "held_counts": true,
+          "unit_cap": 26,
+          "group_cap": 26,
+          "pair_conflicts": 0,
+          "capped_triples": 0,
+          "certified_groups": []
+        },
+        {
+          "sign": 1,
+          "reset": "panel",
+          "held_counts": false,
+          "unit_cap": 24,
+          "group_cap": 24,
+          "pair_conflicts": 0,
+          "capped_triples": 0,
+          "certified_groups": []
+        },
+        {
+          "sign": 1,
+          "reset": "panel",
+          "held_counts": true,
+          "unit_cap": 27,
+          "group_cap": 27,
+          "pair_conflicts": 0,
+          "capped_triples": 0,
+          "certified_groups": []
+        }
+      ],
+      "west4": [
+        {
+          "sign": -1,
+          "reset": "pair",
+          "held_counts": false,
+          "unit_cap": 30,
+          "group_cap": 28,
+          "pair_conflicts": 2,
+          "capped_triples": 0,
+          "certified_groups": [
+            [
+              1,
+              [
+                1,
+                13
+              ],
+              [
+                [
+                  [
+                    1,
+                    13
+                  ],
+                  85
+                ]
+              ]
+            ],
+            [
+              1,
+              [
+                40,
+                41
+              ],
+              [
+                [
+                  [
+                    40,
+                    41
+                  ],
+                  114
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "sign": -1,
+          "reset": "pair",
+          "held_counts": true,
+          "unit_cap": 31,
+          "group_cap": 30,
+          "pair_conflicts": 1,
+          "capped_triples": 0,
+          "certified_groups": [
+            [
+              1,
+              [
+                1,
+                13
+              ],
+              [
+                [
+                  [
+                    1,
+                    13
+                  ],
+                  85
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "sign": -1,
+          "reset": "panel",
+          "held_counts": false,
+          "unit_cap": 24,
+          "group_cap": 22,
+          "pair_conflicts": 3,
+          "capped_triples": 0,
+          "certified_groups": [
+            [
+              1,
+              [
+                28,
+                29
+              ],
+              [
+                [
+                  [
+                    28,
+                    29
+                  ],
+                  29
+                ]
+              ]
+            ],
+            [
+              1,
+              [
+                37,
+                38
+              ],
+              [
+                [
+                  [
+                    37,
+                    38
+                  ],
+                  83
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "sign": -1,
+          "reset": "panel",
+          "held_counts": true,
+          "unit_cap": 26,
+          "group_cap": 23,
+          "pair_conflicts": 6,
+          "capped_triples": 0,
+          "certified_groups": [
+            [
+              1,
+              [
+                8,
+                9
+              ],
+              [
+                [
+                  [
+                    8,
+                    9
+                  ],
+                  60
+                ]
+              ]
+            ],
+            [
+              1,
+              [
+                34,
+                35
+              ],
+              [
+                [
+                  [
+                    34,
+                    35
+                  ],
+                  29
+                ]
+              ]
+            ],
+            [
+              1,
+              [
+                43,
+                44
+              ],
+              [
+                [
+                  [
+                    43,
+                    44
+                  ],
+                  83
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "sign": 1,
+          "reset": "pair",
+          "held_counts": false,
+          "unit_cap": 27,
+          "group_cap": 27,
+          "pair_conflicts": 0,
+          "capped_triples": 0,
+          "certified_groups": []
+        },
+        {
+          "sign": 1,
+          "reset": "pair",
+          "held_counts": true,
+          "unit_cap": 26,
+          "group_cap": 26,
+          "pair_conflicts": 0,
+          "capped_triples": 0,
+          "certified_groups": []
+        },
+        {
+          "sign": 1,
+          "reset": "panel",
+          "held_counts": false,
+          "unit_cap": 21,
+          "group_cap": 21,
+          "pair_conflicts": 0,
+          "capped_triples": 0,
+          "certified_groups": []
+        },
+        {
+          "sign": 1,
+          "reset": "panel",
+          "held_counts": true,
+          "unit_cap": 20,
+          "group_cap": 20,
+          "pair_conflicts": 0,
+          "capped_triples": 0,
+          "certified_groups": []
+        }
+      ],
+      "east5": [
+        {
+          "sign": -1,
+          "reset": "pair",
+          "held_counts": false,
+          "unit_cap": 35,
+          "group_cap": 33,
+          "pair_conflicts": 3,
+          "capped_triples": 0,
+          "certified_groups": [
+            [
+              1,
+              [
+                0,
+                49
+              ],
+              [
+                [
+                  [
+                    0,
+                    49
+                  ],
+                  10
+                ]
+              ]
+            ],
+            [
+              1,
+              [
+                19,
+                30
+              ],
+              [
+                [
+                  [
+                    19,
+                    30
+                  ],
+                  45
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "sign": -1,
+          "reset": "pair",
+          "held_counts": true,
+          "unit_cap": 35,
+          "group_cap": 33,
+          "pair_conflicts": 3,
+          "capped_triples": 0,
+          "certified_groups": [
+            [
+              1,
+              [
+                19,
+                30
+              ],
+              [
+                [
+                  [
+                    19,
+                    30
+                  ],
+                  45
+                ]
+              ]
+            ],
+            [
+              1,
+              [
+                21,
+                22
+              ],
+              [
+                [
+                  [
+                    21,
+                    22
+                  ],
+                  13
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "sign": -1,
+          "reset": "panel",
+          "held_counts": false,
+          "unit_cap": 27,
+          "group_cap": 25,
+          "pair_conflicts": 1,
+          "capped_triples": 1,
+          "certified_groups": [
+            [
+              1,
+              [
+                40,
+                41
+              ],
+              [
+                [
+                  [
+                    40,
+                    41
+                  ],
+                  4
+                ]
+              ]
+            ],
+            [
+              2,
+              [
+                33,
+                34,
+                45
+              ],
+              [
+                [
+                  [
+                    33,
+                    34,
+                    45
+                  ],
+                  40
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "sign": -1,
+          "reset": "panel",
+          "held_counts": true,
+          "unit_cap": 29,
+          "group_cap": 27,
+          "pair_conflicts": 2,
+          "capped_triples": 1,
+          "certified_groups": [
+            [
+              1,
+              [
+                8,
+                9
+              ],
+              [
+                [
+                  [
+                    8,
+                    9
+                  ],
+                  45
+                ]
+              ]
+            ],
+            [
+              2,
+              [
+                1,
+                39,
+                40
+              ],
+              [
+                [
+                  [
+                    1,
+                    39,
+                    40
+                  ],
+                  40
+                ]
+              ]
+            ]
+          ]
+        },
+        {
+          "sign": 1,
+          "reset": "pair",
+          "held_counts": false,
+          "unit_cap": 33,
+          "group_cap": 33,
+          "pair_conflicts": 0,
+          "capped_triples": 0,
+          "certified_groups": []
+        },
+        {
+          "sign": 1,
+          "reset": "pair",
+          "held_counts": true,
+          "unit_cap": 33,
+          "group_cap": 33,
+          "pair_conflicts": 0,
+          "capped_triples": 0,
+          "certified_groups": []
+        },
+        {
+          "sign": 1,
+          "reset": "panel",
+          "held_counts": false,
+          "unit_cap": 26,
+          "group_cap": 26,
+          "pair_conflicts": 0,
+          "capped_triples": 0,
+          "certified_groups": []
+        },
+        {
+          "sign": 1,
+          "reset": "panel",
+          "held_counts": true,
+          "unit_cap": 26,
+          "group_cap": 26,
+          "pair_conflicts": 0,
+          "capped_triples": 0,
+          "certified_groups": []
+        }
+      ]
+    }
+  },
+  "nulls": {
+    "histogram": [
+      {
+        "unit_caps": [
+          34,
+          30,
+          32,
+          35,
+          26,
+          36,
+          27,
+          30,
+          36
+        ],
+        "group_caps": [
+          34,
+          30,
+          30,
+          35,
+          26,
+          35,
+          27,
+          30,
+          34
+        ],
+        "panels_below_weight_23": []
+      },
+      {
+        "unit_caps": [
+          35,
+          33,
+          31,
+          32,
+          28,
+          38,
+          30,
+          31,
+          37
+        ],
+        "group_caps": [
+          33,
+          33,
+          30,
+          32,
+          28,
+          37,
+          30,
+          31,
+          35
+        ],
+        "panels_below_weight_23": []
+      },
+      {
+        "unit_caps": [
+          34,
+          31,
+          32,
+          33,
+          26,
+          37,
+          31,
+          31,
+          34
+        ],
+        "group_caps": [
+          34,
+          30,
+          28,
+          33,
+          25,
+          35,
+          28,
+          30,
+          34
+        ],
+        "panels_below_weight_23": []
+      },
+      {
+        "unit_caps": [
+          33,
+          31,
+          29,
+          30,
+          29,
+          37,
+          31,
+          30,
+          36
+        ],
+        "group_caps": [
+          32,
+          31,
+          28,
+          30,
+          27,
+          36,
+          31,
+          30,
+          34
+        ],
+        "panels_below_weight_23": []
+      },
+      {
+        "unit_caps": [
+          31,
+          33,
+          28,
+          38,
+          29,
+          39,
+          31,
+          31,
+          38
+        ],
+        "group_caps": [
+          31,
+          32,
+          28,
+          38,
+          27,
+          38,
+          31,
+          31,
+          36
+        ],
+        "panels_below_weight_23": []
+      },
+      {
+        "unit_caps": [
+          32,
+          31,
+          28,
+          32,
+          29,
+          36,
+          30,
+          34,
+          38
+        ],
+        "group_caps": [
+          32,
+          30,
+          28,
+          32,
+          28,
+          36,
+          30,
+          34,
+          35
+        ],
+        "panels_below_weight_23": []
+      },
+      {
+        "unit_caps": [
+          36,
+          31,
+          28,
+          33,
+          27,
+          36,
+          33,
+          31,
+          37
+        ],
+        "group_caps": [
+          35,
+          31,
+          25,
+          33,
+          27,
+          36,
+          33,
+          31,
+          36
+        ],
+        "panels_below_weight_23": []
+      },
+      {
+        "unit_caps": [
+          31,
+          30,
+          29,
+          32,
+          28,
+          37,
+          30,
+          31,
+          36
+        ],
+        "group_caps": [
+          30,
+          30,
+          29,
+          32,
+          28,
+          35,
+          27,
+          31,
+          34
+        ],
+        "panels_below_weight_23": []
+      },
+      {
+        "unit_caps": [
+          31,
+          31,
+          30,
+          35,
+          26,
+          38,
+          31,
+          29,
+          36
+        ],
+        "group_caps": [
+          30,
+          30,
+          26,
+          35,
+          26,
+          37,
+          31,
+          29,
+          36
+        ],
+        "panels_below_weight_23": []
+      },
+      {
+        "unit_caps": [
+          35,
+          33,
+          29,
+          33,
+          27,
+          37,
+          32,
+          29,
+          37
+        ],
+        "group_caps": [
+          35,
+          33,
+          29,
+          33,
+          27,
+          35,
+          32,
+          29,
+          36
+        ],
+        "panels_below_weight_23": []
+      },
+      {
+        "unit_caps": [
+          32,
+          30,
+          31,
+          33,
+          29,
+          36,
+          30,
+          30,
+          37
+        ],
+        "group_caps": [
+          31,
+          29,
+          30,
+          33,
+          29,
+          35,
+          30,
+          30,
+          34
+        ],
+        "panels_below_weight_23": []
+      },
+      {
+        "unit_caps": [
+          32,
+          33,
+          31,
+          35,
+          26,
+          35,
+          30,
+          30,
+          36
+        ],
+        "group_caps": [
+          32,
+          33,
+          31,
+          35,
+          26,
+          34,
+          30,
+          30,
+          35
+        ],
+        "panels_below_weight_23": []
+      },
+      {
+        "unit_caps": [
+          34,
+          32,
+          31,
+          33,
+          30,
+          39,
+          30,
+          29,
+          40
+        ],
+        "group_caps": [
+          32,
+          32,
+          30,
+          33,
+          30,
+          37,
+          30,
+          28,
+          37
+        ],
+        "panels_below_weight_23": []
+      },
+      {
+        "unit_caps": [
+          32,
+          31,
+          32,
+          32,
+          27,
+          36,
+          31,
+          32,
+          38
+        ],
+        "group_caps": [
+          32,
+          30,
+          30,
+          32,
+          27,
+          35,
+          31,
+          32,
+          37
+        ],
+        "panels_below_weight_23": []
+      },
+      {
+        "unit_caps": [
+          32,
+          30,
+          30,
+          32,
+          29,
+          39,
+          27,
+          32,
+          37
+        ],
+        "group_caps": [
+          32,
+          29,
+          29,
+          32,
+          28,
+          37,
+          26,
+          32,
+          35
+        ],
+        "panels_below_weight_23": []
+      },
+      {
+        "unit_caps": [
+          34,
+          30,
+          30,
+          34,
+          29,
+          37,
+          32,
+          30,
+          35
+        ],
+        "group_caps": [
+          33,
+          28,
+          27,
+          34,
+          29,
+          36,
+          32,
+          30,
+          33
+        ],
+        "panels_below_weight_23": []
+      },
+      {
+        "unit_caps": [
+          30,
+          30,
+          29,
+          34,
+          27,
+          35,
+          30,
+          31,
+          37
+        ],
+        "group_caps": [
+          30,
+          29,
+          27,
+          34,
+          27,
+          34,
+          30,
+          31,
+          35
+        ],
+        "panels_below_weight_23": []
+      },
+      {
+        "unit_caps": [
+          34,
+          30,
+          30,
+          34,
+          26,
+          40,
+          29,
+          30,
+          38
+        ],
+        "group_caps": [
+          34,
+          30,
+          30,
+          34,
+          26,
+          38,
+          28,
+          30,
+          36
+        ],
+        "panels_below_weight_23": []
+      },
+      {
+        "unit_caps": [
+          32,
+          31,
+          30,
+          33,
+          28,
+          38,
+          27,
+          32,
+          37
+        ],
+        "group_caps": [
+          31,
+          29,
+          28,
+          33,
+          28,
+          37,
+          27,
+          31,
+          35
+        ],
+        "panels_below_weight_23": []
+      },
+      {
+        "unit_caps": [
+          31,
+          31,
+          31,
+          32,
+          27,
+          36,
+          27,
+          30,
+          38
+        ],
+        "group_caps": [
+          31,
+          30,
+          28,
+          32,
+          27,
+          36,
+          26,
+          30,
+          36
+        ],
+        "panels_below_weight_23": []
+      },
+      {
+        "unit_caps": [
+          31,
+          34,
+          31,
+          33,
+          29,
+          37,
+          31,
+          31,
+          36
+        ],
+        "group_caps": [
+          31,
+          33,
+          28,
+          33,
+          29,
+          35,
+          31,
+          30,
+          33
+        ],
+        "panels_below_weight_23": []
+      },
+      {
+        "unit_caps": [
+          31,
+          33,
+          30,
+          34,
+          29,
+          38,
+          28,
+          29,
+          35
+        ],
+        "group_caps": [
+          31,
+          31,
+          28,
+          34,
+          29,
+          36,
+          26,
+          29,
+          33
+        ],
+        "panels_below_weight_23": []
+      },
+      {
+        "unit_caps": [
+          33,
+          32,
+          32,
+          36,
+          26,
+          38,
+          30,
+          30,
+          36
+        ],
+        "group_caps": [
+          31,
+          30,
+          27,
+          36,
+          25,
+          36,
+          30,
+          30,
+          35
+        ],
+        "panels_below_weight_23": []
+      },
+      {
+        "unit_caps": [
+          32,
+          32,
+          28,
+          33,
+          27,
+          38,
+          33,
+          30,
+          37
+        ],
+        "group_caps": [
+          32,
+          30,
+          27,
+          33,
+          27,
+          37,
+          31,
+          30,
+          35
+        ],
+        "panels_below_weight_23": []
+      },
+      {
+        "unit_caps": [
+          31,
+          30,
+          31,
+          35,
+          27,
+          37,
+          33,
+          32,
+          37
+        ],
+        "group_caps": [
+          30,
+          30,
+          28,
+          35,
+          26,
+          36,
+          33,
+          30,
+          36
+        ],
+        "panels_below_weight_23": []
+      },
+      {
+        "unit_caps": [
+          34,
+          35,
+          30,
+          34,
+          27,
+          38,
+          29,
+          30,
+          35
+        ],
+        "group_caps": [
+          33,
+          35,
+          29,
+          34,
+          27,
+          38,
+          29,
+          30,
+          34
+        ],
+        "panels_below_weight_23": []
+      },
+      {
+        "unit_caps": [
+          33,
+          33,
+          28,
+          35,
+          28,
+          37,
+          30,
+          31,
+          38
+        ],
+        "group_caps": [
+          32,
+          32,
+          28,
+          35,
+          27,
+          35,
+          29,
+          31,
+          35
+        ],
+        "panels_below_weight_23": []
+      },
+      {
+        "unit_caps": [
+          35,
+          30,
+          30,
+          32,
+          28,
+          36,
+          32,
+          31,
+          35
+        ],
+        "group_caps": [
+          35,
+          30,
+          27,
+          32,
+          27,
+          36,
+          32,
+          28,
+          34
+        ],
+        "panels_below_weight_23": []
+      },
+      {
+        "unit_caps": [
+          32,
+          32,
+          28,
+          34,
+          29,
+          37,
+          32,
+          30,
+          34
+        ],
+        "group_caps": [
+          32,
+          31,
+          27,
+          34,
+          29,
+          34,
+          32,
+          29,
+          32
+        ],
+        "panels_below_weight_23": []
+      },
+      {
+        "unit_caps": [
+          34,
+          31,
+          30,
+          33,
+          25,
+          37,
+          30,
+          32,
+          35
+        ],
+        "group_caps": [
+          34,
+          31,
+          28,
+          33,
+          25,
+          37,
+          30,
+          32,
+          34
+        ],
+        "panels_below_weight_23": []
+      },
+      {
+        "unit_caps": [
+          33,
+          30,
+          30,
+          32,
+          27,
+          38,
+          29,
+          28,
+          37
+        ],
+        "group_caps": [
+          33,
+          30,
+          30,
+          32,
+          26,
+          36,
+          29,
+          28,
+          36
+        ],
+        "panels_below_weight_23": []
+      },
+      {
+        "unit_caps": [
+          33,
+          29,
+          31,
+          33,
+          28,
+          38,
+          30,
+          30,
+          36
+        ],
+        "group_caps": [
+          31,
+          28,
+          28,
+          33,
+          27,
+          37,
+          30,
+          30,
+          34
+        ],
+        "panels_below_weight_23": []
+      },
+      {
+        "unit_caps": [
+          32,
+          32,
+          31,
+          33,
+          31,
+          37,
+          30,
+          33,
+          37
+        ],
+        "group_caps": [
+          32,
+          30,
+          29,
+          33,
+          31,
+          36,
+          30,
+          31,
+          37
+        ],
+        "panels_below_weight_23": []
+      },
+      {
+        "unit_caps": [
+          32,
+          32,
+          31,
+          33,
+          26,
+          39,
+          30,
+          32,
+          39
+        ],
+        "group_caps": [
+          32,
+          30,
+          28,
+          33,
+          26,
+          37,
+          27,
+          32,
+          36
+        ],
+        "panels_below_weight_23": []
+      },
+      {
+        "unit_caps": [
+          33,
+          31,
+          31,
+          32,
+          30,
+          39,
+          30,
+          32,
+          33
+        ],
+        "group_caps": [
+          32,
+          31,
+          28,
+          32,
+          29,
+          38,
+          30,
+          32,
+          32
+        ],
+        "panels_below_weight_23": []
+      },
+      {
+        "unit_caps": [
+          33,
+          29,
+          30,
+          34,
+          27,
+          35,
+          29,
+          32,
+          34
+        ],
+        "group_caps": [
+          32,
+          27,
+          30,
+          34,
+          27,
+          34,
+          26,
+          32,
+          34
+        ],
+        "panels_below_weight_23": []
+      },
+      {
+        "unit_caps": [
+          32,
+          33,
+          32,
+          33,
+          32,
+          40,
+          30,
+          30,
+          37
+        ],
+        "group_caps": [
+          32,
+          33,
+          30,
+          33,
+          32,
+          39,
+          30,
+          30,
+          35
+        ],
+        "panels_below_weight_23": []
+      },
+      {
+        "unit_caps": [
+          36,
+          31,
+          31,
+          33,
+          26,
+          38,
+          31,
+          31,
+          39
+        ],
+        "group_caps": [
+          36,
+          31,
+          31,
+          33,
+          26,
+          38,
+          28,
+          31,
+          34
+        ],
+        "panels_below_weight_23": []
+      },
+      {
+        "unit_caps": [
+          34,
+          31,
+          28,
+          33,
+          28,
+          39,
+          29,
+          33,
+          36
+        ],
+        "group_caps": [
+          34,
+          30,
+          26,
+          33,
+          28,
+          38,
+          29,
+          33,
+          36
+        ],
+        "panels_below_weight_23": []
+      }
+    ],
+    "euler": [
+      {
+        "unit_caps": [
+          33,
+          33,
+          28,
+          34,
+          30,
+          36,
+          30,
+          31,
+          37
+        ],
+        "group_caps": [
+          33,
+          33,
+          25,
+          34,
+          29,
+          35,
+          27,
+          30,
+          36
+        ],
+        "panels_below_weight_23": []
+      },
+      {
+        "unit_caps": [
+          31,
+          31,
+          32,
+          33,
+          27,
+          38,
+          29,
+          33,
+          37
+        ],
+        "group_caps": [
+          30,
+          31,
+          28,
+          33,
+          26,
+          37,
+          29,
+          32,
+          36
+        ],
+        "panels_below_weight_23": []
+      },
+      {
+        "unit_caps": [
+          32,
+          30,
+          29,
+          37,
+          28,
+          37,
+          32,
+          30,
+          37
+        ],
+        "group_caps": [
+          32,
+          29,
+          28,
+          37,
+          28,
+          36,
+          32,
+          30,
+          35
+        ],
+        "panels_below_weight_23": []
+      },
+      {
+        "unit_caps": [
+          30,
+          34,
+          30,
+          36,
+          29,
+          37,
+          27,
+          31,
+          38
+        ],
+        "group_caps": [
+          29,
+          31,
+          29,
+          36,
+          29,
+          35,
+          26,
+          31,
+          37
+        ],
+        "panels_below_weight_23": []
+      },
+      {
+        "unit_caps": [
+          33,
+          32,
+          32,
+          35,
+          27,
+          35,
+          31,
+          30,
+          35
+        ],
+        "group_caps": [
+          33,
+          32,
+          28,
+          35,
+          26,
+          35,
+          31,
+          30,
+          35
+        ],
+        "panels_below_weight_23": []
+      },
+      {
+        "unit_caps": [
+          31,
+          31,
+          29,
+          36,
+          27,
+          36,
+          29,
+          31,
+          38
+        ],
+        "group_caps": [
+          31,
+          31,
+          28,
+          36,
+          26,
+          35,
+          29,
+          31,
+          36
+        ],
+        "panels_below_weight_23": []
+      },
+      {
+        "unit_caps": [
+          31,
+          32,
+          32,
+          36,
+          29,
+          39,
+          30,
+          29,
+          39
+        ],
+        "group_caps": [
+          31,
+          32,
+          30,
+          36,
+          28,
+          38,
+          28,
+          29,
+          35
+        ],
+        "panels_below_weight_23": []
+      },
+      {
+        "unit_caps": [
+          30,
+          32,
+          29,
+          34,
+          29,
+          38,
+          29,
+          32,
+          35
+        ],
+        "group_caps": [
+          30,
+          32,
+          26,
+          34,
+          28,
+          37,
+          27,
+          32,
+          33
+        ],
+        "panels_below_weight_23": []
+      },
+      {
+        "unit_caps": [
+          31,
+          32,
+          30,
+          33,
+          29,
+          38,
+          30,
+          31,
+          36
+        ],
+        "group_caps": [
+          31,
+          32,
+          30,
+          33,
+          29,
+          35,
+          27,
+          31,
+          34
+        ],
+        "panels_below_weight_23": []
+      },
+      {
+        "unit_caps": [
+          32,
+          32,
+          31,
+          33,
+          28,
+          37,
+          28,
+          28,
+          34
+        ],
+        "group_caps": [
+          30,
+          30,
+          28,
+          33,
+          28,
+          36,
+          27,
+          28,
+          34
+        ],
+        "panels_below_weight_23": []
+      },
+      {
+        "unit_caps": [
+          31,
+          33,
+          28,
+          37,
+          27,
+          38,
+          30,
+          31,
+          37
+        ],
+        "group_caps": [
+          30,
+          30,
+          27,
+          37,
+          27,
+          38,
+          26,
+          30,
+          35
+        ],
+        "panels_below_weight_23": []
+      },
+      {
+        "unit_caps": [
+          33,
+          31,
+          30,
+          35,
+          27,
+          38,
+          30,
+          29,
+          37
+        ],
+        "group_caps": [
+          32,
+          30,
+          29,
+          35,
+          26,
+          36,
+          27,
+          29,
+          37
+        ],
+        "panels_below_weight_23": []
+      },
+      {
+        "unit_caps": [
+          32,
+          30,
+          28,
+          35,
+          26,
+          36,
+          30,
+          30,
+          39
+        ],
+        "group_caps": [
+          32,
+          29,
+          28,
+          35,
+          25,
+          34,
+          30,
+          30,
+          36
+        ],
+        "panels_below_weight_23": []
+      },
+      {
+        "unit_caps": [
+          32,
+          30,
+          31,
+          31,
+          28,
+          39,
+          31,
+          33,
+          35
+        ],
+        "group_caps": [
+          31,
+          30,
+          31,
+          31,
+          27,
+          39,
+          31,
+          33,
+          34
+        ],
+        "panels_below_weight_23": []
+      },
+      {
+        "unit_caps": [
+          31,
+          33,
+          28,
+          36,
+          24,
+          36,
+          30,
+          32,
+          38
+        ],
+        "group_caps": [
+          30,
+          32,
+          28,
+          36,
+          24,
+          35,
+          28,
+          32,
+          38
+        ],
+        "panels_below_weight_23": []
+      },
+      {
+        "unit_caps": [
+          32,
+          31,
+          30,
+          33,
+          29,
+          39,
+          28,
+          30,
+          37
+        ],
+        "group_caps": [
+          32,
+          29,
+          30,
+          33,
+          29,
+          38,
+          27,
+          29,
+          34
+        ],
+        "panels_below_weight_23": []
+      },
+      {
+        "unit_caps": [
+          32,
+          34,
+          32,
+          34,
+          27,
+          37,
+          32,
+          31,
+          34
+        ],
+        "group_caps": [
+          32,
+          34,
+          31,
+          34,
+          27,
+          36,
+          32,
+          30,
+          33
+        ],
+        "panels_below_weight_23": []
+      },
+      {
+        "unit_caps": [
+          34,
+          31,
+          28,
+          33,
+          27,
+          37,
+          29,
+          32,
+          35
+        ],
+        "group_caps": [
+          32,
+          31,
+          26,
+          33,
+          27,
+          35,
+          25,
+          32,
+          34
+        ],
+        "panels_below_weight_23": []
+      },
+      {
+        "unit_caps": [
+          33,
+          31,
+          28,
+          33,
+          29,
+          37,
+          28,
+          29,
+          39
+        ],
+        "group_caps": [
+          33,
+          30,
+          27,
+          33,
+          27,
+          36,
+          28,
+          29,
+          36
+        ],
+        "panels_below_weight_23": []
+      },
+      {
+        "unit_caps": [
+          34,
+          32,
+          30,
+          35,
+          27,
+          37,
+          32,
+          28,
+          37
+        ],
+        "group_caps": [
+          34,
+          30,
+          29,
+          35,
+          27,
+          37,
+          32,
+          28,
+          35
+        ],
+        "panels_below_weight_23": []
+      },
+      {
+        "unit_caps": [
+          34,
+          31,
+          32,
+          33,
+          27,
+          37,
+          30,
+          31,
+          37
+        ],
+        "group_caps": [
+          34,
+          30,
+          29,
+          33,
+          27,
+          37,
+          28,
+          31,
+          35
+        ],
+        "panels_below_weight_23": []
+      },
+      {
+        "unit_caps": [
+          32,
+          29,
+          31,
+          32,
+          27,
+          35,
+          27,
+          31,
+          37
+        ],
+        "group_caps": [
+          31,
+          29,
+          28,
+          32,
+          26,
+          33,
+          26,
+          31,
+          36
+        ],
+        "panels_below_weight_23": []
+      },
+      {
+        "unit_caps": [
+          33,
+          31,
+          30,
+          33,
+          28,
+          37,
+          27,
+          29,
+          36
+        ],
+        "group_caps": [
+          32,
+          29,
+          30,
+          33,
+          28,
+          37,
+          26,
+          29,
+          35
+        ],
+        "panels_below_weight_23": []
+      },
+      {
+        "unit_caps": [
+          32,
+          32,
+          32,
+          31,
+          27,
+          36,
+          32,
+          31,
+          36
+        ],
+        "group_caps": [
+          31,
+          30,
+          28,
+          30,
+          27,
+          36,
+          32,
+          31,
+          34
+        ],
+        "panels_below_weight_23": []
+      },
+      {
+        "unit_caps": [
+          32,
+          30,
+          30,
+          34,
+          25,
+          36,
+          28,
+          30,
+          36
+        ],
+        "group_caps": [
+          32,
+          29,
+          30,
+          34,
+          25,
+          34,
+          28,
+          30,
+          34
+        ],
+        "panels_below_weight_23": []
+      },
+      {
+        "unit_caps": [
+          30,
+          34,
+          29,
+          36,
+          29,
+          40,
+          30,
+          30,
+          36
+        ],
+        "group_caps": [
+          30,
+          33,
+          29,
+          36,
+          28,
+          38,
+          30,
+          30,
+          36
+        ],
+        "panels_below_weight_23": []
+      },
+      {
+        "unit_caps": [
+          32,
+          32,
+          29,
+          32,
+          30,
+          36,
+          29,
+          29,
+          36
+        ],
+        "group_caps": [
+          31,
+          32,
+          28,
+          32,
+          30,
+          36,
+          29,
+          29,
+          34
+        ],
+        "panels_below_weight_23": []
+      },
+      {
+        "unit_caps": [
+          32,
+          32,
+          28,
+          35,
+          26,
+          39,
+          31,
+          28,
+          36
+        ],
+        "group_caps": [
+          32,
+          32,
+          27,
+          35,
+          26,
+          37,
+          31,
+          27,
+          35
+        ],
+        "panels_below_weight_23": []
+      },
+      {
+        "unit_caps": [
+          33,
+          31,
+          29,
+          33,
+          27,
+          38,
+          30,
+          32,
+          35
+        ],
+        "group_caps": [
+          33,
+          29,
+          27,
+          33,
+          27,
+          36,
+          30,
+          31,
+          34
+        ],
+        "panels_below_weight_23": []
+      },
+      {
+        "unit_caps": [
+          34,
+          31,
+          32,
+          35,
+          28,
+          36,
+          30,
+          31,
+          34
+        ],
+        "group_caps": [
+          34,
+          31,
+          31,
+          35,
+          28,
+          35,
+          30,
+          31,
+          34
+        ],
+        "panels_below_weight_23": []
+      },
+      {
+        "unit_caps": [
+          31,
+          36,
+          30,
+          33,
+          28,
+          39,
+          31,
+          30,
+          37
+        ],
+        "group_caps": [
+          30,
+          36,
+          30,
+          33,
+          28,
+          38,
+          30,
+          30,
+          37
+        ],
+        "panels_below_weight_23": []
+      },
+      {
+        "unit_caps": [
+          32,
+          31,
+          30,
+          33,
+          29,
+          38,
+          28,
+          30,
+          34
+        ],
+        "group_caps": [
+          32,
+          31,
+          27,
+          33,
+          29,
+          37,
+          28,
+          30,
+          33
+        ],
+        "panels_below_weight_23": []
+      },
+      {
+        "unit_caps": [
+          34,
+          31,
+          28,
+          32,
+          28,
+          36,
+          33,
+          31,
+          35
+        ],
+        "group_caps": [
+          34,
+          30,
+          28,
+          32,
+          28,
+          35,
+          33,
+          31,
+          34
+        ],
+        "panels_below_weight_23": []
+      },
+      {
+        "unit_caps": [
+          32,
+          32,
+          33,
+          35,
+          26,
+          38,
+          29,
+          31,
+          36
+        ],
+        "group_caps": [
+          32,
+          31,
+          31,
+          35,
+          26,
+          38,
+          29,
+          31,
+          34
+        ],
+        "panels_below_weight_23": []
+      },
+      {
+        "unit_caps": [
+          34,
+          32,
+          30,
+          33,
+          29,
+          38,
+          31,
+          32,
+          37
+        ],
+        "group_caps": [
+          34,
+          32,
+          30,
+          33,
+          29,
+          36,
+          31,
+          32,
+          36
+        ],
+        "panels_below_weight_23": []
+      },
+      {
+        "unit_caps": [
+          33,
+          30,
+          31,
+          32,
+          29,
+          36,
+          29,
+          32,
+          35
+        ],
+        "group_caps": [
+          33,
+          30,
+          26,
+          32,
+          28,
+          35,
+          29,
+          32,
+          35
+        ],
+        "panels_below_weight_23": []
+      },
+      {
+        "unit_caps": [
+          33,
+          34,
+          29,
+          38,
+          27,
+          39,
+          30,
+          32,
+          36
+        ],
+        "group_caps": [
+          33,
+          32,
+          29,
+          38,
+          27,
+          38,
+          30,
+          32,
+          35
+        ],
+        "panels_below_weight_23": []
+      },
+      {
+        "unit_caps": [
+          31,
+          33,
+          26,
+          34,
+          28,
+          37,
+          32,
+          31,
+          36
+        ],
+        "group_caps": [
+          30,
+          31,
+          26,
+          34,
+          28,
+          37,
+          30,
+          31,
+          35
+        ],
+        "panels_below_weight_23": []
+      },
+      {
+        "unit_caps": [
+          33,
+          31,
+          29,
+          31,
+          27,
+          37,
+          30,
+          31,
+          36
+        ],
+        "group_caps": [
+          32,
+          30,
+          28,
+          31,
+          25,
+          37,
+          30,
+          31,
+          35
+        ],
+        "panels_below_weight_23": []
+      }
+    ]
+  }
+}
