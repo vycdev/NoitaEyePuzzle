@@ -486,6 +486,12 @@ wall listed under Routes, and the one large text body still unread (the article'
 the shared digit-table sheet. The brief's own rule for a continuation — "if none exists, say so in one line and stop
 rather than adding a sitting that reads nothing" — ended the sittings; nothing was re-read to fill the clock.
 
+A sixth sitting (start **2026-12-09 01:34:13 UTC**, clock read again at 01:35:08 UTC) is the brief's final one and
+read **no new body**: the wall clock had reached the continuation's 110-minute mark from 23:46, and every in-scope
+surface had either been read by the five earlier sittings or is a wall listed under Routes. It re-opened the note,
+the three receipts and the ledger rows, re-ran the checks, and closed. Total: **80 sources, 3 facts, 0 ideas**;
+**about 90 minutes** of page-open reading across 23:46:50 → 01:35 UTC.
+
 ## Table 1 — sources read (counted)
 
 | # | Source | Date | Lang | Read |

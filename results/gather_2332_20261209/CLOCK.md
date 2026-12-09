@@ -88,6 +88,8 @@ stays **about 84 minutes** of reading, under the 120-minute floor for the reason
 | 01:25–01:29 | five `-509` rate-limit answers from `x/article/view`, then two successes |
 | 01:31:07 | last source read: `cv9373680` (673-character body, zero eye words) |
 | 01:31–01:40 | note, ledger rows, receipts, checks, commit |
+| 2026-12-09 01:34:13 | sixth (final) sitting; `date -u` read; 01:35:08 re-read at the 110-minute mark |
+| 01:35–01:40 | no unvisited in-scope body left; note/receipts/ledger re-read, checks re-run, close |
 
 Total by the wall clock: **23:46:50 → 01:31:07 UTC, 104 minutes and 17 seconds**, of which about **90 minutes**
 were spent with a page open being read; note-writing, checks and the commit account for the rest. Still under the
