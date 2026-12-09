@@ -1,0 +1,153 @@
+{
+  "utc": "2026-12-09T21:55:36Z",
+  "commands": [
+    "python3 -B scripts/work/W446/trial.py",
+    "python3 -B scripts/work/W446/rank_conventions.py",
+    "python3 -B scripts/work/W446/tile_invariants.py",
+    "python3 -B scripts/work/W446/pupil_routes.py",
+    "python3 -B scripts/work/W446/repack.py"
+  ],
+  "verified": {
+    "primary": {
+      "receipt": {
+        "path": "results/work/W446/primary.json",
+        "bytes": 179804,
+        "sha256": "e3b005a3fbd9671e7a977fa5d7f713f0bb418efc08d3184ca1d592397327892a"
+      },
+      "first_run": [
+        "2026-12-09T21:38:14Z",
+        "2026-12-09T21:38:27Z"
+      ],
+      "reproduction": [
+        "2026-12-09T21:51:47Z",
+        "2026-12-09T21:52:00Z"
+      ],
+      "identical_scientific_contents": true
+    },
+    "rank_conventions": {
+      "receipt": {
+        "path": "results/work/W446/rank_conventions.json",
+        "bytes": 363984,
+        "sha256": "e6fcdcf6cd3692b7aec161189179ebd073fb78a46a655a4f9cbe76de26a5839b"
+      },
+      "first_run": [
+        "2026-12-09T21:39:54Z",
+        "2026-12-09T21:40:27Z"
+      ],
+      "reproduction": [
+        "2026-12-09T21:53:29Z",
+        "2026-12-09T21:54:00Z"
+      ],
+      "identical_scientific_contents": true
+    },
+    "tile_invariants": {
+      "receipt": {
+        "path": "results/work/W446/tile_invariants.json",
+        "bytes": 38954,
+        "sha256": "d388beb86d7c0fc1108bcfa2997cf643bbad4c83359c9931dad7a665b0a78e04"
+      },
+      "first_run": [
+        "2026-12-09T21:46:24Z",
+        "2026-12-09T21:49:51Z"
+      ],
+      "reproduction": [
+        "2026-12-09T21:52:04Z",
+        "2026-12-09T21:54:08Z"
+      ],
+      "identical_scientific_contents": true
+    },
+    "pupil_routes": {
+      "receipt": {
+        "path": "results/work/W446/pupil_routes.json",
+        "bytes": 328544,
+        "sha256": "77f6973058faec0af00593df653a12b50dc8b62aa59a72ea57dbafff840cf49b"
+      },
+      "first_run": [
+        "2026-12-09T21:47:19Z",
+        "2026-12-09T21:48:07Z"
+      ],
+      "reproduction": [
+        "2026-12-09T21:54:01Z",
+        "2026-12-09T21:54:49Z"
+      ],
+      "identical_scientific_contents": true
+    },
+    "repack": {
+      "receipt": {
+        "path": "results/work/W446/repack.json",
+        "bytes": 116580,
+        "sha256": "fe4c2be26ac418d2ca12bc5700da6967c61130adfabbb9108b64b66c53383363"
+      },
+      "first_run": [
+        "2026-12-09T21:50:35Z",
+        "2026-12-09T21:50:46Z"
+      ],
+      "reproduction": [
+        "2026-12-09T21:54:49Z",
+        "2026-12-09T21:55:01Z"
+      ],
+      "identical_scientific_contents": true
+    }
+  },
+  "code": [
+    {
+      "path": "scripts/work/W446/coordinate_replay.py",
+      "bytes": 1086,
+      "sha256": "e36f548f0cddfd4c778dfedf936b68b694fb72b3a1af0400f1f83d63aa95b90c"
+    },
+    {
+      "path": "scripts/work/W446/pupil_routes.py",
+      "bytes": 9189,
+      "sha256": "0ba23a9a8917c75f314cb02f6802e2944e71439d650960fb51f64eb365e0d1d6"
+    },
+    {
+      "path": "scripts/work/W446/rank_conventions.py",
+      "bytes": 4962,
+      "sha256": "03d0905b171b38e8dd4e79cea2aff771f0d4a098352253c838c23aa5c69bd864"
+    },
+    {
+      "path": "scripts/work/W446/repack.py",
+      "bytes": 7962,
+      "sha256": "23bf66fd61d42f5da71784ea5ee873c1dff62e454068e74d6c462c7c866e107b"
+    },
+    {
+      "path": "scripts/work/W446/tile_invariants.py",
+      "bytes": 11660,
+      "sha256": "da2a9efc823251f2e6cd7d32e9fa432e389570bad81311d341d20d661501b339"
+    },
+    {
+      "path": "scripts/work/W446/trial.py",
+      "bytes": 18115,
+      "sha256": "2147c97411b541d5d55bfb280ceedcd68aaddc173bd414e966ce3e8c511f56ec"
+    }
+  ],
+  "reused_inputs": [
+    {
+      "path": "scripts/work/W060/gate.py",
+      "bytes": 15741,
+      "sha256": "8b0516395d3d7c284a711aa7783639fd5ad5cc1371a8737887dc5e7bc0d5da84"
+    },
+    {
+      "path": "scripts/work/W060/solver.py",
+      "bytes": 4302,
+      "sha256": "b7952a1e65732415f26803ef01100d008a6f83988de6392a670ed9e04f9c5a5b"
+    },
+    {
+      "path": "scripts/work/W417/replay.py",
+      "bytes": 3803,
+      "sha256": "9d9bf3faf87e15c61b73821720b99d333af9075a9a94efb9b5314d6d6f24317f"
+    },
+    {
+      "path": "results/work/W060/freeze.json",
+      "bytes": 1649,
+      "sha256": "59b06bfe53f08262b64ac3b8f21dea896ed0f1c78125e7533c9f0f7894b56baa"
+    }
+  ],
+  "scientific_receipt_bytes": 1027866,
+  "largest_scientific_receipt_bytes": 363984,
+  "declared_rule_hashes_preserved": true,
+  "pupil_old_hash_placeholder_only": true,
+  "text_aliases_verified": true,
+  "wire_digests_verified": 117,
+  "bulk_git_ignored": true
+}
