@@ -40,3 +40,11 @@ Notes with two or fewer `I` rows and at least twelve `F` rows in the older range
 same command and used to direct the second inventory pass: 2161 (2/28), 2163 (2/38), 2164 (0/34), 2165 (1/20),
 2166 (1/52), 2191 (0/32), 2194 (0/13), 2198 (1/33), 2199 (0/67), 2200 (0/21), 2201 (0/15), 2202 (0/28),
 2203 (2/140), 2204 (0/89), 2205 (2/38), 2207 (0/23), 2224 (0/18), 2226 (0/61), 2229 (0/45), 2231 (0/29).
+
+## Second sitting: the mechanical screen's size
+
+Bookkeeping only; nothing here is measured on the glyphs. Command in `DUPLICATE_GREPS.md` §5e. Over
+`GATHER_2161`–`GATHER_2331` (excluding 2329 and 2332): **21 notes, 39 hit lines**; two of the notes were new to
+this step (`2205`, `2226`), one was reached with a case-insensitive variant (`2198`), and one route (`2272`)
+came from the separate Found-not-read scan. Idea-row counts read for the same range in the first sitting are
+above and are unchanged.

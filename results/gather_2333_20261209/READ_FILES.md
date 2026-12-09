@@ -46,3 +46,36 @@ stage or summary text; "grep" means the file was searched for terms and only the
 
 Not opened: `notes/gather/GATHER_2329.md`, `notes/gather/GATHER_2332.md`, any other lane's pending file,
 `scratch/`, and every Eye input or answer artifact.
+
+## Second sitting (continuation, 01:49:35–02:27:06 UTC)
+
+Nothing in the table above was re-opened. "Screen" means the mechanical check described in the note's
+Stage 2 continuation: a row is printed only if its Why column contains `would`, `should`, `predicts`, `must`
+or `If ` and its statement contains a property noun.
+
+| Closed at (`date -u`) | File | Form | What was taken from it |
+| --- | --- | --- | --- |
+| 2026-12-09 01:50:40 | `GATHER_2224` | stage 0 table + Sources | the four passes' unfinished items; the nineteen deferred ideas (not folded as rows) |
+| 01:58:38 | `GATHER_2165`, `2168`, `2169`, `2170` | Found-not-read | the Aalto talk and museum routes; no property-bearing item |
+| 01:58:38 | `GATHER_2171`–`2189`, `2191`–`2197` | Screen | no hits on-property |
+| 02:05:08 | `GATHER_2198`, `2199`, `2200`, `2201` | Screen + Ideas | one hit (F2200-17), already covered |
+| 02:08:36 | `GATHER_2204` (Information, Found-not-read, Ideas) | full tables | F2204-58 and the 175-image album route (R10) |
+| 02:08:36 | `GATHER_2205` | Information + Found-not-read | F2205-22 (row layout, 36 orders) and the attachment route (R11) |
+| 02:08:36 | `GATHER_2215` | Information + Found-not-read | F2215-89's nine bullets; F2215-28; the routes that were withdrawn |
+| 02:08:36 | `GATHER_2297` | Found-not-read | the eye-vibe unread bodies (R12) |
+| 02:08:36 | `GATHER_2300` | Found-not-read | "roughly 80 remain unopened"; `corpus/files` judged binary or script (R13) |
+| 02:16:12 | `GATHER_2231` | Information (first rows) + Found-not-read | the export owner's closure rows; `corpus/files` 169 bodies (R13) |
+| 02:16:12 | `GATHER_2232`, `2238`, `2240`, `2248`, `2250` | Screen | hits that were maker-side, press-side or already held |
+| 02:16:12 | `GATHER_2251` | Screen + Found-not-read | the two 404 Google Docs (R9); F2251-25's `wordprog` |
+| 02:17:47 | `GATHER_2261` | Ideas + Found-not-read | I2261-1…-12 and C3/C36; the aesthetic-avoidance alternative (candidate 17's context) |
+| 02:19:49 | `GATHER_2272` | summary + F rows + Found-not-read | the Yardley fixed-opening case (R14) |
+| 02:19:49 | `GATHER_2257` | Ideas | I2257-18, the nearest neighbour of `I2333-6` |
+| 02:22:59 | `GATHER_2263`, `2264` | Found-not-read | shorthand and museum walls; no property link |
+| 02:22:59 | `GATHER_2236`, `2237` | Ideas | the 20-idea no-repeat list, checked for an order test (none) |
+| 02:22:59 | `notes/gather/SYNTHESIS_opening.md` lines 218–294 | prose | "no live cheap test reads the last cell" (supports `I2333-3`); C12's tail rows |
+| 02:22:59 | `notes/gather/SYNTHESIS_norepeat_labels.md` lines 19–25, 150–165, 286–300, 404–421 | prose | `PR2291-A` (6/5/0/0/0 doubles), C4's distance profile, L13, L18, L19 |
+| 02:22:59 | `notes/gather/SYNTHESIS_windows_sets.md` lines 82–88, 128–135, 150–200, 232–248 | prose | M14, M15, C10, C11, C12 and the ranked live list |
+| 02:22:59 | `notes/GATHER_SHORTLIST.md` lines 32–34, 92–94, 205–215 | prose | the near-neighbour list (`I2301-9`, `I2292-1`, `I2298-7`) |
+
+Not opened in either sitting: `notes/gather/GATHER_2329.md`, `GATHER_2332.md`, any other lane's pending file,
+`scratch/`, and every Eye input or answer artifact.
