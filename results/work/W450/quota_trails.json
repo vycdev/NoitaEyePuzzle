@@ -1,0 +1,67 @@
+{
+  "start": "2026-12-11T21:11:40Z",
+  "end": "2026-12-11T21:15:08Z",
+  "elapsed_seconds": 208.304819125,
+  "followup_protocol_sha256": "9b75e3ba1cc2d2639ef64c47193a68120d54f49739e47297c47a5fcbf7daec58",
+  "primary_protocol_sha256": "fc67bcd8e35c039af1e334fe0fe86f3c7821665a1a7cf5cf273c0f9a141cdff5",
+  "code": {
+    "path": "scripts/work/W450/quota_trails.py",
+    "bytes": 8112,
+    "sha256": "78e404bcb34f1e853a996ac14c359cd03abf28c5472c16174f9478ed5bc88509"
+  },
+  "state_cap": 100000,
+  "seconds_cap": 600,
+  "tiny_controls": {
+    "no": 52,
+    "yes": 12
+  },
+  "cases": [
+    {
+      "setting": "SP/K reverse pair both",
+      "body": "east3",
+      "forward": [
+        "no",
+        895
+      ],
+      "reverse": [
+        "no",
+        1057
+      ],
+      "earlier_independent_negative": false,
+      "disposition": "no"
+    },
+    {
+      "setting": "SP/K reverse pair b",
+      "body": "east3",
+      "forward": [
+        "no",
+        47059
+      ],
+      "reverse": [
+        "no",
+        38434
+      ],
+      "earlier_independent_negative": false,
+      "disposition": "no"
+    },
+    {
+      "setting": "SP/K reverse pair b",
+      "body": "west3",
+      "forward": [
+        "no",
+        87
+      ],
+      "reverse": [
+        "no",
+        111
+      ],
+      "earlier_independent_negative": true,
+      "disposition": "no"
+    }
+  ],
+  "witnesses": {
+    "path": "generated/work_W450/quota_trail_witnesses.json",
+    "bytes": 3,
+    "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+  }
+}
