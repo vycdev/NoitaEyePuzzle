@@ -1,0 +1,242 @@
+{
+  "repaired": {
+    "undirected": {
+      "hist": {
+        "2": 36,
+        "1": 173
+      },
+      "max_count": 2,
+      "four_disjoint": []
+    },
+    "orders": {
+      "total": 5040,
+      "by_hits_wrong_support": [
+        [
+          0,
+          0,
+          false,
+          3780
+        ],
+        [
+          0,
+          1,
+          false,
+          1260
+        ]
+      ],
+      "learned": [
+        [
+          6,
+          68,
+          2520
+        ],
+        [
+          13,
+          49,
+          2520
+        ]
+      ],
+      "potential": []
+    },
+    "cuts": {
+      "cuts": 139,
+      "minimum": "8/17",
+      "first_cut": "8/17"
+    },
+    "split_proof": []
+  },
+  "original": {
+    "undirected": {
+      "hist": {
+        "1": 227,
+        "2": 59,
+        "3": 5,
+        "4": 1
+      },
+      "max_count": 4,
+      "four_disjoint": [
+        {
+          "pair": [
+            21,
+            40
+          ],
+          "edges": [
+            [
+              [
+                1,
+                29
+              ],
+              [
+                2,
+                34
+              ]
+            ],
+            [
+              [
+                1,
+                37
+              ],
+              [
+                2,
+                42
+              ]
+            ],
+            [
+              [
+                6,
+                83
+              ],
+              [
+                8,
+                84
+              ]
+            ],
+            [
+              [
+                6,
+                96
+              ],
+              [
+                8,
+                97
+              ]
+            ]
+          ]
+        }
+      ]
+    },
+    "orders": {
+      "total": 5040,
+      "by_hits_wrong_support": [
+        [
+          0,
+          0,
+          false,
+          3780
+        ],
+        [
+          0,
+          1,
+          false,
+          1120
+        ],
+        [
+          0,
+          2,
+          false,
+          140
+        ]
+      ],
+      "learned": [
+        [
+          4,
+          23,
+          560
+        ],
+        [
+          6,
+          57,
+          280
+        ],
+        [
+          13,
+          49,
+          280
+        ],
+        [
+          21,
+          67,
+          1260
+        ],
+        [
+          34,
+          45,
+          980
+        ],
+        [
+          45,
+          34,
+          980
+        ],
+        [
+          67,
+          21,
+          700
+        ]
+      ],
+      "potential": [
+        [
+          21,
+          40,
+          1
+        ]
+      ]
+    },
+    "cuts": {
+      "cuts": 187,
+      "minimum": "12/25",
+      "first_cut": "12/25"
+    },
+    "split_proof": [
+      {
+        "pair": [
+          21,
+          40
+        ],
+        "w": 2,
+        "contributed": 2,
+        "stronger_if_single": []
+      },
+      {
+        "pair": [
+          21,
+          40
+        ],
+        "w": 9,
+        "contributed": 1,
+        "stronger_if_single": [
+          [
+            45,
+            34
+          ],
+          [
+            79,
+            9
+          ],
+          [
+            60,
+            25
+          ]
+        ]
+      },
+      {
+        "pair": [
+          21,
+          40
+        ],
+        "w": 11,
+        "contributed": 2,
+        "stronger_if_single": []
+      },
+      {
+        "pair": [
+          21,
+          40
+        ],
+        "w": 12,
+        "contributed": 2,
+        "stronger_if_single": []
+      },
+      {
+        "pair": [
+          21,
+          40
+        ],
+        "w": 13,
+        "contributed": 2,
+        "stronger_if_single": []
+      }
+    ]
+  },
+  "elapsed_s": 3.60862
+}
