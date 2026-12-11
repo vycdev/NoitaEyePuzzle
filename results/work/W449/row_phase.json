@@ -1,0 +1,1441 @@
+{
+  "start_utc": "2026-12-11T20:54:39Z",
+  "end_utc": "2026-12-11T20:54:48Z",
+  "wall_seconds": 9.507924333,
+  "eye": [
+    {
+      "mask": "excluded",
+      "train": {
+        "distribution": [
+          14816030161547837459128025343752767224000,
+          77451199441033096170946676024008834215360,
+          187688372469070757028836192518420313050816,
+          280165540309239847044350339304501165032640,
+          288543657781737654783104437465333504245248,
+          217510828108769848561285942128037287754176,
+          124170841911355845917719546989351657328576,
+          54758919879645357718835054545540812215744,
+          18848684929207843851344370701552238722048,
+          5078695751337844168745440733396368605568,
+          1066898017838206096623255801057059003776,
+          172724507022552869304361082379913538176,
+          21093463678004402196710290653271678528,
+          1874155711992627888115252990113704448,
+          113867017045493542770984946309477120,
+          4206198505689511063608606640384000,
+          70729867148039813708825600000000
+        ],
+        "matches": 4,
+        "low_matches": 0,
+        "seams": 16,
+        "tail_numerator": 710174336650250569328140883292670776657408,
+        "tail_denominator": 1270295479031142107031402116483353856180224,
+        "p": 0.5590623192581167,
+        "expectation": 3.835908056779369,
+        "above_mean": true
+      },
+      "held": {
+        "distribution": [
+          21888304094081887780608,
+          39030495873729304176768,
+          24225857453811196320000,
+          6502440042323495879296,
+          743026753068414583040,
+          29932053285599448064
+        ],
+        "matches": 2,
+        "low_matches": 0,
+        "seams": 5,
+        "tail_numerator": 31501256302488706230400,
+        "tail_denominator": 92420056270299898187776,
+        "p": 0.3408487029087857,
+        "expectation": 1.1914221071775002,
+        "above_mean": true
+      },
+      "call": false
+    },
+    {
+      "mask": "admitted",
+      "train": {
+        "distribution": [
+          2621374098105464511385467255098047272960,
+          19273024701679653413417618413290056811264,
+          66722065596839324203684285780036116440768,
+          144882002944111709810428612435323905443456,
+          221716702974615561771243744541306295823744,
+          254654141710398017997223808936305798426368,
+          228197918573397442776659759122789424249664,
+          163686000913569950974390238748183575035136,
+          95643731258759885782195865948369663389248,
+          46074051817260664742261294517662345584128,
+          18443635534877717261242650303283183492736,
+          6163594395367178324653187905844499917184,
+          1722555004343616110400995839546257381184,
+          402174417473863592951847656620752087552,
+          78134313756212372777375566879513574016,
+          12539473385698586642407230552929878272,
+          1643312677772867804085488736245461504,
+          172849387688275280281559276577585152,
+          14221713889436845655789228731660288,
+          879962515480324082543699312742400,
+          38395711872781979735620200243200,
+          1049129688421595674577223680000,
+          13437178385275491123200000000
+        ],
+        "matches": 5,
+        "low_matches": 0,
+        "seams": 22,
+        "tail_numerator": 815080308715790393321242388058299434388032,
+        "tail_denominator": 1270295479031142107031402116483353856180224,
+        "p": 0.6416462328413972,
+        "expectation": 5.291487633396075,
+        "above_mean": false
+      },
+      "held": {
+        "distribution": [
+          2879387643767663669473,
+          12285315209024276841608,
+          22982249649455616750283,
+          24919150160068601017594,
+          17454045037998257885759,
+          8332948324740690988693,
+          2786223656209104173942,
+          658415762358861350834,
+          109094252872112999258,
+          12306042660856140721,
+          884999595469826773,
+          35027208550782838,
+          504339835760000
+        ],
+        "matches": 3,
+        "low_matches": 0,
+        "seams": 12,
+        "tail_numerator": 54273103768052340926412,
+        "tail_denominator": 92420056270299898187776,
+        "p": 0.5872437862331571,
+        "expectation": 2.886897060650211,
+        "above_mean": true
+      },
+      "call": false
+    }
+  ],
+  "mc_replay": {
+    "draws": 9999,
+    "at_least": [
+      3374,
+      5921
+    ],
+    "simulated_p": [
+      0.33743374337433746,
+      0.5921592159215922
+    ]
+  },
+  "tiny": {
+    "cases": 72,
+    "max_support": 625
+  },
+  "calls": {
+    "full": 24,
+    "half": 17,
+    "phase_null": 0
+  },
+  "calibrated": true,
+  "cases": [
+    {
+      "index": 1,
+      "ticket": 16016353936919800598,
+      "measurements": {
+        "full": [
+          {
+            "mask": "excluded",
+            "call": true,
+            "p": 0.00021449304637866212,
+            "train_matches": 16,
+            "held_matches": 5
+          },
+          {
+            "mask": "admitted",
+            "call": true,
+            "p": 2.1709534450530034e-09,
+            "train_matches": 22,
+            "held_matches": 12
+          }
+        ],
+        "half": [
+          {
+            "mask": "excluded",
+            "call": false,
+            "p": 0.25449661112076594,
+            "train_matches": 11,
+            "held_matches": 2
+          },
+          {
+            "mask": "admitted",
+            "call": true,
+            "p": 0.0064818728067621454,
+            "train_matches": 14,
+            "held_matches": 7
+          }
+        ],
+        "phase_null": [
+          {
+            "mask": "excluded",
+            "call": false,
+            "p": 0.25449661112076594,
+            "train_matches": 6,
+            "held_matches": 2
+          },
+          {
+            "mask": "admitted",
+            "call": false,
+            "p": 0.7886636018400994,
+            "train_matches": 7,
+            "held_matches": 2
+          }
+        ]
+      }
+    },
+    {
+      "index": 2,
+      "ticket": 8950301732491871089,
+      "measurements": {
+        "full": [
+          {
+            "mask": "excluded",
+            "call": true,
+            "p": 0.0006702907699333192,
+            "train_matches": 16,
+            "held_matches": 5
+          },
+          {
+            "mask": "admitted",
+            "call": true,
+            "p": 3.511270281518202e-09,
+            "train_matches": 22,
+            "held_matches": 12
+          }
+        ],
+        "half": [
+          {
+            "mask": "excluded",
+            "call": true,
+            "p": 0.013111888245258111,
+            "train_matches": 12,
+            "held_matches": 4
+          },
+          {
+            "mask": "admitted",
+            "call": true,
+            "p": 9.580766353454933e-07,
+            "train_matches": 15,
+            "held_matches": 11
+          }
+        ],
+        "phase_null": [
+          {
+            "mask": "excluded",
+            "call": false,
+            "p": 0.0936980159275208,
+            "train_matches": 3,
+            "held_matches": 3
+          },
+          {
+            "mask": "admitted",
+            "call": false,
+            "p": 0.1403141977109092,
+            "train_matches": 5,
+            "held_matches": 5
+          }
+        ]
+      }
+    },
+    {
+      "index": 3,
+      "ticket": 14686218947927714019,
+      "measurements": {
+        "full": [
+          {
+            "mask": "excluded",
+            "call": true,
+            "p": 8.686968378335817e-05,
+            "train_matches": 16,
+            "held_matches": 5
+          },
+          {
+            "mask": "admitted",
+            "call": true,
+            "p": 1.90231387298234e-09,
+            "train_matches": 22,
+            "held_matches": 12
+          }
+        ],
+        "half": [
+          {
+            "mask": "excluded",
+            "call": false,
+            "p": 0.6802598646272888,
+            "train_matches": 11,
+            "held_matches": 1
+          },
+          {
+            "mask": "admitted",
+            "call": true,
+            "p": 0.006905580554727638,
+            "train_matches": 14,
+            "held_matches": 7
+          }
+        ],
+        "phase_null": [
+          {
+            "mask": "excluded",
+            "call": false,
+            "p": 0.6802598646272888,
+            "train_matches": 5,
+            "held_matches": 1
+          },
+          {
+            "mask": "admitted",
+            "call": false,
+            "p": 0.5243727876151212,
+            "train_matches": 5,
+            "held_matches": 3
+          }
+        ]
+      }
+    },
+    {
+      "index": 4,
+      "ticket": 6239635450026297374,
+      "measurements": {
+        "full": [
+          {
+            "mask": "excluded",
+            "call": true,
+            "p": 0.0006702907699333192,
+            "train_matches": 16,
+            "held_matches": 5
+          },
+          {
+            "mask": "admitted",
+            "call": true,
+            "p": 6.080713828435504e-08,
+            "train_matches": 22,
+            "held_matches": 12
+          }
+        ],
+        "half": [
+          {
+            "mask": "excluded",
+            "call": false,
+            "p": 0.09343136188186534,
+            "train_matches": 9,
+            "held_matches": 3
+          },
+          {
+            "mask": "admitted",
+            "call": false,
+            "p": 0.3245706667355003,
+            "train_matches": 12,
+            "held_matches": 4
+          }
+        ],
+        "phase_null": [
+          {
+            "mask": "excluded",
+            "call": false,
+            "p": 0.7403348237490405,
+            "train_matches": 5,
+            "held_matches": 1
+          },
+          {
+            "mask": "admitted",
+            "call": false,
+            "p": 0.9599602749564026,
+            "train_matches": 7,
+            "held_matches": 1
+          }
+        ]
+      }
+    },
+    {
+      "index": 5,
+      "ticket": 16859599549466134064,
+      "measurements": {
+        "full": [
+          {
+            "mask": "excluded",
+            "call": true,
+            "p": 0.0006155363272900436,
+            "train_matches": 16,
+            "held_matches": 5
+          },
+          {
+            "mask": "admitted",
+            "call": true,
+            "p": 5.288120943906607e-09,
+            "train_matches": 22,
+            "held_matches": 12
+          }
+        ],
+        "half": [
+          {
+            "mask": "excluded",
+            "call": true,
+            "p": 0.0006155363272900436,
+            "train_matches": 8,
+            "held_matches": 5
+          },
+          {
+            "mask": "admitted",
+            "call": true,
+            "p": 0.0018203735726794671,
+            "train_matches": 9,
+            "held_matches": 8
+          }
+        ],
+        "phase_null": [
+          {
+            "mask": "excluded",
+            "call": false,
+            "p": 0.34445211406618054,
+            "train_matches": 4,
+            "held_matches": 2
+          },
+          {
+            "mask": "admitted",
+            "call": false,
+            "p": 0.32445281515571794,
+            "train_matches": 6,
+            "held_matches": 4
+          }
+        ]
+      }
+    },
+    {
+      "index": 6,
+      "ticket": 8002918031275635939,
+      "measurements": {
+        "full": [
+          {
+            "mask": "excluded",
+            "call": true,
+            "p": 0.00021446917816048458,
+            "train_matches": 16,
+            "held_matches": 5
+          },
+          {
+            "mask": "admitted",
+            "call": true,
+            "p": 4.485406596027112e-09,
+            "train_matches": 22,
+            "held_matches": 12
+          }
+        ],
+        "half": [
+          {
+            "mask": "excluded",
+            "call": false,
+            "p": 0.2604557878178959,
+            "train_matches": 9,
+            "held_matches": 2
+          },
+          {
+            "mask": "admitted",
+            "call": false,
+            "p": 0.031956303029319275,
+            "train_matches": 11,
+            "held_matches": 6
+          }
+        ],
+        "phase_null": [
+          {
+            "mask": "excluded",
+            "call": false,
+            "p": 0.6644533327058457,
+            "train_matches": 5,
+            "held_matches": 1
+          },
+          {
+            "mask": "admitted",
+            "call": false,
+            "p": 0.5257712825837331,
+            "train_matches": 6,
+            "held_matches": 3
+          }
+        ]
+      }
+    },
+    {
+      "index": 7,
+      "ticket": 14478302563214564792,
+      "measurements": {
+        "full": [
+          {
+            "mask": "excluded",
+            "call": true,
+            "p": 0.0006702907699333192,
+            "train_matches": 16,
+            "held_matches": 5
+          },
+          {
+            "mask": "admitted",
+            "call": true,
+            "p": 7.4005501932571e-09,
+            "train_matches": 22,
+            "held_matches": 12
+          }
+        ],
+        "half": [
+          {
+            "mask": "excluded",
+            "call": false,
+            "p": 0.09343084019081088,
+            "train_matches": 9,
+            "held_matches": 3
+          },
+          {
+            "mask": "admitted",
+            "call": false,
+            "p": 0.04341358822250822,
+            "train_matches": 11,
+            "held_matches": 6
+          }
+        ],
+        "phase_null": [
+          {
+            "mask": "excluded",
+            "call": false,
+            "p": 0.3438910552970854,
+            "train_matches": 3,
+            "held_matches": 2
+          },
+          {
+            "mask": "admitted",
+            "call": false,
+            "p": 0.5830196523132356,
+            "train_matches": 4,
+            "held_matches": 3
+          }
+        ]
+      }
+    },
+    {
+      "index": 8,
+      "ticket": 10164617005501579732,
+      "measurements": {
+        "full": [
+          {
+            "mask": "excluded",
+            "call": true,
+            "p": 0.0006702801144787756,
+            "train_matches": 16,
+            "held_matches": 5
+          },
+          {
+            "mask": "admitted",
+            "call": true,
+            "p": 3.221350520355336e-08,
+            "train_matches": 22,
+            "held_matches": 12
+          }
+        ],
+        "half": [
+          {
+            "mask": "excluded",
+            "call": false,
+            "p": 0.34389122628354485,
+            "train_matches": 7,
+            "held_matches": 2
+          },
+          {
+            "mask": "admitted",
+            "call": true,
+            "p": 0.002220600407864063,
+            "train_matches": 11,
+            "held_matches": 8
+          }
+        ],
+        "phase_null": [
+          {
+            "mask": "excluded",
+            "call": false,
+            "p": 0.7403361742032777,
+            "train_matches": 1,
+            "held_matches": 1
+          },
+          {
+            "mask": "admitted",
+            "call": false,
+            "p": 0.8216163447997197,
+            "train_matches": 1,
+            "held_matches": 2
+          }
+        ]
+      }
+    },
+    {
+      "index": 9,
+      "ticket": 6232278550550142629,
+      "measurements": {
+        "full": [
+          {
+            "mask": "excluded",
+            "call": true,
+            "p": 0.000670249852987872,
+            "train_matches": 16,
+            "held_matches": 5
+          },
+          {
+            "mask": "admitted",
+            "call": true,
+            "p": 7.799493326267814e-09,
+            "train_matches": 22,
+            "held_matches": 12
+          }
+        ],
+        "half": [
+          {
+            "mask": "excluded",
+            "call": false,
+            "p": 0.3422252755349742,
+            "train_matches": 9,
+            "held_matches": 2
+          },
+          {
+            "mask": "admitted",
+            "call": true,
+            "p": 0.008841023747259468,
+            "train_matches": 13,
+            "held_matches": 7
+          }
+        ],
+        "phase_null": [
+          {
+            "mask": "excluded",
+            "call": false,
+            "p": 0.7472374915524287,
+            "train_matches": 5,
+            "held_matches": 1
+          },
+          {
+            "mask": "admitted",
+            "call": false,
+            "p": 0.31881366274099443,
+            "train_matches": 6,
+            "held_matches": 4
+          }
+        ]
+      }
+    },
+    {
+      "index": 10,
+      "ticket": 7466139326810539848,
+      "measurements": {
+        "full": [
+          {
+            "mask": "excluded",
+            "call": true,
+            "p": 0.0006702907699333192,
+            "train_matches": 16,
+            "held_matches": 5
+          },
+          {
+            "mask": "admitted",
+            "call": true,
+            "p": 2.8019342347992244e-08,
+            "train_matches": 22,
+            "held_matches": 12
+          }
+        ],
+        "half": [
+          {
+            "mask": "excluded",
+            "call": false,
+            "p": 0.34389155971232355,
+            "train_matches": 11,
+            "held_matches": 2
+          },
+          {
+            "mask": "admitted",
+            "call": false,
+            "p": 0.04734578540128384,
+            "train_matches": 17,
+            "held_matches": 6
+          }
+        ],
+        "phase_null": [
+          {
+            "mask": "excluded",
+            "call": false,
+            "p": 0.7403350091546316,
+            "train_matches": 3,
+            "held_matches": 1
+          },
+          {
+            "mask": "admitted",
+            "call": false,
+            "p": 0.578167881065119,
+            "train_matches": 4,
+            "held_matches": 3
+          }
+        ]
+      }
+    },
+    {
+      "index": 11,
+      "ticket": 14275385749877000644,
+      "measurements": {
+        "full": [
+          {
+            "mask": "excluded",
+            "call": true,
+            "p": 0.0010689995686196645,
+            "train_matches": 16,
+            "held_matches": 5
+          },
+          {
+            "mask": "admitted",
+            "call": true,
+            "p": 1.538979864949594e-08,
+            "train_matches": 22,
+            "held_matches": 12
+          }
+        ],
+        "half": [
+          {
+            "mask": "excluded",
+            "call": true,
+            "p": 0.01946191812399599,
+            "train_matches": 9,
+            "held_matches": 4
+          },
+          {
+            "mask": "admitted",
+            "call": true,
+            "p": 2.480952657709736e-05,
+            "train_matches": 12,
+            "held_matches": 10
+          }
+        ],
+        "phase_null": [
+          {
+            "mask": "excluded",
+            "call": false,
+            "p": 0.4318032058276961,
+            "train_matches": 3,
+            "held_matches": 2
+          },
+          {
+            "mask": "admitted",
+            "call": false,
+            "p": 0.8620073791638976,
+            "train_matches": 5,
+            "held_matches": 2
+          }
+        ]
+      }
+    },
+    {
+      "index": 12,
+      "ticket": 15815918451757703027,
+      "measurements": {
+        "full": [
+          {
+            "mask": "excluded",
+            "call": true,
+            "p": 0.00017948778120966446,
+            "train_matches": 16,
+            "held_matches": 5
+          },
+          {
+            "mask": "admitted",
+            "call": true,
+            "p": 4.3209495290507915e-09,
+            "train_matches": 22,
+            "held_matches": 12
+          }
+        ],
+        "half": [
+          {
+            "mask": "excluded",
+            "call": false,
+            "p": 1.0,
+            "train_matches": 10,
+            "held_matches": 0
+          },
+          {
+            "mask": "admitted",
+            "call": false,
+            "p": 0.5248774229084283,
+            "train_matches": 13,
+            "held_matches": 3
+          }
+        ],
+        "phase_null": [
+          {
+            "mask": "excluded",
+            "call": false,
+            "p": 1.0,
+            "train_matches": 3,
+            "held_matches": 0
+          },
+          {
+            "mask": "admitted",
+            "call": false,
+            "p": 1.0,
+            "train_matches": 4,
+            "held_matches": 0
+          }
+        ]
+      }
+    },
+    {
+      "index": 13,
+      "ticket": 9986603040225280519,
+      "measurements": {
+        "full": [
+          {
+            "mask": "excluded",
+            "call": true,
+            "p": 6.863777484117188e-05,
+            "train_matches": 16,
+            "held_matches": 5
+          },
+          {
+            "mask": "admitted",
+            "call": true,
+            "p": 2.368538700731627e-10,
+            "train_matches": 22,
+            "held_matches": 12
+          }
+        ],
+        "half": [
+          {
+            "mask": "excluded",
+            "call": false,
+            "p": 0.25321534551522284,
+            "train_matches": 12,
+            "held_matches": 2
+          },
+          {
+            "mask": "admitted",
+            "call": true,
+            "p": 0.0007806700783542594,
+            "train_matches": 16,
+            "held_matches": 8
+          }
+        ],
+        "phase_null": [
+          {
+            "mask": "excluded",
+            "call": false,
+            "p": 1.0,
+            "train_matches": 7,
+            "held_matches": 0
+          },
+          {
+            "mask": "admitted",
+            "call": false,
+            "p": 0.527179537449972,
+            "train_matches": 10,
+            "held_matches": 3
+          }
+        ]
+      }
+    },
+    {
+      "index": 14,
+      "ticket": 5268549269667963496,
+      "measurements": {
+        "full": [
+          {
+            "mask": "excluded",
+            "call": true,
+            "p": 0.0006702907699333192,
+            "train_matches": 16,
+            "held_matches": 5
+          },
+          {
+            "mask": "admitted",
+            "call": true,
+            "p": 2.3619616553961188e-08,
+            "train_matches": 22,
+            "held_matches": 12
+          }
+        ],
+        "half": [
+          {
+            "mask": "excluded",
+            "call": false,
+            "p": 0.0936980159275208,
+            "train_matches": 10,
+            "held_matches": 3
+          },
+          {
+            "mask": "admitted",
+            "call": true,
+            "p": 0.011388290696829893,
+            "train_matches": 13,
+            "held_matches": 7
+          }
+        ],
+        "phase_null": [
+          {
+            "mask": "excluded",
+            "call": false,
+            "p": 1.0,
+            "train_matches": 5,
+            "held_matches": 0
+          },
+          {
+            "mask": "admitted",
+            "call": false,
+            "p": 1.0,
+            "train_matches": 6,
+            "held_matches": 0
+          }
+        ]
+      }
+    },
+    {
+      "index": 15,
+      "ticket": 11633726878856947187,
+      "measurements": {
+        "full": [
+          {
+            "mask": "excluded",
+            "call": true,
+            "p": 0.0008411378901165111,
+            "train_matches": 16,
+            "held_matches": 5
+          },
+          {
+            "mask": "admitted",
+            "call": true,
+            "p": 8.007323452828608e-08,
+            "train_matches": 22,
+            "held_matches": 12
+          }
+        ],
+        "half": [
+          {
+            "mask": "excluded",
+            "call": false,
+            "p": 0.43253318710047384,
+            "train_matches": 8,
+            "held_matches": 2
+          },
+          {
+            "mask": "admitted",
+            "call": true,
+            "p": 0.01648614677821023,
+            "train_matches": 11,
+            "held_matches": 7
+          }
+        ],
+        "phase_null": [
+          {
+            "mask": "excluded",
+            "call": false,
+            "p": 0.8203504836522699,
+            "train_matches": 5,
+            "held_matches": 1
+          },
+          {
+            "mask": "admitted",
+            "call": false,
+            "p": 0.6343180238365201,
+            "train_matches": 6,
+            "held_matches": 3
+          }
+        ]
+      }
+    },
+    {
+      "index": 16,
+      "ticket": 5314240380635589089,
+      "measurements": {
+        "full": [
+          {
+            "mask": "excluded",
+            "call": true,
+            "p": 0.0020946160342234484,
+            "train_matches": 16,
+            "held_matches": 5
+          },
+          {
+            "mask": "admitted",
+            "call": true,
+            "p": 2.5572366980905007e-07,
+            "train_matches": 22,
+            "held_matches": 12
+          }
+        ],
+        "half": [
+          {
+            "mask": "excluded",
+            "call": false,
+            "p": 0.4285173577445138,
+            "train_matches": 11,
+            "held_matches": 2
+          },
+          {
+            "mask": "admitted",
+            "call": false,
+            "p": 0.06583537910564663,
+            "train_matches": 17,
+            "held_matches": 6
+          }
+        ],
+        "phase_null": [
+          {
+            "mask": "excluded",
+            "call": false,
+            "p": 0.7999882057590548,
+            "train_matches": 5,
+            "held_matches": 1
+          },
+          {
+            "mask": "admitted",
+            "call": false,
+            "p": 0.8519678830418693,
+            "train_matches": 9,
+            "held_matches": 2
+          }
+        ]
+      }
+    },
+    {
+      "index": 17,
+      "ticket": 15574446542494130599,
+      "measurements": {
+        "full": [
+          {
+            "mask": "excluded",
+            "call": true,
+            "p": 0.0006702089360424247,
+            "train_matches": 16,
+            "held_matches": 5
+          },
+          {
+            "mask": "admitted",
+            "call": true,
+            "p": 2.5620599351589602e-08,
+            "train_matches": 22,
+            "held_matches": 12
+          }
+        ],
+        "half": [
+          {
+            "mask": "excluded",
+            "call": true,
+            "p": 0.012181360680928918,
+            "train_matches": 7,
+            "held_matches": 4
+          },
+          {
+            "mask": "admitted",
+            "call": true,
+            "p": 0.0018465563523538924,
+            "train_matches": 10,
+            "held_matches": 8
+          }
+        ],
+        "phase_null": [
+          {
+            "mask": "excluded",
+            "call": false,
+            "p": 0.7481651205351103,
+            "train_matches": 4,
+            "held_matches": 1
+          },
+          {
+            "mask": "admitted",
+            "call": false,
+            "p": 0.582989283327444,
+            "train_matches": 5,
+            "held_matches": 3
+          }
+        ]
+      }
+    },
+    {
+      "index": 18,
+      "ticket": 11604689424970127499,
+      "measurements": {
+        "full": [
+          {
+            "mask": "excluded",
+            "call": true,
+            "p": 2.1961993001568104e-05,
+            "train_matches": 16,
+            "held_matches": 5
+          },
+          {
+            "mask": "admitted",
+            "call": true,
+            "p": 3.829984805081221e-10,
+            "train_matches": 22,
+            "held_matches": 12
+          }
+        ],
+        "half": [
+          {
+            "mask": "excluded",
+            "call": true,
+            "p": 0.0012357201992499055,
+            "train_matches": 13,
+            "held_matches": 4
+          },
+          {
+            "mask": "admitted",
+            "call": true,
+            "p": 0.0004596273721121109,
+            "train_matches": 16,
+            "held_matches": 8
+          }
+        ],
+        "phase_null": [
+          {
+            "mask": "excluded",
+            "call": false,
+            "p": 1.0,
+            "train_matches": 5,
+            "held_matches": 0
+          },
+          {
+            "mask": "admitted",
+            "call": false,
+            "p": 0.21885419613437468,
+            "train_matches": 6,
+            "held_matches": 4
+          }
+        ]
+      }
+    },
+    {
+      "index": 19,
+      "ticket": 14909466764246733727,
+      "measurements": {
+        "full": [
+          {
+            "mask": "excluded",
+            "call": true,
+            "p": 0.0006702907699333192,
+            "train_matches": 16,
+            "held_matches": 5
+          },
+          {
+            "mask": "admitted",
+            "call": true,
+            "p": 9.48795724815841e-09,
+            "train_matches": 22,
+            "held_matches": 12
+          }
+        ],
+        "half": [
+          {
+            "mask": "excluded",
+            "call": false,
+            "p": 0.09343136188186534,
+            "train_matches": 10,
+            "held_matches": 3
+          },
+          {
+            "mask": "admitted",
+            "call": true,
+            "p": 0.001695703715194465,
+            "train_matches": 13,
+            "held_matches": 8
+          }
+        ],
+        "phase_null": [
+          {
+            "mask": "excluded",
+            "call": false,
+            "p": 0.7403348237490405,
+            "train_matches": 5,
+            "held_matches": 1
+          },
+          {
+            "mask": "admitted",
+            "call": false,
+            "p": 0.32184709092151065,
+            "train_matches": 6,
+            "held_matches": 4
+          }
+        ]
+      }
+    },
+    {
+      "index": 20,
+      "ticket": 14141514417468002818,
+      "measurements": {
+        "full": [
+          {
+            "mask": "excluded",
+            "call": true,
+            "p": 6.86323192484456e-05,
+            "train_matches": 16,
+            "held_matches": 5
+          },
+          {
+            "mask": "admitted",
+            "call": true,
+            "p": 5.803186461432563e-09,
+            "train_matches": 22,
+            "held_matches": 12
+          }
+        ],
+        "half": [
+          {
+            "mask": "excluded",
+            "call": true,
+            "p": 0.0033833029740135538,
+            "train_matches": 7,
+            "held_matches": 4
+          },
+          {
+            "mask": "admitted",
+            "call": true,
+            "p": 0.0008819329468835057,
+            "train_matches": 12,
+            "held_matches": 8
+          }
+        ],
+        "phase_null": [
+          {
+            "mask": "excluded",
+            "call": false,
+            "p": 0.681463546026356,
+            "train_matches": 3,
+            "held_matches": 1
+          },
+          {
+            "mask": "admitted",
+            "call": false,
+            "p": 0.10007923486422547,
+            "train_matches": 4,
+            "held_matches": 5
+          }
+        ]
+      }
+    },
+    {
+      "index": 21,
+      "ticket": 6502033569362410238,
+      "measurements": {
+        "full": [
+          {
+            "mask": "excluded",
+            "call": true,
+            "p": 0.0011830571907315822,
+            "train_matches": 16,
+            "held_matches": 5
+          },
+          {
+            "mask": "admitted",
+            "call": true,
+            "p": 5.962793452063236e-08,
+            "train_matches": 22,
+            "held_matches": 12
+          }
+        ],
+        "half": [
+          {
+            "mask": "excluded",
+            "call": false,
+            "p": 0.13109826881750522,
+            "train_matches": 14,
+            "held_matches": 3
+          },
+          {
+            "mask": "admitted",
+            "call": true,
+            "p": 0.01770635301864502,
+            "train_matches": 17,
+            "held_matches": 7
+          }
+        ],
+        "phase_null": [
+          {
+            "mask": "excluded",
+            "call": false,
+            "p": 0.4314374882414188,
+            "train_matches": 6,
+            "held_matches": 2
+          },
+          {
+            "mask": "admitted",
+            "call": false,
+            "p": 0.37678352864653536,
+            "train_matches": 7,
+            "held_matches": 4
+          }
+        ]
+      }
+    },
+    {
+      "index": 22,
+      "ticket": 2688867812274496567,
+      "measurements": {
+        "full": [
+          {
+            "mask": "excluded",
+            "call": true,
+            "p": 0.00021446685953357592,
+            "train_matches": 16,
+            "held_matches": 5
+          },
+          {
+            "mask": "admitted",
+            "call": true,
+            "p": 1.719269485619892e-08,
+            "train_matches": 22,
+            "held_matches": 12
+          }
+        ],
+        "half": [
+          {
+            "mask": "excluded",
+            "call": false,
+            "p": 0.25449452210748,
+            "train_matches": 9,
+            "held_matches": 2
+          },
+          {
+            "mask": "admitted",
+            "call": false,
+            "p": 0.10739766091713414,
+            "train_matches": 11,
+            "held_matches": 5
+          }
+        ],
+        "phase_null": [
+          {
+            "mask": "excluded",
+            "call": false,
+            "p": 0.25449452210748,
+            "train_matches": 2,
+            "held_matches": 2
+          },
+          {
+            "mask": "admitted",
+            "call": false,
+            "p": 0.0326718663811171,
+            "train_matches": 4,
+            "held_matches": 6
+          }
+        ]
+      }
+    },
+    {
+      "index": 23,
+      "ticket": 13671893328355974493,
+      "measurements": {
+        "full": [
+          {
+            "mask": "excluded",
+            "call": true,
+            "p": 0.0005426674073380152,
+            "train_matches": 16,
+            "held_matches": 5
+          },
+          {
+            "mask": "admitted",
+            "call": true,
+            "p": 4.283467004250455e-08,
+            "train_matches": 22,
+            "held_matches": 12
+          }
+        ],
+        "half": [
+          {
+            "mask": "excluded",
+            "call": true,
+            "p": 0.011351058168597758,
+            "train_matches": 9,
+            "held_matches": 4
+          },
+          {
+            "mask": "admitted",
+            "call": true,
+            "p": 0.012008356054685464,
+            "train_matches": 12,
+            "held_matches": 7
+          }
+        ],
+        "phase_null": [
+          {
+            "mask": "excluded",
+            "call": false,
+            "p": 0.08801164979514269,
+            "train_matches": 5,
+            "held_matches": 3
+          },
+          {
+            "mask": "admitted",
+            "call": false,
+            "p": 0.1402970561151434,
+            "train_matches": 6,
+            "held_matches": 5
+          }
+        ]
+      }
+    },
+    {
+      "index": 24,
+      "ticket": 11952948039945212924,
+      "measurements": {
+        "full": [
+          {
+            "mask": "excluded",
+            "call": true,
+            "p": 0.0005562734169152126,
+            "train_matches": 16,
+            "held_matches": 5
+          },
+          {
+            "mask": "admitted",
+            "call": true,
+            "p": 8.404624756689868e-08,
+            "train_matches": 22,
+            "held_matches": 12
+          }
+        ],
+        "half": [
+          {
+            "mask": "excluded",
+            "call": false,
+            "p": 0.08826004223365501,
+            "train_matches": 9,
+            "held_matches": 3
+          },
+          {
+            "mask": "admitted",
+            "call": true,
+            "p": 0.0003361271309335412,
+            "train_matches": 13,
+            "held_matches": 9
+          }
+        ],
+        "phase_null": [
+          {
+            "mask": "excluded",
+            "call": false,
+            "p": 0.343698171694441,
+            "train_matches": 2,
+            "held_matches": 2
+          },
+          {
+            "mask": "admitted",
+            "call": false,
+            "p": 0.824929977714589,
+            "train_matches": 4,
+            "held_matches": 2
+          }
+        ]
+      }
+    }
+  ]
+}
