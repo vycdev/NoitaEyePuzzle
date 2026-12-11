@@ -1,0 +1,85 @@
+{
+  "audit_code": {
+    "bytes": 10437,
+    "path": "scripts/work/W451/audit_run.py",
+    "sha256": "aa00d0a7fb44892bdeaaedc1632b2383e4d9dc9e595d091c11ed97a6546382bb"
+  },
+  "inconsistent": [
+    "Conflicting reads at one wire prefix",
+    "Conflicting reads at one wire prefix",
+    "Conflicting reads at one wire prefix",
+    "Conflicting reads at one wire prefix"
+  ],
+  "matching_openings": [
+    "UNKNOWN",
+    "UNKNOWN",
+    "UNKNOWN",
+    "UNKNOWN"
+  ],
+  "mismatched_openings": [
+    {
+      "result": "Nonzero reader-offset cycle",
+      "test_template": 2,
+      "wire_template": 1
+    },
+    {
+      "result": "Nonzero reader-offset cycle",
+      "test_template": 3,
+      "wire_template": 1
+    },
+    {
+      "result": "Distinct readers forced to coincide",
+      "test_template": 4,
+      "wire_template": 1
+    },
+    {
+      "result": "Two glyphs forced to one board slot",
+      "test_template": 1,
+      "wire_template": 2
+    },
+    {
+      "result": "Distinct readers forced to coincide",
+      "test_template": 3,
+      "wire_template": 2
+    },
+    {
+      "result": "Distinct readers forced to coincide",
+      "test_template": 4,
+      "wire_template": 2
+    },
+    {
+      "result": "Nonzero reader-offset cycle",
+      "test_template": 1,
+      "wire_template": 3
+    },
+    {
+      "result": "Distinct readers forced to coincide",
+      "test_template": 2,
+      "wire_template": 3
+    },
+    {
+      "result": "Nonzero reader-offset cycle",
+      "test_template": 4,
+      "wire_template": 3
+    },
+    {
+      "result": "Nonzero reader-offset cycle",
+      "test_template": 1,
+      "wire_template": 4
+    },
+    {
+      "result": "Nonzero reader-offset cycle",
+      "test_template": 2,
+      "wire_template": 4
+    },
+    {
+      "result": "Nonzero reader-offset cycle",
+      "test_template": 3,
+      "wire_template": 4
+    }
+  ],
+  "passed": true,
+  "physical_cells": 5,
+  "replayed_ciphertext_cells": 4108,
+  "utc": "2026-12-11T20:59:58Z"
+}

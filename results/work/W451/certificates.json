@@ -1,0 +1,140 @@
+{
+  "audit": {
+    "bytes": 6626,
+    "path": "results/work/W451/audit.json",
+    "sha256": "c65d9e7435332145a1bf3c3810cfddde0619011b185b419a598e0ccd17bc6a27"
+  },
+  "control_outcomes": [
+    "Distinct readers forced to coincide",
+    "Nonzero reader-offset cycle",
+    "Two glyphs forced to one board slot",
+    null,
+    null
+  ],
+  "utc": "2026-12-11T21:01:58Z",
+  "verified": {
+    "1": {
+      "cited_cells": 2,
+      "kind": "Distinct readers forced to coincide",
+      "minimum_cells": 2,
+      "observations": [
+        {
+          "body_cell_1based": 22,
+          "glyph": 21,
+          "offset": 4,
+          "panel": "W4",
+          "raw_cell_0based": 22,
+          "space_anchor_body_cell_1based": 17,
+          "token": 8
+        },
+        {
+          "body_cell_1based": 22,
+          "glyph": 21,
+          "offset": 4,
+          "panel": "E5",
+          "raw_cell_0based": 22,
+          "space_anchor_body_cell_1based": 17,
+          "token": 2
+        }
+      ]
+    },
+    "2": {
+      "cited_cells": 4,
+      "kind": "Nonzero reader-offset cycle",
+      "minimum_cells": 4,
+      "observations": [
+        {
+          "body_cell_1based": 5,
+          "glyph": 13,
+          "offset": 4,
+          "panel": "E1",
+          "raw_cell_0based": 5,
+          "space_anchor_body_cell_1based": 0,
+          "token": 3
+        },
+        {
+          "body_cell_1based": 21,
+          "glyph": 12,
+          "offset": 0,
+          "panel": "W2",
+          "raw_cell_0based": 21,
+          "space_anchor_body_cell_1based": 20,
+          "token": 3
+        },
+        {
+          "body_cell_1based": 23,
+          "glyph": 12,
+          "offset": 2,
+          "panel": "W2",
+          "raw_cell_0based": 23,
+          "space_anchor_body_cell_1based": 20,
+          "token": 0
+        },
+        {
+          "body_cell_1based": 9,
+          "glyph": 13,
+          "offset": 8,
+          "panel": "W3",
+          "raw_cell_0based": 9,
+          "space_anchor_body_cell_1based": 0,
+          "token": 0
+        }
+      ]
+    },
+    "3": {
+      "cited_cells": 3,
+      "kind": "Two glyphs forced to one board slot",
+      "minimum_cells": 2,
+      "observations": [
+        {
+          "body_cell_1based": 4,
+          "glyph": 62,
+          "offset": 1,
+          "panel": "E1",
+          "raw_cell_0based": 4,
+          "space_anchor_body_cell_1based": 2,
+          "token": 0
+        },
+        {
+          "body_cell_1based": 4,
+          "glyph": 75,
+          "offset": 1,
+          "panel": "W2",
+          "raw_cell_0based": 4,
+          "space_anchor_body_cell_1based": 2,
+          "token": 0
+        }
+      ]
+    },
+    "4": {
+      "cited_cells": 2,
+      "kind": "Distinct readers forced to coincide",
+      "minimum_cells": 2,
+      "observations": [
+        {
+          "body_cell_1based": 22,
+          "glyph": 21,
+          "offset": 3,
+          "panel": "W4",
+          "raw_cell_0based": 22,
+          "space_anchor_body_cell_1based": 18,
+          "token": 3
+        },
+        {
+          "body_cell_1based": 22,
+          "glyph": 21,
+          "offset": 3,
+          "panel": "E5",
+          "raw_cell_0based": 22,
+          "space_anchor_body_cell_1based": 18,
+          "token": 26
+        }
+      ]
+    }
+  },
+  "verifier": {
+    "bytes": 5339,
+    "path": "scripts/work/W451/check_certificates.py",
+    "sha256": "3d3b313f342174de9b3d9f2016f6c74551e92672e14e84e6c2d32561b1b150d0"
+  }
+}
