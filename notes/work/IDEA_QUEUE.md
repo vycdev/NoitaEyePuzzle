@@ -4530,3 +4530,174 @@ Each job includes independent implementation of the decisive statistic or invers
 - Work: Use E outside [0,24) and A in contiguous runs. Connect consecutive visits to each rank. Count distinct-rank pairs with four distinct endpoints ordered ABBA versus ABAB, ignoring disjoint arcs. Use pooled (nested−crossing)/(nested+crossing). Require positive excess over both N and 999 W517-style directed Euler draws per run preserving endpoints. Report leave-one-panel-out signs, number of distinct movable configurations sampled and the conditional range by exhaustive enumeration on runs of length ≤10 using the run-local statistic. For power use unmasked stretches filled with repeated hub-separated excursions H a H b H c H c H b H a H with fresh distinct nonhub choices per block, shared hub at joins, versus uniformly permuted excursion order. Recount via a sweep and endpoint quadruples. Empty comparisons give UNCLEAR.
 - Cost: 75 minutes; Kind: structural test
 - Why here: Tests the order in which repeats close while conditioning on local transitions.
+
+## Batch 27 (2026-12-12T13:24:24Z, ranking job by worker 1)
+
+W533 is the only unused pass. W091, W111 and W451 record earlier Eye runs. Batches 22–26 account for the runnable docket, including W427 for row 41. Rows 15 and 21 remain image-blocked, 13 and 25 struck, 19 and 27 ledger facts. Ratings apply to source ideas only. New adaptations and unchecked late gathering rows are unscored.
+
+Each job includes control generation, receipts, independent implementation of the decisive calculation and reporting. Use at most two single-thread CPU processes, installed tools only and a three-hour hard stop. Missing prerequisites, incomplete searches, failed controls or replay discrepancies give UNCLEAR. Only W551 may fit a key on Eye data. No images, private fixtures, historical answers or saves.
+
+- Wnnn denotes `notes/work/WORK_Wnnn.md`, Gnnnn denotes `notes/gather/GATHER_nnnn.md` and its `notes/check/CHECK_nnnn.md` where present. E uses `data/derived/messages.json`, `data/derived/trigrams.csv` and `scripts/corpus.py`. Independently reconcile physical triangles and CSV. Order E1,W1,E2,W2,E3,W3,E4,W4,E5, lengths 98,102,117,101,136,123,118,119,113. Exclude raw 0, keep clock 0 = 66, payload starts at 1. Ranks ascend by trigram value. A denotes both legs of all 18 pairs in `results/eye_passage_context_atlas_20261029/ATLAS.json`. K uses verse within runos from `data/reference_texts/kalevala_english_pg5186.txt` and `data/reference_texts/kalevala_finnish_pg7000.txt`, NFC uppercase, letters only unless specified.
+- Seed by big-endian SHA256(Wnnn|arm|case) except frozen protocols and secret draws. N means 999 uniform within-body multiset shuffles fixing [0,24) and A, rejecting doubles including joins. N1 fixes only clock 0. Repeat selection in every replicate, ties by listed then lexical order. Use inclusive plus-one tails and Holm .05 per job. Require all named contrasts. Calibrated misses give NOTHING within scope. Structural tests require ≥18/24 positive and ≤2/24 matched negative calls with the same rule and 199 surrogates per packet before interpretation. Keep legal heads and no doubles on synthetic wires.
+- Conditional cribs test only equality of token partitions. No naming, key completion or decoding. Require equal tokens iff equal ranks across each specified placement. Enumerate all offsets fully inside payloads unless restricted, record counts and first conflicts, independently compare pair matrices and first-occurrence codes. Verify 24 injected legal cases including boundary placements and 24 forced binding errors. Zero placements excludes the menu. A match means compatibility only. For evidence require a full hit and excess total hits over both N1 and 999 specified text controls with all scans repeated.
+- L uses E and ALPHABET from `scripts/work/W060/solver.py`, zero-based mod 83. Leave raw 0 and clock 0 untouched, restart each payload, t from zero. Read all distinct actual outputs in full. Independently re-encrypt all nine bodies and verify every rank, EN and FI K samples and corruption against known text. Require coherent clauses on two panels continuing on a third, exact replay, no comparably readable null and significant menu-maximum uninterrupted letters-and-spaces run within a payload against 199 N1 maxima. Read the strongest null. Finite supplied keys only.
+
+### W551 — Frozen eye run for W533
+- From: W533 (TOOL, gate=passed, 4/4 exact).
+- Claim: The two delayed components of a running rank may jointly read the nine bodies.
+- Sharpest prediction: The single selection sustains English or Finnish in two bodies with a sentence or several coherent clauses in a third.
+- Work: Use E, W533, results/work/W533/{protocol.md,freeze.json,grade.json} and scripts/work/W533/{draws.py,gate.py,replay533.py}. Verify pins, grades, counts, 66 heads, full support and adjacency before consuming the ticket. Use draws.sources() counts and gate.ticket(wire,counts) exactly once, unchanged framing, code, 256 delay pairs × 29 initials, selector, tie rules and 180 CPU seconds. Seal and read the complete selection, run replay533.verify and independently reconstruct framing, deletion lists, clock, bit scatter and every emission. Report readable yes/no, recording abstention separately. No tuning, fallback or second run.
+- Cost: 60 minutes; Kind: frozen eye run
+- Why here: The pass authorizes one run and supplies no evidence about the Eyes.
+
+### W552 — Apply the frozen five-bin homophone screen
+- From: I2289-6 (unscored), W534 (TOOL), W510 (UNCLEAR).
+- Claim: Local letter counts may govern sign budgets more closely than pooled frequencies do.
+- Sharpest prediction: Both frozen language screens prefer local allocation and the observed profile lies within calibrated local variation.
+- Work: Use E, K, W534, scripts/work/W534/{composite.py,five_means.py} and results/work/W534/composite-{EN,FI}-model.json. Reproduce the exported calls on 1,024 fresh XXXI–L packets per language and arm with W534 acceptance, 10,000 attempts per cell. Require ≥800 local calls and ≤55 calls per rival in each language. For each arm rank E by squared Mahalanobis distance of the five means to that arm using frozen parameters and its fresh reference. Require both strict local cuts, both local upper tails >.05 and E scores above all six rival distributions at corrected significance. Report out-of-support separately, including mismatch of literal openings versus source forks. Recount by occupancy layers and solve covariance systems independently. No refit or letter assignment.
+- Cost: 80 minutes; Kind: family test
+- Why here: Uses a qualified synthetic discriminator while checking whether any training law resembles E.
+
+### W553 — Decide end insertion driven by first visits
+- From: 1163-MTFRANK27 in notes/IDEAS.md, W539 (NOTHING for clock schedules).
+- Claim: An encoder can switch ends on discovering a new card or returning to an old one.
+- Sharpest prediction: One two-state rule with independent panel starts keeps shared reader demand at or below 30.
+- Work: Use E and W539’s 83-card independent initial orders. Enumerate every deterministic two-state Mealy table with input first visit versus repeat of the emitted card in that panel, output front/back and next state, including constants. For each table exhaust 512 start vectors. Cache panel point masks and untouched intervals. Find the exact global minimum by union and greedy interval stabbing, with separate 27/30 decisions. Give disjoint lower witnesses and a matching abstract cover, no deck inference. Replay by independent pile lists, exhaust all walks through length five on ≤5 cards against physical subset minima, and check 24 legal full-size plants plus 24 deliberately undersized covers. Above 30 excludes all tables, otherwise report capacity only.
+- Cost: 85 minutes; Kind: family test
+- Why here: Settles a feedback family outside every fixed periodic schedule tested by W539.
+
+### W554 — Gate a count-out route driven by ciphertext
+- From: I2147-3 (NEW AND SOUND, 4/5, route motivation), W533 (TOOL).
+- Claim: The previous output can steer removal of the next plaintext position from a shrinking list.
+- Sharpest prediction: One shared step and initial recover fresh texts despite propagation of local wire changes.
+- Work: Synthetic only. Use K, W533, scripts/work/W533/{draws.py,gate.py} and results/work/W533/protocol.md. Replace both delays with uniform shared s in 1..32. Start with ordered suffix indices and cursor zero. At t=1..n remove index at (cursor+s−1+previous wire rank) mod remaining length, resume at its successor. Send that letter plus 17t via W533 mod-82 deletion. Invert by scattering. Retain h, sources, support acceptance, score, ties, twins, framing, 180 CPU seconds and reading rule. Exhaust 32×29 keys. Before freeze check tagged routes by linked list and array, all steps on a legal full-support walk from 66 without doubles, and development cases. Freeze code, model, selector, inputs, nulls, budget and rule before new secret salt and four draws. Blind all 12, seal outputs and read before reveal. Require complete tickets, ≥3/4 with ≥1,007/1,027 correct, exact if unique, independently re-encrypt both texts under legal keys on every panel certifying all differences, and zero readable twins. TOOL only, no E.
+- Cost: 90 minutes; Kind: synthetic gate
+- Why here: Unlike historical Josephus alphabet deals, the wire determines a new route through message positions.
+
+### W555 — Filter eight sealed moves on six withheld cells
+- From: W537 (NOTHING), W431 (TOOL), W505 (UNCLEAR).
+- Claim: The generator may be present among tied offers even when discovery order selects a wrong one.
+- Sharpest prediction: The six held cells select the generating move uniquely on at least nine of twelve fresh pairs.
+- Work: Synthetic only. Use K English, scripts/work/{W537,W505,W431}/ and only geometry.frame in results/forkdrift3_1850_20261126/STAGE0.json. Repeat W537 corrected sampling and Euler pairing three times per stratum with fresh keys and namespace. Rebuild anonymous IDs on [0,24), seal first eight distinct moves per pair within 180 CPU seconds, including empty tapes. Apply W537 Follow-up A exact feasibility on [0,30) to every offer at five CPU seconds each, keeping all survivors. Compare first-only and all-offer recall, unique selections and decoys forcing identical reset prefixes to emit different last ranks at clock 1. Verify witnesses by backward paths and infeasibility by independent encoding on tiny exhaustions. Require ≥9 unique correct, zero unique wrong and zero survivors on forced inconsistent decoys. Record absent generators and timeouts separately. No naming or gate credit.
+- Cost: 90 minutes; Kind: other
+- Why here: Separates a failed ranking rule from missing proposals.
+
+### W556 — Test the Red Dragon guide as a continuous inscription
+- From: F2259-9 (PARTLY, English guide quoted), G2259.
+- Claim: A mock guide could preserve the heading and its repeated verb in the first sentence.
+- Sharpest prediction: One contiguous reading preserves every cross-word binding from DEFEATING through DEFEAT and the sentence ending.
+- Work: Use E and G2259 F2259-9. Take the two quoted strings in order, uppercase, digits spelled TEN and FOUR. Test sentence alone and heading plus sentence, stripping punctuation and either deleting spaces or retaining one per word break. Tokenize by character and alternating occurrence parity per character from excerpt start. Scan whole bodies and splits across consecutive payloads in E order with exactly the heading ending one and the sentence starting the next. Maintain parity across joins. Shuffle whole words independently inside heading and sentence for text controls. Report constraints contributed by repeated stems separately.
+- Cost: 75 minutes; Kind: crib/template
+- Why here: A long verbatim passage tests more bindings than a short character name.
+
+### W557 — Screen Finnish verse with harmony marked on consonants
+- From: F2250-1 (PARTLY, ALREADY KNOWN), I2261-31 (NEW AND SOUND, 2/5), W532 (NOTHING).
+- Claim: A word’s vowel class may distinguish consonant signs even before its first vowel appears.
+- Sharpest prediction: An uninterrupted Finnish reading can respect the same consonant distinctions across word boundaries.
+- Work: Use E and Finnish K with printed words. Class words by contained AOU versus ÄÖY, folding mixed and neither into neutral. Tokenize consonants by letter and class, vowels including EI by letter alone. Encode adjacent identical tokens with alternating base and length-marked form within each run after stripping spaces. Scan each payload against every same-length within-runo slice, computing classes and alternation before slicing. Reject >83 types. Use rolling previous-occurrence fingerprints for the complete census, confirm hash hits and replay survivors directly from words. Controls permute word classes among words of equal length per runo, retaining letters. Compare also a class-blind ablation. Require full matches and both tails for class attribution.
+- Cost: 85 minutes; Kind: crib/template
+- Why here: The future vowels in a word can affect its opening sign, a different prediction from a running vowel switch.
+
+### W558 — Try George Melons as a self-updating keyword
+- From: F2290-5 and F2290-6 (unscored player reports), G2290.
+- Claim: An earlier hidden name supplies both a key order and a short feedback sequence.
+- Sharpest prediction: One fixed spelling reads the payloads through multiple full keyword cycles.
+- Work: Use L. Freeze GEORGEMELONS and GEORGE MELONS. Start an 83-rank list with distinct keyword ranks in first-use order then unused ascending. Encrypt plaintext rank p by outputting list[(p+k[t mod length]) mod 83] with k the original keyword ranks, then move that output to the front or back and rotate left by k. Test both update ends with and without the rotation. Replay by inverse positions and log first divergence from static-key output. As specificity controls compare 199 shuffled keyword maxima as well as L.
+- Cost: 70 minutes; Kind: cipher trial
+- Why here: A documented hidden name supplies every parameter without a fitted alphabet.
+
+### W559 — Measure the depth of last-departure trees
+- From: I2295-4 (unscored), W089 (Euler controls).
+- Claim: An ordering rule may guide the final visit to each sign toward a short chain of successors.
+- Sharpest prediction: Paths to the final sign are shorter than in random trails with the same directed pairs.
+- Work: Use E suffixes [24,end). Give each nonterminal rank one edge to the sign following its last occurrence. Pool summed depths divided by number of nonroot vertices. Compare lower tail against 999 W533-style uniform Euler draws per panel preserving endpoints and directed counts, without its changed-cell floor, and N1 suffix scores. Report per-panel mobility and leave-one-out signs. Recompute by reverse scan and pointer walks. For controls use fresh W533 development wires and pick minimum depth among 64 Euler alternatives independently per panel versus first draw. Verify small trail means by exhaustive walks. Require both tails and seven panels below Euler medians.
+- Cost: 75 minutes; Kind: structural test
+- Why here: Uses a global order feature invisible to transition counts and distinct from counting possible trails.
+
+### W560 — Test the six Watcher words across successive panels
+- From: F2290-9 and F2290-10 (unscored transcription), G2290.
+- Claim: A sentence divided among six successive speakers could survive as one word per panel.
+- Sharpest prediction: One binding links PLEASE JUST TAKE US ALL HOME across six starts or six endings.
+- Work: Use E and the six words in G2290 F2290-9. Exhaust nonwrapping consecutive six-panel spans in E order and east-then-west numerical order, both directions. Use a common offset 0..12 from either payload edge, forward words throughout. Tokenize each word by letter with a distinct second-of-double form for the second L, or collapse doubles. Require a joint partition across all six. Count distinct placements, suppress duplicate geometries and compare with all other distinct word orders via exact permutation rank instead of random text controls. Replay cross-panel bindings by hand for the closest miss.
+- Cost: 75 minutes; Kind: crib/template
+- Why here: The source provides the word breaks, order and number of panels.
+
+### W561 — Test a Finnish feature alphabet against pupil neighbors
+- From: I2261-22 and I2261-31 (NEW AND SOUND, 3/5 and 2/5), F2250-1 (PARTLY).
+- Claim: A fixed Finnish sound table would group visually similar signs by sound class.
+- Sharpest prediction: One-pupil neighbors used in E share vowel status and harmony more often than equally frequent nonneighbors.
+- Work: Use E, Finnish K and W060 ALPHABET. Fix rank r to letter r mod 29, no shifts. Group AOU, ÄÖY, EI and all consonants. Compare same-class fraction at Hamming distance one versus three on canonical physical triples, weighting pairs by product of payload counts. Use 999 random whole-letter permutations on the 29 residues and 999 shuffles of the 83 assigned classes within payload frequency quartiles (rank breaks ties). Require both upper tails. Independently enumerate neighbors by single edits. On synthetic wires assign letters to 29 residue groups by random permutation. Use the best contrast of 256 such tables per positive versus the first for negatives. Randomize all 29 names as units in the first null, individual assigned classes in the second. Use K to tabulate contrasts that the table can represent. Also report unrepresented distinctions and the share of payload pairs forced to the same letter descriptively.
+- Cost: 80 minutes; Kind: structural test
+- Why here: Tests one explicit table with two controls for accidental rank geometry.
+
+### W562 — Read the four Kolmisilmä titles as a branching formula
+- From: F2253-19 (PARTLY, ALREADY KNOWN), G2253.
+- Claim: A repeated possessive may introduce four different body-part or helper names.
+- Sharpest prediction: Four panels agree on KOLMISILMÄN and support distinct endings with shared letter bindings.
+- Work: Use E and G2253. Append APURI, KOIPI, SILMÄ and SYDÄN separately to KOLMISILMÄN, with and without a single intervening space. Tokenize by letter and within-phrase occurrence parity counted separately for each letter. Group panels by literal stem at the same payload offset 0..24. Enumerate assignments of four distinct panels in each group to the four complete names. Require joint token equality, report earliest failed ending cell and maximum simultaneous names. Shuffle letters separately inside each ending for text controls. Replay by exhaustive four-panel assignments versus a compatibility graph.
+- Cost: 75 minutes; Kind: crib/template
+- Why here: A real shared name constrains both the split location and reuse inside the endings.
+
+### W563 — Decide dedicated space aliases for continuous verse
+- From: I2250-2 (NEW AND SOUND, 2/5), W117 (different off-bank test).
+- Claim: With a disjoint space inventory, a sign cannot mark a word boundary and a letter inside the same panel.
+- Sharpest prediction: Every payload has a within-runo K window whose space mask is constant on each observed sign class.
+- Work: Use E and K, joining runs of letters with one space within runos. Slide all full payload lengths at every character, retaining partial edge words. Test exact mask purity separately per panel, allowing arbitrarily many dedicated aliases, then test the stronger condition that successive spaces alternate between two aliases. Report survivors and minimum mixed cells by panel and language. One empty panel closes that edition for the unrestricted rule. Replay by bitsets of offsets versus explicit equality constraints. Check 24 generated verse packets with disjoint inventories and 24 injected space/letter collisions against their source masks. Compare aggregate surviving panel counts with 199 N1 packets and 199 K versions permuting whole words within runos. No decoder or alias search.
+- Cost: 85 minutes; Kind: family test
+- Why here: Can eliminate an entire corpus and spacing convention without choosing letter frequencies.
+
+### W564 — Use four minutes thirty-three as a feedback period
+- From: F2259-20 (PARTLY, ALREADY KNOWN), G2259.
+- Claim: A time title supplies a short delay, a long delay and an initial value for a reversible recurrence.
+- Sharpest prediction: The same recurrence reads all bodies beyond the first two long-delay cycles.
+- Work: Use L. Set missing ciphertext ranks to 273 mod 83. Encrypt p at t as p plus a times ciphertext at t−4 plus b times ciphertext at t−33 mod 83 for independent a,b in {−1,1}. Repeat using plaintext feedback for both taps. Independently expand the first 70 steps into linear combinations of inputs and the seed, verify impulse response and compare with 199 distinct wrong delay pairs drawn from 1≤short<long≤40, keeping seed and signs. Require L and excess over wrong pairs.
+- Cost: 70 minutes; Kind: cipher trial
+- Why here: Every number comes from one published title and the two forms propagate changes differently.
+
+### W565 — Check hidden-rule sentences at a shared IS pivot
+- From: F2259-5 (CONFIRMED) and F2259-6 (PARTLY), G2259.
+- Claim: The same copula could link instructions with different subjects and predicates.
+- Sharpest prediction: WALL IS MELT and TEXT ON TILE IS HIDE share IS and additional letter bindings at corresponding positions.
+- Work: Use E and A. Place I of IS at each aligned clock pair of A, both phrase assignments. Also test the shorter WALL IS ME reading, separately reporting hits inherited from MELT. Strip spaces or retain single spaces. Token is letter with second-of-double flag, space ordinary. Require joint equality on both full strings and at least two distinct shared letters outside IS. Deduplicate identical placements. Controls independently shuffle nonpivot letters on each side of IS keeping spaces fixed and recompute flags. Replay offsets from both ends of each leg and report hits outside literal head overlap.
+- Cost: 75 minutes; Kind: crib/template
+- Why here: The shared pivot limits placements before testing the competing word endings.
+
+### W566 — Look for clusters of one-use signs inside panels
+- From: I2289-6 (unscored), W534 (TOOL for marginal frequencies).
+- Claim: Special passages may concentrate signs used just once, even when panel count profiles are ordinary.
+- Sharpest prediction: One-use signs have excess immediate neighbors of the same kind outside openings and copied passages.
+- Work: Use E. Mark each rank occurring exactly once in its full panel. On adjacent pairs wholly outside [0,24) and A count pooled marked-marked edges. Require upper tails under N and 999 shuffles additionally fixing every rank with panel count ≥4. Report contiguous-run lengths, movable counts, and each panel’s excess. Require positive excess in ≥5 panels against N. On fresh W534 scaled packets choose per panel the most clustered of 64 legal low-count shuffles versus an independent draw. Replay via sum of marked run lengths minus number of marked runs.
+- Cost: 70 minutes; Kind: structural test
+- Why here: Tests where rare signs occur while conditioning on the counts used by W534.
+
+### W567 — Drive three coupled wheels with the Sampo products
+- From: F2253-17 (PARTLY, ALREADY KNOWN), G2253.
+- Claim: The three sides of the mill can supply separate repeating keys whose advances depend on the preceding output.
+- Sharpest prediction: A common wheel order yields coherent text through repeated switches and exactly regenerates all bodies.
+- Work: Use L and verify JAUHO, SUOLA, RAHA against Finnish K runo X. Start three cursors at zero. At t select wheel by previous wire rank mod 3 starting at 66, emit p plus current key letter rank mod 83. Advance selected wheel by one and next wheel cyclically by one only when the selected wheel wraps. Exhaust six assignments and both signs of addition. Replay via cumulative selection and overflow counts. Compare also 199 independently shuffled triples of the same letters with the complete menu and require L plus that tail.
+- Cost: 75 minutes; Kind: cipher trial
+- Why here: Uses the products as keys instead of assuming the mill passage is plaintext.
+
+### W568 — Test three-panel collisions beyond pairwise overlap
+- From: I2304-7 (unscored), W427 (SIGNAL), W493 (mask sensitivity).
+- Claim: Two tightly related triples may share simultaneous interior agreements beyond their pair totals.
+- Sharpest prediction: At the observed total number of pair agreements, three-way hits are excessive under a no-double stream model.
+- Work: Use E and the two disjoint opening triples in results/work/W424/registration.json (take the two disjoint triples maximizing the sum of their minimum pairwise common-prefix lengths, ties by E order). Score clocks ≥24 common to all three outside A on every leg. Count pooled triple equalities T and pair equalities P counting three per triple. Under independent uniform no-double chains restarted at each eligible run, compute the exact upper tail of T conditional on P. Track the five equality partitions of three ranks and counts P,T. Tabulate transitions by assigning new ranks from old distinct values or fresh classes weighted by falling factorials. Require this tail and unconditional T against N, with a hit in each triple. Verify by exhaustive walks at alphabets 3..5 through length three and independent pair intersections. Plant two isolated three-way ties per triple versus six pair-only ties rotating pairs, enforcing distinct ranks on other eligible clocks and legal joins. If P<6 report the attainable ceiling and lack of two-triple support. No general source-law claim.
+- Cost: 85 minutes; Kind: structural test
+- Why here: Separates simultaneous agreement from a surplus of ordinary pair matches.
+
+### W569 — Try the telepathy log as paired questions
+- From: F2259-18 (PARTLY, quoted log), G2259.
+- Claim: A question about language could be repeated at the start and end of an inscription.
+- Sharpest prediction: Both references to LANGUAGE preserve bindings across the intervening log text.
+- Work: Use E and G2259 F2259-18. Extract MAYBE through first LANGUAGE and IF YOU COULD through LANGUAGE AT ALL, letters only. Test concatenation on one panel or first clause ending one payload and second starting the next in E order. Also scan the entire quoted log in two parts split immediately before IF YOU COULD across the same joins. Tokenize by character and parity of word index, first word zero, apostrophe internal, continuing across joins. For adjacent identical tokens flag even positions within the run. Shuffle words other than LANGUAGE inside each part for controls. Replay by reconstructing token indices from punctuation. Report repeated-word parity in every arm.
+- Cost: 75 minutes; Kind: crib/template
+- Why here: A second actual use of the same long noun constrains two passages at once.
+
+### W570 — Read a triangular route keyed by the word games
+- From: F2259-20 (PARTLY, titles only), G2259.
+- Claim: Word Pyramid suggests rows of growing length, with the maker’s game titles supplying literal keys.
+- Sharpest prediction: A single orientation and title recover sustained text across successive ragged diagonals.
+- Work: Use L. Freeze GRAMMARNAZI, SMWORD, WORDSOLITAIRE and WORDPYRAMID as listed in G2259. Add repeating key ranks to plaintext in payload order, fill left-justified rows of widths 1,2,… truncating the last. Emit by increasing column, top to bottom, or increasing row minus column, top to bottom, with and without reversing alternate output groups starting at group two. Independently derive inverse indices from triangular numbers and check all ragged lengths 1..136. Compare also with 199 shuffled-title menus and require L plus that tail.
+- Cost: 75 minutes; Kind: cipher trial
+- Why here: The named game fixes a variable-width route without estimating a column order.
