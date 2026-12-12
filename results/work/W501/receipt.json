@@ -1,0 +1,547 @@
+{
+  "command": "bash scripts/work/W501/run.sh",
+  "python": "3.9.6",
+  "files": {
+    "generated/work_W501/plants.in": {
+      "bytes": 468538,
+      "sha256": "625ca53e539f5e240afffd3cfef1d8a330872045ff10e9748cfea0e5d28c4e05"
+    },
+    "generated/work_W501/eye.in": {
+      "bytes": 3256,
+      "sha256": "2858add91302de7b4eb70efe549328d40ce4d7bc8ec9b8815d468a8b0e849f0a"
+    },
+    "generated/work_W501/forced.in": {
+      "bytes": 156316,
+      "sha256": "522cf06a2d8ef1ca7c475c3bc115c589398c1b356b4f2da6805b422074d6a4dc"
+    },
+    "generated/work_W501/matched.in": {
+      "bytes": 939119,
+      "sha256": "e7b5458a9caf842c4e49c2cd77f4c20e9e3b35069958e04decec89efa7c104a5"
+    },
+    "generated/work_W501/tiny.txt": {
+      "bytes": 1944,
+      "sha256": "e15229c67014974433e760b4dbbfd667223119418791d17cec21ba7d98cd03f4"
+    },
+    "data/derived/messages.json": {
+      "bytes": 834847,
+      "sha256": "b91075cf058a619c1278b83fce58ecc104e37f1cc1649cf203ef0e2f767c7a08"
+    },
+    "data/derived/trigrams.csv": {
+      "bytes": 22756,
+      "sha256": "5b29cbef844adecf90b8c77ee9f9a47b125c26d78c91017bce0d432a6d38a466"
+    },
+    "data/reference_texts/kalevala_english_pg5186.txt": {
+      "bytes": 870311,
+      "sha256": "e98322160b0161120f0d0ceda251ca7f12a38915d33db6d9517734f4489d6017"
+    },
+    "data/reference_texts/kalevala_finnish_pg7000.txt": {
+      "bytes": 658382,
+      "sha256": "23e57fdc123b738f49e31a68ceef2b74b77a83baa0359ffd820f682905283631"
+    },
+    "results/eye_passage_context_atlas_20261029/ATLAS.json": {
+      "bytes": 135310,
+      "sha256": "038c140648fca0d9157cf801ea6f4b132619c87cefa26cac2fadcea7cc39ecf6"
+    }
+  },
+  "scores": {
+    "plants": {
+      "ENW": {
+        "packets": 24,
+        "calls": [
+          0
+        ],
+        "complete": 7,
+        "eligible": 7,
+        "attempts": 569667,
+        "worst": 60,
+        "valid_nulls": 8326
+      },
+      "END": {
+        "packets": 24,
+        "calls": [],
+        "complete": 7,
+        "eligible": 7,
+        "attempts": 647330,
+        "worst": 128,
+        "valid_nulls": 13000
+      },
+      "ENR": {
+        "packets": 24,
+        "calls": [
+          3,
+          22
+        ],
+        "complete": 8,
+        "eligible": 8,
+        "attempts": 597924,
+        "worst": 66,
+        "valid_nulls": 9179
+      },
+      "FIW": {
+        "packets": 24,
+        "calls": [],
+        "complete": 0,
+        "eligible": 0,
+        "attempts": 478015,
+        "worst": 59,
+        "valid_nulls": 593
+      },
+      "FID": {
+        "packets": 24,
+        "calls": [],
+        "complete": 1,
+        "eligible": 1,
+        "attempts": 464741,
+        "worst": 50,
+        "valid_nulls": 819
+      },
+      "FIR": {
+        "packets": 24,
+        "calls": [],
+        "complete": 0,
+        "eligible": 0,
+        "attempts": 478798,
+        "worst": 73,
+        "valid_nulls": 917
+      }
+    },
+    "late": {
+      "ENW": {
+        "packets": 24,
+        "calls": [
+          3
+        ],
+        "complete": 23,
+        "eligible": 16,
+        "attempts": 569667,
+        "worst": 60,
+        "valid_nulls": 17099
+      },
+      "END": {
+        "packets": 24,
+        "calls": [],
+        "complete": 24,
+        "eligible": 17,
+        "attempts": 647330,
+        "worst": 128,
+        "valid_nulls": 17342
+      },
+      "ENR": {
+        "packets": 24,
+        "calls": [],
+        "complete": 24,
+        "eligible": 13,
+        "attempts": 597924,
+        "worst": 66,
+        "valid_nulls": 17040
+      },
+      "FIW": {
+        "packets": 24,
+        "calls": [
+          6
+        ],
+        "complete": 23,
+        "eligible": 13,
+        "attempts": 478015,
+        "worst": 59,
+        "valid_nulls": 11528
+      },
+      "FID": {
+        "packets": 24,
+        "calls": [],
+        "complete": 24,
+        "eligible": 20,
+        "attempts": 464741,
+        "worst": 50,
+        "valid_nulls": 13364
+      },
+      "FIR": {
+        "packets": 24,
+        "calls": [
+          6,
+          15,
+          21
+        ],
+        "complete": 24,
+        "eligible": 13,
+        "attempts": 478798,
+        "worst": 73,
+        "valid_nulls": 12085
+      }
+    },
+    "eye": {
+      "E": {
+        "packets": 1,
+        "calls": [],
+        "complete": 0,
+        "eligible": 0,
+        "attempts": 16730,
+        "worst": 14,
+        "valid_nulls": 0
+      }
+    },
+    "late_eye": {
+      "E": {
+        "packets": 1,
+        "calls": [],
+        "complete": 1,
+        "eligible": 1,
+        "attempts": 16730,
+        "worst": 14,
+        "valid_nulls": 977
+      }
+    },
+    "forced_known": {
+      "forcedP": {
+        "packets": 24,
+        "calls": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23
+        ],
+        "complete": 24,
+        "eligible": 24,
+        "attempts": 444723,
+        "worst": 37,
+        "valid_nulls": 23976
+      },
+      "forcedN": {
+        "packets": 24,
+        "calls": [],
+        "complete": 24,
+        "eligible": 24,
+        "attempts": 444610,
+        "worst": 36,
+        "valid_nulls": 23976
+      }
+    },
+    "forced_primary": {
+      "forcedP": {
+        "packets": 24,
+        "calls": [
+          5,
+          22
+        ],
+        "complete": 24,
+        "eligible": 24,
+        "attempts": 444723,
+        "worst": 37,
+        "valid_nulls": 23429
+      },
+      "forcedN": {
+        "packets": 24,
+        "calls": [],
+        "complete": 24,
+        "eligible": 23,
+        "attempts": 444610,
+        "worst": 36,
+        "valid_nulls": 23462
+      }
+    },
+    "forced_late": {
+      "forcedP": {
+        "packets": 24,
+        "calls": [
+          4
+        ],
+        "complete": 24,
+        "eligible": 18,
+        "attempts": 444723,
+        "worst": 37,
+        "valid_nulls": 20541
+      },
+      "forcedN": {
+        "packets": 24,
+        "calls": [
+          12
+        ],
+        "complete": 24,
+        "eligible": 21,
+        "attempts": 444610,
+        "worst": 36,
+        "valid_nulls": 20635
+      }
+    },
+    "matched": {
+      "ENcycleW": {
+        "packets": 24,
+        "calls": [],
+        "complete": 5,
+        "eligible": 5,
+        "attempts": 651247,
+        "worst": 175,
+        "valid_nulls": 7855
+      },
+      "ENcycleD": {
+        "packets": 24,
+        "calls": [],
+        "complete": 5,
+        "eligible": 5,
+        "attempts": 676500,
+        "worst": 238,
+        "valid_nulls": 8316
+      },
+      "ENcycleT": {
+        "packets": 24,
+        "calls": [
+          22
+        ],
+        "complete": 5,
+        "eligible": 5,
+        "attempts": 654136,
+        "worst": 127,
+        "valid_nulls": 7821
+      },
+      "ENiidW": {
+        "packets": 24,
+        "calls": [],
+        "complete": 16,
+        "eligible": 13,
+        "attempts": 978566,
+        "worst": 191,
+        "valid_nulls": 14784
+      },
+      "ENiidD": {
+        "packets": 24,
+        "calls": [
+          14,
+          15
+        ],
+        "complete": 18,
+        "eligible": 16,
+        "attempts": 1044200,
+        "worst": 187,
+        "valid_nulls": 17636
+      },
+      "ENiidT": {
+        "packets": 24,
+        "calls": [],
+        "complete": 16,
+        "eligible": 14,
+        "attempts": 983687,
+        "worst": 153,
+        "valid_nulls": 14822
+      },
+      "FIcycleW": {
+        "packets": 24,
+        "calls": [],
+        "complete": 0,
+        "eligible": 0,
+        "attempts": 462542,
+        "worst": 64,
+        "valid_nulls": 811
+      },
+      "FIcycleD": {
+        "packets": 24,
+        "calls": [],
+        "complete": 1,
+        "eligible": 1,
+        "attempts": 463457,
+        "worst": 59,
+        "valid_nulls": 1454
+      },
+      "FIcycleT": {
+        "packets": 24,
+        "calls": [],
+        "complete": 0,
+        "eligible": 0,
+        "attempts": 463992,
+        "worst": 44,
+        "valid_nulls": 867
+      },
+      "FIiidW": {
+        "packets": 24,
+        "calls": [
+          5,
+          16,
+          18
+        ],
+        "complete": 9,
+        "eligible": 7,
+        "attempts": 704993,
+        "worst": 111,
+        "valid_nulls": 6464
+      },
+      "FIiidD": {
+        "packets": 24,
+        "calls": [],
+        "complete": 12,
+        "eligible": 10,
+        "attempts": 744133,
+        "worst": 121,
+        "valid_nulls": 10503
+      },
+      "FIiidT": {
+        "packets": 24,
+        "calls": [
+          5,
+          18
+        ],
+        "complete": 9,
+        "eligible": 7,
+        "attempts": 708513,
+        "worst": 96,
+        "valid_nulls": 6463
+      }
+    },
+    "late_matched": {
+      "ENcycleW": {
+        "packets": 24,
+        "calls": [
+          1,
+          19
+        ],
+        "complete": 24,
+        "eligible": 21,
+        "attempts": 651247,
+        "worst": 175,
+        "valid_nulls": 15441
+      },
+      "ENcycleD": {
+        "packets": 24,
+        "calls": [
+          10
+        ],
+        "complete": 24,
+        "eligible": 20,
+        "attempts": 676500,
+        "worst": 238,
+        "valid_nulls": 17614
+      },
+      "ENcycleT": {
+        "packets": 24,
+        "calls": [
+          1,
+          17,
+          19,
+          22
+        ],
+        "complete": 24,
+        "eligible": 21,
+        "attempts": 654136,
+        "worst": 127,
+        "valid_nulls": 15528
+      },
+      "ENiidW": {
+        "packets": 24,
+        "calls": [
+          5
+        ],
+        "complete": 24,
+        "eligible": 17,
+        "attempts": 978566,
+        "worst": 191,
+        "valid_nulls": 15386
+      },
+      "ENiidD": {
+        "packets": 24,
+        "calls": [
+          21,
+          23
+        ],
+        "complete": 24,
+        "eligible": 13,
+        "attempts": 1044200,
+        "worst": 187,
+        "valid_nulls": 14127
+      },
+      "ENiidT": {
+        "packets": 24,
+        "calls": [
+          3,
+          5,
+          8
+        ],
+        "complete": 24,
+        "eligible": 16,
+        "attempts": 983687,
+        "worst": 153,
+        "valid_nulls": 15409
+      },
+      "FIcycleW": {
+        "packets": 24,
+        "calls": [],
+        "complete": 24,
+        "eligible": 15,
+        "attempts": 462542,
+        "worst": 64,
+        "valid_nulls": 14448
+      },
+      "FIcycleD": {
+        "packets": 24,
+        "calls": [],
+        "complete": 24,
+        "eligible": 18,
+        "attempts": 463457,
+        "worst": 59,
+        "valid_nulls": 16514
+      },
+      "FIcycleT": {
+        "packets": 24,
+        "calls": [],
+        "complete": 24,
+        "eligible": 16,
+        "attempts": 463992,
+        "worst": 44,
+        "valid_nulls": 14428
+      },
+      "FIiidW": {
+        "packets": 24,
+        "calls": [
+          14
+        ],
+        "complete": 24,
+        "eligible": 16,
+        "attempts": 704993,
+        "worst": 111,
+        "valid_nulls": 14329
+      },
+      "FIiidD": {
+        "packets": 24,
+        "calls": [
+          16,
+          23
+        ],
+        "complete": 24,
+        "eligible": 17,
+        "attempts": 744133,
+        "worst": 121,
+        "valid_nulls": 16077
+      },
+      "FIiidT": {
+        "packets": 24,
+        "calls": [
+          12,
+          14,
+          18
+        ],
+        "complete": 24,
+        "eligible": 16,
+        "attempts": 708513,
+        "worst": 96,
+        "valid_nulls": 14297
+      }
+    }
+  }
+}
