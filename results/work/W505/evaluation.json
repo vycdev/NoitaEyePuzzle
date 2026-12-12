@@ -1,0 +1,472 @@
+{
+  "counts": {
+    "C_certificates": 3,
+    "C_euler_UNSAT": 15,
+    "C_euler_cpu": 0.04182100000000011,
+    "C_euler_with_replay": 0.041843000000000075,
+    "C_multi": 3,
+    "C_plant_SAT": 3,
+    "C_plant_UNSAT": 12,
+    "C_plant_cpu": 0.2545860000000002,
+    "C_plant_with_replay": 0.2879859999999992,
+    "D_certificates": 3,
+    "D_euler_UNKNOWN": 2,
+    "D_euler_UNSAT": 13,
+    "D_euler_cpu": 8.787261999999997,
+    "D_euler_with_replay": 8.787261999999997,
+    "D_multi": 3,
+    "D_plant_SAT": 3,
+    "D_plant_UNKNOWN": 2,
+    "D_plant_UNSAT": 10,
+    "D_plant_cpu": 9.076006,
+    "D_plant_with_replay": 9.076006
+  },
+  "reveal": {
+    "bytes": 81214,
+    "path": "generated/work_W505/reveal.json",
+    "sha256": "de0eefa2c016ac87828296bd2d83eb4100b339f86a7b722e19a253ab3f86e92b"
+  },
+  "rows": {
+    "1": {
+      "C_certificate": true,
+      "D_certificate": true,
+      "changes": 702,
+      "euler": {
+        "C": [
+          {
+            "branches": 0,
+            "cpu": 0.003099000000000185,
+            "leaves": 0,
+            "status": "UNSAT"
+          },
+          {
+            "branches": 0,
+            "cpu": 0.0029239999999997046,
+            "leaves": 0,
+            "status": "UNSAT"
+          }
+        ],
+        "D": [
+          {
+            "cpu": 0.02558499999999997,
+            "maps": 1,
+            "status": "UNSAT"
+          },
+          {
+            "cpu": 0.02491999999999983,
+            "maps": 1,
+            "status": "UNSAT"
+          }
+        ],
+        "ticket": "07dbe073c9893e06"
+      },
+      "moves": 2,
+      "pair": "1c81e1084a19cd1f",
+      "plant": {
+        "C": [
+          {
+            "branches": 65,
+            "cpu": 0.06604300000000007,
+            "key": "1cad31346eeae1f45260566d5153261b5e24dc084195e75ba843b6dbfaf069a9",
+            "leaves": 1,
+            "status": "SAT"
+          },
+          {
+            "branches": 0,
+            "cpu": 0.002378999999999909,
+            "leaves": 0,
+            "status": "UNSAT"
+          }
+        ],
+        "D": [
+          {
+            "cpu": 0.09956399999999999,
+            "key": "1cad31346eeae1f45260566d5153261b5e24dc084195e75ba843b6dbfaf069a9",
+            "maps": 1,
+            "status": "SAT"
+          },
+          {
+            "cpu": 0.024202999999999975,
+            "maps": 1,
+            "status": "UNSAT"
+          }
+        ],
+        "ticket": "5b4c3eb1b74f6b34"
+      },
+      "proposal_cpu": 117.55019999999999,
+      "queries": 157,
+      "stop": "EXHAUSTED",
+      "target": 1,
+      "width": 9
+    },
+    "2": {
+      "C_certificate": true,
+      "D_certificate": true,
+      "changes": 703,
+      "euler": {
+        "C": [
+          {
+            "branches": 0,
+            "cpu": 0.0017850000000003696,
+            "leaves": 0,
+            "status": "UNSAT"
+          },
+          {
+            "branches": 0,
+            "cpu": 0.002027000000000001,
+            "leaves": 0,
+            "status": "UNSAT"
+          },
+          {
+            "branches": 0,
+            "cpu": 0.0017779999999998353,
+            "leaves": 0,
+            "status": "UNSAT"
+          }
+        ],
+        "D": [
+          {
+            "cpu": 0.024525999999999826,
+            "maps": 1,
+            "status": "UNSAT"
+          },
+          {
+            "cpu": 0.023551999999998685,
+            "maps": 1,
+            "status": "UNSAT"
+          },
+          {
+            "cpu": 0.024663000000000324,
+            "maps": 1,
+            "status": "UNSAT"
+          }
+        ],
+        "ticket": "89070c437a6fbcfc"
+      },
+      "moves": 3,
+      "pair": "f66a2092a2697e1d",
+      "plant": {
+        "C": [
+          {
+            "branches": 18,
+            "cpu": 0.01890000000000036,
+            "leaves": 0,
+            "status": "UNSAT"
+          },
+          {
+            "branches": 6,
+            "cpu": 0.0058629999999997295,
+            "leaves": 0,
+            "status": "UNSAT"
+          },
+          {
+            "branches": 34,
+            "cpu": 0.04386200000000029,
+            "key": "e60673eecd94d33619b82e19d51002aea1319253a016a9daec304b4e33b4a864",
+            "leaves": 1,
+            "status": "SAT"
+          }
+        ],
+        "D": [
+          {
+            "cpu": 0.04124799999999995,
+            "maps": 1,
+            "status": "UNSAT"
+          },
+          {
+            "cpu": 0.028124000000000038,
+            "maps": 1,
+            "status": "UNSAT"
+          },
+          {
+            "cpu": 0.07783600000000002,
+            "key": "e60673eecd94d33619b82e19d51002aea1319253a016a9daec304b4e33b4a864",
+            "maps": 1,
+            "status": "SAT"
+          }
+        ],
+        "ticket": "31b8bc39ac19643e"
+      },
+      "proposal_cpu": 63.801305,
+      "queries": 71,
+      "stop": "EXHAUSTED",
+      "target": 3,
+      "width": 16
+    },
+    "3": {
+      "C_certificate": true,
+      "D_certificate": true,
+      "changes": 706,
+      "euler": {
+        "C": [
+          {
+            "branches": 0,
+            "cpu": 0.0022259999999998392,
+            "leaves": 0,
+            "status": "UNSAT"
+          },
+          {
+            "branches": 0,
+            "cpu": 0.0025129999999999875,
+            "leaves": 0,
+            "status": "UNSAT"
+          },
+          {
+            "branches": 0,
+            "cpu": 0.0021370000000002776,
+            "leaves": 0,
+            "status": "UNSAT"
+          },
+          {
+            "branches": 0,
+            "cpu": 0.0023610000000000575,
+            "leaves": 0,
+            "status": "UNSAT"
+          }
+        ],
+        "D": [
+          {
+            "cpu": 0.024642000000000053,
+            "maps": 1,
+            "status": "UNSAT"
+          },
+          {
+            "cpu": 0.023959000000001396,
+            "maps": 1,
+            "status": "UNSAT"
+          },
+          {
+            "cpu": 0.02396799999999999,
+            "maps": 1,
+            "status": "UNSAT"
+          },
+          {
+            "cpu": 0.02484799999999865,
+            "maps": 1,
+            "status": "UNSAT"
+          }
+        ],
+        "ticket": "e1815f16403dc4e4"
+      },
+      "moves": 4,
+      "pair": "c4715de8ee0da7db",
+      "plant": {
+        "C": [
+          {
+            "branches": 45,
+            "cpu": 0.06396699999999989,
+            "key": "5716f9031cef8f527174d97e641ca657e5837757b35550f0053f9e15c0dc33c8",
+            "leaves": 1,
+            "status": "SAT"
+          },
+          {
+            "branches": 2,
+            "cpu": 0.004729999999999901,
+            "leaves": 0,
+            "status": "UNSAT"
+          },
+          {
+            "branches": 0,
+            "cpu": 0.00494199999999978,
+            "leaves": 0,
+            "status": "UNSAT"
+          },
+          {
+            "branches": 0,
+            "cpu": 0.004480999999999735,
+            "leaves": 0,
+            "status": "UNSAT"
+          }
+        ],
+        "D": [
+          {
+            "cpu": 0.09732099999999999,
+            "key": "5716f9031cef8f527174d97e641ca657e5837757b35550f0053f9e15c0dc33c8",
+            "maps": 1,
+            "status": "SAT"
+          },
+          {
+            "cpu": 0.02647900000000014,
+            "maps": 1,
+            "status": "UNSAT"
+          },
+          {
+            "cpu": 0.027468999999999966,
+            "maps": 1,
+            "status": "UNSAT"
+          },
+          {
+            "cpu": 0.026742000000000044,
+            "maps": 1,
+            "status": "UNSAT"
+          }
+        ],
+        "ticket": "23f66b20bdf18c33"
+      },
+      "proposal_cpu": 94.331035,
+      "queries": 141,
+      "stop": "EXHAUSTED",
+      "target": 1,
+      "width": 11
+    },
+    "4": {
+      "C_certificate": false,
+      "D_certificate": false,
+      "changes": 689,
+      "euler": {
+        "C": [
+          {
+            "branches": 6,
+            "cpu": 0.005800000000000249,
+            "leaves": 0,
+            "status": "UNSAT"
+          },
+          {
+            "branches": 2,
+            "cpu": 0.0032200000000002227,
+            "leaves": 0,
+            "status": "UNSAT"
+          },
+          {
+            "branches": 2,
+            "cpu": 0.0024759999999997007,
+            "leaves": 0,
+            "status": "UNSAT"
+          },
+          {
+            "branches": 2,
+            "cpu": 0.005422999999999956,
+            "leaves": 0,
+            "status": "UNSAT"
+          },
+          {
+            "branches": 0,
+            "cpu": 0.0017770000000001396,
+            "leaves": 0,
+            "status": "UNSAT"
+          },
+          {
+            "branches": 0,
+            "cpu": 0.002274999999999583,
+            "leaves": 0,
+            "status": "UNSAT"
+          }
+        ],
+        "D": [
+          {
+            "cpu": 2.001514,
+            "maps": 343,
+            "status": "UNKNOWN"
+          },
+          {
+            "cpu": 1.4934580000000004,
+            "maps": 502,
+            "status": "UNSAT"
+          },
+          {
+            "cpu": 1.4450129999999994,
+            "maps": 502,
+            "status": "UNSAT"
+          },
+          {
+            "cpu": 2.0030400000000004,
+            "maps": 353,
+            "status": "UNKNOWN"
+          },
+          {
+            "cpu": 0.8055329999999987,
+            "maps": 379,
+            "status": "UNSAT"
+          },
+          {
+            "cpu": 0.8180409999999991,
+            "maps": 350,
+            "status": "UNSAT"
+          }
+        ],
+        "ticket": "81986179bfab6162"
+      },
+      "moves": 6,
+      "pair": "8b85f4fc53baaec1",
+      "plant": {
+        "C": [
+          {
+            "branches": 14,
+            "cpu": 0.011950999999999823,
+            "leaves": 0,
+            "status": "UNSAT"
+          },
+          {
+            "branches": 2,
+            "cpu": 0.0035200000000004117,
+            "leaves": 0,
+            "status": "UNSAT"
+          },
+          {
+            "branches": 2,
+            "cpu": 0.0027449999999999974,
+            "leaves": 0,
+            "status": "UNSAT"
+          },
+          {
+            "branches": 14,
+            "cpu": 0.017072000000000198,
+            "leaves": 0,
+            "status": "UNSAT"
+          },
+          {
+            "branches": 0,
+            "cpu": 0.001847000000000154,
+            "leaves": 0,
+            "status": "UNSAT"
+          },
+          {
+            "branches": 0,
+            "cpu": 0.0022839999999999527,
+            "leaves": 0,
+            "status": "UNSAT"
+          }
+        ],
+        "D": [
+          {
+            "cpu": 2.0031049999999997,
+            "maps": 149,
+            "status": "UNKNOWN"
+          },
+          {
+            "cpu": 1.4991130000000013,
+            "maps": 502,
+            "status": "UNSAT"
+          },
+          {
+            "cpu": 1.500713000000001,
+            "maps": 502,
+            "status": "UNSAT"
+          },
+          {
+            "cpu": 2.002599,
+            "maps": 141,
+            "status": "UNKNOWN"
+          },
+          {
+            "cpu": 0.8023369999999979,
+            "maps": 379,
+            "status": "UNSAT"
+          },
+          {
+            "cpu": 0.819153,
+            "maps": 350,
+            "status": "UNSAT"
+          }
+        ],
+        "ticket": "b6ee2e778242b747"
+      },
+      "proposal_cpu": 178.56242699999999,
+      "queries": 207,
+      "stop": "CPU_CAP",
+      "target": 1,
+      "width": 9
+    }
+  },
+  "utc": "2026-12-12T06:18:54Z"
+}

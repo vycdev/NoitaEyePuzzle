@@ -1,0 +1,1563 @@
+{
+  "counts": {
+    "cpu": 1.8908759999999978,
+    "euler_UNSAT": 32,
+    "kept": 7,
+    "plant_SAT": 7,
+    "plant_UNSAT": 25,
+    "seen": 171
+  },
+  "rows": {
+    "1": {
+      "C_certificate": false,
+      "D_certificate": false,
+      "changes": 691,
+      "euler": {
+        "C": [],
+        "D": [],
+        "E": [],
+        "pass_E": true,
+        "ticket": "2d6ff4932bd4a575"
+      },
+      "moves": 0,
+      "pair": "ae6283aeedc6d651",
+      "plant": {
+        "C": [],
+        "D": [],
+        "E": [],
+        "pass_E": true,
+        "ticket": "2e457267d51bb26b"
+      },
+      "proposal_cpu": 178.584598,
+      "queries": 172,
+      "stop": "CPU_CAP",
+      "target": null,
+      "width": 15
+    },
+    "2": {
+      "C_certificate": true,
+      "D_certificate": true,
+      "changes": 685,
+      "euler": {
+        "C": [
+          {
+            "branches": 0,
+            "cpu": 0.0021199999999996777,
+            "leaves": 0,
+            "status": "UNSAT"
+          }
+        ],
+        "D": [
+          {
+            "cpu": 0.024332999999998606,
+            "maps": 1,
+            "status": "UNSAT"
+          }
+        ],
+        "E": [
+          {
+            "cpu": 0.024219000000000435,
+            "maps": 0,
+            "stats": {
+              "seen": 1
+            },
+            "status": "UNSAT",
+            "unknown": 0
+          }
+        ],
+        "pass_E": true,
+        "ticket": "a5834bdd58e94da3"
+      },
+      "moves": 1,
+      "pair": "a39a2b929e7591d2",
+      "plant": {
+        "C": [
+          {
+            "branches": 29,
+            "cpu": 0.02259499999999992,
+            "key": "5bbe9d06cb6505f6e5749c9ce8eddcd8c6f1fe3efebb585c10bd157cebbccc79",
+            "leaves": 1,
+            "status": "SAT"
+          }
+        ],
+        "D": [
+          {
+            "cpu": 0.05524000000000129,
+            "key": "5bbe9d06cb6505f6e5749c9ce8eddcd8c6f1fe3efebb585c10bd157cebbccc79",
+            "maps": 1,
+            "status": "SAT"
+          }
+        ],
+        "E": [
+          {
+            "cpu": 0.058421000000000056,
+            "maps": 1,
+            "stats": {
+              "kept": 1,
+              "seen": 1
+            },
+            "status": "SAT",
+            "unknown": 0
+          }
+        ],
+        "pass_E": true,
+        "ticket": "45ef200cf0997fa7"
+      },
+      "proposal_cpu": 141.41793800000002,
+      "queries": 169,
+      "stop": "EXHAUSTED",
+      "target": 1,
+      "width": 13
+    },
+    "3": {
+      "C_certificate": true,
+      "D_certificate": true,
+      "changes": 716,
+      "euler": {
+        "C": [
+          {
+            "branches": 0,
+            "cpu": 0.0030489999999998574,
+            "leaves": 0,
+            "status": "UNSAT"
+          },
+          {
+            "branches": 0,
+            "cpu": 0.002661999999999942,
+            "leaves": 0,
+            "status": "UNSAT"
+          },
+          {
+            "branches": 0,
+            "cpu": 0.002597999999999878,
+            "leaves": 0,
+            "status": "UNSAT"
+          },
+          {
+            "branches": 0,
+            "cpu": 0.002609999999999779,
+            "leaves": 0,
+            "status": "UNSAT"
+          },
+          {
+            "branches": 0,
+            "cpu": 0.0022050000000000125,
+            "leaves": 0,
+            "status": "UNSAT"
+          },
+          {
+            "branches": 0,
+            "cpu": 0.003031000000000006,
+            "leaves": 0,
+            "status": "UNSAT"
+          },
+          {
+            "branches": 0,
+            "cpu": 0.006051000000000251,
+            "leaves": 0,
+            "status": "UNSAT"
+          },
+          {
+            "branches": 0,
+            "cpu": 0.002513999999999683,
+            "leaves": 0,
+            "status": "UNSAT"
+          }
+        ],
+        "D": [
+          {
+            "cpu": 0.025361999999997664,
+            "maps": 1,
+            "status": "UNSAT"
+          },
+          {
+            "cpu": 0.024357999999999436,
+            "maps": 1,
+            "status": "UNSAT"
+          },
+          {
+            "cpu": 0.025392999999997556,
+            "maps": 1,
+            "status": "UNSAT"
+          },
+          {
+            "cpu": 0.024530999999999636,
+            "maps": 1,
+            "status": "UNSAT"
+          },
+          {
+            "cpu": 0.024888000000000687,
+            "maps": 1,
+            "status": "UNSAT"
+          },
+          {
+            "cpu": 0.024678999999999007,
+            "maps": 1,
+            "status": "UNSAT"
+          },
+          {
+            "cpu": 0.025126000000000204,
+            "maps": 1,
+            "status": "UNSAT"
+          },
+          {
+            "cpu": 0.024475999999999942,
+            "maps": 1,
+            "status": "UNSAT"
+          }
+        ],
+        "E": [
+          {
+            "cpu": 0.024180999999999564,
+            "maps": 0,
+            "stats": {
+              "seen": 1
+            },
+            "status": "UNSAT",
+            "unknown": 0
+          },
+          {
+            "cpu": 0.023303999999999547,
+            "maps": 0,
+            "stats": {
+              "seen": 1
+            },
+            "status": "UNSAT",
+            "unknown": 0
+          },
+          {
+            "cpu": 0.023867000000000083,
+            "maps": 0,
+            "stats": {
+              "seen": 1
+            },
+            "status": "UNSAT",
+            "unknown": 0
+          },
+          {
+            "cpu": 0.023272000000000403,
+            "maps": 0,
+            "stats": {
+              "seen": 1
+            },
+            "status": "UNSAT",
+            "unknown": 0
+          },
+          {
+            "cpu": 0.02396900000000013,
+            "maps": 0,
+            "stats": {
+              "seen": 1
+            },
+            "status": "UNSAT",
+            "unknown": 0
+          },
+          {
+            "cpu": 0.023247000000000462,
+            "maps": 0,
+            "stats": {
+              "seen": 1
+            },
+            "status": "UNSAT",
+            "unknown": 0
+          },
+          {
+            "cpu": 0.023795000000000677,
+            "maps": 0,
+            "stats": {
+              "seen": 1
+            },
+            "status": "UNSAT",
+            "unknown": 0
+          },
+          {
+            "cpu": 0.02349399999999946,
+            "maps": 0,
+            "stats": {
+              "seen": 1
+            },
+            "status": "UNSAT",
+            "unknown": 0
+          }
+        ],
+        "pass_E": true,
+        "ticket": "1e96ec46a92f897b"
+      },
+      "moves": 8,
+      "pair": "a5b766ed62275632",
+      "plant": {
+        "C": [
+          {
+            "branches": 0,
+            "cpu": 0.003704999999999181,
+            "leaves": 0,
+            "status": "UNSAT"
+          },
+          {
+            "branches": 32,
+            "cpu": 0.05474699999999988,
+            "key": "b20fc63e4629a5737628e029640253984d72909d1ff18bec687a01250081fdaf",
+            "leaves": 1,
+            "status": "SAT"
+          },
+          {
+            "branches": 0,
+            "cpu": 0.003006000000000064,
+            "leaves": 0,
+            "status": "UNSAT"
+          },
+          {
+            "branches": 4,
+            "cpu": 0.012750999999999735,
+            "leaves": 0,
+            "status": "UNSAT"
+          },
+          {
+            "branches": 0,
+            "cpu": 0.0017170000000001906,
+            "leaves": 0,
+            "status": "UNSAT"
+          },
+          {
+            "branches": 0,
+            "cpu": 0.00293499999999991,
+            "leaves": 0,
+            "status": "UNSAT"
+          },
+          {
+            "branches": 0,
+            "cpu": 0.006515000000000271,
+            "leaves": 0,
+            "status": "UNSAT"
+          },
+          {
+            "branches": 0,
+            "cpu": 0.005736999999999881,
+            "leaves": 0,
+            "status": "UNSAT"
+          }
+        ],
+        "D": [
+          {
+            "cpu": 0.026258999999999588,
+            "maps": 1,
+            "status": "UNSAT"
+          },
+          {
+            "cpu": 0.08321300000000065,
+            "key": "b20fc63e4629a5737628e029640253984d72909d1ff18bec687a01250081fdaf",
+            "maps": 1,
+            "status": "SAT"
+          },
+          {
+            "cpu": 0.024426000000001835,
+            "maps": 1,
+            "status": "UNSAT"
+          },
+          {
+            "cpu": 0.03359299999999976,
+            "maps": 1,
+            "status": "UNSAT"
+          },
+          {
+            "cpu": 0.02417700000000167,
+            "maps": 1,
+            "status": "UNSAT"
+          },
+          {
+            "cpu": 0.025059000000002385,
+            "maps": 1,
+            "status": "UNSAT"
+          },
+          {
+            "cpu": 0.03003,
+            "maps": 1,
+            "status": "UNSAT"
+          },
+          {
+            "cpu": 0.02729400000000126,
+            "maps": 1,
+            "status": "UNSAT"
+          }
+        ],
+        "E": [
+          {
+            "cpu": 0.024024999999999963,
+            "maps": 0,
+            "stats": {
+              "seen": 1
+            },
+            "status": "UNSAT",
+            "unknown": 0
+          },
+          {
+            "cpu": 0.08705499999999944,
+            "maps": 1,
+            "stats": {
+              "kept": 1,
+              "seen": 1
+            },
+            "status": "SAT",
+            "unknown": 0
+          },
+          {
+            "cpu": 0.023709000000000202,
+            "maps": 0,
+            "stats": {
+              "seen": 1
+            },
+            "status": "UNSAT",
+            "unknown": 0
+          },
+          {
+            "cpu": 0.02347599999999961,
+            "maps": 0,
+            "stats": {
+              "seen": 1
+            },
+            "status": "UNSAT",
+            "unknown": 0
+          },
+          {
+            "cpu": 0.023861999999999384,
+            "maps": 0,
+            "stats": {
+              "seen": 1
+            },
+            "status": "UNSAT",
+            "unknown": 0
+          },
+          {
+            "cpu": 0.023127999999999815,
+            "maps": 0,
+            "stats": {
+              "seen": 1
+            },
+            "status": "UNSAT",
+            "unknown": 0
+          },
+          {
+            "cpu": 0.02382300000000015,
+            "maps": 0,
+            "stats": {
+              "seen": 1
+            },
+            "status": "UNSAT",
+            "unknown": 0
+          },
+          {
+            "cpu": 0.02366400000000013,
+            "maps": 0,
+            "stats": {
+              "seen": 1
+            },
+            "status": "UNSAT",
+            "unknown": 0
+          }
+        ],
+        "pass_E": true,
+        "ticket": "6ec98763aa1db748"
+      },
+      "proposal_cpu": 34.28805199999999,
+      "queries": 98,
+      "stop": "COVERED_8",
+      "target": 2,
+      "width": 9
+    },
+    "4": {
+      "C_certificate": false,
+      "D_certificate": true,
+      "changes": 689,
+      "euler": {
+        "C": [
+          {
+            "branches": 6,
+            "cpu": 0.004443999999999448,
+            "leaves": 0,
+            "status": "UNSAT"
+          },
+          {
+            "branches": 0,
+            "cpu": 0.0018839999999995527,
+            "leaves": 0,
+            "status": "UNSAT"
+          },
+          {
+            "branches": 6,
+            "cpu": 0.005729999999999791,
+            "leaves": 0,
+            "status": "UNSAT"
+          },
+          {
+            "branches": 4,
+            "cpu": 0.003617999999999455,
+            "leaves": 0,
+            "status": "UNSAT"
+          },
+          {
+            "branches": 0,
+            "cpu": 0.002213999999999494,
+            "leaves": 0,
+            "status": "UNSAT"
+          },
+          {
+            "branches": 6,
+            "cpu": 0.005762999999999963,
+            "leaves": 0,
+            "status": "UNSAT"
+          },
+          {
+            "branches": 0,
+            "cpu": 0.005419000000000729,
+            "leaves": 0,
+            "status": "UNSAT"
+          },
+          {
+            "branches": 4,
+            "cpu": 0.006578000000000195,
+            "leaves": 0,
+            "status": "UNSAT"
+          }
+        ],
+        "D": [
+          {
+            "cpu": 0.038412000000001,
+            "maps": 3,
+            "status": "UNSAT"
+          },
+          {
+            "cpu": 0.026851000000000624,
+            "maps": 2,
+            "status": "UNSAT"
+          },
+          {
+            "cpu": 0.04024300000000025,
+            "maps": 3,
+            "status": "UNSAT"
+          },
+          {
+            "cpu": 0.034078999999998416,
+            "maps": 2,
+            "status": "UNSAT"
+          },
+          {
+            "cpu": 0.02691300000000041,
+            "maps": 2,
+            "status": "UNSAT"
+          },
+          {
+            "cpu": 0.04260799999999776,
+            "maps": 3,
+            "status": "UNSAT"
+          },
+          {
+            "cpu": 0.024245000000000516,
+            "maps": 2,
+            "status": "UNSAT"
+          },
+          {
+            "cpu": 0.02965199999999868,
+            "maps": 1,
+            "status": "UNSAT"
+          }
+        ],
+        "E": [
+          {
+            "cpu": 0.02506599999999981,
+            "maps": 0,
+            "stats": {
+              "seen": 3
+            },
+            "status": "UNSAT",
+            "unknown": 0
+          },
+          {
+            "cpu": 0.024504000000000303,
+            "maps": 0,
+            "stats": {
+              "seen": 2
+            },
+            "status": "UNSAT",
+            "unknown": 0
+          },
+          {
+            "cpu": 0.024867999999999668,
+            "maps": 0,
+            "stats": {
+              "seen": 3
+            },
+            "status": "UNSAT",
+            "unknown": 0
+          },
+          {
+            "cpu": 0.024519999999999875,
+            "maps": 0,
+            "stats": {
+              "seen": 2
+            },
+            "status": "UNSAT",
+            "unknown": 0
+          },
+          {
+            "cpu": 0.024693999999999328,
+            "maps": 0,
+            "stats": {
+              "seen": 2
+            },
+            "status": "UNSAT",
+            "unknown": 0
+          },
+          {
+            "cpu": 0.02490900000000007,
+            "maps": 0,
+            "stats": {
+              "seen": 3
+            },
+            "status": "UNSAT",
+            "unknown": 0
+          },
+          {
+            "cpu": 0.0246240000000002,
+            "maps": 0,
+            "stats": {
+              "seen": 2
+            },
+            "status": "UNSAT",
+            "unknown": 0
+          },
+          {
+            "cpu": 0.02432700000000043,
+            "maps": 0,
+            "stats": {
+              "seen": 1
+            },
+            "status": "UNSAT",
+            "unknown": 0
+          }
+        ],
+        "pass_E": true,
+        "ticket": "dfd4870ac63f5ea9"
+      },
+      "moves": 8,
+      "pair": "e631a915e3f0c59b",
+      "plant": {
+        "C": [
+          {
+            "branches": 6,
+            "cpu": 0.011968000000000423,
+            "leaves": 0,
+            "status": "UNSAT"
+          },
+          {
+            "branches": 0,
+            "cpu": 0.002313999999999261,
+            "leaves": 0,
+            "status": "UNSAT"
+          },
+          {
+            "branches": 4,
+            "cpu": 0.003821999999999548,
+            "leaves": 0,
+            "status": "UNSAT"
+          },
+          {
+            "branches": 2,
+            "cpu": 0.0035850000000001714,
+            "leaves": 0,
+            "status": "UNSAT"
+          },
+          {
+            "branches": 0,
+            "cpu": 0.0017880000000003449,
+            "leaves": 0,
+            "status": "UNSAT"
+          },
+          {
+            "branches": 4,
+            "cpu": 0.012188000000000088,
+            "leaves": 0,
+            "status": "UNSAT"
+          },
+          {
+            "branches": 0,
+            "cpu": 0.0017490000000002226,
+            "leaves": 0,
+            "status": "UNSAT"
+          },
+          {
+            "branches": 2,
+            "cpu": 0.005974000000000146,
+            "leaves": 0,
+            "status": "UNSAT"
+          }
+        ],
+        "D": [
+          {
+            "cpu": 0.08265300000000053,
+            "key": "b66c47a19f63b8d33e1d0bec5c03bf140270d99a153f751d82e1d6b45289759f",
+            "maps": 3,
+            "status": "SAT"
+          },
+          {
+            "cpu": 0.026868000000000336,
+            "maps": 2,
+            "status": "UNSAT"
+          },
+          {
+            "cpu": 0.035757999999997736,
+            "maps": 3,
+            "status": "UNSAT"
+          },
+          {
+            "cpu": 0.029381999999998243,
+            "maps": 2,
+            "status": "UNSAT"
+          },
+          {
+            "cpu": 0.026440000000000907,
+            "maps": 2,
+            "status": "UNSAT"
+          },
+          {
+            "cpu": 0.047084999999999155,
+            "maps": 3,
+            "status": "UNSAT"
+          },
+          {
+            "cpu": 0.02840799999999888,
+            "maps": 2,
+            "status": "UNSAT"
+          },
+          {
+            "cpu": 0.028151000000001147,
+            "maps": 1,
+            "status": "UNSAT"
+          }
+        ],
+        "E": [
+          {
+            "cpu": 0.06588599999999989,
+            "maps": 1,
+            "stats": {
+              "kept": 1,
+              "seen": 3
+            },
+            "status": "SAT",
+            "unknown": 0
+          },
+          {
+            "cpu": 0.02456899999999962,
+            "maps": 0,
+            "stats": {
+              "seen": 2
+            },
+            "status": "UNSAT",
+            "unknown": 0
+          },
+          {
+            "cpu": 0.02477700000000027,
+            "maps": 0,
+            "stats": {
+              "seen": 3
+            },
+            "status": "UNSAT",
+            "unknown": 0
+          },
+          {
+            "cpu": 0.0247440000000001,
+            "maps": 0,
+            "stats": {
+              "seen": 2
+            },
+            "status": "UNSAT",
+            "unknown": 0
+          },
+          {
+            "cpu": 0.02442499999999992,
+            "maps": 0,
+            "stats": {
+              "seen": 2
+            },
+            "status": "UNSAT",
+            "unknown": 0
+          },
+          {
+            "cpu": 0.02475499999999986,
+            "maps": 0,
+            "stats": {
+              "seen": 3
+            },
+            "status": "UNSAT",
+            "unknown": 0
+          },
+          {
+            "cpu": 0.024697999999999887,
+            "maps": 0,
+            "stats": {
+              "seen": 2
+            },
+            "status": "UNSAT",
+            "unknown": 0
+          },
+          {
+            "cpu": 0.024703999999999837,
+            "maps": 0,
+            "stats": {
+              "seen": 1
+            },
+            "status": "UNSAT",
+            "unknown": 0
+          }
+        ],
+        "pass_E": true,
+        "ticket": "e0d5a28a61841fb6"
+      },
+      "proposal_cpu": 89.476232,
+      "queries": 121,
+      "stop": "COVERED_8",
+      "target": 1,
+      "width": 13
+    },
+    "5": {
+      "C_certificate": true,
+      "D_certificate": true,
+      "changes": 690,
+      "euler": {
+        "C": [
+          {
+            "branches": 0,
+            "cpu": 0.002543000000000184,
+            "leaves": 0,
+            "status": "UNSAT"
+          },
+          {
+            "branches": 0,
+            "cpu": 0.002607000000000248,
+            "leaves": 0,
+            "status": "UNSAT"
+          },
+          {
+            "branches": 0,
+            "cpu": 0.003182999999999936,
+            "leaves": 0,
+            "status": "UNSAT"
+          },
+          {
+            "branches": 0,
+            "cpu": 0.0024199999999998667,
+            "leaves": 0,
+            "status": "UNSAT"
+          },
+          {
+            "branches": 0,
+            "cpu": 0.00279000000000007,
+            "leaves": 0,
+            "status": "UNSAT"
+          }
+        ],
+        "D": [
+          {
+            "cpu": 0.024844999999999118,
+            "maps": 1,
+            "status": "UNSAT"
+          },
+          {
+            "cpu": 0.024298000000001707,
+            "maps": 1,
+            "status": "UNSAT"
+          },
+          {
+            "cpu": 0.02432799999999702,
+            "maps": 1,
+            "status": "UNSAT"
+          },
+          {
+            "cpu": 0.025007999999999697,
+            "maps": 1,
+            "status": "UNSAT"
+          },
+          {
+            "cpu": 0.023550999999997657,
+            "maps": 1,
+            "status": "UNSAT"
+          }
+        ],
+        "E": [
+          {
+            "cpu": 0.024339000000000333,
+            "maps": 0,
+            "stats": {
+              "seen": 1
+            },
+            "status": "UNSAT",
+            "unknown": 0
+          },
+          {
+            "cpu": 0.023384999999999323,
+            "maps": 0,
+            "stats": {
+              "seen": 1
+            },
+            "status": "UNSAT",
+            "unknown": 0
+          },
+          {
+            "cpu": 0.023995999999999462,
+            "maps": 0,
+            "stats": {
+              "seen": 1
+            },
+            "status": "UNSAT",
+            "unknown": 0
+          },
+          {
+            "cpu": 0.023289999999999367,
+            "maps": 0,
+            "stats": {
+              "seen": 1
+            },
+            "status": "UNSAT",
+            "unknown": 0
+          },
+          {
+            "cpu": 0.02396399999999943,
+            "maps": 0,
+            "stats": {
+              "seen": 1
+            },
+            "status": "UNSAT",
+            "unknown": 0
+          }
+        ],
+        "pass_E": true,
+        "ticket": "4661452bf3d13946"
+      },
+      "moves": 5,
+      "pair": "d1b12b786388044b",
+      "plant": {
+        "C": [
+          {
+            "branches": 57,
+            "cpu": 0.05769699999999922,
+            "key": "d47e50362f7bf9ddfad9b18ae119c77aa0974be35fabd050ba11ad6d754ec036",
+            "leaves": 1,
+            "status": "SAT"
+          },
+          {
+            "branches": 14,
+            "cpu": 0.006092999999999904,
+            "leaves": 0,
+            "status": "UNSAT"
+          },
+          {
+            "branches": 14,
+            "cpu": 0.005676000000000236,
+            "leaves": 0,
+            "status": "UNSAT"
+          },
+          {
+            "branches": 62,
+            "cpu": 0.03850100000000012,
+            "leaves": 0,
+            "status": "UNSAT"
+          },
+          {
+            "branches": 0,
+            "cpu": 0.002513999999999683,
+            "leaves": 0,
+            "status": "UNSAT"
+          }
+        ],
+        "D": [
+          {
+            "cpu": 0.08621700000000132,
+            "key": "d47e50362f7bf9ddfad9b18ae119c77aa0974be35fabd050ba11ad6d754ec036",
+            "maps": 1,
+            "status": "SAT"
+          },
+          {
+            "cpu": 0.027497000000000327,
+            "maps": 1,
+            "status": "UNSAT"
+          },
+          {
+            "cpu": 0.0273690000000002,
+            "maps": 1,
+            "status": "UNSAT"
+          },
+          {
+            "cpu": 0.06174299999999988,
+            "maps": 1,
+            "status": "UNSAT"
+          },
+          {
+            "cpu": 0.024805000000000632,
+            "maps": 1,
+            "status": "UNSAT"
+          }
+        ],
+        "E": [
+          {
+            "cpu": 0.0896840000000001,
+            "maps": 1,
+            "stats": {
+              "kept": 1,
+              "seen": 1
+            },
+            "status": "SAT",
+            "unknown": 0
+          },
+          {
+            "cpu": 0.02382599999999968,
+            "maps": 0,
+            "stats": {
+              "seen": 1
+            },
+            "status": "UNSAT",
+            "unknown": 0
+          },
+          {
+            "cpu": 0.023458999999999897,
+            "maps": 0,
+            "stats": {
+              "seen": 1
+            },
+            "status": "UNSAT",
+            "unknown": 0
+          },
+          {
+            "cpu": 0.024087000000000636,
+            "maps": 0,
+            "stats": {
+              "seen": 1
+            },
+            "status": "UNSAT",
+            "unknown": 0
+          },
+          {
+            "cpu": 0.023475000000000357,
+            "maps": 0,
+            "stats": {
+              "seen": 1
+            },
+            "status": "UNSAT",
+            "unknown": 0
+          }
+        ],
+        "pass_E": true,
+        "ticket": "2509f8d457fcc216"
+      },
+      "proposal_cpu": 32.883934,
+      "queries": 38,
+      "stop": "EXHAUSTED",
+      "target": 1,
+      "width": 14
+    },
+    "6": {
+      "C_certificate": true,
+      "D_certificate": true,
+      "changes": 696,
+      "euler": {
+        "C": [
+          {
+            "branches": 0,
+            "cpu": 0.0019819999999999283,
+            "leaves": 0,
+            "status": "UNSAT"
+          }
+        ],
+        "D": [
+          {
+            "cpu": 0.023920000000000385,
+            "maps": 1,
+            "status": "UNSAT"
+          }
+        ],
+        "E": [
+          {
+            "cpu": 0.023747000000000185,
+            "maps": 0,
+            "stats": {
+              "seen": 1
+            },
+            "status": "UNSAT",
+            "unknown": 0
+          }
+        ],
+        "pass_E": true,
+        "ticket": "ec5099470dafc1fe"
+      },
+      "moves": 1,
+      "pair": "e7957fcac963f344",
+      "plant": {
+        "C": [
+          {
+            "branches": 18,
+            "cpu": 0.036726999999999954,
+            "key": "f91b3ce48cf77a0ad6e3992a2a1d1ccac007d54aa1fc7f6a4881b085f1feacb5",
+            "leaves": 1,
+            "status": "SAT"
+          }
+        ],
+        "D": [
+          {
+            "cpu": 0.06581900000000118,
+            "key": "f91b3ce48cf77a0ad6e3992a2a1d1ccac007d54aa1fc7f6a4881b085f1feacb5",
+            "maps": 1,
+            "status": "SAT"
+          }
+        ],
+        "E": [
+          {
+            "cpu": 0.06793499999999941,
+            "maps": 1,
+            "stats": {
+              "kept": 1,
+              "seen": 1
+            },
+            "status": "SAT",
+            "unknown": 0
+          }
+        ],
+        "pass_E": true,
+        "ticket": "db8b43e39294cc5d"
+      },
+      "proposal_cpu": 92.799395,
+      "queries": 101,
+      "stop": "EXHAUSTED",
+      "target": 1,
+      "width": 14
+    },
+    "7": {
+      "C_certificate": true,
+      "D_certificate": true,
+      "changes": 711,
+      "euler": {
+        "C": [
+          {
+            "branches": 2,
+            "cpu": 0.00420000000000087,
+            "leaves": 0,
+            "status": "UNSAT"
+          },
+          {
+            "branches": 2,
+            "cpu": 0.0044560000000002375,
+            "leaves": 0,
+            "status": "UNSAT"
+          },
+          {
+            "branches": 2,
+            "cpu": 0.003915000000000113,
+            "leaves": 0,
+            "status": "UNSAT"
+          },
+          {
+            "branches": 2,
+            "cpu": 0.004035000000000011,
+            "leaves": 0,
+            "status": "UNSAT"
+          },
+          {
+            "branches": 2,
+            "cpu": 0.007679999999999687,
+            "leaves": 0,
+            "status": "UNSAT"
+          },
+          {
+            "branches": 2,
+            "cpu": 0.0028209999999999624,
+            "leaves": 0,
+            "status": "UNSAT"
+          },
+          {
+            "branches": 2,
+            "cpu": 0.003851000000000049,
+            "leaves": 0,
+            "status": "UNSAT"
+          },
+          {
+            "branches": 2,
+            "cpu": 0.0034890000000000754,
+            "leaves": 0,
+            "status": "UNSAT"
+          }
+        ],
+        "D": [
+          {
+            "cpu": 0.026212000000001012,
+            "maps": 8,
+            "status": "UNSAT"
+          },
+          {
+            "cpu": 0.056929999999997705,
+            "maps": 8,
+            "status": "UNSAT"
+          },
+          {
+            "cpu": 0.04642199999999974,
+            "maps": 6,
+            "status": "UNSAT"
+          },
+          {
+            "cpu": 0.04664900000000216,
+            "maps": 6,
+            "status": "UNSAT"
+          },
+          {
+            "cpu": 0.040992000000002804,
+            "maps": 5,
+            "status": "UNSAT"
+          },
+          {
+            "cpu": 0.042397999999998603,
+            "maps": 7,
+            "status": "UNSAT"
+          },
+          {
+            "cpu": 0.05104400000000098,
+            "maps": 7,
+            "status": "UNSAT"
+          },
+          {
+            "cpu": 0.05582000000000065,
+            "maps": 8,
+            "status": "UNSAT"
+          }
+        ],
+        "E": [
+          {
+            "cpu": 0.02553599999999978,
+            "maps": 0,
+            "stats": {
+              "seen": 8
+            },
+            "status": "UNSAT",
+            "unknown": 0
+          },
+          {
+            "cpu": 0.025439000000000433,
+            "maps": 0,
+            "stats": {
+              "seen": 8
+            },
+            "status": "UNSAT",
+            "unknown": 0
+          },
+          {
+            "cpu": 0.02387200000000078,
+            "maps": 0,
+            "stats": {
+              "seen": 6
+            },
+            "status": "UNSAT",
+            "unknown": 0
+          },
+          {
+            "cpu": 0.024996999999999936,
+            "maps": 0,
+            "stats": {
+              "seen": 6
+            },
+            "status": "UNSAT",
+            "unknown": 0
+          },
+          {
+            "cpu": 0.024829000000000434,
+            "maps": 0,
+            "stats": {
+              "seen": 5
+            },
+            "status": "UNSAT",
+            "unknown": 0
+          },
+          {
+            "cpu": 0.025559999999999583,
+            "maps": 0,
+            "stats": {
+              "seen": 7
+            },
+            "status": "UNSAT",
+            "unknown": 0
+          },
+          {
+            "cpu": 0.025036000000000058,
+            "maps": 0,
+            "stats": {
+              "seen": 7
+            },
+            "status": "UNSAT",
+            "unknown": 0
+          },
+          {
+            "cpu": 0.026412000000000546,
+            "maps": 0,
+            "stats": {
+              "seen": 8
+            },
+            "status": "UNSAT",
+            "unknown": 0
+          }
+        ],
+        "pass_E": true,
+        "ticket": "19a5962542e13283"
+      },
+      "moves": 8,
+      "pair": "06f6a0dfecfdc890",
+      "plant": {
+        "C": [
+          {
+            "branches": 10,
+            "cpu": 0.03739899999999974,
+            "key": "5eb4ab53270cc81daf36f68272701a29ed9310023f30f4d5e785a8a92de062c2",
+            "leaves": 1,
+            "status": "SAT"
+          },
+          {
+            "branches": 2,
+            "cpu": 0.0059149999999998926,
+            "leaves": 0,
+            "status": "UNSAT"
+          },
+          {
+            "branches": 2,
+            "cpu": 0.007864999999999789,
+            "leaves": 0,
+            "status": "UNSAT"
+          },
+          {
+            "branches": 2,
+            "cpu": 0.0030570000000000874,
+            "leaves": 0,
+            "status": "UNSAT"
+          },
+          {
+            "branches": 2,
+            "cpu": 0.006972999999999452,
+            "leaves": 0,
+            "status": "UNSAT"
+          },
+          {
+            "branches": 2,
+            "cpu": 0.002837999999999674,
+            "leaves": 0,
+            "status": "UNSAT"
+          },
+          {
+            "branches": 2,
+            "cpu": 0.00667600000000057,
+            "leaves": 0,
+            "status": "UNSAT"
+          },
+          {
+            "branches": 2,
+            "cpu": 0.002585999999999977,
+            "leaves": 0,
+            "status": "UNSAT"
+          }
+        ],
+        "D": [
+          {
+            "cpu": 0.06730400000000003,
+            "key": "5eb4ab53270cc81daf36f68272701a29ed9310023f30f4d5e785a8a92de062c2",
+            "maps": 1,
+            "status": "SAT"
+          },
+          {
+            "cpu": 0.06726499999999902,
+            "maps": 8,
+            "status": "UNSAT"
+          },
+          {
+            "cpu": 0.060912000000001854,
+            "maps": 6,
+            "status": "UNSAT"
+          },
+          {
+            "cpu": 0.042709000000002106,
+            "maps": 6,
+            "status": "UNSAT"
+          },
+          {
+            "cpu": 0.05345500000000314,
+            "maps": 5,
+            "status": "UNSAT"
+          },
+          {
+            "cpu": 0.042349000000001524,
+            "maps": 7,
+            "status": "UNSAT"
+          },
+          {
+            "cpu": 0.06616700000000009,
+            "maps": 7,
+            "status": "UNSAT"
+          },
+          {
+            "cpu": 0.05040299999999931,
+            "maps": 8,
+            "status": "UNSAT"
+          }
+        ],
+        "E": [
+          {
+            "cpu": 0.07206500000000027,
+            "maps": 1,
+            "stats": {
+              "kept": 1,
+              "seen": 1
+            },
+            "status": "SAT",
+            "unknown": 0
+          },
+          {
+            "cpu": 0.025595000000000034,
+            "maps": 0,
+            "stats": {
+              "seen": 8
+            },
+            "status": "UNSAT",
+            "unknown": 0
+          },
+          {
+            "cpu": 0.025277999999999246,
+            "maps": 0,
+            "stats": {
+              "seen": 6
+            },
+            "status": "UNSAT",
+            "unknown": 0
+          },
+          {
+            "cpu": 0.02536999999999967,
+            "maps": 0,
+            "stats": {
+              "seen": 6
+            },
+            "status": "UNSAT",
+            "unknown": 0
+          },
+          {
+            "cpu": 0.025262000000000562,
+            "maps": 0,
+            "stats": {
+              "seen": 5
+            },
+            "status": "UNSAT",
+            "unknown": 0
+          },
+          {
+            "cpu": 0.02536100000000019,
+            "maps": 0,
+            "stats": {
+              "seen": 7
+            },
+            "status": "UNSAT",
+            "unknown": 0
+          },
+          {
+            "cpu": 0.025318000000000396,
+            "maps": 0,
+            "stats": {
+              "seen": 7
+            },
+            "status": "UNSAT",
+            "unknown": 0
+          },
+          {
+            "cpu": 0.02539800000000003,
+            "maps": 0,
+            "stats": {
+              "seen": 8
+            },
+            "status": "UNSAT",
+            "unknown": 0
+          }
+        ],
+        "pass_E": true,
+        "ticket": "f426b45d17e8260e"
+      },
+      "proposal_cpu": 90.525346,
+      "queries": 109,
+      "stop": "COVERED_8",
+      "target": 1,
+      "width": 10
+    },
+    "8": {
+      "C_certificate": true,
+      "D_certificate": true,
+      "changes": 710,
+      "euler": {
+        "C": [
+          {
+            "branches": 0,
+            "cpu": 0.003097999999999601,
+            "leaves": 0,
+            "status": "UNSAT"
+          }
+        ],
+        "D": [
+          {
+            "cpu": 0.020132999999997736,
+            "maps": 1,
+            "status": "UNSAT"
+          }
+        ],
+        "E": [
+          {
+            "cpu": 0.024975999999999665,
+            "maps": 0,
+            "stats": {
+              "seen": 1
+            },
+            "status": "UNSAT",
+            "unknown": 0
+          }
+        ],
+        "pass_E": true,
+        "ticket": "05da8ac978645593"
+      },
+      "moves": 1,
+      "pair": "a1eab7cb82c28396",
+      "plant": {
+        "C": [
+          {
+            "branches": 4,
+            "cpu": 0.021176000000000528,
+            "key": "342c4cfec7fc45126601edb4061f1a5d0b8bb1ccf9015c7527dfa670494817f3",
+            "leaves": 1,
+            "status": "SAT"
+          }
+        ],
+        "D": [
+          {
+            "cpu": 0.05481500000000139,
+            "key": "342c4cfec7fc45126601edb4061f1a5d0b8bb1ccf9015c7527dfa670494817f3",
+            "maps": 1,
+            "status": "SAT"
+          }
+        ],
+        "E": [
+          {
+            "cpu": 0.05880399999999941,
+            "maps": 1,
+            "stats": {
+              "kept": 1,
+              "seen": 1
+            },
+            "status": "SAT",
+            "unknown": 0
+          }
+        ],
+        "pass_E": true,
+        "ticket": "8514d423b6384b1f"
+      },
+      "proposal_cpu": 178.56355200000002,
+      "queries": 184,
+      "stop": "CPU_CAP",
+      "target": 1,
+      "width": 10
+    }
+  },
+  "utc": "2026-12-12T06:20:53Z"
+}
