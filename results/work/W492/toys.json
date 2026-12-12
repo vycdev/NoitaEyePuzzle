@@ -1,0 +1,2317 @@
+{
+ "toy_00_T2_true": {
+  "joint_oracle": {
+   "verdict": "NOT REFUTED",
+   "keys_visited": 7699
+  },
+  "local": true,
+  "reset_counts": [
+   720,
+   718,
+   718
+  ],
+  "joint": {
+   "branches": 1493,
+   "conflicts": 79,
+   "status": "SAT",
+   "verified": 13,
+   "cpu": 0.06359
+  },
+  "split": {
+   "branches": 2370,
+   "conflicts": 153,
+   "status": "SAT",
+   "verified": 13,
+   "cpu": 0.08508
+  }
+ },
+ "toy_00_T2_alternate": {
+  "joint_oracle": {
+   "verdict": "NOT REFUTED",
+   "keys_visited": 7552
+  },
+  "local": true,
+  "reset_counts": [
+   720,
+   718,
+   718
+  ],
+  "joint": {
+   "branches": 1678,
+   "conflicts": 184,
+   "status": "SAT",
+   "verified": 13,
+   "cpu": 0.06543
+  },
+  "split": {
+   "branches": 2149,
+   "conflicts": 32,
+   "status": "SAT",
+   "verified": 13,
+   "cpu": 0.06461
+  }
+ },
+ "toy_00_T2_reset_violation": {
+  "joint_oracle": {
+   "verdict": "NOT REFUTED",
+   "keys_visited": 7699
+  },
+  "local": true,
+  "reset_counts": [
+   720,
+   718,
+   718
+  ],
+  "joint": {
+   "branches": 1493,
+   "conflicts": 79,
+   "status": "SAT",
+   "verified": 13,
+   "cpu": 0.04928
+  },
+  "split": {
+   "branches": 2370,
+   "conflicts": 153,
+   "status": "SAT",
+   "verified": 13,
+   "cpu": 0.07969
+  }
+ },
+ "toy_00_T9_true": {
+  "joint_oracle": {
+   "verdict": "NOT REFUTED",
+   "keys_visited": 13859
+  },
+  "joint": {
+   "branches": 2912,
+   "conflicts": 162,
+   "status": "SAT",
+   "verified": 41,
+   "cpu": 0.11031
+  }
+ },
+ "toy_00_T9_alternate": {
+  "joint_oracle": {
+   "verdict": "NOT REFUTED",
+   "keys_visited": 8959
+  },
+  "joint": {
+   "branches": 2680,
+   "conflicts": 16,
+   "status": "SAT",
+   "verified": 41,
+   "cpu": 0.07852
+  }
+ },
+ "toy_00_T9_reset_violation": {
+  "joint_oracle": {
+   "verdict": "REFUTED",
+   "keys_visited": 185856
+  },
+  "joint": {
+   "branches": 61,
+   "conflicts": 15,
+   "status": "UNSAT",
+   "cpu": 0.05617,
+   "reverse": {
+    "branches": 61,
+    "conflicts": 15,
+    "status": "UNSAT",
+    "cpu": 0.05592
+   }
+  }
+ },
+ "toy_01_T2_true": {
+  "joint_oracle": {
+   "verdict": "NOT REFUTED",
+   "keys_visited": 51375
+  },
+  "local": true,
+  "reset_counts": [
+   580,
+   198,
+   161
+  ],
+  "joint": {
+   "branches": 2225,
+   "conflicts": 173,
+   "status": "SAT",
+   "verified": 16,
+   "cpu": 0.08977
+  },
+  "split": {
+   "branches": 9422,
+   "conflicts": 1678,
+   "status": "SAT",
+   "verified": 16,
+   "cpu": 0.35108
+  }
+ },
+ "toy_01_T2_alternate": {
+  "joint_oracle": {
+   "verdict": "REFUTED",
+   "keys_visited": 185856
+  },
+  "local": false,
+  "reset_counts": [
+   0,
+   0,
+   0
+  ],
+  "joint": {
+   "status": "UNSAT",
+   "reason": "distinct glyphs require one slot in the same chart",
+   "cpu": 0.00031,
+   "reverse": {
+    "status": "UNSAT",
+    "reason": "distinct glyphs require one slot in the same chart",
+    "cpu": 0.00023
+   }
+  },
+  "split": {
+   "status": "UNSAT",
+   "reason": "distinct glyphs require one slot in the same chart",
+   "cpu": 0.00014,
+   "reverse": {
+    "status": "UNSAT",
+    "reason": "distinct glyphs require one slot in the same chart",
+    "cpu": 0.00012
+   }
+  }
+ },
+ "toy_01_T9_true": {
+  "joint_oracle": {
+   "verdict": "NOT REFUTED",
+   "keys_visited": 51375
+  },
+  "joint": {
+   "branches": 13213,
+   "conflicts": 2359,
+   "status": "SAT",
+   "verified": 51,
+   "cpu": 0.70334
+  }
+ },
+ "toy_01_T9_alternate": {
+  "joint_oracle": {
+   "verdict": "REFUTED",
+   "keys_visited": 185856
+  },
+  "joint": {
+   "status": "UNSAT",
+   "reason": "distinct glyphs require one slot in the same chart",
+   "cpu": 0.00044,
+   "reverse": {
+    "status": "UNSAT",
+    "reason": "distinct glyphs require one slot in the same chart",
+    "cpu": 0.00038
+   }
+  }
+ },
+ "toy_02_T2_true": {
+  "joint_oracle": {
+   "verdict": "NOT REFUTED",
+   "keys_visited": 90839
+  },
+  "local": true,
+  "reset_counts": [
+   676,
+   720,
+   676
+  ],
+  "joint": {
+   "branches": 37755,
+   "conflicts": 12469,
+   "status": "SAT",
+   "verified": 15,
+   "cpu": 3.08319
+  },
+  "split": {
+   "branches": 9634,
+   "conflicts": 1659,
+   "status": "SAT",
+   "verified": 15,
+   "cpu": 0.39121
+  }
+ },
+ "toy_02_T2_alternate": {
+  "joint_oracle": {
+   "verdict": "REFUTED",
+   "keys_visited": 185856
+  },
+  "local": true,
+  "reset_counts": [
+   636,
+   720,
+   636
+  ],
+  "joint": {
+   "branches": 91074,
+   "conflicts": 38926,
+   "status": "UNSAT",
+   "cpu": 9.34963,
+   "reverse": {
+    "branches": 99079,
+    "conflicts": 43763,
+    "status": "UNSAT",
+    "cpu": 10.61198
+   }
+  },
+  "split": {
+   "branches": 17144,
+   "conflicts": 3851,
+   "status": "SAT",
+   "verified": 15,
+   "cpu": 0.75702
+  }
+ },
+ "toy_02_T9_true": {
+  "joint_oracle": {
+   "verdict": "NOT REFUTED",
+   "keys_visited": 90839
+  },
+  "joint": {
+   "branches": 12337,
+   "conflicts": 1017,
+   "status": "SAT",
+   "verified": 57,
+   "cpu": 0.52247
+  }
+ },
+ "toy_02_T9_alternate": {
+  "joint_oracle": {
+   "verdict": "REFUTED",
+   "keys_visited": 185856
+  },
+  "joint": {
+   "branches": 34445,
+   "conflicts": 6424,
+   "status": "UNSAT",
+   "cpu": 2.82277,
+   "reverse": {
+    "branches": 23832,
+    "conflicts": 5256,
+    "status": "UNSAT",
+    "cpu": 1.95812
+   }
+  }
+ },
+ "toy_03_T2_true": {
+  "joint_oracle": {
+   "verdict": "NOT REFUTED",
+   "keys_visited": 12020
+  },
+  "local": true,
+  "reset_counts": [
+   720,
+   462,
+   462
+  ],
+  "joint": {
+   "branches": 15727,
+   "conflicts": 3249,
+   "status": "SAT",
+   "verified": 16,
+   "cpu": 0.7513
+  },
+  "split": {
+   "branches": 3874,
+   "conflicts": 948,
+   "status": "SAT",
+   "verified": 16,
+   "cpu": 0.2309
+  }
+ },
+ "toy_03_T2_alternate": {
+  "joint_oracle": {
+   "verdict": "REFUTED",
+   "keys_visited": 185856
+  },
+  "local": true,
+  "reset_counts": [
+   672,
+   126,
+   118
+  ],
+  "joint": {
+   "branches": 28110,
+   "conflicts": 7877,
+   "status": "UNSAT",
+   "cpu": 1.22279,
+   "reverse": {
+    "branches": 22629,
+    "conflicts": 7350,
+    "status": "UNSAT",
+    "cpu": 1.27605
+   }
+  },
+  "split": {
+   "branches": 10933,
+   "conflicts": 2738,
+   "status": "SAT",
+   "verified": 16,
+   "cpu": 0.48248
+  }
+ },
+ "toy_03_T9_true": {
+  "joint_oracle": {
+   "verdict": "NOT REFUTED",
+   "keys_visited": 12020
+  },
+  "joint": {
+   "branches": 16248,
+   "conflicts": 2650,
+   "status": "SAT",
+   "verified": 65,
+   "cpu": 0.97321
+  }
+ },
+ "toy_03_T9_alternate": {
+  "joint_oracle": {
+   "verdict": "REFUTED",
+   "keys_visited": 185856
+  },
+  "joint": {
+   "branches": 18175,
+   "conflicts": 3589,
+   "status": "UNSAT",
+   "cpu": 0.88498,
+   "reverse": {
+    "branches": 20083,
+    "conflicts": 3558,
+    "status": "UNSAT",
+    "cpu": 1.18582
+   }
+  }
+ },
+ "toy_04_T2_true": {
+  "joint_oracle": {
+   "verdict": "NOT REFUTED",
+   "keys_visited": 8321
+  },
+  "local": true,
+  "reset_counts": [
+   720,
+   720,
+   720
+  ],
+  "joint": {
+   "branches": 7308,
+   "conflicts": 1276,
+   "status": "SAT",
+   "verified": 15,
+   "cpu": 0.34077
+  },
+  "split": {
+   "branches": 2576,
+   "conflicts": 120,
+   "status": "SAT",
+   "verified": 15,
+   "cpu": 0.0834
+  }
+ },
+ "toy_04_T2_alternate": {
+  "joint_oracle": {
+   "verdict": "NOT REFUTED",
+   "keys_visited": 14162
+  },
+  "local": true,
+  "reset_counts": [
+   720,
+   720,
+   720
+  ],
+  "joint": {
+   "branches": 7925,
+   "conflicts": 1172,
+   "status": "SAT",
+   "verified": 15,
+   "cpu": 0.34354
+  },
+  "split": {
+   "branches": 2571,
+   "conflicts": 91,
+   "status": "SAT",
+   "verified": 15,
+   "cpu": 0.07424
+  }
+ },
+ "toy_04_T2_reset_violation": {
+  "joint_oracle": {
+   "verdict": "NOT REFUTED",
+   "keys_visited": 8321
+  },
+  "local": true,
+  "reset_counts": [
+   720,
+   720,
+   720
+  ],
+  "joint": {
+   "branches": 7308,
+   "conflicts": 1276,
+   "status": "SAT",
+   "verified": 15,
+   "cpu": 0.34048
+  },
+  "split": {
+   "branches": 2576,
+   "conflicts": 120,
+   "status": "SAT",
+   "verified": 15,
+   "cpu": 0.08115
+  }
+ },
+ "toy_04_T9_true": {
+  "joint_oracle": {
+   "verdict": "NOT REFUTED",
+   "keys_visited": 8321
+  },
+  "joint": {
+   "branches": 8717,
+   "conflicts": 1528,
+   "status": "SAT",
+   "verified": 43,
+   "cpu": 0.47149
+  }
+ },
+ "toy_04_T9_alternate": {
+  "joint_oracle": {
+   "verdict": "NOT REFUTED",
+   "keys_visited": 14162
+  },
+  "joint": {
+   "branches": 3688,
+   "conflicts": 662,
+   "status": "SAT",
+   "verified": 43,
+   "cpu": 0.19867
+  }
+ },
+ "toy_04_T9_reset_violation": {
+  "joint_oracle": {
+   "verdict": "REFUTED",
+   "keys_visited": 185856
+  },
+  "joint": {
+   "branches": 61,
+   "conflicts": 15,
+   "status": "UNSAT",
+   "cpu": 0.05412,
+   "reverse": {
+    "branches": 61,
+    "conflicts": 15,
+    "status": "UNSAT",
+    "cpu": 0.05372
+   }
+  }
+ },
+ "toy_05_T2_true": {
+  "joint_oracle": {
+   "verdict": "NOT REFUTED",
+   "keys_visited": 51837
+  },
+  "local": true,
+  "reset_counts": [
+   672,
+   18,
+   18
+  ],
+  "joint": {
+   "branches": 2508,
+   "conflicts": 324,
+   "status": "SAT",
+   "verified": 18,
+   "cpu": 0.11637
+  },
+  "split": {
+   "branches": 3942,
+   "conflicts": 683,
+   "status": "SAT",
+   "verified": 18,
+   "cpu": 0.17951
+  }
+ },
+ "toy_05_T2_alternate": {
+  "joint_oracle": {
+   "verdict": "REFUTED",
+   "keys_visited": 185856
+  },
+  "local": true,
+  "reset_counts": [
+   122,
+   0,
+   0
+  ],
+  "joint": {
+   "branches": 2550,
+   "conflicts": 337,
+   "status": "UNSAT",
+   "cpu": 0.11437,
+   "reverse": {
+    "branches": 2480,
+    "conflicts": 268,
+    "status": "UNSAT",
+    "cpu": 0.10501
+   }
+  },
+  "split": {
+   "branches": 4395,
+   "conflicts": 1063,
+   "status": "UNSAT",
+   "cpu": 0.23263,
+   "reverse": {
+    "branches": 8960,
+    "conflicts": 1487,
+    "status": "UNSAT",
+    "cpu": 0.36575
+   }
+  }
+ },
+ "toy_05_T9_true": {
+  "joint_oracle": {
+   "verdict": "NOT REFUTED",
+   "keys_visited": 51837
+  },
+  "joint": {
+   "branches": 3009,
+   "conflicts": 196,
+   "status": "SAT",
+   "verified": 53,
+   "cpu": 0.13846
+  }
+ },
+ "toy_05_T9_alternate": {
+  "joint_oracle": {
+   "verdict": "REFUTED",
+   "keys_visited": 185856
+  },
+  "joint": {
+   "branches": 3056,
+   "conflicts": 167,
+   "status": "UNSAT",
+   "cpu": 0.12564,
+   "reverse": {
+    "branches": 3114,
+    "conflicts": 199,
+    "status": "UNSAT",
+    "cpu": 0.13875
+   }
+  }
+ },
+ "toy_06_T2_true": {
+  "joint_oracle": {
+   "verdict": "NOT REFUTED",
+   "keys_visited": 35670
+  },
+  "local": true,
+  "reset_counts": [
+   684,
+   59,
+   57
+  ],
+  "joint": {
+   "branches": 2387,
+   "conflicts": 211,
+   "status": "SAT",
+   "verified": 15,
+   "cpu": 0.08415
+  },
+  "split": {
+   "branches": 9777,
+   "conflicts": 1352,
+   "status": "SAT",
+   "verified": 15,
+   "cpu": 0.28342
+  }
+ },
+ "toy_06_T2_alternate": {
+  "joint_oracle": {
+   "verdict": "REFUTED",
+   "keys_visited": 185856
+  },
+  "local": true,
+  "reset_counts": [
+   720,
+   149,
+   149
+  ],
+  "joint": {
+   "branches": 23981,
+   "conflicts": 6846,
+   "status": "UNSAT",
+   "cpu": 1.40031,
+   "reverse": {
+    "branches": 26678,
+    "conflicts": 6824,
+    "status": "UNSAT",
+    "cpu": 1.51478
+   }
+  },
+  "split": {
+   "branches": 34900,
+   "conflicts": 11520,
+   "status": "SAT",
+   "verified": 15,
+   "cpu": 1.93061
+  }
+ },
+ "toy_06_T9_true": {
+  "joint_oracle": {
+   "verdict": "NOT REFUTED",
+   "keys_visited": 62234
+  },
+  "joint": {
+   "branches": 10628,
+   "conflicts": 1029,
+   "status": "SAT",
+   "verified": 57,
+   "cpu": 0.45632
+  }
+ },
+ "toy_06_T9_alternate": {
+  "joint_oracle": {
+   "verdict": "REFUTED",
+   "keys_visited": 185856
+  },
+  "joint": {
+   "branches": 24396,
+   "conflicts": 4387,
+   "status": "UNSAT",
+   "cpu": 1.64504,
+   "reverse": {
+    "branches": 15279,
+    "conflicts": 3325,
+    "status": "UNSAT",
+    "cpu": 1.07675
+   }
+  }
+ },
+ "toy_07_T2_true": {
+  "joint_oracle": {
+   "verdict": "NOT REFUTED",
+   "keys_visited": 39721
+  },
+  "local": true,
+  "reset_counts": [
+   720,
+   288,
+   288
+  ],
+  "joint": {
+   "branches": 1992,
+   "conflicts": 88,
+   "status": "SAT",
+   "verified": 18,
+   "cpu": 0.07399
+  },
+  "split": {
+   "branches": 29352,
+   "conflicts": 8666,
+   "status": "SAT",
+   "verified": 18,
+   "cpu": 1.6459
+  }
+ },
+ "toy_07_T2_alternate": {
+  "joint_oracle": {
+   "verdict": "REFUTED",
+   "keys_visited": 185856
+  },
+  "local": false,
+  "reset_counts": [
+   0,
+   0,
+   0
+  ],
+  "joint": {
+   "status": "UNSAT",
+   "reason": "distinct glyphs require one slot in the same chart",
+   "cpu": 0.00032,
+   "reverse": {
+    "status": "UNSAT",
+    "reason": "distinct glyphs require one slot in the same chart",
+    "cpu": 0.00024
+   }
+  },
+  "split": {
+   "status": "UNSAT",
+   "reason": "distinct glyphs require one slot in the same chart",
+   "cpu": 0.00012,
+   "reverse": {
+    "status": "UNSAT",
+    "reason": "distinct glyphs require one slot in the same chart",
+    "cpu": 0.00014
+   }
+  }
+ },
+ "toy_07_T9_true": {
+  "joint_oracle": {
+   "verdict": "NOT REFUTED",
+   "keys_visited": 39721
+  },
+  "joint": {
+   "branches": 4690,
+   "conflicts": 220,
+   "status": "SAT",
+   "verified": 67,
+   "cpu": 0.20012
+  }
+ },
+ "toy_07_T9_alternate": {
+  "joint_oracle": {
+   "verdict": "REFUTED",
+   "keys_visited": 185856
+  },
+  "joint": {
+   "status": "UNSAT",
+   "reason": "distinct glyphs require one slot in the same chart",
+   "cpu": 0.00062,
+   "reverse": {
+    "status": "UNSAT",
+    "reason": "distinct glyphs require one slot in the same chart",
+    "cpu": 0.00054
+   }
+  }
+ },
+ "toy_08_T2_true": {
+  "joint_oracle": {
+   "verdict": "NOT REFUTED",
+   "keys_visited": 9797
+  },
+  "local": true,
+  "reset_counts": [
+   620,
+   716,
+   616
+  ],
+  "joint": {
+   "branches": 2297,
+   "conflicts": 15,
+   "status": "SAT",
+   "verified": 17,
+   "cpu": 0.07147
+  },
+  "split": {
+   "branches": 13396,
+   "conflicts": 3820,
+   "status": "SAT",
+   "verified": 17,
+   "cpu": 0.68766
+  }
+ },
+ "toy_08_T2_alternate": {
+  "joint_oracle": {
+   "verdict": "NOT REFUTED",
+   "keys_visited": 13419
+  },
+  "local": true,
+  "reset_counts": [
+   620,
+   716,
+   616
+  ],
+  "joint": {
+   "branches": 8393,
+   "conflicts": 1699,
+   "status": "SAT",
+   "verified": 17,
+   "cpu": 0.49376
+  },
+  "split": {
+   "branches": 11907,
+   "conflicts": 2591,
+   "status": "SAT",
+   "verified": 17,
+   "cpu": 0.55713
+  }
+ },
+ "toy_08_T2_reset_violation": {
+  "joint_oracle": {
+   "verdict": "NOT REFUTED",
+   "keys_visited": 9797
+  },
+  "local": true,
+  "reset_counts": [
+   620,
+   716,
+   616
+  ],
+  "joint": {
+   "branches": 2297,
+   "conflicts": 15,
+   "status": "SAT",
+   "verified": 17,
+   "cpu": 0.0712
+  },
+  "split": {
+   "branches": 13396,
+   "conflicts": 3820,
+   "status": "SAT",
+   "verified": 17,
+   "cpu": 0.68615
+  }
+ },
+ "toy_08_T9_true": {
+  "joint_oracle": {
+   "verdict": "NOT REFUTED",
+   "keys_visited": 9797
+  },
+  "joint": {
+   "branches": 3034,
+   "conflicts": 10,
+   "status": "SAT",
+   "verified": 45,
+   "cpu": 0.09963
+  }
+ },
+ "toy_08_T9_alternate": {
+  "joint_oracle": {
+   "verdict": "NOT REFUTED",
+   "keys_visited": 13419
+  },
+  "joint": {
+   "branches": 6827,
+   "conflicts": 771,
+   "status": "SAT",
+   "verified": 45,
+   "cpu": 0.32069
+  }
+ },
+ "toy_08_T9_reset_violation": {
+  "joint_oracle": {
+   "verdict": "REFUTED",
+   "keys_visited": 185856
+  },
+  "joint": {
+   "branches": 61,
+   "conflicts": 15,
+   "status": "UNSAT",
+   "cpu": 0.07463,
+   "reverse": {
+    "branches": 61,
+    "conflicts": 15,
+    "status": "UNSAT",
+    "cpu": 0.06869
+   }
+  }
+ },
+ "toy_09_T2_true": {
+  "joint_oracle": {
+   "verdict": "NOT REFUTED",
+   "keys_visited": 7612
+  },
+  "local": true,
+  "reset_counts": [
+   718,
+   692,
+   692
+  ],
+  "joint": {
+   "branches": 1968,
+   "conflicts": 106,
+   "status": "SAT",
+   "verified": 15,
+   "cpu": 0.06486
+  },
+  "split": {
+   "branches": 3465,
+   "conflicts": 542,
+   "status": "SAT",
+   "verified": 15,
+   "cpu": 0.14327
+  }
+ },
+ "toy_09_T2_alternate": {
+  "joint_oracle": {
+   "verdict": "NOT REFUTED",
+   "keys_visited": 7643
+  },
+  "local": true,
+  "reset_counts": [
+   720,
+   714,
+   714
+  ],
+  "joint": {
+   "branches": 12341,
+   "conflicts": 4273,
+   "status": "SAT",
+   "verified": 15,
+   "cpu": 0.81791
+  },
+  "split": {
+   "branches": 4009,
+   "conflicts": 901,
+   "status": "SAT",
+   "verified": 15,
+   "cpu": 0.1617
+  }
+ },
+ "toy_09_T9_true": {
+  "joint_oracle": {
+   "verdict": "NOT REFUTED",
+   "keys_visited": 7612
+  },
+  "joint": {
+   "branches": 10002,
+   "conflicts": 816,
+   "status": "SAT",
+   "verified": 50,
+   "cpu": 0.45995
+  }
+ },
+ "toy_09_T9_alternate": {
+  "joint_oracle": {
+   "verdict": "REFUTED",
+   "keys_visited": 185856
+  },
+  "joint": {
+   "branches": 34264,
+   "conflicts": 9024,
+   "status": "UNSAT",
+   "cpu": 3.47668,
+   "reverse": {
+    "branches": 31003,
+    "conflicts": 9593,
+    "status": "UNSAT",
+    "cpu": 3.42064
+   }
+  }
+ },
+ "toy_10_T2_true": {
+  "joint_oracle": {
+   "verdict": "NOT REFUTED",
+   "keys_visited": 16994
+  },
+  "local": true,
+  "reset_counts": [
+   720,
+   720,
+   720
+  ],
+  "joint": {
+   "branches": 10894,
+   "conflicts": 3389,
+   "status": "SAT",
+   "verified": 14,
+   "cpu": 0.72597
+  },
+  "split": {
+   "branches": 3177,
+   "conflicts": 402,
+   "status": "SAT",
+   "verified": 14,
+   "cpu": 0.1216
+  }
+ },
+ "toy_10_T2_alternate": {
+  "joint_oracle": {
+   "verdict": "REFUTED",
+   "keys_visited": 185856
+  },
+  "local": true,
+  "reset_counts": [
+   720,
+   720,
+   720
+  ],
+  "joint": {
+   "branches": 118284,
+   "conflicts": 41103,
+   "status": "UNSAT",
+   "cpu": 9.70164,
+   "reverse": {
+    "branches": 121309,
+    "conflicts": 47891,
+    "status": "UNSAT",
+    "cpu": 11.14509
+   }
+  },
+  "split": {
+   "branches": 3165,
+   "conflicts": 282,
+   "status": "SAT",
+   "verified": 14,
+   "cpu": 0.09491
+  }
+ },
+ "toy_10_T9_true": {
+  "joint_oracle": {
+   "verdict": "NOT REFUTED",
+   "keys_visited": 16994
+  },
+  "joint": {
+   "branches": 4119,
+   "conflicts": 75,
+   "status": "SAT",
+   "verified": 56,
+   "cpu": 0.12716
+  }
+ },
+ "toy_10_T9_alternate": {
+  "joint_oracle": {
+   "verdict": "REFUTED",
+   "keys_visited": 185856
+  },
+  "joint": {
+   "branches": 5091,
+   "conflicts": 742,
+   "status": "UNSAT",
+   "cpu": 0.22902,
+   "reverse": {
+    "branches": 5002,
+    "conflicts": 678,
+    "status": "UNSAT",
+    "cpu": 0.23241
+   }
+  }
+ },
+ "toy_11_T2_true": {
+  "joint_oracle": {
+   "verdict": "NOT REFUTED",
+   "keys_visited": 47512
+  },
+  "local": true,
+  "reset_counts": [
+   104,
+   696,
+   103
+  ],
+  "joint": {
+   "branches": 7364,
+   "conflicts": 738,
+   "status": "SAT",
+   "verified": 17,
+   "cpu": 0.27175
+  },
+  "split": {
+   "branches": 35282,
+   "conflicts": 8576,
+   "status": "SAT",
+   "verified": 17,
+   "cpu": 2.02894
+  }
+ },
+ "toy_11_T2_alternate": {
+  "joint_oracle": {
+   "verdict": "REFUTED",
+   "keys_visited": 185856
+  },
+  "local": true,
+  "reset_counts": [
+   89,
+   658,
+   81
+  ],
+  "joint": {
+   "branches": 11775,
+   "conflicts": 3589,
+   "status": "UNSAT",
+   "cpu": 0.82595,
+   "reverse": {
+    "branches": 13048,
+    "conflicts": 3073,
+    "status": "UNSAT",
+    "cpu": 0.74685
+   }
+  },
+  "split": {
+   "branches": 28344,
+   "conflicts": 7127,
+   "status": "SAT",
+   "verified": 17,
+   "cpu": 1.647
+  }
+ },
+ "toy_11_T9_true": {
+  "joint_oracle": {
+   "verdict": "NOT REFUTED",
+   "keys_visited": 47512
+  },
+  "joint": {
+   "branches": 5644,
+   "conflicts": 439,
+   "status": "SAT",
+   "verified": 66,
+   "cpu": 0.26713
+  }
+ },
+ "toy_11_T9_alternate": {
+  "joint_oracle": {
+   "verdict": "REFUTED",
+   "keys_visited": 185856
+  },
+  "joint": {
+   "branches": 12375,
+   "conflicts": 1712,
+   "status": "UNSAT",
+   "cpu": 0.7865,
+   "reverse": {
+    "branches": 11385,
+    "conflicts": 1102,
+    "status": "UNSAT",
+    "cpu": 0.59046
+   }
+  }
+ },
+ "toy_12_T2_true": {
+  "joint_oracle": {
+   "verdict": "NOT REFUTED",
+   "keys_visited": 10224
+  },
+  "local": true,
+  "reset_counts": [
+   720,
+   668,
+   668
+  ],
+  "joint": {
+   "branches": 21090,
+   "conflicts": 6284,
+   "status": "SAT",
+   "verified": 14,
+   "cpu": 1.36823
+  },
+  "split": {
+   "branches": 3752,
+   "conflicts": 647,
+   "status": "SAT",
+   "verified": 14,
+   "cpu": 0.16729
+  }
+ },
+ "toy_12_T2_alternate": {
+  "joint_oracle": {
+   "verdict": "NOT REFUTED",
+   "keys_visited": 48648
+  },
+  "local": true,
+  "reset_counts": [
+   720,
+   668,
+   668
+  ],
+  "joint": {
+   "branches": 19030,
+   "conflicts": 3912,
+   "status": "SAT",
+   "verified": 14,
+   "cpu": 1.01966
+  },
+  "split": {
+   "branches": 3113,
+   "conflicts": 305,
+   "status": "SAT",
+   "verified": 14,
+   "cpu": 0.1191
+  }
+ },
+ "toy_12_T2_reset_violation": {
+  "joint_oracle": {
+   "verdict": "NOT REFUTED",
+   "keys_visited": 10224
+  },
+  "local": true,
+  "reset_counts": [
+   720,
+   668,
+   668
+  ],
+  "joint": {
+   "branches": 21090,
+   "conflicts": 6284,
+   "status": "SAT",
+   "verified": 14,
+   "cpu": 1.36584
+  },
+  "split": {
+   "branches": 3752,
+   "conflicts": 647,
+   "status": "SAT",
+   "verified": 14,
+   "cpu": 0.17009
+  }
+ },
+ "toy_12_T9_true": {
+  "joint_oracle": {
+   "verdict": "NOT REFUTED",
+   "keys_visited": 10224
+  },
+  "joint": {
+   "branches": 8650,
+   "conflicts": 1157,
+   "status": "SAT",
+   "verified": 42,
+   "cpu": 0.35054
+  }
+ },
+ "toy_12_T9_alternate": {
+  "joint_oracle": {
+   "verdict": "NOT REFUTED",
+   "keys_visited": 121162
+  },
+  "joint": {
+   "branches": 10963,
+   "conflicts": 2732,
+   "status": "SAT",
+   "verified": 42,
+   "cpu": 0.73795
+  }
+ },
+ "toy_12_T9_reset_violation": {
+  "joint_oracle": {
+   "verdict": "REFUTED",
+   "keys_visited": 185856
+  },
+  "joint": {
+   "branches": 61,
+   "conflicts": 15,
+   "status": "UNSAT",
+   "cpu": 0.05453,
+   "reverse": {
+    "branches": 61,
+    "conflicts": 15,
+    "status": "UNSAT",
+    "cpu": 0.0553
+   }
+  }
+ },
+ "toy_13_T2_true": {
+  "joint_oracle": {
+   "verdict": "NOT REFUTED",
+   "keys_visited": 33926
+  },
+  "local": true,
+  "reset_counts": [
+   692,
+   718,
+   690
+  ],
+  "joint": {
+   "branches": 8060,
+   "conflicts": 874,
+   "status": "SAT",
+   "verified": 17,
+   "cpu": 0.29805
+  },
+  "split": {
+   "branches": 3367,
+   "conflicts": 531,
+   "status": "SAT",
+   "verified": 17,
+   "cpu": 0.13638
+  }
+ },
+ "toy_13_T2_alternate": {
+  "joint_oracle": {
+   "verdict": "REFUTED",
+   "keys_visited": 185856
+  },
+  "local": true,
+  "reset_counts": [
+   0,
+   0,
+   0
+  ],
+  "joint": {
+   "branches": 9661,
+   "conflicts": 1505,
+   "status": "UNSAT",
+   "cpu": 0.406,
+   "reverse": {
+    "branches": 8271,
+    "conflicts": 1450,
+    "status": "UNSAT",
+    "cpu": 0.40209
+   }
+  },
+  "split": {
+   "branches": 13477,
+   "conflicts": 3624,
+   "status": "UNSAT",
+   "cpu": 0.65596,
+   "reverse": {
+    "branches": 12586,
+    "conflicts": 2922,
+    "status": "UNSAT",
+    "cpu": 0.47801
+   }
+  }
+ },
+ "toy_13_T9_true": {
+  "joint_oracle": {
+   "verdict": "NOT REFUTED",
+   "keys_visited": 33926
+  },
+  "joint": {
+   "branches": 3343,
+   "conflicts": 103,
+   "status": "SAT",
+   "verified": 52,
+   "cpu": 0.10801
+  }
+ },
+ "toy_13_T9_alternate": {
+  "joint_oracle": {
+   "verdict": "REFUTED",
+   "keys_visited": 185856
+  },
+  "joint": {
+   "branches": 8360,
+   "conflicts": 950,
+   "status": "UNSAT",
+   "cpu": 0.41949,
+   "reverse": {
+    "branches": 9941,
+    "conflicts": 1211,
+    "status": "UNSAT",
+    "cpu": 0.54117
+   }
+  }
+ },
+ "toy_14_T2_true": {
+  "joint_oracle": {
+   "verdict": "NOT REFUTED",
+   "keys_visited": 16817
+  },
+  "local": true,
+  "reset_counts": [
+   632,
+   720,
+   632
+  ],
+  "joint": {
+   "branches": 1945,
+   "conflicts": 47,
+   "status": "SAT",
+   "verified": 16,
+   "cpu": 0.06039
+  },
+  "split": {
+   "branches": 2436,
+   "conflicts": 36,
+   "status": "SAT",
+   "verified": 16,
+   "cpu": 0.07307
+  }
+ },
+ "toy_14_T2_alternate": {
+  "joint_oracle": {
+   "verdict": "REFUTED",
+   "keys_visited": 185856
+  },
+  "local": false,
+  "reset_counts": [
+   0,
+   0,
+   0
+  ],
+  "joint": {
+   "status": "UNSAT",
+   "reason": "distinct glyphs require one slot in the same chart",
+   "cpu": 0.00026,
+   "reverse": {
+    "status": "UNSAT",
+    "reason": "distinct glyphs require one slot in the same chart",
+    "cpu": 0.0002
+   }
+  },
+  "split": {
+   "status": "UNSAT",
+   "reason": "distinct glyphs require one slot in the same chart",
+   "cpu": 0.00012,
+   "reverse": {
+    "status": "UNSAT",
+    "reason": "distinct glyphs require one slot in the same chart",
+    "cpu": 0.00011
+   }
+  }
+ },
+ "toy_14_T9_true": {
+  "joint_oracle": {
+   "verdict": "NOT REFUTED",
+   "keys_visited": 16817
+  },
+  "joint": {
+   "branches": 3767,
+   "conflicts": 43,
+   "status": "SAT",
+   "verified": 58,
+   "cpu": 0.12975
+  }
+ },
+ "toy_14_T9_alternate": {
+  "joint_oracle": {
+   "verdict": "REFUTED",
+   "keys_visited": 185856
+  },
+  "joint": {
+   "status": "UNSAT",
+   "reason": "distinct glyphs require one slot in the same chart",
+   "cpu": 0.00052,
+   "reverse": {
+    "status": "UNSAT",
+    "reason": "distinct glyphs require one slot in the same chart",
+    "cpu": 0.00043
+   }
+  }
+ },
+ "toy_15_T2_true": {
+  "joint_oracle": {
+   "verdict": "NOT REFUTED",
+   "keys_visited": 8017
+  },
+  "local": true,
+  "reset_counts": [
+   720,
+   309,
+   309
+  ],
+  "joint": {
+   "branches": 2859,
+   "conflicts": 232,
+   "status": "SAT",
+   "verified": 17,
+   "cpu": 0.10264
+  },
+  "split": {
+   "branches": 4544,
+   "conflicts": 879,
+   "status": "SAT",
+   "verified": 17,
+   "cpu": 0.22483
+  }
+ },
+ "toy_15_T2_alternate": {
+  "joint_oracle": {
+   "verdict": "REFUTED",
+   "keys_visited": 185856
+  },
+  "local": true,
+  "reset_counts": [
+   720,
+   292,
+   292
+  ],
+  "joint": {
+   "branches": 43481,
+   "conflicts": 16203,
+   "status": "UNSAT",
+   "cpu": 3.63858,
+   "reverse": {
+    "branches": 57123,
+    "conflicts": 16867,
+    "status": "UNSAT",
+    "cpu": 4.23571
+   }
+  },
+  "split": {
+   "branches": 11750,
+   "conflicts": 2663,
+   "status": "SAT",
+   "verified": 17,
+   "cpu": 0.57581
+  }
+ },
+ "toy_15_T9_true": {
+  "joint_oracle": {
+   "verdict": "NOT REFUTED",
+   "keys_visited": 16993
+  },
+  "joint": {
+   "branches": 5307,
+   "conflicts": 80,
+   "status": "SAT",
+   "verified": 66,
+   "cpu": 0.18412
+  }
+ },
+ "toy_15_T9_alternate": {
+  "joint_oracle": {
+   "verdict": "REFUTED",
+   "keys_visited": 185856
+  },
+  "joint": {
+   "branches": 13781,
+   "conflicts": 1778,
+   "status": "UNSAT",
+   "cpu": 0.71697,
+   "reverse": {
+    "branches": 14490,
+    "conflicts": 1782,
+    "status": "UNSAT",
+    "cpu": 0.77218
+   }
+  }
+ },
+ "toy_16_T2_true": {
+  "joint_oracle": {
+   "verdict": "NOT REFUTED",
+   "keys_visited": 43
+  },
+  "local": true,
+  "reset_counts": [
+   720,
+   224,
+   224
+  ],
+  "joint": {
+   "branches": 1801,
+   "conflicts": 7,
+   "status": "SAT",
+   "verified": 16,
+   "cpu": 0.05841
+  },
+  "split": {
+   "branches": 2565,
+   "conflicts": 141,
+   "status": "SAT",
+   "verified": 16,
+   "cpu": 0.08495
+  }
+ },
+ "toy_16_T2_alternate": {
+  "joint_oracle": {
+   "verdict": "NOT REFUTED",
+   "keys_visited": 8036
+  },
+  "local": true,
+  "reset_counts": [
+   720,
+   224,
+   224
+  ],
+  "joint": {
+   "branches": 1841,
+   "conflicts": 37,
+   "status": "SAT",
+   "verified": 16,
+   "cpu": 0.06502
+  },
+  "split": {
+   "branches": 2394,
+   "conflicts": 42,
+   "status": "SAT",
+   "verified": 16,
+   "cpu": 0.07334
+  }
+ },
+ "toy_16_T2_reset_violation": {
+  "joint_oracle": {
+   "verdict": "NOT REFUTED",
+   "keys_visited": 43
+  },
+  "local": true,
+  "reset_counts": [
+   720,
+   224,
+   224
+  ],
+  "joint": {
+   "branches": 1801,
+   "conflicts": 7,
+   "status": "SAT",
+   "verified": 16,
+   "cpu": 0.05884
+  },
+  "split": {
+   "branches": 2565,
+   "conflicts": 141,
+   "status": "SAT",
+   "verified": 16,
+   "cpu": 0.08391
+  }
+ },
+ "toy_16_T9_true": {
+  "joint_oracle": {
+   "verdict": "NOT REFUTED",
+   "keys_visited": 43
+  },
+  "joint": {
+   "branches": 2662,
+   "conflicts": 6,
+   "status": "SAT",
+   "verified": 44,
+   "cpu": 0.08576
+  }
+ },
+ "toy_16_T9_alternate": {
+  "joint_oracle": {
+   "verdict": "NOT REFUTED",
+   "keys_visited": 8036
+  },
+  "joint": {
+   "branches": 2682,
+   "conflicts": 18,
+   "status": "SAT",
+   "verified": 44,
+   "cpu": 0.0869
+  }
+ },
+ "toy_16_T9_reset_violation": {
+  "joint_oracle": {
+   "verdict": "REFUTED",
+   "keys_visited": 185856
+  },
+  "joint": {
+   "branches": 61,
+   "conflicts": 15,
+   "status": "UNSAT",
+   "cpu": 0.06102,
+   "reverse": {
+    "branches": 61,
+    "conflicts": 15,
+    "status": "UNSAT",
+    "cpu": 0.06017
+   }
+  }
+ },
+ "toy_17_T2_true": {
+  "joint_oracle": {
+   "verdict": "NOT REFUTED",
+   "keys_visited": 9552
+  },
+  "local": true,
+  "reset_counts": [
+   612,
+   174,
+   161
+  ],
+  "joint": {
+   "branches": 28545,
+   "conflicts": 7917,
+   "status": "SAT",
+   "verified": 19,
+   "cpu": 2.04488
+  },
+  "split": {
+   "branches": 12766,
+   "conflicts": 2515,
+   "status": "SAT",
+   "verified": 19,
+   "cpu": 0.63253
+  }
+ },
+ "toy_17_T2_alternate": {
+  "joint_oracle": {
+   "verdict": "REFUTED",
+   "keys_visited": 185856
+  },
+  "local": false,
+  "reset_counts": [
+   0,
+   0,
+   0
+  ],
+  "joint": {
+   "status": "UNSAT",
+   "reason": "distinct glyphs require one slot in the same chart",
+   "cpu": 0.00059,
+   "reverse": {
+    "status": "UNSAT",
+    "reason": "distinct glyphs require one slot in the same chart",
+    "cpu": 0.00049
+   }
+  },
+  "split": {
+   "status": "UNSAT",
+   "reason": "distinct glyphs require one slot in the same chart",
+   "cpu": 0.00024,
+   "reverse": {
+    "status": "UNSAT",
+    "reason": "distinct glyphs require one slot in the same chart",
+    "cpu": 0.00028
+   }
+  }
+ },
+ "toy_17_T9_true": {
+  "joint_oracle": {
+   "verdict": "NOT REFUTED",
+   "keys_visited": 9552
+  },
+  "joint": {
+   "branches": 4393,
+   "conflicts": 96,
+   "status": "SAT",
+   "verified": 54,
+   "cpu": 0.1431
+  }
+ },
+ "toy_17_T9_alternate": {
+  "joint_oracle": {
+   "verdict": "REFUTED",
+   "keys_visited": 185856
+  },
+  "joint": {
+   "status": "UNSAT",
+   "reason": "distinct glyphs require one slot in the same chart",
+   "cpu": 0.0008,
+   "reverse": {
+    "status": "UNSAT",
+    "reason": "distinct glyphs require one slot in the same chart",
+    "cpu": 0.00069
+   }
+  }
+ },
+ "toy_18_T2_true": {
+  "joint_oracle": {
+   "verdict": "NOT REFUTED",
+   "keys_visited": 16993
+  },
+  "local": true,
+  "reset_counts": [
+   720,
+   719,
+   719
+  ],
+  "joint": {
+   "branches": 17694,
+   "conflicts": 5980,
+   "status": "SAT",
+   "verified": 13,
+   "cpu": 0.97104
+  },
+  "split": {
+   "branches": 2470,
+   "conflicts": 144,
+   "status": "SAT",
+   "verified": 13,
+   "cpu": 0.07746
+  }
+ },
+ "toy_18_T2_alternate": {
+  "joint_oracle": {
+   "verdict": "REFUTED",
+   "keys_visited": 185856
+  },
+  "local": false,
+  "reset_counts": [
+   0,
+   0,
+   0
+  ],
+  "joint": {
+   "status": "UNSAT",
+   "reason": "distinct glyphs require one slot in the same chart",
+   "cpu": 0.00024,
+   "reverse": {
+    "status": "UNSAT",
+    "reason": "distinct glyphs require one slot in the same chart",
+    "cpu": 0.00018
+   }
+  },
+  "split": {
+   "status": "UNSAT",
+   "reason": "distinct glyphs require one slot in the same chart",
+   "cpu": 0.0001,
+   "reverse": {
+    "status": "UNSAT",
+    "reason": "distinct glyphs require one slot in the same chart",
+    "cpu": 0.00011
+   }
+  }
+ },
+ "toy_18_T9_true": {
+  "joint_oracle": {
+   "verdict": "NOT REFUTED",
+   "keys_visited": 16993
+  },
+  "joint": {
+   "branches": 4285,
+   "conflicts": 512,
+   "status": "SAT",
+   "verified": 55,
+   "cpu": 0.19152
+  }
+ },
+ "toy_18_T9_alternate": {
+  "joint_oracle": {
+   "verdict": "REFUTED",
+   "keys_visited": 185856
+  },
+  "joint": {
+   "status": "UNSAT",
+   "reason": "distinct glyphs require one slot in the same chart",
+   "cpu": 0.00048,
+   "reverse": {
+    "status": "UNSAT",
+    "reason": "distinct glyphs require one slot in the same chart",
+    "cpu": 0.0004
+   }
+  }
+ },
+ "toy_19_T2_true": {
+  "joint_oracle": {
+   "verdict": "NOT REFUTED",
+   "keys_visited": 9953
+  },
+  "local": true,
+  "reset_counts": [
+   575,
+   678,
+   536
+  ],
+  "joint": {
+   "branches": 5740,
+   "conflicts": 990,
+   "status": "SAT",
+   "verified": 16,
+   "cpu": 0.29051
+  },
+  "split": {
+   "branches": 4012,
+   "conflicts": 746,
+   "status": "SAT",
+   "verified": 16,
+   "cpu": 0.18489
+  }
+ },
+ "toy_19_T2_alternate": {
+  "joint_oracle": {
+   "verdict": "REFUTED",
+   "keys_visited": 185856
+  },
+  "local": false,
+  "reset_counts": [
+   0,
+   0,
+   0
+  ],
+  "joint": {
+   "status": "UNSAT",
+   "reason": "distinct glyphs require one slot in the same chart",
+   "cpu": 0.00034,
+   "reverse": {
+    "status": "UNSAT",
+    "reason": "distinct glyphs require one slot in the same chart",
+    "cpu": 0.00024
+   }
+  },
+  "split": {
+   "status": "UNSAT",
+   "reason": "distinct glyphs require one slot in the same chart",
+   "cpu": 0.00014,
+   "reverse": {
+    "status": "UNSAT",
+    "reason": "distinct glyphs require one slot in the same chart",
+    "cpu": 0.00012
+   }
+  }
+ },
+ "toy_19_T9_true": {
+  "joint_oracle": {
+   "verdict": "NOT REFUTED",
+   "keys_visited": 9953
+  },
+  "joint": {
+   "branches": 5044,
+   "conflicts": 250,
+   "status": "SAT",
+   "verified": 65,
+   "cpu": 0.22289
+  }
+ },
+ "toy_19_T9_alternate": {
+  "joint_oracle": {
+   "verdict": "REFUTED",
+   "keys_visited": 185856
+  },
+  "joint": {
+   "status": "UNSAT",
+   "reason": "distinct glyphs require one slot in the same chart",
+   "cpu": 0.00065,
+   "reverse": {
+    "status": "UNSAT",
+    "reason": "distinct glyphs require one slot in the same chart",
+    "cpu": 0.00053
+   }
+  }
+ },
+ "toy_20_T2_true": {
+  "joint_oracle": {
+   "verdict": "NOT REFUTED",
+   "keys_visited": 5437
+  },
+  "local": true,
+  "reset_counts": [
+   305,
+   690,
+   298
+  ],
+  "joint": {
+   "branches": 2885,
+   "conflicts": 478,
+   "status": "SAT",
+   "verified": 15,
+   "cpu": 0.12734
+  },
+  "split": {
+   "branches": 3676,
+   "conflicts": 531,
+   "status": "SAT",
+   "verified": 15,
+   "cpu": 0.14423
+  }
+ },
+ "toy_20_T2_alternate": {
+  "joint_oracle": {
+   "verdict": "NOT REFUTED",
+   "keys_visited": 50104
+  },
+  "local": true,
+  "reset_counts": [
+   305,
+   690,
+   298
+  ],
+  "joint": {
+   "branches": 3173,
+   "conflicts": 692,
+   "status": "SAT",
+   "verified": 15,
+   "cpu": 0.1647
+  },
+  "split": {
+   "branches": 28972,
+   "conflicts": 7321,
+   "status": "SAT",
+   "verified": 15,
+   "cpu": 1.25935
+  }
+ },
+ "toy_20_T2_reset_violation": {
+  "joint_oracle": {
+   "verdict": "NOT REFUTED",
+   "keys_visited": 5437
+  },
+  "local": true,
+  "reset_counts": [
+   305,
+   690,
+   298
+  ],
+  "joint": {
+   "branches": 2885,
+   "conflicts": 478,
+   "status": "SAT",
+   "verified": 15,
+   "cpu": 0.12642
+  },
+  "split": {
+   "branches": 3676,
+   "conflicts": 531,
+   "status": "SAT",
+   "verified": 15,
+   "cpu": 0.14367
+  }
+ },
+ "toy_20_T9_true": {
+  "joint_oracle": {
+   "verdict": "NOT REFUTED",
+   "keys_visited": 5437
+  },
+  "joint": {
+   "branches": 3162,
+   "conflicts": 279,
+   "status": "SAT",
+   "verified": 43,
+   "cpu": 0.13158
+  }
+ },
+ "toy_20_T9_alternate": {
+  "joint_oracle": {
+   "verdict": "NOT REFUTED",
+   "keys_visited": 50104
+  },
+  "joint": {
+   "branches": 3242,
+   "conflicts": 324,
+   "status": "SAT",
+   "verified": 43,
+   "cpu": 0.14617
+  }
+ },
+ "toy_20_T9_reset_violation": {
+  "joint_oracle": {
+   "verdict": "REFUTED",
+   "keys_visited": 185856
+  },
+  "joint": {
+   "branches": 61,
+   "conflicts": 15,
+   "status": "UNSAT",
+   "cpu": 0.05803,
+   "reverse": {
+    "branches": 61,
+    "conflicts": 15,
+    "status": "UNSAT",
+    "cpu": 0.05791
+   }
+  }
+ },
+ "toy_21_T2_true": {
+  "joint_oracle": {
+   "verdict": "NOT REFUTED",
+   "keys_visited": 13804
+  },
+  "local": true,
+  "reset_counts": [
+   716,
+   616,
+   613
+  ],
+  "joint": {
+   "branches": 8860,
+   "conflicts": 2271,
+   "status": "SAT",
+   "verified": 16,
+   "cpu": 0.44399
+  },
+  "split": {
+   "branches": 3109,
+   "conflicts": 169,
+   "status": "SAT",
+   "verified": 16,
+   "cpu": 0.10958
+  }
+ },
+ "toy_21_T2_alternate": {
+  "joint_oracle": {
+   "verdict": "REFUTED",
+   "keys_visited": 185856
+  },
+  "local": true,
+  "reset_counts": [
+   708,
+   412,
+   408
+  ],
+  "joint": {
+   "branches": 44490,
+   "conflicts": 12220,
+   "status": "UNSAT",
+   "cpu": 2.56492,
+   "reverse": {
+    "branches": 44490,
+    "conflicts": 12220,
+    "status": "UNSAT",
+    "cpu": 2.60192
+   }
+  },
+  "split": {
+   "branches": 3675,
+   "conflicts": 548,
+   "status": "SAT",
+   "verified": 16,
+   "cpu": 0.1074
+  }
+ },
+ "toy_21_T9_true": {
+  "joint_oracle": {
+   "verdict": "NOT REFUTED",
+   "keys_visited": 49421
+  },
+  "joint": {
+   "branches": 12266,
+   "conflicts": 2682,
+   "status": "SAT",
+   "verified": 51,
+   "cpu": 0.69789
+  }
+ },
+ "toy_21_T9_alternate": {
+  "joint_oracle": {
+   "verdict": "REFUTED",
+   "keys_visited": 185856
+  },
+  "joint": {
+   "branches": 67725,
+   "conflicts": 16762,
+   "status": "UNSAT",
+   "cpu": 6.01948,
+   "reverse": {
+    "branches": 28575,
+    "conflicts": 7878,
+    "status": "UNSAT",
+    "cpu": 1.97901
+   }
+  }
+ },
+ "toy_22_T2_true": {
+  "joint_oracle": {
+   "verdict": "NOT REFUTED",
+   "keys_visited": 32687
+  },
+  "local": true,
+  "reset_counts": [
+   720,
+   720,
+   720
+  ],
+  "joint": {
+   "branches": 1753,
+   "conflicts": 189,
+   "status": "SAT",
+   "verified": 15,
+   "cpu": 0.06829
+  },
+  "split": {
+   "branches": 2179,
+   "conflicts": 30,
+   "status": "SAT",
+   "verified": 15,
+   "cpu": 0.06273
+  }
+ },
+ "toy_22_T2_alternate": {
+  "joint_oracle": {
+   "verdict": "REFUTED",
+   "keys_visited": 185856
+  },
+  "local": true,
+  "reset_counts": [
+   720,
+   648,
+   648
+  ],
+  "joint": {
+   "branches": 18839,
+   "conflicts": 6498,
+   "status": "UNSAT",
+   "cpu": 1.14074,
+   "reverse": {
+    "branches": 18915,
+    "conflicts": 5921,
+    "status": "UNSAT",
+    "cpu": 1.07712
+   }
+  },
+  "split": {
+   "branches": 3130,
+   "conflicts": 491,
+   "status": "SAT",
+   "verified": 15,
+   "cpu": 0.12208
+  }
+ },
+ "toy_22_T9_true": {
+  "joint_oracle": {
+   "verdict": "NOT REFUTED",
+   "keys_visited": 44305
+  },
+  "joint": {
+   "branches": 11909,
+   "conflicts": 1336,
+   "status": "SAT",
+   "verified": 57,
+   "cpu": 0.59979
+  }
+ },
+ "toy_22_T9_alternate": {
+  "joint_oracle": {
+   "verdict": "REFUTED",
+   "keys_visited": 185856
+  },
+  "joint": {
+   "branches": 21967,
+   "conflicts": 5031,
+   "status": "UNSAT",
+   "cpu": 1.68505,
+   "reverse": {
+    "branches": 15749,
+    "conflicts": 4407,
+    "status": "UNSAT",
+    "cpu": 1.39875
+   }
+  }
+ },
+ "toy_23_T2_true": {
+  "joint_oracle": {
+   "verdict": "NOT REFUTED",
+   "keys_visited": 9234
+  },
+  "local": true,
+  "reset_counts": [
+   643,
+   635,
+   565
+  ],
+  "joint": {
+   "branches": 2781,
+   "conflicts": 19,
+   "status": "SAT",
+   "verified": 18,
+   "cpu": 0.08132
+  },
+  "split": {
+   "branches": 56155,
+   "conflicts": 16806,
+   "status": "SAT",
+   "verified": 18,
+   "cpu": 3.72356
+  }
+ },
+ "toy_23_T2_alternate": {
+  "joint_oracle": {
+   "verdict": "REFUTED",
+   "keys_visited": 185856
+  },
+  "local": true,
+  "reset_counts": [
+   693,
+   579,
+   557
+  ],
+  "joint": {
+   "branches": 46893,
+   "conflicts": 17262,
+   "status": "UNSAT",
+   "cpu": 5.11642,
+   "reverse": {
+    "branches": 55159,
+    "conflicts": 17717,
+    "status": "UNSAT",
+    "cpu": 5.49707
+   }
+  },
+  "split": {
+   "branches": 21148,
+   "conflicts": 4075,
+   "status": "SAT",
+   "verified": 18,
+   "cpu": 1.09832
+  }
+ },
+ "toy_23_T9_true": {
+  "joint_oracle": {
+   "verdict": "NOT REFUTED",
+   "keys_visited": 9234
+  },
+  "joint": {
+   "branches": 6014,
+   "conflicts": 71,
+   "status": "SAT",
+   "verified": 67,
+   "cpu": 0.19321
+  }
+ },
+ "toy_23_T9_alternate": {
+  "joint_oracle": {
+   "verdict": "REFUTED",
+   "keys_visited": 185856
+  },
+  "joint": {
+   "branches": 45437,
+   "conflicts": 10962,
+   "status": "UNSAT",
+   "cpu": 5.4827,
+   "reverse": {
+    "branches": 42100,
+    "conflicts": 9611,
+    "status": "UNSAT",
+    "cpu": 4.98271
+   }
+  }
+ }
+}
