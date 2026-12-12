@@ -4186,3 +4186,175 @@ Each job includes independent implementation or witness replay, controls and a r
 - Work: Use E, K and G2289. Simulate 512 packets per arm and language from W482-style opening trees, uppercase letters only. For each panel letter of count f give min(5,ceil(f/3)) signs. If total exceeds 83 remove one repeatedly from largest pools, alphabetical ties. Compare the same total assigned evenly to present letters with remainder in training-frequency order. Give singleton pools a second sign for adjacent repeats by taking spare ranks then transferring from largest eligible donors. Draw uniformly excluding predecessor. Use W482 fork depths only, drawing within-runo letter windows from XVII–L. Use independent panel permutations pinning first emission to 66. Condition on all 83 pooled signs with a 10,000 proposal cap per arm. Include uniform no-double controls. Use nearest training centroid with pooled training standard deviations (drop constant dimensions). Fit first 256, validate remainder using standardized Euclidean distances on mean distinct count, mean singletons and both slopes against length. Require ≥80% held-out correct classification per arm and ≤5% false scaled calls per rival before comparing E. Require scaled distance below its validation 95th percentile and corrected rival rejection, otherwise report overlap. Replay allocations and occupancy by independent histograms. Limit inference to counts since panel naming does not preserve shared ciphertext forks.
 - Cost: 85 minutes; Kind: family test
 - Why here: It tests the documented allocation mechanism independently of short-lag preferences.
+
+## Batch 25 (2026-12-12T06:12:44Z, ranking job by worker 2)
+
+W497 has the only unused pass in WORK_TOTALS. W091, W111 and W451 record earlier Eye runs. The docket accounting in Batches 22–24 leaves no runnable unassigned row. Image-blocked rows remain deferred. W491’s known overlap constraints already force its contrast. W520 excludes those copied cells. Checker ratings below attach to the source proposal only. Later gathering entries without a checker verdict are unscored.
+
+Each job includes a report, independent replay and controls, with at most two single-thread CPU processes, installed tools only and a three-hour hard stop. Missing inputs, insufficient calibration, caps and replay failures give UNCLEAR for the affected inference. Exact contradictions close the named scope only. W511 alone may fit an unknown key on the Eyes. No chart extensions or external activity.
+
+- Wnnn denotes `notes/work/WORK_Wnnn.md`, Gnnnn denotes `notes/gather/GATHER_nnnn.md` with `notes/check/CHECK_nnnn.md` where available. E uses `data/derived/messages.json`, `data/derived/trigrams.csv` and `scripts/corpus.py`. Independently reconcile physical triangles and CSV. Drop raw 0, retain body clock 0 = 66, payload from clock 1. Ascending numeric body ranks 0–82, zero-based half-open spans. Panel order E1,W1,E2,W2,E3,W3,E4,W4,E5 with body lengths 98,102,117,101,136,123,118,119,113. A means both legs of all 18 pairs in `results/eye_passage_context_atlas_20261029/ATLAS.json`. Native layout uses `results/rowlayout_1824_20261126/LAYOUT.json`.
+- K means verse only, NFC uppercase alphabetic words within runos from `data/reference_texts/kalevala_english_pg5186.txt` and `data/reference_texts/kalevala_finnish_pg7000.txt`. Join letters without separators unless specified. Frozen protocols retain their own conventions.
+- N means 999 uniform within-body multiset permutations fixing heads and specified masks, rejecting adjacent doubles including joins. Except frozen protocols and secret draws use SHA-256 of Wnnn|arm|case as big-endian seed. Replay all selection in each null. Use inclusive plus-one Monte Carlo tails, Holm .05 per job, first listed then lexicographic ties. Require every stated contrast for support. A calibrated miss gives no support. C requires ≥18/24 detections on fresh independent positives and ≤2/24 on each negative arm using the full decision rule. Report power failures separately.
+- L uses E and W004’s exact alphabet from `scripts/work/W060/solver.py`, modulo 83, resetting each payload and leaving raw 0 and 66 unchanged. Test all ranks, EN and FI K round trips and a corrupted wire. Independently re-encrypt all nine bodies and read every distinct actual output in full. Compare the menu maximum uninterrupted letters-and-spaces run within a payload with 199 N maxima, reading the strongest null. Require significant excess, coherent clauses on two panels continuing on a third, exact replay and no comparably readable null.
+- W517 alone runs a new gate. Freeze model, source and input pins, code, framing, solver, selector, budget, controls and rule before fresh evaluator-only seeds. Seal all blind outputs before revealing any answers. Require ≥3/4 fresh plants with ≥1,007/1,027 correct, exact recovery for unique plaintexts, legal exact re-encryption of all nine bodies certifying every residual difference and zero readable matched nulls under W497’s reading rule. A pass earns one later frozen run only. No Eye data in W517.
+
+### W511 — Frozen eye run for W497
+- From: W497 (TOOL, gate=passed, 4/4).
+- Claim: The two-seed running key may decode the nine messages.
+- Sharpest prediction: The sole selection sustains English or Finnish in two bodies with a sentence or several coherent clauses in a third.
+- Work: Use E, W497, results/work/W497/{protocol.md,freeze.json,grade.json} and scripts/work/W497/running.py. Verify all 16 pins, counts digest, prior control grades and input contract before spending the run. Independently rebuild physical triangles and CSV ranks, lengths, support, doubles and all heads. Keep 66 and W372 framing. Invoke the frozen selector exactly once with the pinned counts, 194,996 keys, unchanged alphabet, deletion recurrence, penalty, language tables, tie abstention and 180 CPU seconds. Seal the result, read the entire selection, record readable yes/no and compare with frozen null readings. Independently replay the frame, matrix clock, deletion lists, selected score and all nine encryptions without reselection. Abstention or incoherence gives no reading. No tuning, retries or alternative menus.
+- Cost: 60 minutes; Kind: frozen eye run
+- Why here: Only unused pass. Enumeration success alone gives no evidence about the Eyes.
+
+### W512 — Price edited copies under the printed gear
+- From: I2231-9 (NEW AND SOUND, 1/5), W499 (TOOL).
+- Claim: A few source substitutions might reconcile repeat structures that exact gear copies cannot preserve.
+- Sharpest prediction: Each registered pair can agree on all but two input positions at its actual displacement.
+- Work: Use E, A and W499’s 17 increments. For each full pair try the 17 starting teeth, advancing the second by the signed clock difference. Give each distinct output on each leg an anonymous residue, injective separately. At each matched position ask whether subtracting the two cumulative offsets gives equal inputs. Find the exact minimum number of disabled equalities per pair over phases. Exploit repeated-class offset modes for lower bounds, extend to distinct residues by backtracking and certify both bounds. These are local existence checks only. Replay optimal witnesses on physical wheels. Exhaust reduced 7-site versions and plant 0, 1 and 3 edits, checking minima never exceed planted cost. Report same-phase cases separately. Any certified minimum above two refutes the claim, all witnesses retain local compatibility only.
+- Cost: 85 minutes; Kind: family test
+- Why here: Tests a specific escape from W499 on entire passages.
+
+### W513 — Try the corrected treble-eye address as a split key
+- From: F2218-16 (WRONG as transcribed, use CHECK_2218 correction).
+- Claim: The period and plus in the photographed local part may separate an alphabet, step and feedback word.
+- Sharpest prediction: The corrected three fields yield sustained text under a common rule.
+- Work: Use L, G2218 and notes/check/CHECK_2218.md, local characters only. Key the output alphabet by stable deduplication of TREBLE then unused W004 symbols. Starting from zero at each payload, add cyclic EYE ranks to the running offset before emission. Emit the keyed symbol at plaintext rank plus offset plus cyclic KNOWER rank. Also test carrying the previous ciphertext rank as an additional summand, initially zero. As controls interchange EYE and KNOWER and replace the split by one repeated TREBLEEYEKNOWER as additive key on the same alphabet. Count controls in the maximum. Require L on an original split and a strictly shorter control maximum. No contact.
+- Cost: 75 minutes; Kind: cipher trial
+- Why here: Tests a documented punctuation correction through a fixed operation.
+
+### W514 — Choose opening equalities without seeing the source
+- From: W496 and W482 (TOOL), W447.
+- Claim: Repeated source pairs might be predictable from the disclosed opening tree and a public text prior.
+- Sharpest prediction: Nine predicted same-or-different answers retain most full-partition rejections on fresh keys.
+- Work: Use scripts/work/W482/plant.py, W496 and results/work/W424/registration.json. Synthetic only. Generate 10 packets per English K runo I–XXIV for training and 10 per XXV–XLVIII for evaluation with W482 generate indices 462800 onward in runo-major order (packet IDs 511000 onward). Exclude relations forced by the tree. Greedily choose nine non-head pairs maximizing pooled additional W496 D rejections using training answers only, lexicographic ties. Freeze pairs and majority answers before evaluation. Compare predicted answers, same pairs answered truthfully, W496 source-selected oracle and 199 clock-matched random designs with training majorities. Require ≥95% true bases retained, ≥90% pooled D rejected and upper-tail p≤.05 versus random, counting lost truths as zero kills. Audit by physical deck replay and report losses by answer. No Eye fitting.
+- Cost: 90 minutes; Kind: other
+- Why here: Separates a usable prior from the cost of knowing the answer.
+
+### W515 — Check all three proposed marker echoes
+- From: I2297-4 (shortlist tail, unscored), F2297-1.
+- Claim: The reported marker string may recur at two further copied-prefix boundaries.
+- Sharpest prediction: The ordered nine digits 001123243 recur at both new boundaries.
+- Work: Use E and G2297. Reproduce the detailed reversed root E2 clocks 1,0 (010,231) in digit order 201 and W2 clock 5 (234) in 021, using zero-based digit indices, checking against the printed 1,38,73. Apply the same extraction to E4/E5 in 021/102 and E1/W1 over all 36 order pairs as a generous bound. Separately audit the summary’s forward root and fifth symbol (clock 4) and inverse permutations. Include every baseline-reproducing interpretation in the maximum and require one convention throughout. A failed baseline is UNCLEAR. Any impossible boundary closes the loop. For survivors count all hits in every ordered disjoint matching of three panel pairs, deduplicate identical coordinate predictions, and compare maximum number of matching pairs with N fixing both root cells. Require both predictions and a significant maximum for support. Independently rebuild base-five values, plant a loop and break one target digit.
+- Cost: 65 minutes; Kind: structural test
+- Why here: A concrete untested shortlist prediction with a built-in positive reference.
+
+### W516 — Try the wedding insults as linked Finnish cribs
+- From: F2253-22 (PARTLY, quoted epithet supported), G2253.
+- Claim: Two inflections of the same eye epithet may anchor a longer common phrase.
+- Sharpest prediction: A binding learned on NALJASILM predicts repeated signs in the surrounding wedding lines.
+- Work: Use E, A and Finnish K XXII–XXIII. Locate the complete lines containing NALJASILMÄHÄN NATOHON and VEIKON NAINEN NALJASILMÄ, letters only, appending the next line to each. Align the common stem at each corresponding offset of both legs of A, both assignments, requiring both complete excerpts in bounds on different panels. Encode a letter by its identity and occurrence parity from that excerpt’s start. Require one joint injection into observed ranks, with ≥5 outside-stem cells reusing a stem binding. Score exact placements then predicted cells against N and 999 controls independently permuting nonstem letters within each excerpt. Recompute parity in every trial. Replay by pairwise equality matrices, plant valid placements and break one repeated binding. Require both tails and one full placement.
+- Cost: 75 minutes; Kind: crib/template
+- Why here: The stem fixes alignment before scoring its two different continuations.
+
+### W517 — Gate a concealed column order before predecessor deletion
+- From: W497 (TOOL), W035 (ragged routes), F2291-16 (unscored).
+- Claim: A common column permutation can hide source order even when the wire forbids doubles.
+- Sharpest prediction: The frozen selector recovers natural sources and rejects rerouted controls.
+- Work: Synthetic only. Use W497 K bands, lengths, counts, alphabet, h and acceptance policy. Emit 66 for common h. Write each remaining source row-wise at width six, read columns top-down in one uniform secret permutation of six shared across bodies, skipping blanks. At wire clock t≥1 add 17t modulo 82 before W497 predecessor deletion. Exhaust 720 orders and 29 h values, invert ragged lengths by original column, use W497 penalty, tetragrams and tie rule, 180 CPU seconds per ticket. Independently verify by index sorting, all ragged residues and a 1,027-cell all-rank legal walk with common 66 and no doubles before freeze. Use W497’s four fresh language/band draws and two Euler twins each under a new secret salt and namespace, blind and seal per gate rule below. Check every selected wire and read all outputs. No actual run.
+- Cost: 90 minutes; Kind: synthetic gate
+- Why here: Tests unknown routing with an invertible no-double layer.
+
+### W518 — Test a pooled preceding-pupil reading rule
+- From: I2292-8 (unscored), W487 (UNCLEAR).
+- Claim: A common dot instruction might transfer across different middle signs.
+- Sharpest prediction: The direction of a preceding-center effect on the next center transfers to the last three panels.
+- Work: Use E, A, G2292 and W487’s contiguous triples and split. For each previous digit test zero versus nonzero against next middle digit zero versus nonzero. Within each exact middle rank form the binary cross-product residual observed joint zeros minus product of zero margins divided by sample size. Sum residuals and divide by square root of summed fixed-margin variances, zero if degenerate. Choose largest absolute training value and sign, evaluate signed held value. Use N and W487’s endpoint-preserving Euler null with refits. Check attainable bounds from margins and replay by tables. For C use fresh W487 best-of-256 Euler positives with preferred next digit fixed to zero for every middle rank and unbiased reroutings, separately reporting recovery of the planted digit. Require both tails and positive residual in the chosen direction in two held panels.
+- Cost: 80 minutes; Kind: family test
+- Why here: Pooling one effect avoids estimating hundreds of conditional distributions.
+
+### W519 — Read the exhibition headings as a double transposition
+- From: F2218-24 (PARTLY, ALREADY KNOWN), G2218.
+- Claim: Two successive location headings may prescribe a route through an additive wire.
+- Sharpest prediction: One fixed ordering should decode bodies of different ragged lengths.
+- Work: Use L. Add cyclic ranks of ENTERTHELABORATORY followed by ENTERTHEBASE as one repeating string to the source. Apply two successive ragged transpositions keyed by LABORATORY and BASE, writing rows, reading columns by stable alphabetical order. Test both pass orders and either top-down or alternating top-down/bottom-up by output column ordinal starting top-down in each pass. Invert by original column lengths. Compare single-pass ablations under the same maximum, report ties and require L for a double pass. Replay by composed index permutations and test every length 1–136 for bijection.
+- Cost: 75 minutes; Kind: cipher trial
+- Why here: Fixed public text supplies both routes without estimating a permutation.
+
+### W520 — Measure ordered omissions beyond copied passages
+- From: I2301-14 (shortlist tail, unscored), W491 (SIGNAL fully explained by prior overlaps).
+- Claim: One version may omit material while preserving the order of the other’s nearby signs.
+- Sharpest prediction: Established correspondences continue through gaps more often than in equally sized unrelated margins.
+- Work: Use E and A. Fix the partial bijection of each exact pair, never extend it. Walk outward separately on each side up to 20 cells, stopping at any other atlas cell, opening [0,24) or edge. Keep only labels bound by the core. For each side with ≥3 bound tokens on each leg compute longest common subsequence after translation and subtract the longest contiguous common substring length. Sum gains, deduplicating identical physical flank pairs. Compare N fixing A and openings, plus 999 independent within-flank permutations preserving bound-token counts with shared physical cells permuted once by equal mask membership. Require both tails and positive gains on two panel-disjoint pairs. Audit with explicit alignments, brute-force short flanks and C using planted gapped copies versus random order. No eligible replication means UNCLEAR.
+- Cost: 80 minutes; Kind: structural test
+- Why here: Tests abridgement only on positions outside the known copies.
+
+### W521 — Separate preferred aliases from rotating head signs
+- From: I2292-6 (shortlist 18, unscored), W470.
+- Claim: The first sign’s return rate relative to its alternatives may distinguish consistent preference from rotation.
+- Sharpest prediction: After conditioning on initial 66 the two practices have separated predictive intervals for subsequent 66 counts and their spread.
+- Work: Use E, G2292 and K. For each edition draw 512 packets per arm from uniform within-runo letter windows XVII–L beginning with the same letter chosen proportional to eligible 136-cell starts. Divide 83 shuffled signs evenly among letters with random remainder, putting 66 first for the chosen letter. Reset per body. Rotate on occurrence or choose first with probability .9 and distribute the rest equally, renormalizing after excluding the previous sign. Force first emission 66. Require full union, cap 50,000 proposals per arm and report attrition. Score total internal 66s and variance across panels of internal counts divided by their respective payload lengths, nearest standardized centroid on first half, validate on second. Require ≥90% accuracy per arm and language and E within winner’s 95% validation radius but outside rival’s 99% in both languages. Independently replay aliases and add uniform-choice controls, reporting any confusion. Limit conclusions to head-conditioned counts, without claiming matching forks.
+- Cost: 80 minutes; Kind: family test
+- Why here: Addresses the shortlist’s stochastic alternative beyond strict pair alternation.
+
+### W522 — Test a repeated East 1 word with alternating spellings
+- From: I2291-2 and I2295-2 (unscored), W495 (NOTHING for fixed signs).
+- Claim: A recurring word can change every sign when each letter advances through a private pool.
+- Sharpest prediction: A continuous verse excerpt satisfies all six ties and predicts the second word using previously observed tagged letters.
+- Work: Use W495’s exact K boundaries, E1 raw [40,77) and nine-letter complete words at offsets 0 and 28. Require identical words. Tag every letter across the entire span by its occurrence number modulo two or three, counting from zero. Require equality of tagged symbols iff glyphs match, and report how many second-word symbols are determined by the first 28 cells. Independently derive the modular constraints from intervening counts, enumerate all possible spans and certify minimum pair errors. Plant a repeated word with disjoint alias sets across occurrences and break an internal alias. Compare maximum predicted cells among exact hits with 999 W495 word permutations. Require ≥1 forecast, exact fit and a significant maximum. If structural bounds preclude even one forecast report compatibility alone.
+- Cost: 80 minutes; Kind: crib/template
+- Why here: A deterministic change of spelling bypasses W495’s aligned-sign objection.
+
+### W523 — Drive a moving alphabet with the Wizard Physics controls
+- From: F2218-32 (PARTLY, ALREADY KNOWN), G2218.
+- Claim: The four printed controls may specify a fixed sequence of elementary deck operations.
+- Sharpest prediction: One WASD cycle gives a stable reading across independent resets.
+- Work: Use L. Start with W004 ranks keyed by stable deduplication of WIZARDPHYSICS then remaining ranks. Before each emission apply the next instruction in WASD, W rotates left one, A exchanges the first two, S rotates right one, D reverses. Emit the deck entry at the plaintext rank, then move the emitted card to the front. Test one instruction per cell and the entire WASD sequence per cell, each with or without moving the card to front. Check all four through explicit list and inverse-position implementations. Include reversed instruction order and no instruction with move-to-front in the null maximum. Require L and report any aliases between schedules.
+- Cost: 75 minutes; Kind: cipher trial
+- Why here: Uses the station’s printed movement sequence as a literal cipher key.
+
+### W524 — Distinguish first-row enrichment from the obligatory head
+- From: I2301-6 (shortlist tail, unscored), F2291-2.
+- Claim: The first physical row pair may have a distinctive sign distribution even after accounting for the shared opening.
+- Sharpest prediction: Internal 66 is at least threefold enriched in first row pairs and another sign reproducibly goes the other way.
+- Work: Use E, native layout and A. Report raw counts and counts excluding clock 0. For inference collapse every identical opening prefix through clock 23 to one representative per trie edge using earliest panel, masking A. Compare first versus later row-pair rates with half-count smoothing. Select the most depleted non-66 sign on panels 1–5 with ≥4 retained occurrences, lowest-rank tie. Require ≥3-fold 66 enrichment and selected sign depletion on 6–9, same directions on training. Test the smaller held log contrast against 1,999 permutations of retained labels within panels preserving doubles and all omitted cells, repeating selection. Independently reconstruct row membership, run C with both effects inserted by valid swaps and report exposure ceilings. If either contrast cannot be observed give the exact obstruction.
+- Cost: 70 minutes; Kind: structural test
+- Why here: Tests row membership separately from the already studied initial position.
+
+### W525 — Distinguish contracted words by their neighboring code types
+- From: I2298-3 (unscored), W501 (UNCLEAR), W484.
+- Claim: Whole-word contractions may have a different adjacency graph from internal doubled consonants even when spacing overlaps.
+- Sharpest prediction: Repeated directed edges and reciprocal neighbors distinguish the two sources without supplied sign names.
+- Work: Use scripts/work/W501/source.py, W501’s matched K triples W,D,R, E and A. Generate 96 fresh triples per language, first 64 for training. Apply identical body masks and exclude joins. For each packet compute counts of distinct repeated directed edges, reciprocal unordered pairs, distinct length-two returns, and directed edges present on ≥2 panels. Subtract means over 99 within-mask N shuffles fixing excluded cells and divide by their standard deviations, dropping zero-variance components. Fit nearest Euclidean centroid by language, ties against W. Require ≥24/32 W detections and ≤3/32 false calls per rival and language, repeating on matched masks with graph reversal as an invariance check. Only then compare E, requiring W in both editions, inside W’s held 95% radius and closer to W than 199 N fixing excluded cells at adjusted significance by rival-minus-W distance. Replay via adjacency matrices.
+- Cost: 85 minutes; Kind: family test
+- Why here: Uses every edge and avoids W501’s impossible first selection.
+
+### W526 — Try the sauna problem as a bilingual clause template
+- From: F2218-11 (PARTLY, ALREADY KNOWN), G2218.
+- Claim: The envelope heading and its mixed-language line might use a shared problem stem at two structural starts.
+- Sharpest prediction: ONGELMAT predicts the final ONGELMA in SAUNA SYSTEM ON ONGELMA after intervening text.
+- Work: Use E and native layout. Put ONGELMAT at payload start and SAUNASYSTEMONONGELMA immediately after it or at the second row-pair start, ignoring unobserved gaps. Test literal letters and letters tagged by word-initial versus noninitial, keeping the heading and final word in the same mode. Require a joint bijection on observed types, ≥5 heading forecasts at the final stem and all intervening repeats correct. Score exact panels then bound cells. Compare N and 999 shuffles of the three middle words’ letters preserving lengths and both stem occurrences. Require an exact panel and both tails. Replay by independent equality signatures with an altered final stem as negative and complete synthetic positives.
+- Cost: 70 minutes; Kind: crib/template
+- Why here: A supplied stem frames a long internal check without guessing Finnish morphology.
+
+### W527 — Check Finnish stem and case codes inside continuous verse
+- From: I2260-12 (NEW AND SOUND, 2/5), F2260-34 (PARTLY), W309.
+- Claim: Separate stem and suffix tokens could explain a repeated passage without preserving letter counts.
+- Sharpest prediction: A continuous passage predicts held signs from previously seen endings and stems in different combinations.
+- Work: Use E, A and Finnish K. Tokenize alphabetic words by longest matching suffix among SSA, SSÄ, STA, STÄ, LLA, LLÄ, LTA, LTÄ, LLE, NA, NÄ, N leaving ≥3 letters. Emit one stem then one tagged suffix if present. Treat uncut words as stems. Enumerate within-runo complete-word windows exactly filling each atlas leg, index by equality pattern. Train an injection on the first two thirds rounded down. Demand exact extension with ≥2 previously bound suffix cells and ≥2 bound stems in the remainder including a previously unseen stem/suffix combination. Score maximum forecasts among exact hits then count of hits, compare to 199 permutations of suffixes among split words within runo and 199 whole-word permutations, full rescans. Replay with a second segmenter, plant a new combination and corrupt its ending. Require one hit and both tails. Report token inventory limits separately.
+- Cost: 85 minutes; Kind: crib/template
+- Why here: Uses independently specified source boundaries instead of assuming row ends delimit words.
+
+### W528 — Compare panel breaks with interior dictionary resets
+- From: I2301-18 (shortlist tail, unscored), W507 (TOOL).
+- Claim: A panel break may interrupt repeated phrases more sharply than an arbitrary cut.
+- Sharpest prediction: Resetting a phrase dictionary costs less at real breaks than at matched interior cuts.
+- Work: Use E and W507’s LZ78 parsing with empty initial dictionary and final partial-phrase convention. On each consecutive pair in canonical order take 32 tokens on either side of the break, dropping the first 24 clocks of each panel before joining. Count separate minus joint phrase totals. Compare mean loss to 1,999 draws of one uniform interior cut per left panel with 32 eligible cells each side after the same truncation. Repeat using the next panel’s interior as control, and after independent panel renaming to measure vocabulary effects. Require both lower tails and a smaller loss on ≥6 of eight cuts than the corresponding left interior median. Verify by trie and substring parsers. Run C on continuous versus independently recoded repeated 8-token motifs with random phases, keeping panel lengths. No entropy-rate extrapolation.
+- Cost: 75 minutes; Kind: structural test
+- Why here: Uses observed phrase boundaries without fitting the exponent W507 found ambiguous.
+
+### W529 — Try the giant’s eye spacing as a decimation key
+- From: F2253-11 (CONFIRMED), F2257-53 (PARTLY, ALREADY KNOWN), W239.
+- Claim: The two eye-spacing lines might supply a step and an additive word instead of plaintext.
+- Sharpest prediction: One orientation of the paired lines yields sustained readable clauses.
+- Work: Use L and Finnish K runo II. Freeze UROSSILMÄNLUONTIANSA and SYLTÄOLISILMIENVÄLITSE from G2253. Try both role assignments. Use the first phrase’s length as step through payload indices from zero modulo payload length, restarting at the smallest unused index when a cycle closes. Add the second phrase’s ranks cyclically in visit order to sequential plaintext and write at visited locations. Test positive and negative step. Compare step one and a length-matched reversed additive key in the maximum. Require L and an original winner. Independently reconstruct cycles by gcd and verify noncoprime lengths by hand on toy vectors.
+- Cost: 70 minutes; Kind: cipher trial
+- Why here: The gathered phrases constrain both the route and the key.
+
+### W530 — Test whether low-diversity signs predict physical boundaries
+- From: I2298-7 (unscored), W209.
+- Claim: A sign class with restricted successors may perform a positional function across panels.
+- Sharpest prediction: Signs with unusually few distinct followers in training concentrate near held row-pair ends.
+- Work: Use E, A and native layout. Remove [0,24) and A, never crossing a hole. On panels 1–5 rank signs with ≥4 valid outgoing edges by increasing distinct-successor count divided by edge count, ties by descending count then rank. Take six. On 6–9 compare their fraction in the last two physical cells of each row pair against all other retained cells, weighting panels equally. Require six eligible signs, positive difference on ≥3 panels and significant mean versus N fixing exclusions and 999 permutations of boundary flags within retained row pairs preserving counts. Refit for each label null. Replay with sets and bitmaps. Run C using six common signs with repeated followers in training and end enrichment in evaluation versus frequency-matched random placements. Report attainable sample sizes and do not infer phonetic values.
+- Cost: 80 minutes; Kind: structural test
+- Why here: The second property checks an independently selected class without a fitted reading.
