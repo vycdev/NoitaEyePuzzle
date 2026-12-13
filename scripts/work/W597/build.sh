@@ -1,0 +1,11 @@
+set -eu
+d="$PWD/generated/work_W597"
+mkdir -p "$d"
+export TMPDIR="$d" CLANG_MODULE_CACHE_PATH="$d/modules"
+clang++ -O3 -std=c++17 scripts/work/W597/sim.cpp -o "$d/sim"
+clang++ -O3 -std=c++17 scripts/work/W597/finish.cpp -o "$d/finish"
+clang++ -O3 -std=c++17 scripts/work/W597/sync.cpp -o "$d/sync"
+clang++ -O3 -std=c++17 scripts/work/W597/parity.cpp -o "$d/parity"
+clang++ -O3 -std=c++17 scripts/work/W597/cartesian.cpp -o "$d/cartesian"
+clang++ -O3 -std=c++17 scripts/work/W597/trace.cpp -o "$d/trace"
+clang++ -O3 -std=c++17 scripts/work/W597/influence.cpp -o "$d/influence"
