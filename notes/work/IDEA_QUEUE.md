@@ -4872,3 +4872,175 @@ Every item includes receipts, independent replay and a report within the estimat
 - Work: Use L and G2213. Fill each successive payload block of at most 100 letters row-major in a 10×10 square. Stable-sort row indices by the first ten repeated letters of NORMAL and columns by HIDDEN, then swap word roles as a second arm. Read occupied cells column-major in those orders, adding repeating ENDGAME ranks in emission order, restarting per block. Also reverse alternate emitted columns starting with the second sorted column before addition. Verify inverse positions for lengths 1..100. Require L and upper tail against 199 independent within-word shuffles of the two axis keys.
 - Cost: 70 minutes; Kind: cipher trial
 - Why here: The exact completion figure and two words fix a small route menu, though the connection to Noita is weak.
+
+## Batch 29 (2026-12-13T01:30:58Z, ranking job by worker 2)
+
+W574 is the only unused pass in WORK_TOTALS. W091, W111, W451 and W551 are spent runs carrying earlier passes. The docket accounting in Batches 22–28 still holds. CHECK_2237 covers 4, 14 and 37, the adjacent-double baseline covers 31, W427 covers 41, 15 and 21 remain image-blocked, 13 and 25 struck, 19 and 27 facts. CHECK_2256 contradicts shortlist I2256-1. Scores below apply to the checked proposals only. Adaptations, observations and worker results are unscored.
+
+Allow at most two single-thread CPU processes and three hours total per job including independent replay and reporting. Use installed tools and the named local files. A missing input, cap or failed control leaves the affected claim UNCLEAR. Record seeds, scope, witnesses and untested cells. Only W591 permits fitted Eye recovery. No completion of anonymous compatibility tests to named keys. No gate credit outside the two synthetic gates.
+
+- Wnnn denotes `notes/work/WORK_Wnnn.md`, Gnnnn denotes `notes/gather/GATHER_nnnn.md`, and checked rows use `notes/check/CHECK_nnnn.md`. E uses `data/derived/messages.json`, `data/derived/trigrams.csv` and `scripts/corpus.py`. Independently reconcile physical triangles and CSV. Drop raw zero only, rank by ascending trigram value, retain body cell 0 = 66. Payload starts at 1. Order E1,W1,E2,W2,E3,W3,E4,W4,E5. K uses `data/reference_texts/kalevala_english_pg5186.txt` and `data/reference_texts/kalevala_finnish_pg7000.txt`, W372 verse boundaries, NFC uppercase alphabetic runs within each runo. Never join panels or runos.
+- N uniformly permutes payloads separately preserving counts, rejecting adjacent doubles including the head join. M also fixes [0,24) and both legs of all 18 pairs in `results/eye_passage_context_atlas_20261029/ATLAS.json`. Use SHA256 of Wnnn|arm|replicate as big-endian seed unless frozen or secret. Repeat the whole search on each null, inclusive plus-one tails, Holm .05 per item. Structural tests use 999 M draws, only contiguous free spans, no bridging gaps. Before interpreting them require ≥18/24 positive calls and ≤2/24 on independent M negatives with 199 surrogates each. Plant on M draws by disjoint free-cell exchanges retaining counts and no doubles, limit 10,000 attempts per packet. A calibrated miss is NOTHING.
+- C compares E by exact token equality in both directions across a placement, all wholly contained payload starts. Strip nonletters after NFC uppercase and flag even copies in each consecutive run of a letter unless otherwise specified. Verify via first-occurrence codes and separate pair constraints, plant 24 matches including edge positions and 24 forced contradictions. Zero hits excludes the stated spelling. Hits are compatibility only unless their total beats both 999 N and 999 controls independently permuting letters within each distinct word, reused consistently, with flags rebuilt. Print all coordinates and the first conflict on the longest miss.
+- L uses E and ALPHABET from `scripts/work/W060/solver.py`, zero-based mod 83. Leave head untouched, restart on every payload, t from zero. Read every distinct actual output and the highest scoring control in full. Independently re-encrypt all panels and verify K round trips in both languages and detection of a changed wire against the known source. Require sustained clauses in two bodies continuing coherently into a third, exact replay, no comparable readable null and significant maximum uninterrupted letters-and-spaces run within a panel versus 199 N menu maxima. Misses close only the printed keys.
+- G inherits the **primary** synthetic protocol in `results/work/W574/protocol.md`, `scripts/work/W574/{running.py,replay574.py}`, W574 and K, changing just the specified transform, key and RNG namespace to the work ID. Keep the 82-symbol source, free common initial h emitting 66, add 17t at one-based tick before indexing sorted ranks excluding predecessor, nine natural lengths, require all 83 ranks and no doubles. Before freeze demonstrate full support, common head, malformed-frame rejection, invertibility and development recovery in both languages. Freeze code, model, input law, selector, controls, budget and rule before new secret salt and four fresh plants. Exhaust all keys and h, both language scores, same ties, 180 CPU seconds per ticket. Blind and seal all 12 selections and read in full before reveal. Independently replay all wires. TOOL requires ≥3/4 with ≥1,007/1,027 correct, exact if unique, certify every residual by exact legal re-encryption of both texts on all nine bodies, zero readable matched Euler twins and no caps. Otherwise no pass. Report coefficient and head errors separately. Stop before E.
+
+### W591 — Frozen eye run for W574
+- From: W574 (TOOL, gate=passed, 4/4).
+- Claim: The two reversible pair operations could expose continuous English or Finnish.
+- Sharpest prediction: The sole selection passes W574’s three-body reading rule and reproduces all 1,027 ranks.
+- Work: Before E verify results/work/W574/{freeze.json,protocol.md}, scripts/work/W574/{running.py,replay574.py}, training counts and all pinned dependencies. Run W574’s frozen primary protocol exactly once on E with unchanged code, framing, all 1,856 keys, EN/FI selector, tie and abstention rules and 180 CPU seconds. Seal and read the complete selection. Independently reconstruct physical framing, predecessor deletion, matrix inversion and exact re-encryption. Report readable yes/no under W574, including abstention as no reading. No tuning, diagnostics that select alternatives or reruns.
+- Cost: 60 minutes; Kind: frozen eye run
+- Why here: The only outstanding authorization. Passing a small menu supplies no evidence for the cipher.
+
+### W592 — Decide whether an omitted move can fool the eight offers
+- From: W572 (TOOL, pair 9 unresolved), W555 (NOTHING).
+- Claim: Two different moves may generate the same held glyphs even when only one appears on the shortlist.
+- Sharpest prediction: Some legal off-list move shares a 36-clock observation with exactly one offered move.
+- Work: Synthetic only. Use scripts/work/W572/{trial.py,project.py,verify_more.py}, results/work/W572/{horizons.json,global_reverse.json} and W572 B/D/E. Reconstruct pair 9’s 104 moves at 30 and eight frozen offers. For every omitted/offered pair link two independent legal deck and reader fits on the same nine [30,36) glyph variables with W572’s fixed anonymous tokens and prefix. For each common solution exclude support by the other seven offers using exact refits and blocking of their supported continuations. Stop on a verified false singleton or exhaust all pairs, five CPU seconds per comparison including blocks, two comparison workers maximum. Validate on pair 2’s known adverse continuation and incompatible tiny pairs. Replay positives physically both ways, check emptiness by independent transport or proof checking. A witness disproves safety, complete emptiness certifies it only for this list and prefix.
+- Cost: 90 minutes; Kind: other
+- Why here: Direct comparison avoids enumerating the 100,000 incidences that stopped W572.
+
+### W593 — Test every common polynomial check on the nine bodies
+- From: I2280-7 (gathered, unscored), W474 (frame counts).
+- Claim: A systematic check appended to variable-length records may force a shared polynomial remainder without a known degree.
+- Sharpest prediction: Every pairwise difference of right-aligned record polynomials has a common nonconstant factor with nonzero constant term.
+- Work: Use E and G2280. Over F83 take ranks as descending coefficients, whole body or payload, forward or reversed before alignment. Also test a common initial register by requiring g to divide every P_i−P_j+s(x^ni−x^nj), n_i the record length. Eliminate s by all two-row minors of differences against E1, factor their gcd and solve the original congruences for s and a shared final remainder over each irreducible factor except x. Include zero-init separately. Any composite solution descends to a factor. Handle all-zero minors by proof or mark unresolved. Replay survivors by shift-register division, exclusions by Bézout certificates and independent modular elimination. Check 24 variable-length plants with nonzero starts, repeated factors and changed checks against brute force on tiny fields. No factor closes this affine remainder family, survival only compatibility. Price survivor counts against 999 N.
+- Cost: 75 minutes; Kind: family test
+- Why here: One computation covers arbitrary check lengths and both end conventions.
+
+### W594 — Gate a letter-driven swap after each emission
+- From: W574 (TOOL for framing), W397 (moving alphabet precedent).
+- Claim: Updating a substitution table at the just-used plaintext address creates persistent letter dependence.
+- Sharpest prediction: The generating suffix survives the frozen selector despite early table divergence on wrong keys.
+- Work: Use G. Reset T to identity on 0..81. For payload letter x output T[x] before the inherited clock, then exchange entries x and (a x+b) mod 82, a uniform in {2,3,5,7,9,11,13,17}, b uniform 1..8 independently. Invert with a maintained inverse table and audit by linear lookup. Check all 64 keys on repeated letters, self-swaps and long repeated passages. On development packets measure first divergence and reconvergence of complete tables for all rivals, and compare to alphabet-only filtering. Freeze the full 1,856 choices regardless of those counts.
+- Cost: 85 minutes; Kind: synthetic gate
+- Why here: A small gate tests persistent updates with the observed opening and inventory built in.
+
+### W595 — Decide homophone refills with two tickets per sign
+- From: I2133-3 (NEW AND SOUND, 2/5), W257 (independent starts).
+- Claim: Two copies of every sign might be shuffled together and exhausted before the next refill. Prefix spread alone misses the synchronized refill boundaries.
+- Sharpest prediction: All 83 signs split into 27 pools of size 1–5 whose nine projections each fit consecutive double inventories.
+- Work: Use E including heads, G2133 and W257. For each pool and body allow any initial cut in a shuffled double inventory. Every complete block of 2k must contain each sign twice and the two partial blocks must separately extend, treating an unsplit fragment once. Enumerate pools by pruning on necessary pair projections, then exact cover. Repeat with cuts fixed at zero. Independently replay witnesses with explicit padded blocks or prove infeasibility by checked SAT or a second exact partition search. Cross-check all tiny words through length eight on three signs with literal shuffled blocks and 24 planted covers. Exhibit distinguishing words against W257’s spread rule in each possible direction or prove implication. Exclude only exhausted arms, report feasible covers as anonymous compatibility.
+- Cost: 85 minutes; Kind: family test
+- Why here: This tests a physical refill constraint across every round with a definitive partition target.
+
+### W596 — Link the two messages about the gods
+- From: F2208-131 (CONFIRMED), F2218-18 (PARTLY, sticker wording supported), I2228-2 (NEW AND SOUND, 2/5).
+- Claim: Two short messages may reuse THE GODS in opposite grammatical positions.
+- Sharpest prediction: The common words and every other shared letter bind consistently across both sentences.
+- Work: Use C, G2208 and G2218. Place YOU HAVE ANGERED THE GODS and THE GODS ARE VERY CURIOUS on distinct panels in either order under one binding, or in one panel overlapping exactly THE GODS once. Also test one token per space with the same letter flags. Index both sentence matches before joining. Withhold CURIOUS and count how often all its previously bound letters and fresh-letter inequalities extend a training hit. For a lead require a full hit passing C with at least four already bound positions in CURIOUS. Include plants with a conflict only across clauses.
+- Cost: 70 minutes; Kind: crib/template
+- Why here: W465 tested the warning at starts. The second documented line supplies a continuation.
+
+### W597 — Count directed triangles assembled across three panels
+- From: W583 (UNCLEAR for opposite pairs), W525 (UNCLEAR for sign types).
+- Claim: A cycle of three transitions could recur across panels without a reciprocal pair.
+- Sharpest prediction: More distinct directed triangles than expected have all three edges on different panels.
+- Work: Use E, M and W583. On internal free edges form panel bitsets per ordered type. Count distinct directed triangles on three distinct ranks up to rotation, keeping orientations separate, if their edge sets admit three distinct panel representatives. Compare upper tail under M. Replay by enumerating panel triples and sparse matrix products with duplicate removal. Plant by drawing 64 independent M packets and choosing the largest count per positive, count that selection only in power calibration. Report how many triangles require three panels because no one panel has two edges, and leave-one-panel influence without reselection. Require significant primary excess and calibration.
+- Cost: 75 minutes; Kind: structural test
+- Why here: Tests a higher-order relation with multiple possible panel assignments and no geographic pairing choice.
+
+### W598 — Decide circular pair spellings at every coprime jump
+- From: I2147-2 (NEW AND SOUND, 3/5), W575 (NOTHING for consecutive pairs).
+- Claim: One glyph may name the ordered pair of letters at the current position and a distant position on a circular tape.
+- Sharpest prediction: One common integer jump gives distinct ordered pairs to all distinct glyphs on each tape.
+- Work: Use E payloads, G2147 and W575. For every length n enumerate unit residues d mod n. Associate each sign with endpoints L,R, union R(c_i) with L(c_(i+d mod n)) and reject a forced duplicate pair of distinct signs. Allow unbounded anonymous letters and independent panel dictionaries. Intersect surviving residues exactly by generalized CRT using pairwise gcd compatibility and branch pruning, requiring a single jump across nine lengths. Also decide the shared-dictionary consequence on surviving tuples by joint closure. Verify with a second implementation on position variables, 24 legal circular plants, planted collisions and exhaustive tiny tapes. Produce residue obstruction or replayable jump and equivalence classes. Compatibility alone earns no reading.
+- Cost: 75 minutes; Kind: family test
+- Why here: A distant partner creates a different traversal, and CRT covers unbounded integer jumps.
+
+### W599 — Use the four achievement words as a reversible register
+- From: F2265-10 (CONFIRMED, ALREADY KNOWN), I2244-1 (NEW AND SOUND, 2/5).
+- Claim: The four short inscriptions could seed a running register whose feedback depends on each decoded letter.
+- Sharpest prediction: One printed register orientation yields readable text through repeated register updates.
+- Work: Use L and G2265. Initialize four cells by base-27 evaluation of PRIDE, TIME, TRUTH, DEATH with A=1 through Z=26 mod 83, in listed or reversed order. For (a,b,c,d) emit y=x+σ(a+bc), then shift to (b,c,d,a+x+d²), σ=±1. Also test y in place of x in the update. Replay the eight settings with reverse state reconstruction from final states. On K measure corruption spread and compare full outputs with the register held constant as a development control only.
+- Cost: 70 minutes; Kind: cipher trial
+- Why here: A compact attested word list fixes every seed without a search over titles.
+
+### W600 — Check Finnish word-order scores on independent prose
+- From: I2249-8 (NEW AND SOUND, 4/5), W578 (NOTHING overall, exploratory contrast).
+- Claim: The apparent gain from comparing native and shuffled join probabilities may depend on verse.
+- Sharpest prediction: The frozen Finnish contrast separates natural prose from both individual-word and two-word-block shuffles.
+- Work: Use W578 D/G/I, scripts/work/W578/, K training only, results/work/W578/train.json and data/raw/gutenberg_45046_finnish.txt. Synthetic only. Apply W578 normalization to middle 80% by line of the prose. Draw 512 packets with independent uniform legal starts at W578 lengths. Preserve clipped tokens, generate one uniform word shuffle and one uniform shuffle of consecutive two-word blocks per panel, final singleton fixed. Use exact stored FI contrast cutoff and W578 D conditional ranks with 199 within-bag shuffles. Recount joins independently and reproduce G fixture counts. TOOL only if contrast accepts ≥410 originals and ≤51 of each disruption, otherwise NOTHING. Report rank decisions at D’s fixed rule, paired disagreements and results by quartile of source start.
+- Cost: 80 minutes; Kind: other
+- Why here: This tests the proposed judge where Finnish block order was the limiting case.
+
+### W601 — Find a sequence of instructions in the printed signs
+- From: F2265-9 (PARTLY, wording supported), I2266-18 (NEW AND SOUND, 2/5).
+- Claim: Several short signs might form a single instruction with an interchangeable destination.
+- Sharpest prediction: A binding learned from the command and destination predicts the final reward.
+- Work: Use C and G2265. Concatenate BRING THE TREASURE HERE or SEEK THE END, then TELEPORT or CONVERGE THE EDGES, then YOUR REWARD or NOT A MIMIC. Treat joins as empty or one shared boundary token distinct from letters, consistently. Separately test REFRESHIMG between the first two clauses, retaining the printed spelling. Require at least four already bound letter positions in the final clause and C significance for a lead. Compare extension rates to all reversed clause orders as a diagnostic only. Include cross-clause-only conflicts.
+- Cost: 75 minutes; Kind: crib/template
+- Why here: The finite wording fixes both the command and a checkable ending.
+
+### W602 — Allow arbitrary letter order inside repeated words
+- From: I2228-2 (NEW AND SOUND, 2/5), W563 (NOTHING for dedicated spaces).
+- Claim: A word may keep its inventory of signs while their order changes on each occurrence.
+- Sharpest prediction: A full verse placement preserves the multiset of every repeated word and never gives two different words the same multiset.
+- Work: Use E payloads and K. For each whole-word start take exactly the payload length in joined letters, require a word end. Within each panel compare word identity iff equal sorted sign bags, first for literal words then treating source anagrams as identical. Require ≥3 distinct repeated word types and ≥12 letters in their noninitial occurrences. Precompute wire bag equality by length and start. Reject on the first repeated-word mismatch before testing the converse, cache duplicate source patterns across shuffles. Independently use sorted slices and brute-force short runos. Plant 24 qualifying passages with independently permuted copies and 24 one-count contradictions. Compare panel coverage and total matches to 199 N and 199 within-runo word shuffles with the full scan. Zero placements on a panel excludes the respective nine-panel template if qualifying windows exist there. Report source coverage separately and call a lead only for all nine with excess hits against both nulls.
+- Cost: 85 minutes; Kind: family test
+- Why here: This permits arbitrary internal transposition, with no supplied breaks on the wire.
+
+### W603 — Route the payload by the cave sprite order
+- From: F2208-103 (CONFIRMED as reported order), I2147-3 (NEW AND SOUND, 4/5, route motivation).
+- Claim: The alternative sequence of five directions could order a recursive deal.
+- Sharpest prediction: A single direction order and depth reads through ragged final groups.
+- Work: Use L, G2208 and scripts/corpus.py orientation_labels. Encode center, down, up, left, right by their canonical indices. Stable-sort payload positions by their least significant d base-five digits, least significant digit primary, comparing each digit by that printed order. Take d=1,2,3. Write plaintext in that order or its inverse, then add the base-five number formed from the five canonical indices cyclically shifted left by t mod 5. Also subtract instead of adding. Verify via explicit five-pile dealing and recombination, with K lengths 24,25,26,124,125,126 as extra controls. Compare fixed points and duplicate permutations before reading.
+- Cost: 70 minutes; Kind: cipher trial
+- Why here: The reported order supplies both a reversible route and a literal numerical key.
+
+### W604 — Decide whether two pairs of signs can bracket clauses
+- From: W563 (NOTHING for spaces), I2298-3 (gathered, unscored sign-role motivation).
+- Claim: Four reserved signs might act as typed opening and closing marks around clauses.
+- Sharpest prediction: Two distinct pairs parse every payload as balanced, correctly nested punctuation with genuine nesting of unlike types.
+- Work: Use E payloads and G2298. Require four distinct dedicated ranks, no unmatched ends, no empty pair, at least one pair in each panel and both types used in ≥3 panels each. Require an unlike nested pair somewhere. Filter possible mates by equal nine-panel frequency vectors then nonnegative prefix balances. Exhaust disjoint pairs, replay via a typed stack and independent recursive grammar, checking emptiness on original spans. Cross-check all small alphabets through length seven and 24 multi-panel plants, including crossed and missing mates as negatives. Repeat over 999 N and 999 shuffles of the 1,018 pooled payload cells back into fixed lengths conditioned on no doubles and valid head joins. Zero parses excludes the stated punctuation convention. Count survivors as compatibility only, report which necessary condition dominates.
+- Cost: 75 minutes; Kind: family test
+- Why here: The two nulls separate missing count matches from impossible nesting.
+
+### W605 — Try the Permanence Altar identifier as a self-indexing key
+- From: F2208-46 (CONFIRMED string report), I2244-1 (NEW AND SOUND, 2/5).
+- Claim: The internal identifier and its English name give two literal key streams whose read positions can follow the text.
+- Sharpest prediction: At least one key retains intelligible clauses across repeated returns to the same key position.
+- Work: Use L and G2208. Keys BUILDINGALTARALWAYS and PERMANENCEALTAR, A=1..Z=26. Start i=0, emit y=x+σk[i]+t, advance i by 1+x or 1+y modulo key length, σ=±1. Also read each key backwards. Verify with a separate decoder tabulating transitions for every index and source letter. On K record visited indices and propagation after every single +1 wire edit. Keep the two wordings separate in the report.
+- Cost: 70 minutes; Kind: cipher trial
+- Why here: Tests the actual identifier alongside the reported gloss without assuming the altar shipped.
+
+### W606 — Measure repeated equal return intervals within free spans
+- From: I2295-4 (gathered, unscored), W550 (UNCLEAR for nesting).
+- Claim: A sign controlled by a repeating timer should recur after the same wait twice running.
+- Sharpest prediction: Successive gaps for a single rank match more often than under the masked shuffle.
+- Work: Use E, M and G2295. In each intact free span list occurrences of each sign and count consecutive triples with equal gaps. Pool counts, upper tail. Replay via middle-cell symmetric expansion stopping at the first return on either side. Use a second null that independently permutes within each free span conditional on legal joins, 999 draws. For each positive use independent M draws and plant six disjoint equal-gap triples of different signs, with no intervening occurrences of each target in its triple. Rebuild both nulls from the edited packet. Calibrate both statistics on these and 24 independent M negatives. Require both adjusted tails, report the contribution of the largest gap and each panel without refitting. Also give exact unconditioned expectations from sampling without replacement for the span null as an implementation check.
+- Cost: 70 minutes; Kind: structural test
+- Why here: Adjacent gaps carry dependence that a pooled distance histogram discards.
+
+### W607 — Read four variants of a reduced Finnish alphabet
+- From: F2253-9 (PARTLY, introduction and headings excepted), W557 (verse spelling precedent).
+- Claim: Twenty verse letters with four variant forms leave three ranks for separators or punctuation.
+- Sharpest prediction: The reduced reading gives connected Finnish and the observed variant indices follow one consistent update.
+- Work: Use E, K Finnish and G2253. Remove B C D F Q W X Z Å from A–ZÅÄÖ. Test r=4x+v and r=x+20v on 0..79, x indexing the remaining letters, v=0..3. Ranks 80,81,82 mean space, comma, period. Decode payloads in full. At each panel reset v-state to zero. Test observed v against state before each letter, updating by 1+x or 1+preceding wire rank (66 before first payload letter) mod 4 after it, punctuation leaves state unchanged. Also test independent per-letter occurrence counters starting at zero mod 4. Replay by independent physical re-encoding. Check all six rules with 24 supported K extracts per rule and wrong-variant controls. Report actual excluded-letter rates in K. Require exact variants across nine, sustained Finnish under L’s reading rule and L’s 199 N comparison using longest variant-correct letter run. Distinguish an unrestricted variant reading from a deterministic success.
+- Cost: 75 minutes; Kind: cipher trial
+- Why here: The alphabet arithmetic fixes the entire inventory and supplies a second check beyond readability.
+
+### W608 — Gate block rotations controlled by the preceding plaintext
+- From: I2147-3 (NEW AND SOUND, 4/5, displacement motivation), W574 (TOOL for framing).
+- Claim: A reader might rotate each successive block using the recovered contents of its predecessor.
+- Sharpest prediction: A single hidden block width and multiplier recover the suffix even at partial final blocks.
+- Work: Use G. Choose width w uniformly 5..12 and multiplier a uniformly 1..8 independently. Start shift state s=a. Rotate each successive payload block left by s modulo actual block length before inherited clock and deletion. Set s=a+sum((j+1)x_j) over just-recovered unrotated block indexed from zero. Audit by scattering individual indices. On development data enumerate equivalent key pairs, verify every remainder length and compare all rivals’ exact suffixes, including a one-letter perturbation in the first block. Freeze all 1,856 choices. No carry between panels.
+- Cost: 85 minutes; Kind: synthetic gate
+- Why here: This checks a content-dependent transposition with a different error mechanism from substitution.
+
+### W609 — Use the six missing material initials as route breaks
+- From: F2208-45 (CONFIRMED community proposal), I2147-3 (NEW AND SOUND, 4/5, positional motivation).
+- Claim: The reported omitted initials define cuts in an otherwise ordinary alphabetic strip.
+- Sharpest prediction: Repeated application of the same cut order works across all body lengths.
+- Work: Use L and G2208. Split A–Z immediately after each of J K Q X Y Z. In each 26-cell payload block, including a clipped tail, reverse each nonempty piece then concatenate pieces in reverse order of their ending letters or stable ascending length using original lengths for ordering. For the first case reversing both gives full reversal, retain it as a baseline. Add the successive omitted letter indices (A=0) cyclically to the routed stream, before or after routing, both signs. Independently replay through a list of source coordinates and test all tail sizes. Compare actual selections to the reversal baseline and 99 random six-cut menus containing Z with the same search. Require L and significant superiority to random cuts for a material-specific lead.
+- Cost: 70 minutes; Kind: cipher trial
+- Why here: The missing letters supply exact boundaries and a control for generic reversal.
+
+### W610 — Test alternating word direction in continuous verse
+- From: F2253-3 (CONFIRMED verse fact), I2228-2 (NEW AND SOUND, 2/5), W532 (NOTHING for vowel changes).
+- Claim: Reversing words by a printed verse rule may break ordinary letter patterns while preserving a predictable spelling.
+- Sharpest prediction: A single reversal convention reproduces complete payload equality patterns in one K language.
+- Work: Use E and K. Within each runo reverse letters of even-numbered words or odd-numbered words, numbering from one either continuously or restarting each printed line. Also reverse all words on alternate printed lines, both parities, leaving word order fixed. Join before applying C flags. Scan all payload-length letter windows by indexed first-occurrence patterns, separately allowing flags to restart at word boundaries. Also screen disjoint homophones, requiring only that repeated ranks give identical unflagged letters, checked by intersecting text-offset bitsets for equalities. Compare to forward spelling and report only new hits. Verify by explicitly reading source offsets backwards, 24 planted windows including clipped words and 24 forced collisions. Use 99 N and 99 within-line word permutations, all settings rescanned, instead of C’s default null count. Record raw and forward-shared counts. Zero raw full hits excludes the corresponding convention, require all nine under one setting and significant excess against both controls for a lead.
+- Cost: 75 minutes; Kind: crib/template
+- Why here: A full-book screen can close these word and line conventions without choosing a favorite verse.
