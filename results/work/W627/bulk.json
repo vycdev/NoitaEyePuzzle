@@ -1,0 +1,27 @@
+{
+  "in.txt": {
+    "bytes": 139128,
+    "sha256": "a64fafa1c50c1befdf2832842bd23fd4cc751062e1024b5cd61e2bb26c40b89e",
+    "producer": "python3 -B $s/packets.py"
+  },
+  "verse.txt": {
+    "bytes": 1081492,
+    "sha256": "80e40b32eb01ed32e6e697da09c521be5451754eae17685a8009444a173dbd38",
+    "producer": "python3 -B $s/verse.py"
+  },
+  "later.txt": {
+    "bytes": 52204,
+    "sha256": "370bd196ad99f08301b96377007cf16005d04598ee5a034e37773ac6e059129a",
+    "producer": "sh $s/later.sh"
+  },
+  "reads.txt": {
+    "bytes": 86315,
+    "sha256": "277392b767de86cbbc22d7646f245c52189ba28778ad89d9f5ec232ae490cb90",
+    "producer": "python3 -B $s/trial.py"
+  },
+  "check_reads.txt": {
+    "bytes": 12994,
+    "sha256": "19616fd8a06a95f0fac209498111b13f04fa3610bf9fcb95db38bfa87b8642a2",
+    "producer": "python3 -B $s/review.py > generated/work_W627/check_reads.txt"
+  }
+}
