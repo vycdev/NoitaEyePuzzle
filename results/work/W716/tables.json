@@ -1,0 +1,528 @@
+{
+ "summary": {
+  "cells": 1968,
+  "machines": 48,
+  "lengths": "1..41",
+  "cpu_seconds": {
+   "A": 208.1,
+   "B": 79.2
+  },
+  "seconds": 450.4,
+  "feasible": 0,
+  "opening": {
+   "D9/F2/U0": {
+    "opening_disagreements": 0
+   },
+   "D9/F2/U1": {
+    "opening_disagreements": 0
+   },
+   "D9/F3/U0": {
+    "opening_disagreements": 0
+   },
+   "D9/F3/U1": {
+    "opening_disagreements": 0
+   },
+   "D/F2/U0": {
+    "opening_disagreements": 0
+   },
+   "D/F2/U1": {
+    "opening_disagreements": 0
+   },
+   "D/F3/U0": {
+    "opening_disagreements": 0
+   },
+   "D/F3/U1": {
+    "opening_disagreements": 0
+   }
+  },
+  "verdicts_37": {
+   "REJECT": 1968
+  },
+  "verdicts_B_37": {
+   "REJECT": 1966,
+   "UNKNOWN": 2
+  },
+  "reasons_37": {
+   "compulsory": 565,
+   "pair": 349,
+   "search": 124,
+   "single": 929,
+   "subset": 1
+  },
+  "verdicts_30": {
+   "REJECT": 1968
+  },
+  "verdicts_B_30": {
+   "inherited": 1968
+  },
+  "reasons_30": {
+   "inherited from 37": 1968
+  },
+  "verdicts_27": {
+   "REJECT": 1968
+  },
+  "verdicts_B_27": {
+   "inherited": 1968
+  },
+  "reasons_27": {
+   "inherited from 37": 1968
+  }
+ },
+ "reasons_37_by_kind_L": {
+  "+KX L1-10": {
+   "single": 80
+  },
+  "+KX L11-20": {
+   "single": 60,
+   "compulsory": 4,
+   "pair": 16
+  },
+  "+KX L21-30": {
+   "pair": 80
+  },
+  "+KX L31-41": {
+   "pair": 27,
+   "search": 60,
+   "subset": 1
+  },
+  "+KXY L1-10": {
+   "single": 80
+  },
+  "+KXY L11-20": {
+   "single": 59,
+   "compulsory": 3,
+   "pair": 18
+  },
+  "+KXY L21-30": {
+   "pair": 80
+  },
+  "+KXY L31-41": {
+   "pair": 24,
+   "search": 64
+  },
+  "+KY L1-10": {
+   "single": 80
+  },
+  "+KY L11-20": {
+   "single": 74,
+   "compulsory": 6
+  },
+  "+KY L21-30": {
+   "compulsory": 79,
+   "single": 1
+  },
+  "+KY L31-41": {
+   "compulsory": 88
+  },
+  "-KX L1-10": {
+   "single": 80
+  },
+  "-KX L11-20": {
+   "single": 80
+  },
+  "-KX L21-30": {
+   "single": 12,
+   "compulsory": 68
+  },
+  "-KX L31-41": {
+   "compulsory": 34,
+   "pair": 54
+  },
+  "-KXY L1-10": {
+   "single": 80
+  },
+  "-KXY L11-20": {
+   "single": 79,
+   "compulsory": 1
+  },
+  "-KXY L21-30": {
+   "single": 10,
+   "compulsory": 70
+  },
+  "-KXY L31-41": {
+   "compulsory": 38,
+   "pair": 50
+  },
+  "-KY L1-10": {
+   "single": 80
+  },
+  "-KY L11-20": {
+   "single": 72,
+   "compulsory": 8
+  },
+  "-KY L21-30": {
+   "compulsory": 78,
+   "single": 2
+  },
+  "-KY L31-41": {
+   "compulsory": 88
+  }
+ },
+ "single_vs_joint_37": {
+  "1-10": {
+   "single-chain": 480
+  },
+  "11-20": {
+   "single-chain": 424,
+   "joint, a pair of chains suffices": 56
+  },
+  "21-30": {
+   "joint, a pair of chains suffices": 454,
+   "single-chain": 25,
+   "joint, needs 3+ chains": 1
+  },
+  "31-41": {
+   "joint, needs 3+ chains": 326,
+   "joint, a pair of chains suffices": 202
+  }
+ },
+ "per_machine_37": {
+  "D9/F2/U0/+/KX": {
+   "max_L_single": 16,
+   "first_L_joint": 17,
+   "unknown_L": [],
+   "feasible_L": []
+  },
+  "D9/F2/U0/+/KY": {
+   "max_L_single": 20,
+   "first_L_joint": 19,
+   "unknown_L": [],
+   "feasible_L": []
+  },
+  "D9/F2/U0/+/KXY": {
+   "max_L_single": 17,
+   "first_L_joint": 18,
+   "unknown_L": [],
+   "feasible_L": []
+  },
+  "D9/F2/U0/-/KX": {
+   "max_L_single": 22,
+   "first_L_joint": 23,
+   "unknown_L": [],
+   "feasible_L": []
+  },
+  "D9/F2/U0/-/KY": {
+   "max_L_single": 19,
+   "first_L_joint": 20,
+   "unknown_L": [],
+   "feasible_L": []
+  },
+  "D9/F2/U0/-/KXY": {
+   "max_L_single": 21,
+   "first_L_joint": 22,
+   "unknown_L": [],
+   "feasible_L": []
+  },
+  "D9/F2/U1/+/KX": {
+   "max_L_single": 18,
+   "first_L_joint": 19,
+   "unknown_L": [],
+   "feasible_L": []
+  },
+  "D9/F2/U1/+/KY": {
+   "max_L_single": 18,
+   "first_L_joint": 19,
+   "unknown_L": [],
+   "feasible_L": []
+  },
+  "D9/F2/U1/+/KXY": {
+   "max_L_single": 17,
+   "first_L_joint": 18,
+   "unknown_L": [],
+   "feasible_L": []
+  },
+  "D9/F2/U1/-/KX": {
+   "max_L_single": 21,
+   "first_L_joint": 22,
+   "unknown_L": [],
+   "feasible_L": []
+  },
+  "D9/F2/U1/-/KY": {
+   "max_L_single": 19,
+   "first_L_joint": 20,
+   "unknown_L": [],
+   "feasible_L": []
+  },
+  "D9/F2/U1/-/KXY": {
+   "max_L_single": 21,
+   "first_L_joint": 22,
+   "unknown_L": [],
+   "feasible_L": []
+  },
+  "D9/F3/U0/+/KX": {
+   "max_L_single": 16,
+   "first_L_joint": 17,
+   "unknown_L": [],
+   "feasible_L": []
+  },
+  "D9/F3/U0/+/KY": {
+   "max_L_single": 20,
+   "first_L_joint": 19,
+   "unknown_L": [],
+   "feasible_L": []
+  },
+  "D9/F3/U0/+/KXY": {
+   "max_L_single": 18,
+   "first_L_joint": 19,
+   "unknown_L": [],
+   "feasible_L": []
+  },
+  "D9/F3/U0/-/KX": {
+   "max_L_single": 22,
+   "first_L_joint": 23,
+   "unknown_L": [],
+   "feasible_L": []
+  },
+  "D9/F3/U0/-/KY": {
+   "max_L_single": 19,
+   "first_L_joint": 20,
+   "unknown_L": [],
+   "feasible_L": []
+  },
+  "D9/F3/U0/-/KXY": {
+   "max_L_single": 21,
+   "first_L_joint": 20,
+   "unknown_L": [],
+   "feasible_L": []
+  },
+  "D9/F3/U1/+/KX": {
+   "max_L_single": 18,
+   "first_L_joint": 19,
+   "unknown_L": [],
+   "feasible_L": []
+  },
+  "D9/F3/U1/+/KY": {
+   "max_L_single": 20,
+   "first_L_joint": 21,
+   "unknown_L": [],
+   "feasible_L": []
+  },
+  "D9/F3/U1/+/KXY": {
+   "max_L_single": 18,
+   "first_L_joint": 19,
+   "unknown_L": [],
+   "feasible_L": []
+  },
+  "D9/F3/U1/-/KX": {
+   "max_L_single": 23,
+   "first_L_joint": 21,
+   "unknown_L": [],
+   "feasible_L": []
+  },
+  "D9/F3/U1/-/KY": {
+   "max_L_single": 19,
+   "first_L_joint": 20,
+   "unknown_L": [],
+   "feasible_L": []
+  },
+  "D9/F3/U1/-/KXY": {
+   "max_L_single": 22,
+   "first_L_joint": 21,
+   "unknown_L": [],
+   "feasible_L": []
+  },
+  "D/F2/U0/+/KX": {
+   "max_L_single": 18,
+   "first_L_joint": 19,
+   "unknown_L": [],
+   "feasible_L": []
+  },
+  "D/F2/U0/+/KY": {
+   "max_L_single": 19,
+   "first_L_joint": 20,
+   "unknown_L": [],
+   "feasible_L": []
+  },
+  "D/F2/U0/+/KXY": {
+   "max_L_single": 18,
+   "first_L_joint": 19,
+   "unknown_L": [],
+   "feasible_L": []
+  },
+  "D/F2/U0/-/KX": {
+   "max_L_single": 21,
+   "first_L_joint": 22,
+   "unknown_L": [],
+   "feasible_L": []
+  },
+  "D/F2/U0/-/KY": {
+   "max_L_single": 21,
+   "first_L_joint": 20,
+   "unknown_L": [],
+   "feasible_L": []
+  },
+  "D/F2/U0/-/KXY": {
+   "max_L_single": 22,
+   "first_L_joint": 23,
+   "unknown_L": [],
+   "feasible_L": []
+  },
+  "D/F2/U1/+/KX": {
+   "max_L_single": 18,
+   "first_L_joint": 19,
+   "unknown_L": [],
+   "feasible_L": []
+  },
+  "D/F2/U1/+/KY": {
+   "max_L_single": 20,
+   "first_L_joint": 21,
+   "unknown_L": [],
+   "feasible_L": []
+  },
+  "D/F2/U1/+/KXY": {
+   "max_L_single": 17,
+   "first_L_joint": 18,
+   "unknown_L": [],
+   "feasible_L": []
+  },
+  "D/F2/U1/-/KX": {
+   "max_L_single": 22,
+   "first_L_joint": 23,
+   "unknown_L": [],
+   "feasible_L": []
+  },
+  "D/F2/U1/-/KY": {
+   "max_L_single": 21,
+   "first_L_joint": 19,
+   "unknown_L": [],
+   "feasible_L": []
+  },
+  "D/F2/U1/-/KXY": {
+   "max_L_single": 22,
+   "first_L_joint": 23,
+   "unknown_L": [],
+   "feasible_L": []
+  },
+  "D/F3/U0/+/KX": {
+   "max_L_single": 18,
+   "first_L_joint": 19,
+   "unknown_L": [],
+   "feasible_L": []
+  },
+  "D/F3/U0/+/KY": {
+   "max_L_single": 21,
+   "first_L_joint": 20,
+   "unknown_L": [],
+   "feasible_L": []
+  },
+  "D/F3/U0/+/KXY": {
+   "max_L_single": 17,
+   "first_L_joint": 18,
+   "unknown_L": [],
+   "feasible_L": []
+  },
+  "D/F3/U0/-/KX": {
+   "max_L_single": 21,
+   "first_L_joint": 22,
+   "unknown_L": [],
+   "feasible_L": []
+  },
+  "D/F3/U0/-/KY": {
+   "max_L_single": 19,
+   "first_L_joint": 20,
+   "unknown_L": [],
+   "feasible_L": []
+  },
+  "D/F3/U0/-/KXY": {
+   "max_L_single": 21,
+   "first_L_joint": 22,
+   "unknown_L": [],
+   "feasible_L": []
+  },
+  "D/F3/U1/+/KX": {
+   "max_L_single": 18,
+   "first_L_joint": 19,
+   "unknown_L": [],
+   "feasible_L": []
+  },
+  "D/F3/U1/+/KY": {
+   "max_L_single": 20,
+   "first_L_joint": 21,
+   "unknown_L": [],
+   "feasible_L": []
+  },
+  "D/F3/U1/+/KXY": {
+   "max_L_single": 17,
+   "first_L_joint": 18,
+   "unknown_L": [],
+   "feasible_L": []
+  },
+  "D/F3/U1/-/KX": {
+   "max_L_single": 22,
+   "first_L_joint": 23,
+   "unknown_L": [],
+   "feasible_L": []
+  },
+  "D/F3/U1/-/KY": {
+   "max_L_single": 20,
+   "first_L_joint": 21,
+   "unknown_L": [],
+   "feasible_L": []
+  },
+  "D/F3/U1/-/KXY": {
+   "max_L_single": 22,
+   "first_L_joint": 21,
+   "unknown_L": [],
+   "feasible_L": []
+  }
+ },
+ "A_vs_B": {
+  "A REJECT / B REJECT": 1966,
+  "A REJECT / B UNKNOWN": 2
+ },
+ "best_single_bound_min_over_machines_by_L": {
+  "1": 82,
+  "2": 80,
+  "3": 77,
+  "4": 73,
+  "5": 69,
+  "6": 65,
+  "7": 62,
+  "8": 58,
+  "9": 53,
+  "10": 53,
+  "11": 48,
+  "12": 47,
+  "13": 44,
+  "14": 43,
+  "15": 41,
+  "16": 38,
+  "17": 37,
+  "18": 36,
+  "19": 34,
+  "20": 34,
+  "21": 31,
+  "22": 31,
+  "23": 30,
+  "24": 28,
+  "25": 28,
+  "26": 27,
+  "27": 27,
+  "28": 26,
+  "29": 25,
+  "30": 24,
+  "31": 23,
+  "32": 23,
+  "33": 22,
+  "34": 22,
+  "35": 21,
+  "36": 21,
+  "37": 21,
+  "38": 20,
+  "39": 19,
+  "40": 19,
+  "41": 19
+ },
+ "margin_eyes.json": {
+  "rows": 432,
+  "exact": 319,
+  "min_lower_bound": 20,
+  "smallest_exact": 76
+ },
+ "margin_eyes_walk.json": {
+  "rows": 174,
+  "exact": 71,
+  "min_lower_bound": 38,
+  "smallest_exact": 76
+ }
+}
