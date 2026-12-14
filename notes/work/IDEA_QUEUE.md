@@ -6620,3 +6620,208 @@ Rules as in batch 46: no fitted Eye recovery, inferred uncribbed text or gate cr
   Decision fixed now: LEAD if the eyes' k* is below the minimum k* of all 16 control packets on some trace. NOTHING if the eyes' k* is within the controls' range on every trace tested. Predicted fork length on plants: exact return as soon as the letters return, since every event uses k draws whatever the letter. So X_4 = k changed letters, plus one when SD predecessors straddle.
 - Cost: 75 minutes; Kind: family test
 - Why here: This is W757's own first follow-up. It keeps the clock in lockstep, so it returns as fast as the eyes, and the threshold comparison avoids W745N's trap.
+
+## Batch 48 (2026-12-14T20:03:28Z, ranking job by worker opus)
+
+Six independent jobs follow the published deal. A Claude Opus agent ranked them in place of the Codex ranker, which is idle at its usage cap. References Wnnn mean `notes/work/WORK_Wnnn.md`. Input conventions are exactly those of the batch 46 header: glyph reconstruction and checks, D9 and D from `results/work/W671/deck.json`, the R and F samplers, the SD and M readers with frames c1 and c3, the clock masks P, the two Kalevala texts with EN27 and FI30, the KEYWORDS, seeds, reporting, the solution standard and the rules. The fork definitions (X_Q; the eyes' four forks last 4, 4, 4 and 1 glyphs with Q = 4, 13, 3, 3) and the edit model are those of the batch 47 header. So are the relabelled-glyph and random-deck packets.
+
+Lessons applied here:
+- Fork length is weak evidence. With only four forks, it excludes a rule only when the rule returns within four glyphs in under about 4% of forks (W758F). Report it descriptively; no item below excludes by fork length alone.
+- Clock-only keys are closed. A key that depends only on the payload clock gives far more same-clock equal ranks than the eyes show (W765), and additive clock-only keys fail on the SD, slot and M readers (W768).
+- For card decks, whole-deck move laws are excluded by the forks (W767). Single-swap laws sit near 1 in 1,000 only post hoc, and move-to-front/back fits at about 6%. The deal plays no role in those tests, so this batch queues no card-deck follow-up.
+- Generic fits mean nothing (W745N, W763, W766). Every compatibility, fit or existence result is rerun through the same code on at least 8 relabelled-glyph and 8 random-deck packets, and the eyes are reported against them. Some statistics count only equal glyphs, so neither relabelling nor the deck changes them. For those, say so, run the 16 packets as code checks, and use 99 uniform-label packets with the eyes' opening tree (W758F's N3) as the generic-compatibility control.
+- Every item has a power check on planted data, fixed before any eye run. If the check fails, the verdict is UNCLEAR whatever the eyes show.
+
+What is left open: keys that depend on the text or on earlier glyphs, homophones chosen from shared state, and W758F's post-hoc excess of same-clock glyph coincidences between unrelated panels (75 against 43). W771 and W772 address the excess and the history-dependent clock keys. W773 asks which surviving family fits the whole fingerprint at once. W774–W776 settle three specific deal-driven designs.
+
+Not duplicated: W770 (k competing draws per clock) is running. W769 finished while this batch was being written (UNCLEAR: its closure cannot test the two-letter spelling rule, but W765's count conflicts with it on the SD and rotating-machine readers; the non-rotating machine U0 stays open because its count is the same for every deck). W772 takes up its Next 1 and W774 its Next 2. These are not queued, because each needs hours of SAT per cell: W756's FI30 cells, W738's free digit and W743's Finnish and free pool sizes. W772's count may close some of them by a necessary condition instead. The vowel-pattern line (W755, W759, W763) is closed.
+
+Rules as in batches 46 and 47 apply: no fitted Eye recovery, inferred uncribbed text or gate credit. No installs, logins, game use or contact. Use exact paths only and never the private Finnish fixture. At most two CPU processes and three hours, including reporting, per job. Kill your own solver children before finishing.
+
+### W771 — Is the same-clock glyph excess tied to the clock?
+- From: W758F (post hoc: 75 same-clock glyph coincidences between unrelated panels against 43 for random labels with the same opening tree, p ≈ .004, clustered; its Next 1), W765 (67 against 42.4 cells, 46 events; its Next 2) and the IDEAS row COLBEAM1183-COLUMN (UNCLEAR, 50 of 1,471 cells).
+- Claim: Three kinds of cipher give unrelated panels extra equal glyphs, and they leave different traces:
+  - A shared state that advances with the clock puts the excess at equal clocks only. Examples are a common reset plus one generator step per glyph, with the key also reading a little history.
+  - A cursor that both panels advance at text-dependent speeds, as in W758F's first-hit tapes, spreads the excess over small clock offsets.
+  - Homophone or frequency structure without shared state puts it at every offset equally.
+
+  The lag profile of coincidences between unrelated panels can tell these apart, and it needs no key.
+- Sharpest prediction: If the deal's generator runs in step with the glyphs, lag 0 stands alone. It lies above every offset 1 ≤ |L| ≤ 30 and above the 99.9th percentile of a within-panel null, while lags ±1 to ±3 stay ordinary.
+- Work:
+  - Inputs: `data/derived/messages.json` (glyphs checked against `data/derived/trigrams.csv`), `results/eye_passage_context_atlas_20261029/ATLAS.json`, `scripts/work/W758F/` (supp.py, supp2.py) and `scripts/work/W765/desc_glyph.py`. First reproduce W758F's 75/43 and W765's 67/46 exactly.
+  - Cells: for each panel pair, eligible clocks start after the pair's last shared-opening or near-copy position. That is after c55 for pairs within E1/W1/E2, after c42 within E4/W4/E5, and after c2 otherwise.
+    - A lag-L cell pairs panel p at clock t with panel q at clock t+L, both eligible; both orders of a pair count.
+    - Cells inside any atlas passage alignment are excluded and reported separately.
+    - Panels identical through the clock in question form one class. Each coincidence counts once per pair of classes; call this an event.
+  - Statistic: E(L) is events per eligible cell at lag L, for −30 ≤ L ≤ 30.
+    - Z0 = (E(0) − mean of E(L) over 4 ≤ |L| ≤ 30) / their sd.
+    - Also report the rank of E(0) among the 61 lags, and S3 = the sum of E(L) over 1 ≤ |L| ≤ 3.
+  - Nulls:
+    - N1, 9,999 draws: within each panel, permute the eligible glyphs, keeping the opening tree and no adjacent doubles. Use a Markov swap sampler and check that it mixes.
+    - N3: W758F's uniform labels with the opening tree, for continuity.
+    - The header's 8 relabelled and 8 random-deck packets leave every statistic unchanged, so run them only as code checks.
+  - Plants and power check, fixed now: 200 packets per arm and language, with the eyes' lengths, opening tree and copy windows, and bodies from independent Kalevala windows.
+    - (a) Homophonic substitution, spelling chosen uniformly per occurrence, no shared state.
+    - (b) Clock-synchronous: a per-clock random table on the letter and the predecessor's class (W772's G arm). Choose the class count so that the plants' mean lag-0 excess over N1 matches the eyes'.
+    - (c) Cursor type: W758F's T1 tape on D with frequency-weighted pools.
+
+    The rule below must call (b) CLOCK-TIED in at least 80% of plants and (a) in at most 5%. Otherwise the test is underpowered and the verdict is UNCLEAR whatever the eyes show. Report the profile shape of (c).
+  - Generator subtest (descriptive, run only if CLOCK-TIED): for each lag-0 event (t, g), check whether g equals R(83) or D[R(83)] at payload clock t from each matched stop. Compare the hit count with 9,999 random clock shifts.
+  - Decision, fixed now:
+    - CLOCK-TIED, a SIGNAL candidate under the Tier 2 rules: E(0) exceeds N1's 99.9th percentile, ranks first among the 61 lags, and S3 lies inside N1's 95% range.
+    - CURSOR-LIKE: S3 + E(0) exceeds N1's 99.9th percentile, but lag 0 is not first.
+    - NOTHING for a clock tie: E(0) is not first and Z0 < 2. Report whether the excess over N1 is flat across lags.
+    - Otherwise UNCLEAR.
+
+    In every case list the clocks and panel pairs that carry the lag-0 events.
+- Cost: 60 minutes; Kind: structural test
+- Why here: This settles the only open post-hoc anomaly without a key. Whether the shared state ticks with the clock decides which remaining families the deal could drive.
+
+### W772 — Can one step of history rescue a per-clock key on the deal?
+- From:
+  - W765 (NOTHING for clock-only keys; its Next 1).
+  - W735 (depths 0–3 in tension only under 13 named masks).
+  - W744 (depths 4–7 need 5–17 table coincidences under any mask).
+  - W725/W748 (letter-bit histories, 3–4 bits UNKNOWN).
+  - W731/W756 (generated rows for the previous letter with a clock digit; 12 FI30 settings UNKNOWN).
+  - W746/W761 (shifts by the previous glyph).
+  - W769 (its added check: W765's count already conflicts with a two-letter spelling rule on the SD and U1 readers, while U0 stays open; its Next 1 proposes this screen for every queued rule).
+- Claim: W765 closed keys that read only the clock: equal letters at one clock print equal glyphs far too often. This item keeps the clock and lets the key also read one of three short histories:
+  - (H1) the previous letter;
+  - (Hb) m permanent bits of the last m letters;
+  - (G) a feature κ of the previous printed glyph with c classes.
+
+  In each case, two panels at one clock print the same index whenever that input agrees, and so the same glyph, apart from deletion straddles. The table, mask, row order and clock source can be anything. The same-clock count therefore has a floor set by the plaintext and the history's resolution. The returns also cost something under G: a return at the first re-agreed letter needs the two predecessors in one class, about 1/c each.
+- Sharpest prediction: Kalevala through H1, through Hb with m ≤ 4, or through G with small c gives a same-clock equal-glyph count well above the eyes'. Only fine histories reach the eyes' count, and under G those need about c^−8 luck at the eight returns (E1/W1 c29, c37, c55; E4/E5 c25, c29, c35, c38, c42).
+- Work:
+  - Eye statistics: reuse `scripts/work/W765/` unchanged.
+    - K_glyph: equal glyphs in W765's cells outside the near-copy windows, counted as cells and as events. It needs no deck.
+    - K_rank: equal ranks on the readers of W769's traces: SD on D and D9 at c1 and c3, as in W765, and the M U0 and U1 machines. W769 found U0's count is the same for every deck (69), so report U0 separately and do not treat it as a deck test.
+  - Arms, each encoded through its own reader:
+    - d0, the clock-only control, must reproduce W765's 212–317.
+    - H1: a fresh random injective table per clock on (x_t, x_{t−1}).
+    - Hb(m), m = 1..4: random permanent bits through W725's row machine (`scripts/work/W725/model.py`, all 12 cells).
+    - G(c), c ∈ {2, 3, 4, 6, 8, 12, 16, 24, 41, 83}: κ a random balanced class function, the table random per clock and class. Also run κ = D-slot mod c and κ = D-slot block, to check that classes defined by D act like random ones.
+    - W756's row construction (`scripts/work/W756/w756lib.py`) is an H1 instance; run it as a named check.
+
+    Use 200 packets per arm, language and deck/frame cell, with the eyes' lengths, opening tree and copy runs (W765's plant construction). Report the 0.1, 5, 50 and 95 percentiles.
+  - Validity: the floor holds for any table, and for any class function chosen without regard to the texts. Among those, balanced κ is the worst case, since Σq² ≥ 1/c. To show how much the conclusion rests on that assumption, run 20 plants with a deliberately unfair κ, found by local search to minimise the plant's same-class equal-letter cells. Report how far it lowers the count.
+  - Power check: an arm is testable only if its 5th percentile lies above the 99th percentile of 99 N3 packets. Untestable arms are reported as such and are never excluded.
+  - Fork side (G only): for each c that the count does not exclude, estimate from plants the chance of an exact return at the first re-agreed letter. Report the product over the eight returns as a likelihood bound, not a discovery p. Measure X_4 on 2,000 trials per language and k (header edit model).
+  - Nulls: K_glyph is unchanged by relabelling and by the deck, so the 16 header packets are code checks. For any arm left compatible, report the share of the 99 N3 packets that its band also admits.
+  - Decision, fixed now:
+    - An arm is excluded on a reader, for every table, mask, row order and clock source, iff the eye count on that reader lies below the arm's 0.1 percentile through the same reader, in both languages and in every deck/frame cell. Use K_rank for the SD and M readers, and K_glyph for W725's row machine and for the reader-free case.
+    - NOTHING if, on every reader except U0, H1 and every Hb(m) are excluded, and every testable G(c) is excluded either by count or by a fork bound below 10^−3. Name the W725/W748/W756 UNKNOWN cells this settles, and state separately what remains open on U0.
+    - LEAD if some arm's 5–95% band contains the eyes, its fork bound is at least .05, and at most 10% of N3 packets fit.
+    - Otherwise UNCLEAR.
+- Cost: 75 minutes; Kind: family test
+- Why here: One cheap count may settle the history-dependent clock keys that several capped SAT searches left open. It also tests directly how fast a glyph-fed key could return.
+
+### W773 — Which remaining families reproduce all the eyes' statistics at once?
+- From: W758F (fork lengths cannot separate families; the coincidence level matches frequency-weighted first-hit tapes), W765/W768 (clock-only keys closed), W767 (among slot laws only move-to-front/back and single swaps survive the forks), W766 (card decks turn copied text at any offset into isomorphs), W735 (few repeated triples), W721/W726 (the 18 atlas passages).
+- Claim: Each remaining family has passed some single test, but none has had to reproduce the eyes' whole fingerprint:
+  - Families that move with the clock return exactly but cannot turn copies at other clocks into isomorphs.
+  - Card decks make isomorphs but never return exactly.
+  - First-hit tapes do neither strictly.
+
+  A joint test may leave one family class standing, or none.
+- Sharpest prediction: At most one family class (clock-synchronous, cursor or card deck) is compatible with all statistics jointly. If none is, the eyes need a hybrid or a different premise, for example that the atlas passages are not copies.
+- Work:
+  - Families, all started from D at c1 with a common reset, EN27 and FI30, frequency-weighted pools where pools apply:
+    - W758F's T1 tape and T4 deck cursor (`scripts/work/W758F/w758flib.py`), with random stream starts. The exact exclusions on D's own stream (W727, W676) are separate.
+    - G(8), W772's clock and predecessor-class key.
+    - Hb(3): a per-clock table on the letter and three letter bits.
+    - W767's move-to-front U2, single swap U6 and half-active near-class swap NC50 (`scripts/work/W767/w767lib.py`).
+    - Controls: d0, the clock-only key, must be excluded; N3 is the generic reference.
+  - Plants: 500 per family and language.
+    - Use the eyes' lengths, opening tree and copy runs, with the header's edits at the four forks.
+    - Plant the 18 atlas passages as shifted copies of the same text, at the coordinates in `results/eye_passage_context_atlas_20261029/ATLAS.json`.
+    - The rest is independent Kalevala.
+  - Statistics, with the same code on the eyes and on the plants:
+    - S1: W767's joint fork probability T at the four forks.
+    - S2: same-clock glyph coincidence events between unrelated panels (W771's lag-0 definition).
+    - S3: repeated raw glyph triples outside same-clock copies.
+    - S4: mean distinct glyphs per body.
+    - S5: the share of the 18 planted copies printed as isomorphs at least as long as the atlas core. For the eyes this is 1 under the copy premise.
+    - S6: the longest equal run after an exact return (eyes: 13).
+  - Joint rule: for each family, take a two-sided simulation p for each statistic and combine them by Fisher's method, calibrated on that family's own plants. A family is excluded iff its joint p < .001, and compatible iff p ≥ .05.
+  - Power check: report the confusion matrix, the share of family B's plants excluded by family A's rule. The test is informative only if, at the .001 level, every family keeps at least 99% of its own plants and excludes at least half of some other family's. Otherwise the verdict is UNCLEAR.
+  - Nulls: S1–S6 are unchanged by relabelling and by the deck. Run the 16 header packets as code checks, and report the share of 99 N3 packets each family admits.
+  - Decision, fixed now:
+    - LEAD if exactly one family class is compatible and the rest are excluded; name the statistics that decide.
+    - NOTHING if every family is excluded; state which statistic each one fails.
+    - Otherwise UNCLEAR.
+
+    Repeat once without S5, which drops the copy premise for the atlas, and report both versions.
+- Cost: 90 minutes; Kind: structural test
+- Why here: So far the queue has tested families one statistic at a time. This asks which family, if any, fits the whole fingerprint the deal must explain, before more single-family closures are queued.
+
+### W774 — Is E1/W1's 4–4–4 fork an autokey echo?
+- From: W721 (NOTHING; its Next 1 leaves plaintext-fed linear autokey open), W769 (its Next 2: check the lag-echo pattern against E4/E5's window c21–42 with a fixed lag), W744 (its Next 1, structured history tables) and W735 (fork coincidence costs). This batch's ranker noticed post hoc that E1/W1 differ at c25–28, agree at c29–32 and differ at c33–36. That is exactly the echo a plaintext autokey with one tap at lag 8 leaves after a four-letter edit.
+- Claim: Take a plaintext autokey with tap set S: the key at clock t reads x[t−j] for each j ∈ S, plus any per-clock key. An edit at positions P then changes the outputs exactly at P ∪ (P+S), unless a table coincidence cancels a change. E1/W1 fits S = {8} with no coincidence. A real echo must also explain, with the same S, E4/E5 (which differ at c21–24, c28, c32–34, c36–37 and c41) and the other aligned pairs.
+- Sharpest prediction: Some S with |S| ≤ 2 explains every aligned window with at most one cancellation, and random edit masks rarely allow that.
+- Work:
+  - (a) Exact echo accounting. Windows: E1/W1 c25–55, E4/E5 c21–42, and E1/E2, W1/E2, E4/W4 and W4/E5 from their first difference to their parting. For every S ⊆ {1..40} with |S| ≤ 2 and each window, find the fewest cancellations c_min(S) that let some edit set P reproduce the observed equal and unequal cells. Use exact branch and bound over P, censoring each window where its pair parts. Report the joint minimum over windows for each S, and the best S.
+  - (b) Null and power.
+    - Make 9,999 masks per window with W766's Null B (same number of unequal cells, at random positions), and 2,000 bilingual two-edit plants under a memory-0 key.
+    - The menu-corrected p is how often some S does at least as well as the eyes' best joint c_min.
+    - Power: 200 plants encrypted with S = {8}, and 200 with S = {3, 11}, through a random per-clock table must give their true S with c_min = 0 in at least 95% of cases.
+  - (c) The deal arm (W721 Next 1).
+    - Linear filters y = x + Σ_{j∈S} g_j x[t−j] + k_t over Z/82.
+    - Readers: SD ranks of D and D9 at c1 and c3, and W701's machine ranks.
+    - Key: constant or per-clock.
+    - Copy premise for the E1/W1 literal runs and the 18 atlas passages.
+    - Run W721's closed-path zero-sum test, reusing `scripts/work/W721/`, with W721's random-deck and shuffled-alignment nulls.
+  - Decision, fixed now:
+    - LEAD if some S has joint c_min ≤ 1, at most 1% of null masks reach it, and (c) has a surviving cell that the nulls do not share.
+    - NOTHING if every S needs at least 3 cancellations and (c) has no survivor.
+    - Otherwise UNCLEAR.
+
+    Predicted fork length on plants: the edit length, then one echo per tap; X_Q runs to the last echo.
+- Cost: 60 minutes; Kind: family test
+- Why here: This is a cheap exact check of the one fork pattern that looks structured, and its deal arm closes the case W721 left open.
+
+### W775 — Turn the spelling book by any glyph table, or drive it by any tape
+- From: W764 (NOTHING for the book turned by the previous glyph's D slot with Park–Miller copy draws; its Next 1 and 2). W758F: W764's plants return within four glyphs in 4.9% of forks, so the forks alone cannot exclude this family.
+- Claim: W764's exclusion fixed two things: the turn (the previous glyph's slot in D) and the draws (Park–Miller from any start). Freeing either one covers the whole family of visible-turn homophone books on the deal.
+  - Arm A keeps the D-slot turn and lets any common sequence u[t] pick the copies. The nested arcs then give order constraints between clocks, and these must be acyclic.
+  - Arm B keeps the Park–Miller draws and lets any table f over the 83 glyphs set the turn.
+- Sharpest prediction: If the cipher is in this family, arm A's order graph is acyclic for some book of at most A letters, and arm B has a satisfying (f, book). Otherwise both fail, and random-deck packets fail alike.
+- Work:
+  - Reuse `scripts/work/W764/` (w764lib.py, scan764.cpp, plants.py, tiny.py). Keep its 12 settings (D or D9, c1 or c3, R or F) and its 27-, 30- and 37-letter books with any copy counts and layout.
+  - Arm A: derive, for each book entry, the order constraints between clocks implied by the nested arcs. Then decide acyclicity jointly over all entries, allowing up to A one-copy letters. The decision must be exact and confirmed by an independent cycle checker.
+  - Arm B: build a joint SAT/CP model over f and the book at the three matched stops, preprocessed with W764's quick bounds.
+    - Cap each cell at 25 CPU minutes; capped cells are UNKNOWN.
+    - Check every UNSAT result with a replayable certificate or by two independent encodings, and say which.
+  - Controls:
+    - Check `tiny.py`'s exhaustive tiny books against brute force.
+    - 80 bilingual plants with a random tape (arm A) or a random f (arm B) must be feasible at the truth.
+    - Run the header's 8 relabelled and 8 random-deck packets through both arms.
+  - Decision, fixed now:
+    - NOTHING if every eye cell is excluded in both arms.
+    - UNCLEAR if any cell is capped.
+    - A surviving cell is UNCLEAR and gets a witness check, never a fitted text. It counts as generic if at least half of the resolved null packets also survive.
+
+    Predicted fork length: measure X_4 on plants of each arm, as in W764 (2,000 trials per language and k).
+- Cost: 90 minutes; Kind: family test
+- Why here: It closes W764's family for every turn table and every generator at once. This is the glyph-fed homophone design that W758F's lesson keeps open.
+
+### W776 — Can any count schedule let the deal's swap tape copy E4/E5's last rejoin?
+- From: W760 (UNCLEAR: all 43,955 two-reader starts are rejected once E4/E5's c38–40 copies are added; the rejection is structural and appears on glyph-unequal pairs too; its Next 1), W745/W745N (compatibility without copies is generic) and W752 (additive tables).
+- Claim: W760's exclusion used W745's pair function, in which the count is set by the previous and current readers. Suppose the swap tape cannot print E4/E5's c38–40 as copied letters under any count schedule, including W700's whole-prefix dependence (a free count at every trie node). Then no count rule lets the deal's swap sequence copy plaintext across that rejoin, and the swap tape is closed under the copy premise.
+- Sharpest prediction: Every one of W745's 95,382 shared-history starts is rejected with a replayable proof, using only the E4/E5 c38–40 equal readers and free counts.
+- Work:
+  - Reuse `scripts/work/W760/` (decide760.cpp, physical760.hpp, copies.hpp, controls760.py) and `scripts/work/W745N/` (run.py, patch.sh).
+  - Replace the pair function with a free count at every trie node. Keep the tape, frames, preload options and 37-slot banks, and impose equal readers at E4/E5 c38–40 only.
+  - Decide all 95,382 starts. An independent checker replays every rejection proof, and every claimed survivor is re-encrypted forward exactly.
+  - Controls:
+    - Plants with copied text at c38–40 under a known count schedule must be found feasible at their true start.
+    - Repeat W760's false-copy control: impose equal readers at c38–40 on E4/W4 or W4/E5, where the glyphs differ. It must behave as it did in W760.
+    - Run the header's 8 relabelled packets and 8 random-deal packets (W745N's family b) through the same code, and report their rejection shares.
+  - Decision, fixed now:
+    - NOTHING, meaning the swap tape is closed for copied plaintext under any count rule, if every eye start is rejected with checked proofs and the plants pass.
+    - If any start survives, UNCLEAR. Report the survivor count against the 16 null packets; the survival is generic if at least half of the resolved nulls also have survivors.
+
+    Predicted fork length: report X_4 on the plants.
+- Cost: 50 minutes; Kind: family test
+- Why here: The swap tape is the most direct use of the deal as a key. This settles whether any count rule can rescue it under the copy premise, rather than trying another menu variant.
