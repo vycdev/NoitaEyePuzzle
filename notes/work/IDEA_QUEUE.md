@@ -5649,3 +5649,35 @@ generator state after the 82 draws = 278659395. W671 (verify), W672 (offsets, po
 - Work: Read the repository's notes on the developers' earlier puzzles and codecs (notes/DEVELOPER_PRIOR_PUZZLES_20261025.md, the Cessation codec, notes/RNG_SEEDED_DECKS_20261024.md for what was already tried) and Noita's Lua RNG API. Write out 5-10 complete candidate encoders a developer would plausibly write with this generator (for example: per-message re-seed then deal; deck as a substitution table updated by swaps drawn from the stream; Vigenere-style offsets from Random(0, 82); cards moved to the back after use; the shared opening explained as a fixed header) with every convention fixed. Each must first explain the dealt first symbols and why all nine messages continue 66, 5; reject candidates that cannot. Run the survivors as known-key decoders on all bodies, read every output, check exact re-encryption. Record the full candidate list, including rejected ones and why.
 - Cost: 90 minutes; Kind: cipher trial
 - Why here: A fresh, developer's-eye view of the whole encoder, using the structure the first symbols now reveal.
+
+### Batch 33 additions 2 (2026-12-14 ~06:45 UTC): the public brief behind the tweet
+
+Source: https://github.com/camelCase12/noita-brief (Chase Brower with Astra 6.3 Pro, created 2026-12-13 16:40 UTC;
+README.md, OPENING_MATCH.md, verify_noita_openings.py, standard library only, MIT). Key statements there:
+- They first searched Park-Miller shuffles under truncation j = floor((i+1)*s/p) for states placing the nine openings
+  next to each other, across several shuffle directions and slot windows. Under truncation, 234899046 matched 8 of 9 in
+  exact order (slots 75-82) and put 51 in slot 74 (50 sat in slot 1). Switching to rounding j = round(i*s/p) changes
+  only step 9 (i = 74, state 1,465,118,639: floor(75*s/p) = 51, round(74*s/p) = 50). The rounding was chosen after
+  the near miss.
+- Their exhaustive counts over all 2,147,483,646 states (states surviving as more openings are matched from the right):
+  truncation exact order 1: 25,873,297; 2: 314,760; 3: 3,899; 4: 48; 5: 1; 8: 1; 9: 0. Rounding exact order 9: 1.
+  Rounding, unordered set: 1 state (234899046), which recovers the published message order by itself.
+- West 2 lead (post hoc, flagged by them as possibly coincidence): W2 positions 1, 5, 6, 7, 8, 12 (c0 = 76 at position
+  0) are 66, 54, 69, 46, 32, 26, and deck[54] = 66, deck[69] = 54, deck[46] = 69, deck[32] = 46, deck[26] = 32 in the
+  final rounding deck; positions 2-4 and 9-11 do not fit.
+
+### W677 — Settle step nine and the honest search menu of the shuffle match
+- From: batch 33; the public brief above.
+- Claim: The truncation 8-of-9 match is the real fingerprint and the developers' procedure differs from plain truncation only in how the ninth card is dealt; or rounding is genuinely what the code did.
+- Sharpest prediction: A natural, pre-declared variant (Noita's own Random(0, i) / Random(a, b) convention, NollaPrng's double arithmetic, float32, a separate draw for the ninth card, or E1 handled differently) reproduces all nine under the engine's actual formula, while a matched menu of equally natural variants does not produce 8-of-9 or better from random targets.
+- Work: (1) Honest significance. Reconstruct the brief's search menu as well as its text allows (directions, slot windows, formulas, orders) and give the menu-corrected chance for (a) the truncation 8-of-9 alone and (b) the rounding 9-of-9 with the post-hoc formula switch. Check their counts with your own exact or vectorized code and with their verify_noita_openings.py (download it into generated/work_W677/). (2) Engine formula: determine from public NollaPrng ports (Noitool, TwoAbove/noita-tools) and public copies of Noita's data/scripts which rounding Noita's Random(0, i) uses; if W674 has finished, use its note and do not repeat it. (3) Fix a menu of 10-30 natural variants before running, count every variant tried, and report which reproduce all nine and which give 8-of-9; for each, the null rate from at least 20 random 9-tuples under the same variant.
+- Cost: 90 minutes; Kind: verification
+- Why here: The post-hoc rounding switch is the weakest link in the lead; settling it tells us which generator call to build every decryption on.
+
+### W678 — Test the West 2 deck-lookup chain with a fixed rule and nulls
+- From: batch 33; the public brief above.
+- Claim: Some body symbols are produced by looking up the previous symbol in the seeded deck (c_k = position of c_(k-1) in D, i.e. D[c_k] = c_(k-1)), as the W2 chain 66, 54, 69, 46, 32, 26 suggests.
+- Sharpest prediction: Under a fixed rule declared in advance, lookup links D[c_k] = c_(k-m) (or D^-1, D^2, or a deck updated by further draws from the stream) occur in the bodies far more often than with random permutations or decks from random seeds.
+- Work: Count, in all nine bodies, adjacent and gapped links (gaps 1-4) for D, D^-1 and small powers, and the longest chains, under both the rounding deck and the truncation deck; compare with at least 1,000 random permutations and 1,000 decks from random seeds, with the same search menu (positions, gaps, directions, all messages), and report the menu-corrected rate of a chain at least as long as W2's. Only if the excess holds: try a fixed rule that explains the gaps (e.g. the deck changing between symbols by swaps drawn from the continuing stream, state 278659395) and test its predictions on the other eight messages. Readable text, if any, needs exact re-encryption.
+- Cost: 75 minutes; Kind: family test
+- Why here: It is the only body-level pattern anyone has reported for this deck; it either becomes the first decryption foothold or is closed quickly.
