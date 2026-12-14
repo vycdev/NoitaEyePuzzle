@@ -1,0 +1,45 @@
+{
+ "N": 4000000,
+ "rng": "numpy default_rng(6771) integers(1, P)",
+ "seconds": 32.4,
+ "alternatives": {
+  "V02_T_nolla_double": {
+   "P_first8_cards_agree_with_T": 1.0,
+   "P_rescue": 0.0
+  },
+  "V03_T_cuda_const": {
+   "P_first8_cards_agree_with_T": 0.99999975,
+   "P_rescue": 0.0
+  },
+  "V04_T_float32": {
+   "P_first8_cards_agree_with_T": 0.99998725,
+   "P_rescue": 2.027027027027027e-08
+  },
+  "V05_R_exact": {
+   "P_first8_cards_agree_with_T": 0.10352325,
+   "P_rescue": 0.0003452635135135135
+  },
+  "V06_R_float32": {
+   "P_first8_cards_agree_with_T": 0.10352525,
+   "P_rescue": 0.00034527027027027025
+  },
+  "V07_floor_iu_Sattolo": {
+   "P_first8_cards_agree_with_T": 0.00390525,
+   "P_rescue": 2.628378378378378e-05
+  },
+  "V08_1plus_floor_iu": {
+   "P_first8_cards_agree_with_T": 0.0039095,
+   "P_rescue": 2.6300675675675677e-05
+  },
+  "V09_T_skip_before_ninth": {
+   "P_first8_cards_agree_with_T": 1.0,
+   "P_rescue": 0.013332871621621622
+  },
+  "V10_T_ninth_from_other_end": {
+   "P_first8_cards_agree_with_T": 1.0,
+   "P_rescue": 0.013333179054054053
+  }
+ },
+ "P_rescue_any_of_all": 0.026880361486486485,
+ "P_rescue_rounding_only": 0.0003452635135135135
+}

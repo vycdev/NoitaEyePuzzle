@@ -1,0 +1,47 @@
+{
+ "camelCase12/noita-brief": {
+  "commit": "185c84ae6d51f8bb8c3adc13ce443deba45f878a",
+  "file": "verify_noita_openings.py",
+  "sha256": "231c7ffc658adcd8d280fae07a0134f5d1359931e981051c384a39c2ecfbd90d",
+  "use": "run unchanged with --all-orders --source"
+ },
+ "TwoAbove/noita-tools": {
+  "commit": "d9d6137d22d6970a685e797bcb585bfd875fc017",
+  "files": {
+   "src/services/SeedInfo/wasm/core/nolla_prng.zig": "09ce6b3d30e6efbd6bc3f143ee6dd8776e624abd550ac60ee8b6f938e9bcd406",
+   "src/services/SeedInfo/wasm/entries/rng.zig": "6f60ce1d0f78667c203ed10b2ee352b569c722df91454fc7841feaac9ff56dc1",
+   "src/services/SeedInfo/random/rngWasm.ts": "dcddd6df7443aafe5acdf79fd9bea0f82ea9dc55605c0a8a5f71608d82011ba7",
+   "src/services/SeedInfo/infoHandler/InfoProviders/Perk/index.ts": "6607c97df6fc7f9c29805920e1dfc9dcc754e970b0ded9b8e8ed8863ea895ef3"
+  },
+  "finding": "random(min,max) = min + int((max+1-min)*next()); Lua Random(a,b) with integer args -> RandomInt (same); non-integer -> RandomRounded rounds only the bounds; ProceduralRandomi rounds only the bounds; shuffle_table port: for i=n-1..1: j=Random(0,i)"
+ },
+ "Lymm37/noita-telescope": {
+  "commit": "70b90074873c18d74182dd49239cdc0d8d7dc0cc",
+  "files": {
+   "js/nolla_prng.js": "b1ec3e634e8f8edbc77c6e026e2bc02ae93c268d20800a5afd4dc5dc96fc7cdb"
+  },
+  "finding": "Random(a,b) = a + Math.floor((b+1-a)*Next())"
+ },
+ "zptr1/noita-mod-emulator": {
+  "commit": "1a676497af2d7a50d8c8b00fbaf36227ce9e1967",
+  "files": {
+   "src/api/module/prng.ts": "d2a0a92b05b1e41802fc7e006b97b9e9753ab80b4acfc1857845e2b35d85953e",
+   "src/lib/nolla_prng.ts": "fe0cc1bbad2c62ce12a7f6887304378cf794f980139087a97c01d29552d79707"
+  },
+  "finding": "Lua API Random(a,b) = floor(Next()*(b+1-a)+a); NollaPrng.Random(a,b) = a + floor((b+1-a)*Next())"
+ },
+ "pudy248/NoitaSeedSearcherCUDA": {
+  "commit": "7b60b5d18a326bad9c6894fbe239570fc9f4c6c6",
+  "files": {
+   "src/misc.cpp": "c8ddd8d3a13258630ed1447372b289421f85a877b02c1349b71523ba5cc6cc40"
+  },
+  "finding": "NollaPRNG::Random(a,b) = a + (int)((double)(b-a+1) * (double)Seed * 4.656612875e-10); a float32 variant is commented out"
+ },
+ "NathanSnail/noitadata (public copy of Noita data/)": {
+  "commit": "ce14ff00788eb3bb0d4de4bfeeec93c5e20e4e00",
+  "files": {
+   "data/scripts/perks/perk.lua": "9445f687dbcd5f3dd462e8d195d31aa3d404355fe50519eff756156f51547d94"
+  },
+  "finding": "local function shuffle_table(t): for i = #t, 2, -1 do j = Random(1,i); t[i], t[j] = t[j], t[i] end"
+ }
+}

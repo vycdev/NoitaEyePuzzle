@@ -1,0 +1,21 @@
+[source] Loaded ..\out\eye_trigrams_for_verifier.json: 9 messages, 1036 trigrams, alphabet 0..82, openings match.
+[match]  State 234899046 (rounded, no warm-up):
+         deck[74:]       = [50, 80, 36, 76, 63, 34, 27, 77, 33]
+         first 9 swaps   = [33, 77, 27, 34, 63, 76, 36, 27, 50]
+         float64 / f32   = identical across all 82 swaps
+[step 9] Truncation puts openings at slots [1, 75, 76, 77, 78, 79, 80, 81, 82] (deck[74] = 51).
+         i = 74, s = 1465118639: 75*s/p = 51.168677 -> floor 51; 74*s/p = 50.486428 -> round 50.
+[west 2] Exploratory deck chain verified: deck[54]=66, deck[69]=54, deck[46]=69, deck[32]=46, deck[26]=32.
+
+Exhaustive check across all 2,147,483,646 nonzero Park-Miller states:
+Required picks                    1            2            3            4            5            8            9
+-----------------------------------------------------------------------------------------------------------------
+Truncation, exact order  25,873,297      314,760        3,899           48            1            1            0
+Rounding, exact order    26,188,825      323,376        4,049           50            1            1            1
+Rounding, any order     235,699,425   23,283,131    1,924,191      146,107        9,286            2            1
+
+[unique] Unordered search recovered state 234899046 and exact order [50, 80, 36, 76, 63, 34, 27, 77, 33] (11.49s).
+
+real	0m13.271s
+user	0m0.015s
+sys	0m0.031s
