@@ -1,0 +1,142 @@
+{
+  "core": [
+    {
+      "cap": 134,
+      "panels": 511,
+      "rejected": 1,
+      "cells": 130,
+      "rectangles": 75,
+      "empty_rectangles": 0,
+      "matrix_empty": 1,
+      "reduced_cells": 22,
+      "audits": 75281
+    },
+    {
+      "cap": 97,
+      "panels": 511,
+      "rejected": 0,
+      "cells": 94,
+      "rectangles": 10,
+      "empty_rectangles": 0,
+      "matrix_empty": 0,
+      "reduced_cells": 0,
+      "audits": 63910
+    },
+    {
+      "cap": 98,
+      "panels": 511,
+      "rejected": 1,
+      "cells": 124,
+      "rectangles": 60,
+      "empty_rectangles": 0,
+      "matrix_empty": 1,
+      "reduced_cells": 22,
+      "audits": 64574
+    },
+    {
+      "cap": 98,
+      "panels": 502,
+      "rejected": 1,
+      "cells": 116,
+      "rectangles": 50,
+      "empty_rectangles": 0,
+      "matrix_empty": 0,
+      "reduced_cells": 0,
+      "audits": 50713
+    },
+    {
+      "queries": 118,
+      "cpu": 2.55939
+    }
+  ],
+  "cycles": [
+    {
+      "scope": "core",
+      "vertices": 15,
+      "edges": 22,
+      "walks": 1610,
+      "examined_cycles": 101,
+      "nonfull": 1,
+      "bad": 0,
+      "shortest_bad": 0,
+      "longest_bad": 0,
+      "capped": 0
+    },
+    {
+      "scope": "core_pruned",
+      "vertices": 15,
+      "edges": 22,
+      "walks": 166,
+      "examined_cycles": 3,
+      "nonfull": 1,
+      "bad": 0,
+      "shortest_bad": 0,
+      "longest_bad": 0,
+      "capped": 0
+    },
+    {
+      "scope": "whole_pruned",
+      "vertices": 69,
+      "edges": 130,
+      "walks": 1918,
+      "examined_cycles": 18,
+      "nonfull": 2,
+      "bad": 0,
+      "shortest_bad": 0,
+      "longest_bad": 0,
+      "capped": 0
+    },
+    {
+      "controls": 3,
+      "cpu": 0.201633
+    }
+  ],
+  "minimal": [
+    {
+      "tiny": 1000,
+      "tiny_yes": 708,
+      "core_status": 0,
+      "core_splits": 15,
+      "deletions_yes": 22,
+      "deletions_unknown": 0,
+      "all_splits": 639,
+      "calls": 704,
+      "cpu": 0.299216
+    }
+  ],
+  "root_tests": {
+    "feedback": {
+      "intervals": 141,
+      "starts": 5648
+    },
+    "four": {
+      "intervals": 91,
+      "starts": 3196
+    },
+    "joint_pair": {
+      "intervals": 273,
+      "starts": 10443
+    },
+    "longer": {
+      "intervals": 4,
+      "starts": 237
+    },
+    "matrix_joint": {
+      "intervals": 37,
+      "starts": 1002
+    },
+    "open": {
+      "intervals": 516,
+      "starts": 23429
+    },
+    "total": {
+      "intervals": 1062,
+      "starts": 43955,
+      "four_failures": 517,
+      "longer_failures": 83,
+      "scans_capped": 9,
+      "walks": 1330876,
+      "cpu": 52.8465
+    }
+  }
+}
