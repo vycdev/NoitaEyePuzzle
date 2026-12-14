@@ -1,0 +1,298 @@
+{
+  "primary": {
+    "runs": 2327,
+    "relations": 165574,
+    "sweeps": 2327,
+    "reject": 95382,
+    "compatible": 0,
+    "unknown": 0,
+    "branches": 0
+  },
+  "physical": {
+    "cover": {
+      "run_ranges": 94998,
+      "single_ranges": 229,
+      "single_sets": 3,
+      "conditional": 95,
+      "two_sweeps": 57
+    },
+    "overlapping_features": {
+      "empty_domain": 95058,
+      "range_pair": 94998,
+      "within": 93487,
+      "disjoint_panels": 92741
+    },
+    "intervals": 11896556
+  },
+  "span": {
+    "lower": 12,
+    "first_not_rejected": 12,
+    "phase_pairs_rejected_at_11": 95382
+  },
+  "exception": {
+    "packing": {
+      "12": 8445,
+      "14": 3357,
+      "22": 105,
+      "21": 355,
+      "15": 2540,
+      "16": 1571,
+      "18": 1092,
+      "19": 1065,
+      "17": 1326,
+      "13": 3239,
+      "24": 121,
+      "20": 241,
+      "25": 94,
+      "11": 4712,
+      "10": 7575,
+      "5": 22058,
+      "8": 7899,
+      "9": 6967,
+      "7": 8424,
+      "6": 9367,
+      "1": 1228,
+      "3": 1540,
+      "4": 852,
+      "2": 1209
+    },
+    "checked_before_cuts": {
+      "3": 95368,
+      "2": 14
+    },
+    "subset_tests": [
+      12518,
+      856
+    ],
+    "replays": 2375,
+    "groups_replayed": 21683,
+    "pairs": 28,
+    "cuts": 14,
+    "all_lower": 3
+  },
+  "memory": {
+    "forced_failures": [
+      95058,
+      41761,
+      5491,
+      988
+    ],
+    "samples": [
+      1715872,
+      16784,
+      4
+    ],
+    "witnesses": [
+      {
+        "length": 4,
+        "sample": 1,
+        "reuse": 1,
+        "visits": 907,
+        "repeated": 2
+      },
+      {
+        "length": 3,
+        "sample": 7,
+        "reuse": 1,
+        "visits": 907,
+        "repeated": 6
+      }
+    ],
+    "max_choices": 14019,
+    "ordered_pair_filter": {
+      "G": 51036,
+      "?": 43955,
+      "S": 391
+    },
+    "ordered_pair_unknown_blocks": 116,
+    "choices": 2432100000,
+    "choice_capped": 16214,
+    "unvisited": 27741
+  },
+  "panel": {
+    "phases": 2943537,
+    "pieces": 84915,
+    "cut_cases": 13522,
+    "total_attempted_cuts": 387983,
+    "proof_cuts": 199695,
+    "leaves": 284610,
+    "first_panel": {
+      "7": 219204,
+      "4": 1612267,
+      "2": 737239,
+      "5": 177749,
+      "3": 78099,
+      "6": 48757,
+      "0": 17327,
+      "1": 24503,
+      "8": 28392
+    },
+    "replay": [
+      "checks",
+      "0",
+      "simple",
+      "1228596",
+      "leaves",
+      "255372",
+      "sweeps",
+      "584563",
+      "unknown",
+      "0"
+    ]
+  },
+  "idle": {
+    "phases": 370394,
+    "pieces": 9525,
+    "cut_cases": 208,
+    "total_attempted_cuts": 426,
+    "proof_cuts": 426,
+    "leaves": 9951,
+    "first_panel": {},
+    "replay": [
+      "blocks",
+      "580",
+      "proven",
+      "370394",
+      "unknown",
+      "0",
+      "leaves",
+      "9951"
+    ],
+    "blocks": 2357,
+    "independent": 8956153,
+    "shared": 580,
+    "mapped": 95382
+  },
+  "wider": {
+    "odd_blocks": 897,
+    "odd_initial": 2439183,
+    "odd_excluded": 356949,
+    "odd_complete_blocks": 155,
+    "odd_explicit_caps": 20,
+    "odd_unchecked": 24502,
+    "odd_unvisited": 2057712,
+    "boundary_live_blocks": 5,
+    "boundary_rejected": 1570
+  },
+  "upstream": [
+    "cells",
+    "26240",
+    "independent",
+    "1192",
+    "2943537",
+    "shared",
+    "198",
+    "95382",
+    "clock",
+    "0"
+  ],
+  "illustration": {
+    "W2": null,
+    "all": {
+      "prefix": 9,
+      "zero": [
+        3,
+        7
+      ],
+      "full": [
+        3,
+        2
+      ],
+      "same_reader": true
+    },
+    "cpu": 1.689706,
+    "minimum": 3,
+    "n_minimum": 4,
+    "first": [
+      [
+        3,
+        4,
+        5
+      ],
+      {
+        "prefix": 9,
+        "zero": [
+          3,
+          7
+        ],
+        "full": [
+          3,
+          2
+        ],
+        "same_reader": true
+      }
+    ]
+  },
+  "cpu_seconds": {
+    "rebuild": 66.2216,
+    "main": 2.73577,
+    "slack": 3.2987,
+    "groups": 8.70236,
+    "hitting": 0.683635,
+    "split": 0.34696,
+    "panel": 149.512,
+    "memory": 7.28605,
+    "pair": 87.5477,
+    "timing": 367.018,
+    "compress": 104.699,
+    "idle": 12.0671,
+    "wide": 402,
+    "replay": 2.5867,
+    "residual": 0.362663,
+    "propagate": 2.16289,
+    "elastic": 2.5971,
+    "exception": 12.0987,
+    "cutcheck": 0.889458,
+    "panelcheck": 177.774,
+    "memorycheck": 2.6452,
+    "paircheck": 6.41282,
+    "idlecheck": 39.0338,
+    "effective": 137.032,
+    "widemenu": 62.0825,
+    "widecheck": 320.079,
+    "upstream": 99.5254,
+    "independent": 51.9166,
+    "special": 0.967943,
+    "test": 0.645577,
+    "plants": 0.229497,
+    "tolerance": 0.961838,
+    "paneltest": 0.87596,
+    "memorytest": 1.20927,
+    "idleplants": 5.82441,
+    "wideplants": 0.83597
+  },
+  "primary_plus_common": 1275.586,
+  "replay_plus_common": 994.971,
+  "controls": {
+    "test": [
+      "history_only 1 28 2 1",
+      "tiny 5832 52488 16074 15490 13968 29652 0 120",
+      "plants 1 8 8 419",
+      "plants -1 8 8 21367",
+      "cpu 0.645577"
+    ],
+    "plants": [
+      "plants 16 events 16704 forced 4259 cpu 0.229497"
+    ],
+    "tolerance": [
+      "cross_example 1 16 7 1 2",
+      "subsets 183708 60162 60336",
+      "tolerance 52488 209952 1312200 13968 14094 15966 15966 16062 16062 16074 16074",
+      "trials 96 cpu 0.961838"
+    ],
+    "paneltest": [
+      "tiny 18432 7860 10560",
+      "panels 144 cpu 0.87596"
+    ],
+    "memorytest": [
+      "tiny 118098 45072 43572 1416 120989 43096 568536",
+      "positive 64 cpu 1.20927"
+    ],
+    "idleplants": [
+      "packets 128 events 133632 intervals 106904 cpu 5.82441"
+    ],
+    "wideplants": [
+      "plants 16 parity 7 cpu 0.83597"
+    ]
+  }
+}
