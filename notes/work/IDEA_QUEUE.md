@@ -5614,3 +5614,38 @@ about 2^31 / (83*82*...*75) ~ 2e-8, so this is a SIGNAL candidate (AGENTS.md Tie
 - Work: Declared finite menus with a matched null for each (random seeds or shuffled message labels, same menu size): (a) the continuing and the reversed stream from 234899046 against message lengths, last symbols, row lengths and the shared header values; (b) for every column k where the nine values are pairwise distinct, search for a seed whose same shuffle deals that column into slots 74..82 (exhaustive over 2^31 if fast enough, else a stated subset) and check whether found seeds relate to 234899046 (stream positions, +/-k, multiplicative steps); (c) for columns with repeats, test the stream's Random(0,82) draws in message order. Report every hit with its null rate; a hit only counts if the null rate is far lower.
 - Cost: 90 minutes; Kind: family test
 - Why here: Turns a single striking match into a model of what the generator controls.
+
+### Batch 33 additions (owner, 2026-12-14 ~06:20 UTC: workers 4-6 loaded for the tweet)
+
+Facts checked by the orchestrator before writing these (data/derived/messages.json, natural order): lengths
+99, 103, 118, 102, 137, 124, 119, 120, 114 symbols including c0; all nine continue 66, 5 after c0 and then split into
+the known E1/W1/E2 and E4/W4/E5 groups. The nine dealt values also occur in the bodies (2 to 15 times each), so the
+bodies are not drawn from the remaining 74 cards alone. Final deck D[:74] =
+70 16 0 74 30 13 49 12 78 60 56 45 11 67 2 62 51 79 40 72 65 47 8 44 35 43 32 14 73 15 19 26 46 28 1 17 38 21 25 53
+29 81 23 57 18 24 69 75 55 48 42 59 82 64 66 22 6 9 71 61 31 58 7 52 37 39 3 68 5 54 4 20 10 41;
+generator state after the 82 draws = 278659395. W671 (verify), W672 (offsets, position maps, re-seeding) and W673
+(other positions) are already running; read their committed notes if they have finished and do not repeat their menus.
+
+### W674 — Match the shuffle to Noita's own code and seed derivation
+- From: batch 33 (owner priority).
+- Claim: The exact loop (descending i, j = round(i*u) via (i*s + p//2)//p, one 16807 step per draw) and the state 234899046 come from a specific routine the developers had at hand: Noita's NollaPrng (Random(a,b), SetRandomSeed(world_seed, x, y)) or a Lua helper in the game's data scripts.
+- Sharpest prediction: A routine in Noita's public engine ports or data scripts reproduces this loop bit for bit, and 234899046 is the state SetRandomSeed (or a few steps after it) produces for meaningful inputs.
+- Work: Public sources only, no game install, no login: Noitool's NollaPrng port (TwoAbove/noita-tools), other public NollaPrng ports, public copies of Noita's `data/scripts` Lua (search for shuffle helpers such as `shuffle_table`, uses of `Random(0, i)` / `Random(1, i)`, `ProceduralRandom`). Determine whether `Random(0, i)` in Noita equals round(i*u) or floor((i+1)*u) and whether any shipped shuffle matches. Then seed derivation with declared finite menus: SetRandomSeed(ws, x, y) for the Eye placement coordinates and altar/room coordinates (notes/EYE_PLACEMENT_TRACE_20261025.md), ws in a stated range (exhaustive 32-bit only if fast), x/y small integers; check how many Park-Miller steps separate each candidate from 234899046 (W671 steps backwards up to 10^7; coordinate with its note, do not repeat it). Report exact matches only; near misses do not count.
+- Cost: 90 minutes; Kind: verification
+- Why here: The exact routine tells us which other generator calls the author made (per-message seeds, later draws), which is the key to the bodies.
+
+### W675 — Build per-letter deck actions from the same generator and decode
+- From: batch 33 (owner priority).
+- Claim: The author generated the cipher's per-letter deck actions (the XGAK / shared-shuffle class / near-class families the repository has modelled) with the same generator, by further shuffles after the first one.
+- Sharpest prediction: Taking the next Fisher-Yates shuffles from the continuing stream (state 278659395) as the actions for the letters in alphabet order, and decoding each body with that known key (at each step, the letter whose action yields the observed symbol), gives a unique decode that is sustained English or Finnish.
+- Work: Known-key decoding only (no fitting). Menu, declared before running: alphabets EN A-Z+space (27, space first or last) and FI A-Z+ÅÄÖ+space (30); action = permutation from the k-th further shuffle (same loop and rounding) or from per-letter seeds (234899046 + k, the k-th later state, SetRandomSeed-style variants from W674 if available); read/update conventions from the repository's supplied-key decoders (grep: xgak, class_xgak, near_class, gak, deck) with D as the initial deck, and with the identity deck; c0 as the first card read or as a skipped nonce. Count decode ambiguities; read every complete decode; verify exact re-encryption. Then the sharpest follow-ups (letter order by frequency, actions applied before or after reading).
+- Cost: 90 minutes; Kind: cipher trial
+- Why here: Earlier unknown-key campaigns failed on key search; if the generator made the key, there is nothing left to search.
+
+### W676 — Write the encoder a Noita developer would write with this generator
+- From: batch 33 (owner priority).
+- Claim: The nine messages were produced by a short script in the developers' style (Lua or C++ using NollaPrng): seed, shuffle 83 symbols, deal one card per message as its first symbol, then encode text with the same deck and generator.
+- Sharpest prediction: One of a handful of the most natural short encoder programs, written out in full before looking at outputs, reproduces the first symbols and the shared 66, 5 opening for all nine messages and decodes at least one body to readable text.
+- Work: Read the repository's notes on the developers' earlier puzzles and codecs (notes/DEVELOPER_PRIOR_PUZZLES_20261025.md, the Cessation codec, notes/RNG_SEEDED_DECKS_20261024.md for what was already tried) and Noita's Lua RNG API. Write out 5-10 complete candidate encoders a developer would plausibly write with this generator (for example: per-message re-seed then deal; deck as a substitution table updated by swaps drawn from the stream; Vigenere-style offsets from Random(0, 82); cards moved to the back after use; the shared opening explained as a fixed header) with every convention fixed. Each must first explain the dealt first symbols and why all nine messages continue 66, 5; reject candidates that cannot. Run the survivors as known-key decoders on all bodies, read every output, check exact re-encryption. Record the full candidate list, including rejected ones and why.
+- Cost: 90 minutes; Kind: cipher trial
+- Why here: A fresh, developer's-eye view of the whole encoder, using the structure the first symbols now reveal.
