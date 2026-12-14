@@ -5564,3 +5564,53 @@ For linked C trials enforce a single injective binding across both placements. C
 - Work: Use L and G2265. Write payloads by rows into four columns assigned PRIDE, TIME, TRUTH, DEATH. Add the successive cyclic letter indices of each column’s word down its cells. Rotate down by the sum of those indices over one complete word modulo actual height. Read rows with columns ordered by their current word letter then original index, skipping holes. Try inverse rotations, descending letter order with stable ties and reversed word spellings. Replay using independent gather and scatter maps, checking all final remainders. Compare all 23 other word assignments by L maximum run, require printed assignment to win strictly for attribution.
 - Cost: 70 minutes; Kind: cipher trial
 - Why here: This tests the four strings directly, preserving each spelling instead of compressing it into a number.
+
+## Batch 33 (owner priority, 2026-12-14): the seeded-shuffle first symbols
+
+Owner, 2026-12-14 ~06:10 UTC: "put them on high reasoning, the tweet has priority". Source: public X post by Chase
+Brower (@ChaseBrowe32432), 2026-12-13 21:43 UTC, crediting GPT Astra 6.3 Pro:
+https://x.com/ChaseBrowe32432/status/2132229942633202174 (x.com blocks fetches; https://api.fxtwitter.com/ChaseBrowe32432/status/2132229942633202174
+mirrors it). The orchestrator replayed the claim on 2026-12-14 against `data/derived/messages.json` and it matched exactly.
+These three items run before every other open item. They are independent; share nothing but the committed notes.
+
+The claim, exactly as posted (Python):
+
+```
+p = 2**31 - 1
+s = 234899046
+deck = list(range(83))
+for i in range(82, 0, -1):
+    s = 16807 * s % p
+    j = (i * s + p // 2) // p
+    deck[i], deck[j] = deck[j], deck[i]
+deck[74:] == [50, 80, 36, 76, 63, 34, 27, 77, 33]   # True
+```
+
+Those nine values are the first trigram value (index 0, "c0") of E1, W1, E2, W2, E3, W3, E4, W4, E5 in natural order,
+the only position where the nine messages all differ before the shared header (every message continues 66, 5, ...).
+For one fixed procedure, the chance that any of the ~2^31 seeds deals a given ordered 9-tuple into slots 74..82 is
+about 2^31 / (83*82*...*75) ~ 2e-8, so this is a SIGNAL candidate (AGENTS.md Tier 2), not yet a solution.
+
+### W671 — Verify the Park-Miller shuffle that deals all nine first symbols
+- From: owner priority (batch 33 header above); public X post 2026-12-13.
+- Claim: The posted shuffle from Park-Miller state 234899046 puts the nine messages' first symbols, in natural order, in deck slots 74..82.
+- Sharpest prediction: An exhaustive count over all seeds 1..2^31-2 finds this seed (and essentially no other) for the real 9-tuple, and zero seeds for random 9-tuple nulls.
+- Work: (1) Replay in two independent implementations, one of them built from Noita's published NollaPrng (`scripts/eyes_seed_generate.mjs` imports such a port, `nolla_prng.js`, from ignored public tool sources; fetch the public source if it is absent); say which Noita `Random(a,b)` / rounding convention `j=(i*s+p//2)//p` corresponds to, and whether Noita's own shuffle code (e.g. Lua `shuffle_table`, data/scripts) uses this loop. (2) Exact significance: vectorized numpy brute force over all seeds for this procedure; count seeds matching slot 82, slots 82..81, ... up to all nine, for the real tuple, for at least 20 random 9-tuple nulls (fixed RNG seed for the nulls, drawn before looking) and for the real values in a few other message orders. Declare the plausible variant menu (round vs floor, loop direction, multipliers 16807/48271, slot window) and give the menu-corrected chance. (3) Seed provenance, finite menus only: step the generator backwards with the inverse of 16807 mod p for up to 10^7 steps and report any small or meaningful states; test whether NollaPrng.SetRandomSeed(world_seed, x, y) produces 234899046 (or a state a few steps before it) for plausible inputs (the Eye placement coordinates in notes/EYE_PLACEMENT_TRACE_20261025.md, world seed 0 and small values, release-build numbers); check a few cheap string hashes only if quick. (4) Save the 82 raw draws, the full final deck and the generator state after the shuffle in `results/work/W671/` for W672/W673.
+- Cost: 90 minutes; Kind: verification
+- Why here: If it holds, this is the first designed-RNG fingerprint in the Eye data and the strongest lead the project has had.
+
+### W672 — Decrypt with the seeded deck and its continuing stream
+- From: owner priority (batch 33 header above).
+- Claim: The author shuffled an 83-card deck with Noita's Park-Miller generator from state 234899046 and dealt the last nine cards as the messages' first symbols; the rest of that deck, or the generator's continuing stream, is the key for the bodies.
+- Sharpest prediction: Some fixed, simple use of the deck or stream (no fitted parameters) turns at least one body into sustained English or Finnish that re-encrypts exactly.
+- Work: Fixed-key literal trials (Tier 1, no key fitting). Build the final deck D, its first 74 cards, the state after the 82 draws and the continuing stream. Declared menu, then sharpest follow-ups: (a) each body symbol replaced by its position in D (and by D[symbol]); read as a substitution by frequency rank and run it through the existing deck/GAK/XGAK decoders with D as the initial deck (targeted grep: rng_seeded_decks, gak, xgak, deck); (b) keep drawing from the same generator after the shuffle, in message order E1, W1, ..., E5, and remove draw-derived offsets or swaps from each body (subtract or add mod 83, swap-then-read, re-shuffle per symbol); (c) per-message seeds derived from 234899046 and c0 or the message index, each re-shuffled the same way; (d) the shared header (66, 5, ...) against D and the stream. Read every output, check exact re-encryption, record the full menu size; readable means sustained English or Finnish.
+- Cost: 90 minutes; Kind: cipher trial
+- Why here: With a known key the decryption trials are cheap and decisive; if the deck is the key, the bodies should fall out.
+
+### W673 — Find other Eye positions predicted by the same generator
+- From: owner priority (batch 33 header above).
+- Claim: If the first symbols come from this generator, other designed parts of the messages (shared header, lengths, last symbols, row breaks, later columns) may come from the same stream or the same procedure with related seeds.
+- Sharpest prediction: Another nine-message column (the k-th value of each message), or the message lengths, is reproduced by the same shuffle from a related seed or by the continuing stream, far beyond its null.
+- Work: Declared finite menus with a matched null for each (random seeds or shuffled message labels, same menu size): (a) the continuing and the reversed stream from 234899046 against message lengths, last symbols, row lengths and the shared header values; (b) for every column k where the nine values are pairwise distinct, search for a seed whose same shuffle deals that column into slots 74..82 (exhaustive over 2^31 if fast enough, else a stated subset) and check whether found seeds relate to 234899046 (stream positions, +/-k, multiplicative steps); (c) for columns with repeats, test the stream's Random(0,82) draws in message order. Report every hit with its null rate; a hit only counts if the null rate is far lower.
+- Cost: 90 minutes; Kind: family test
+- Why here: Turns a single striking match into a model of what the generator controls.
