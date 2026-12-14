@@ -5758,3 +5758,16 @@ Use `data/derived/messages.json` in E1 W1 E2 W2 E3 W3 E4 W4 E5 order and indepen
 - Work: Use target 0 in `results/work/W674/{coupled_pilot,coupled,part_0_96,part_96_128}.json` with `scripts/work/W674/coupled.py`, `scripts/noita_native_rng.py` and `results/eye_placement_trace_20261025/{MAP_AND_COMMUNITY.json,EXAMPLE_LOCATIONS.csv}`. Include each mask that actually yielded the hit. Reconstruct the masks from W674’s pinned public Binoculars map_ng constant as data only, check both hashes and all example coordinates. Independently replay the placement and advancing d=0..9 to S at the credited slot, retaining that exact d for all other slots. Check world 44541219 at E3 (20528,10304), d=0. Do not sweep worlds again. For each complete nine-state tuple shuffle identity or a copy of D from each panel’s advanced state by R or F. Start at c1 or c3, keeping c0 external. Delete the previous emitted label from the current deck, read the observed card’s index, then either restore the full unchanged deck, move the emitted card last, or exchange it with the card at the next R(83) slot. Require ranks inside EN27/FI30 with space first or last, one convention for all panels. Record opening agreement separately from legality. Check bilingual plants, wrong-world and permuted-slot controls, and independently invert and replay all complete readings. Count duplicate tuples, no credit for the anchor or isolated matching panels. Missing partitions leave the corresponding scope unknown.
 - Cost: 85 minutes; Kind: cipher trial
 - Why here: Turns the many exact world collisions into joint predictions without selecting a different world for each panel.
+
+### Focus-mode facts for the ranker and workers (2026-12-14 07:25 UTC, from a read-only public scan)
+
+- The rounding the match needs, `low + (int)((high-low)*Next() + 0.5)`, is how Nolla's public poro engine sampled
+  integers before a change on 2014-09-15 (afterwards floor); poro has a Park-Miller `VectorShuffle`. A public community
+  handoff noted the 2014 rounding change on 2026-12-13 13:00 UTC:
+  https://github.com/lamia-zamia/Noita_eyes/blob/main/noita_research_handoff/HANDOFF.md ("Integer sampling changed from
+  nearest to floor in September 2014"). That repo's earlier scans of poro VectorShuffle seeds covered [0, 100000000) as
+  GAK keys, which does not include 234899046. So the rounding is a documented old engine convention, not only a
+  post-hoc fit; follow-ups should use the exact pre-2014 poro routines (Random, VectorShuffle, seeding) as the author's
+  likely toolkit.
+- As of 07:20 UTC nobody has publicly claimed to read any message body with this deck; the finder's repo has one
+  commit and no forks.
