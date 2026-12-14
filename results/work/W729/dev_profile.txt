@@ -1,0 +1,31 @@
+W729 development measurements (published packets only: W685/W706 banks 32..95; system clock 11:55-12:15 UTC).
+QC FI30 = W685 cell 3 (30 readers, 30 cuts, safe). Columns: bank plant status nodes probes steps sec.
+
+cert3 (W706, unchanged), 60 s cap, fixed plants:
+64 fixed cap nodes=5700846 probes=374674107 steps=818028544 sec=60.001
+65 fixed open nodes=672963 probes=46740834 steps=96485487 sec=6.756
+66 fixed open nodes=285077 probes=14821903 steps=34215591 sec=2.157
+67 fixed cap nodes=5710421 probes=406020924 steps=856408064 sec=60.000
+68 fixed cap nodes=6809216 probes=414244928 steps=966590464 sec=60.000
+69 fixed open nodes=758022 probes=52148418 steps=113551083 sec=6.713
+cert3, 40 s cap, changing plants:
+64 changing closed nodes=890229 sec=9.532 | 65 changing cap nodes=3639293 | 66 changing closed nodes=1
+67 changing cap nodes=3562805 | 68 changing closed nodes=1 | 69 changing closed nodes=1296978 sec=13.579
+
+Branching heuristics (cert4h.cpp = cert3 plus a heuristic switch, 15 s cap; banks 64/65 fixed/changing):
+heur 1 (live/(1+wipeouts)): 64F cap 1.63M | 64C closed 1.15M | 65F open 1.48M | 65C cap 1.50M
+heur 2 (live/blocked panels): 64F open 1.30M 14.1 s | 64C closed 0.88M 8.7 s | 65F open 0.65M 7.0 s | 65C cap 1.36M
+heur 3 (live/(1+wipeouts*blocked)): 64F cap 1.49M | 64C closed 0.99M | 65F open 1.02M | 65C cap 1.49M
+
+cert5 (lazy transport + incremental reversible probes, heur 2), same trees as heur 2 above:
+64F open nodes=1296414 sec=5.480 | 64C closed nodes=884348 sec=3.949 | 65F open nodes=654366 sec=2.623 | 65C cap nodes=3199549 (15 s)
+cert5, banks 70..77, 20 s cap, two processes:
+fixed: 70 cap 5.00M | 71 cap 5.00M | 72 open 13 nodes | 73 cap 4.02M | 74 cap 3.98M | 75 open 8 nodes | 76 cap 4.06M | 77 cap 4.01M
+changing: 70 closed 1 node | 71 cap 4.27M | 72 closed 1.76M 8.0 s | 73 closed 1 node | 74 cap 4.00M | 75 cap 4.04M | 76 cap 4.16M | 77 cap 4.22M
+cert5, changing 71/74/76/77, 80 s cap: all cap at 17.4-19.7M nodes.
+Menu truncated to the bank's first 15 cuts (FI text, safe, plant seed 729000+b), banks 70..75, 20 s cap:
+all 6 fixed open in 5-409 nodes; all 6 changing closed in 1-81 nodes.
+
+Regression (EN27 dev packets, cell 2, changing banks 64/65/66): cert5 with cert3's branching rule (heur 0) writes
+byte-identical certificates to cert3 (231,904 / 115,547 / 340,497 nodes), 2.2-2.5x faster.
+vcert speed: 230,538-node certificate verified in 8.57 s (about 27,000 nodes/s).
