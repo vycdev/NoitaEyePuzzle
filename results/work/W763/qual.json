@@ -1,0 +1,1213 @@
+{
+ "fork_masks": "as fixed in the note",
+ "stage1_index_vs_direct": 7200,
+ "stage1_tiny_bruteforce": 1152,
+ "consistency_dict_vs_sort": 3000,
+ "join_bitset_vs_direct": 200,
+ "count_tokens_bruteforce": 500,
+ "plants": [
+  {
+   "lang": "EN27",
+   "frame": "D9/c1",
+   "kind": "multi",
+   "map": "s9/I",
+   "E1_mask": [
+    29,
+    30,
+    31,
+    33,
+    35
+   ],
+   "E4_mask": [
+    20
+   ],
+   "stage1": {
+    "E1": {
+     "n_offsets": 31,
+     "ok": 4,
+     "space": 21,
+     "noword": 6,
+     "variants": 457
+    },
+    "E4": {
+     "n_offsets": 31,
+     "ok": 5,
+     "space": 7,
+     "noword": 19,
+     "variants": 16
+    },
+    "E4x": {
+     "n_offsets": 31,
+     "ok": 5,
+     "space": 7,
+     "noword": 19,
+     "variants": 16
+    }
+   },
+   "join_pairs": 17,
+   "checks": {
+    "sorted_base": 14,
+    "enum_variants": 13,
+    "join_orient": 2,
+    "join_verify": 34
+   }
+  },
+  {
+   "lang": "EN27",
+   "frame": "D9/c1",
+   "kind": "cross",
+   "map": "s82/W",
+   "E1_mask": [
+    33,
+    34,
+    36,
+    39,
+    40,
+    41
+   ],
+   "E4_mask": [
+    28
+   ],
+   "stage1": {
+    "E1": {
+     "n_offsets": 31,
+     "ok": 3,
+     "space": 23,
+     "noword": 5,
+     "variants": 173
+    },
+    "E4": {
+     "n_offsets": 31,
+     "ok": 4,
+     "space": 7,
+     "noword": 20,
+     "variants": 4
+    },
+    "E4x": {
+     "n_offsets": 31,
+     "ok": 4,
+     "space": 7,
+     "noword": 20,
+     "variants": 4
+    }
+   },
+   "join_pairs": 1,
+   "checks": {
+    "sorted_base": 11,
+    "enum_variants": 10,
+    "join_orient": 2,
+    "join_verify": 2
+   }
+  },
+  {
+   "lang": "EN27",
+   "frame": "D9/c1",
+   "kind": "conflict",
+   "map": "single/CI",
+   "E1_mask": [
+    24,
+    26,
+    38,
+    39,
+    40,
+    41,
+    42,
+    44
+   ],
+   "E4_mask": [
+    20,
+    21
+   ],
+   "stage1": {
+    "E1": {
+     "n_offsets": 31,
+     "ok": 1,
+     "space": 28,
+     "noword": 2,
+     "variants": 11
+    },
+    "E4": {
+     "n_offsets": 31,
+     "ok": 9,
+     "space": 5,
+     "noword": 17,
+     "variants": 41
+    },
+    "E4x": {
+     "n_offsets": 31,
+     "ok": 9,
+     "space": 5,
+     "noword": 17,
+     "variants": 41
+    }
+   },
+   "join_pairs": 3,
+   "checks": {
+    "sorted_base": 19,
+    "enum_variants": 19,
+    "join_orient": 2,
+    "join_verify": 6
+   }
+  },
+  {
+   "lang": "EN27",
+   "frame": "D9/c3",
+   "kind": "multi",
+   "map": "s82/C",
+   "E1_mask": [
+    32,
+    34,
+    40,
+    41
+   ],
+   "E4_mask": [
+    18,
+    20,
+    21,
+    22,
+    23,
+    24
+   ],
+   "stage1": {
+    "E1": {
+     "n_offsets": 31,
+     "ok": 3,
+     "space": 21,
+     "noword": 7,
+     "variants": 42
+    },
+    "E4": {
+     "n_offsets": 31,
+     "ok": 1,
+     "space": 28,
+     "noword": 2,
+     "variants": 2
+    },
+    "E4x": {
+     "n_offsets": 31,
+     "ok": 1,
+     "space": 28,
+     "noword": 2,
+     "variants": 2
+    }
+   },
+   "join_pairs": 2,
+   "checks": {
+    "sorted_base": 5,
+    "enum_variants": 5,
+    "join_orient": 2,
+    "join_verify": 4
+   }
+  },
+  {
+   "lang": "EN27",
+   "frame": "D9/c3",
+   "kind": "cross",
+   "map": "s9/W",
+   "E1_mask": [
+    31,
+    34,
+    35,
+    42,
+    43,
+    45
+   ],
+   "E4_mask": [
+    23,
+    24,
+    25
+   ],
+   "stage1": {
+    "E1": {
+     "n_offsets": 31,
+     "ok": 1,
+     "space": 27,
+     "noword": 3,
+     "variants": 72
+    },
+    "E4": {
+     "n_offsets": 31,
+     "ok": 7,
+     "space": 18,
+     "noword": 6,
+     "variants": 197
+    },
+    "E4x": {
+     "n_offsets": 31,
+     "ok": 7,
+     "space": 18,
+     "noword": 6,
+     "variants": 197
+    }
+   },
+   "join_pairs": 7,
+   "checks": {
+    "sorted_base": 15,
+    "enum_variants": 12,
+    "join_orient": 2,
+    "join_verify": 14
+   }
+  },
+  {
+   "lang": "EN27",
+   "frame": "D9/c3",
+   "kind": "conflict",
+   "map": "s82/I",
+   "E1_mask": [
+    25,
+    34
+   ],
+   "E4_mask": [
+    18,
+    19,
+    20,
+    21,
+    22
+   ],
+   "stage1": {
+    "E1": {
+     "n_offsets": 31,
+     "ok": 2,
+     "space": 11,
+     "noword": 18,
+     "variants": 12
+    },
+    "E4": {
+     "n_offsets": 31,
+     "ok": 3,
+     "space": 24,
+     "noword": 4,
+     "variants": 136
+    },
+    "E4x": {
+     "n_offsets": 31,
+     "ok": 3,
+     "space": 24,
+     "noword": 4,
+     "variants": 136
+    }
+   },
+   "join_pairs": 0,
+   "checks": {
+    "sorted_base": 8,
+    "enum_variants": 6,
+    "join_orient": 2,
+    "join_verify": 0
+   }
+  },
+  {
+   "lang": "EN27",
+   "frame": "D/c1",
+   "kind": "multi",
+   "map": "s82/CI",
+   "E1_mask": [
+    26,
+    27,
+    29,
+    30,
+    39,
+    41,
+    42
+   ],
+   "E4_mask": [
+    28,
+    29,
+    30
+   ],
+   "stage1": {
+    "E1": {
+     "n_offsets": 31,
+     "ok": 1,
+     "space": 26,
+     "noword": 4,
+     "variants": 56
+    },
+    "E4": {
+     "n_offsets": 31,
+     "ok": 9,
+     "space": 16,
+     "noword": 6,
+     "variants": 285
+    },
+    "E4x": {
+     "n_offsets": 31,
+     "ok": 9,
+     "space": 16,
+     "noword": 6,
+     "variants": 285
+    }
+   },
+   "join_pairs": 7,
+   "checks": {
+    "sorted_base": 19,
+    "enum_variants": 15,
+    "join_orient": 2,
+    "join_verify": 14
+   }
+  },
+  {
+   "lang": "EN27",
+   "frame": "D/c1",
+   "kind": "cross",
+   "map": "single/C",
+   "E1_mask": [
+    29,
+    32,
+    46,
+    47
+   ],
+   "E4_mask": [
+    28,
+    30
+   ],
+   "stage1": {
+    "E1": {
+     "n_offsets": 31,
+     "ok": 1,
+     "space": 17,
+     "noword": 13,
+     "variants": 20
+    },
+    "E4": {
+     "n_offsets": 31,
+     "ok": 5,
+     "space": 8,
+     "noword": 18,
+     "variants": 19
+    },
+    "E4x": {
+     "n_offsets": 31,
+     "ok": 5,
+     "space": 8,
+     "noword": 18,
+     "variants": 19
+    }
+   },
+   "join_pairs": 4,
+   "checks": {
+    "sorted_base": 11,
+    "enum_variants": 11,
+    "join_orient": 2,
+    "join_verify": 8
+   }
+  },
+  {
+   "lang": "EN27",
+   "frame": "D/c1",
+   "kind": "conflict",
+   "map": "s82/W",
+   "E1_mask": [
+    24,
+    25,
+    32,
+    33
+   ],
+   "E4_mask": [
+    23,
+    24,
+    25
+   ],
+   "stage1": {
+    "E1": {
+     "n_offsets": 31,
+     "ok": 2,
+     "space": 17,
+     "noword": 12,
+     "variants": 42
+    },
+    "E4": {
+     "n_offsets": 31,
+     "ok": 9,
+     "space": 15,
+     "noword": 7,
+     "variants": 195
+    },
+    "E4x": {
+     "n_offsets": 31,
+     "ok": 9,
+     "space": 15,
+     "noword": 7,
+     "variants": 195
+    }
+   },
+   "join_pairs": 6,
+   "checks": {
+    "sorted_base": 20,
+    "enum_variants": 18,
+    "join_orient": 2,
+    "join_verify": 12
+   }
+  },
+  {
+   "lang": "EN27",
+   "frame": "D/c3",
+   "kind": "multi",
+   "map": "s82/CI",
+   "E1_mask": [
+    23,
+    25,
+    26,
+    28,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38
+   ],
+   "E4_mask": [
+    18,
+    19,
+    20,
+    21
+   ],
+   "stage1": {
+    "E1": {
+     "n_offsets": 31,
+     "ok": 1,
+     "space": 30,
+     "noword": 0,
+     "variants": 116
+    },
+    "E4": {
+     "n_offsets": 31,
+     "ok": 8,
+     "space": 19,
+     "noword": 4,
+     "variants": 205
+    },
+    "E4x": {
+     "n_offsets": 31,
+     "ok": 8,
+     "space": 19,
+     "noword": 4,
+     "variants": 205
+    }
+   },
+   "join_pairs": 4,
+   "checks": {
+    "sorted_base": 17,
+    "enum_variants": 13,
+    "join_orient": 2,
+    "join_verify": 8
+   }
+  },
+  {
+   "lang": "EN27",
+   "frame": "D/c3",
+   "kind": "cross",
+   "map": "single/I",
+   "E1_mask": [
+    26,
+    42,
+    43,
+    44,
+    45
+   ],
+   "E4_mask": [
+    27,
+    28
+   ],
+   "stage1": {
+    "E1": {
+     "n_offsets": 31,
+     "ok": 2,
+     "space": 21,
+     "noword": 8,
+     "variants": 280
+    },
+    "E4": {
+     "n_offsets": 31,
+     "ok": 6,
+     "space": 13,
+     "noword": 12,
+     "variants": 19
+    },
+    "E4x": {
+     "n_offsets": 31,
+     "ok": 6,
+     "space": 13,
+     "noword": 12,
+     "variants": 19
+    }
+   },
+   "join_pairs": 12,
+   "checks": {
+    "sorted_base": 14,
+    "enum_variants": 13,
+    "join_orient": 2,
+    "join_verify": 24
+   }
+  },
+  {
+   "lang": "EN27",
+   "frame": "D/c3",
+   "kind": "conflict",
+   "map": "single/I",
+   "E1_mask": [
+    22,
+    23,
+    24,
+    32,
+    33
+   ],
+   "E4_mask": [
+    19,
+    20
+   ],
+   "stage1": {
+    "E1": {
+     "n_offsets": 31,
+     "ok": 2,
+     "space": 20,
+     "noword": 9,
+     "variants": 341
+    },
+    "E4": {
+     "n_offsets": 31,
+     "ok": 7,
+     "space": 11,
+     "noword": 13,
+     "variants": 42
+    },
+    "E4x": {
+     "n_offsets": 31,
+     "ok": 7,
+     "space": 11,
+     "noword": 13,
+     "variants": 42
+    }
+   },
+   "join_pairs": 6,
+   "checks": {
+    "sorted_base": 16,
+    "enum_variants": 15,
+    "join_orient": 2,
+    "join_verify": 12
+   }
+  },
+  {
+   "lang": "FI30",
+   "frame": "D9/c1",
+   "kind": "multi",
+   "map": "single/C",
+   "E1_mask": [
+    30,
+    31,
+    32,
+    33,
+    34,
+    37,
+    38,
+    39,
+    40,
+    41
+   ],
+   "E4_mask": [
+    27
+   ],
+   "stage1": {
+    "E1": {
+     "n_offsets": 31,
+     "ok": 4,
+     "space": 25,
+     "noword": 2,
+     "variants": 2190
+    },
+    "E4": {
+     "n_offsets": 31,
+     "ok": 3,
+     "space": 4,
+     "noword": 24,
+     "variants": 5
+    },
+    "E4x": {
+     "n_offsets": 31,
+     "ok": 3,
+     "space": 4,
+     "noword": 24,
+     "variants": 5
+    }
+   },
+   "join_pairs": 8,
+   "checks": {
+    "sorted_base": 10,
+    "enum_variants": 7,
+    "join_orient": 2,
+    "join_verify": 16
+   }
+  },
+  {
+   "lang": "FI30",
+   "frame": "D9/c1",
+   "kind": "cross",
+   "map": "single/W",
+   "E1_mask": [
+    28,
+    29,
+    30,
+    31,
+    32,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    42,
+    43
+   ],
+   "E4_mask": [
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30
+   ],
+   "stage1": {
+    "E1": {
+     "n_offsets": 31,
+     "ok": 1,
+     "space": 29,
+     "noword": 1,
+     "variants": 120
+    },
+    "E4": {
+     "n_offsets": 31,
+     "ok": 2,
+     "space": 21,
+     "noword": 8,
+     "variants": 4
+    },
+    "E4x": {
+     "n_offsets": 31,
+     "ok": 2,
+     "space": 21,
+     "noword": 8,
+     "variants": 4
+    }
+   },
+   "join_pairs": 1,
+   "checks": {
+    "sorted_base": 5,
+    "enum_variants": 4,
+    "join_orient": 2,
+    "join_verify": 2
+   }
+  },
+  {
+   "lang": "FI30",
+   "frame": "D9/c1",
+   "kind": "conflict",
+   "map": "single/W",
+   "E1_mask": [
+    29,
+    30,
+    37,
+    38,
+    39,
+    43
+   ],
+   "E4_mask": [
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    27
+   ],
+   "stage1": {
+    "E1": {
+     "n_offsets": 31,
+     "ok": 1,
+     "space": 19,
+     "noword": 11,
+     "variants": 93
+    },
+    "E4": {
+     "n_offsets": 31,
+     "ok": 4,
+     "space": 22,
+     "noword": 5,
+     "variants": 29
+    },
+    "E4x": {
+     "n_offsets": 31,
+     "ok": 4,
+     "space": 22,
+     "noword": 5,
+     "variants": 29
+    }
+   },
+   "join_pairs": 1,
+   "checks": {
+    "sorted_base": 9,
+    "enum_variants": 8,
+    "join_orient": 2,
+    "join_verify": 2
+   }
+  },
+  {
+   "lang": "FI30",
+   "frame": "D9/c3",
+   "kind": "multi",
+   "map": "single/W",
+   "E1_mask": [
+    22,
+    23,
+    24,
+    25,
+    26,
+    30,
+    33,
+    35
+   ],
+   "E4_mask": [
+    19,
+    21,
+    24
+   ],
+   "stage1": {
+    "E1": {
+     "n_offsets": 31,
+     "ok": 1,
+     "space": 21,
+     "noword": 9,
+     "variants": 9
+    },
+    "E4": {
+     "n_offsets": 31,
+     "ok": 1,
+     "space": 11,
+     "noword": 19,
+     "variants": 7
+    },
+    "E4x": {
+     "n_offsets": 31,
+     "ok": 1,
+     "space": 11,
+     "noword": 19,
+     "variants": 7
+    }
+   },
+   "join_pairs": 1,
+   "checks": {
+    "sorted_base": 3,
+    "enum_variants": 3,
+    "join_orient": 2,
+    "join_verify": 2
+   }
+  },
+  {
+   "lang": "FI30",
+   "frame": "D9/c3",
+   "kind": "cross",
+   "map": "s82/W",
+   "E1_mask": [
+    29,
+    30,
+    31,
+    32,
+    39
+   ],
+   "E4_mask": [
+    23,
+    24,
+    26,
+    27,
+    28
+   ],
+   "stage1": {
+    "E1": {
+     "n_offsets": 31,
+     "ok": 3,
+     "space": 17,
+     "noword": 11,
+     "variants": 85
+    },
+    "E4": {
+     "n_offsets": 31,
+     "ok": 2,
+     "space": 17,
+     "noword": 12,
+     "variants": 49
+    },
+    "E4x": {
+     "n_offsets": 31,
+     "ok": 2,
+     "space": 17,
+     "noword": 12,
+     "variants": 49
+    }
+   },
+   "join_pairs": 6,
+   "checks": {
+    "sorted_base": 7,
+    "enum_variants": 6,
+    "join_orient": 2,
+    "join_verify": 12
+   }
+  },
+  {
+   "lang": "FI30",
+   "frame": "D9/c3",
+   "kind": "conflict",
+   "map": "s82/I",
+   "E1_mask": [
+    22,
+    36,
+    37
+   ],
+   "E4_mask": [
+    18,
+    20,
+    21
+   ],
+   "stage1": {
+    "E1": {
+     "n_offsets": 31,
+     "ok": 1,
+     "space": 13,
+     "noword": 17,
+     "variants": 1
+    },
+    "E4": {
+     "n_offsets": 31,
+     "ok": 5,
+     "space": 12,
+     "noword": 14,
+     "variants": 31
+    },
+    "E4x": {
+     "n_offsets": 31,
+     "ok": 5,
+     "space": 12,
+     "noword": 14,
+     "variants": 31
+    }
+   },
+   "join_pairs": 0,
+   "checks": {
+    "sorted_base": 11,
+    "enum_variants": 11,
+    "join_orient": 2,
+    "join_verify": 0
+   }
+  },
+  {
+   "lang": "FI30",
+   "frame": "D/c1",
+   "kind": "multi",
+   "map": "single/W",
+   "E1_mask": [
+    24,
+    25,
+    26,
+    27,
+    40,
+    41,
+    42,
+    43
+   ],
+   "E4_mask": [
+    22,
+    23,
+    28
+   ],
+   "stage1": {
+    "E1": {
+     "n_offsets": 31,
+     "ok": 1,
+     "space": 19,
+     "noword": 11,
+     "variants": 70
+    },
+    "E4": {
+     "n_offsets": 31,
+     "ok": 1,
+     "space": 12,
+     "noword": 18,
+     "variants": 4
+    },
+    "E4x": {
+     "n_offsets": 31,
+     "ok": 1,
+     "space": 12,
+     "noword": 18,
+     "variants": 4
+    }
+   },
+   "join_pairs": 1,
+   "checks": {
+    "sorted_base": 3,
+    "enum_variants": 2,
+    "join_orient": 2,
+    "join_verify": 2
+   }
+  },
+  {
+   "lang": "FI30",
+   "frame": "D/c1",
+   "kind": "cross",
+   "map": "single/I",
+   "E1_mask": [
+    24,
+    25,
+    26,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41
+   ],
+   "E4_mask": [
+    30
+   ],
+   "stage1": {
+    "E1": {
+     "n_offsets": 31,
+     "ok": 2,
+     "space": 27,
+     "noword": 2,
+     "variants": 269
+    },
+    "E4": {
+     "n_offsets": 31,
+     "ok": 6,
+     "space": 4,
+     "noword": 21,
+     "variants": 11
+    },
+    "E4x": {
+     "n_offsets": 31,
+     "ok": 6,
+     "space": 4,
+     "noword": 21,
+     "variants": 11
+    }
+   },
+   "join_pairs": 7,
+   "checks": {
+    "sorted_base": 14,
+    "enum_variants": 12,
+    "join_orient": 2,
+    "join_verify": 14
+   }
+  },
+  {
+   "lang": "FI30",
+   "frame": "D/c1",
+   "kind": "conflict",
+   "map": "single/W",
+   "E1_mask": [
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    39,
+    40,
+    41,
+    42
+   ],
+   "E4_mask": [
+    24,
+    25,
+    26,
+    27
+   ],
+   "stage1": {
+    "E1": {
+     "n_offsets": 31,
+     "ok": 1,
+     "space": 29,
+     "noword": 1,
+     "variants": 299
+    },
+    "E4": {
+     "n_offsets": 31,
+     "ok": 7,
+     "space": 14,
+     "noword": 10,
+     "variants": 325
+    },
+    "E4x": {
+     "n_offsets": 31,
+     "ok": 7,
+     "space": 14,
+     "noword": 10,
+     "variants": 325
+    }
+   },
+   "join_pairs": 1,
+   "checks": {
+    "sorted_base": 15,
+    "enum_variants": 10,
+    "join_orient": 2,
+    "join_verify": 2
+   }
+  },
+  {
+   "lang": "FI30",
+   "frame": "D/c3",
+   "kind": "multi",
+   "map": "s82/CI",
+   "E1_mask": [
+    35,
+    36,
+    37,
+    38,
+    40,
+    41,
+    42,
+    43,
+    44
+   ],
+   "E4_mask": [
+    19,
+    20,
+    21
+   ],
+   "stage1": {
+    "E1": {
+     "n_offsets": 31,
+     "ok": 2,
+     "space": 26,
+     "noword": 3,
+     "variants": 19906
+    },
+    "E4": {
+     "n_offsets": 31,
+     "ok": 5,
+     "space": 10,
+     "noword": 16,
+     "variants": 56
+    },
+    "E4x": {
+     "n_offsets": 31,
+     "ok": 5,
+     "space": 10,
+     "noword": 16,
+     "variants": 56
+    }
+   },
+   "join_pairs": 3,
+   "checks": {
+    "sorted_base": 12,
+    "enum_variants": 10,
+    "join_orient": 2,
+    "join_verify": 6
+   }
+  },
+  {
+   "lang": "FI30",
+   "frame": "D/c3",
+   "kind": "cross",
+   "map": "s82/I",
+   "E1_mask": [
+    23,
+    24,
+    25,
+    26,
+    40,
+    41,
+    42,
+    43,
+    44
+   ],
+   "E4_mask": [
+    28
+   ],
+   "stage1": {
+    "E1": {
+     "n_offsets": 31,
+     "ok": 1,
+     "space": 21,
+     "noword": 9,
+     "variants": 3424
+    },
+    "E4": {
+     "n_offsets": 31,
+     "ok": 5,
+     "space": 5,
+     "noword": 21,
+     "variants": 9
+    },
+    "E4x": {
+     "n_offsets": 31,
+     "ok": 5,
+     "space": 5,
+     "noword": 21,
+     "variants": 9
+    }
+   },
+   "join_pairs": 1,
+   "checks": {
+    "sorted_base": 11,
+    "enum_variants": 10,
+    "join_orient": 2,
+    "join_verify": 2
+   }
+  },
+  {
+   "lang": "FI30",
+   "frame": "D/c3",
+   "kind": "conflict",
+   "map": "s9/I",
+   "E1_mask": [
+    28,
+    29,
+    30,
+    32,
+    34,
+    36,
+    38
+   ],
+   "E4_mask": [
+    22,
+    23,
+    24,
+    25,
+    26
+   ],
+   "stage1": {
+    "E1": {
+     "n_offsets": 31,
+     "ok": 2,
+     "space": 19,
+     "noword": 10,
+     "variants": 62
+    },
+    "E4": {
+     "n_offsets": 31,
+     "ok": 4,
+     "space": 19,
+     "noword": 8,
+     "variants": 237
+    },
+    "E4x": {
+     "n_offsets": 31,
+     "ok": 4,
+     "space": 19,
+     "noword": 8,
+     "variants": 237
+    }
+   },
+   "join_pairs": 4,
+   "checks": {
+    "sorted_base": 10,
+    "enum_variants": 6,
+    "join_orient": 2,
+    "join_verify": 8
+   }
+  }
+ ],
+ "n_plants": 24,
+ "seconds": 12.3
+}
