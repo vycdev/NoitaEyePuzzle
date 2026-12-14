@@ -1,0 +1,62 @@
+{
+ "tiny": "4000 random A=3/4 instances (1,333 with some labels supplied), brute force over every pi, first row and digit path (k[1] free); 1,887 feasible; dfs and layer agree on all 4,000; zero budget gives CAP",
+ "plants_unsupplied_dfs_first16": {
+  "final_plant_file_rerun": [
+   "plant0S CAP 5000001 1409885 8 7.782",
+   "plant0F CAP 5000001 1276744 20 7.186",
+   "plant1S CAP 5000001 1405707 7 10.429",
+   "plant1F CAP 5000001 1296385 18 7.369",
+   "plant2S CAP 5000001 1404590 9 10.391",
+   "plant2F CAP 5000001 1300479 18 8.022",
+   "plant3S CAP 5000001 1417738 8 10.239",
+   "plant3F CAP 5000001 1299278 18 8.378",
+   "plant4S CAP 5000001 1422449 11 12.924",
+   "plant4F CAP 5000001 1300283 21 11.168",
+   "plant5S CAP 5000001 1442998 9 14.582",
+   "plant5F CAP 5000001 1291142 19 10.129",
+   "plant6S CAP 5000001 1434386 10 15.879",
+   "plant6F CAP 5000001 1292750 22 13.784",
+   "plant7S CAP 5000001 1411046 9 16.875",
+   "plant7F CAP 5000001 1331099 19 8.428"
+  ],
+  "earlier_generation_run": "15 of 16 capped; plant2S was found at 4,354,262 extensions (that plant file was regenerated before its witness was re-verified, so it is not counted)"
+ },
+ "plants_physical_round_trip": "96 nine-panel plants (48 cells x 2 arms): raw glyphs re-encoded with stable deletion lists and frames, traces and forward letter trials reproduce every letter",
+ "preset_dfs": {
+  "preF FOUND": 48,
+  "preS FOUND": 48
+ },
+ "preset_layer": {
+  "preF FOUND": 48,
+  "preS FOUND": 48
+ },
+ "preset_witnesses_verified_by_forward_trials": "96 of 96",
+ "negatives_dfs": {
+  "negfirstF CAP": 28,
+  "negfirstF FOUND": 20,
+  "negfirstS FOUND": 48,
+  "negjointF EMPTY": 48,
+  "negjointS EMPTY": 48,
+  "neglastF CAP": 47,
+  "neglastF FOUND": 1,
+  "neglastS FOUND": 48
+ },
+ "negatives_layer": {
+  "negfirstF CAP": 46,
+  "negfirstF FOUND": 2,
+  "negfirstS FOUND": 48,
+  "negjointF EMPTY": 48,
+  "negjointS EMPTY": 48,
+  "neglastF CAP": 48,
+  "neglastS FOUND": 48
+ },
+ "estimator_calibration": {
+  "tiny_exhausted_trees": "43 trees >= 4 extensions: estimated 303.8 vs actual 304",
+  "negjointF_exhausted_trees": "36 trees: estimated 1,226,110 vs actual 1,233,827 extensions"
+ },
+ "full_order_plants": {
+  "dfs": "96 FOUND",
+  "layer": "96 FOUND",
+  "witnesses_verified": "96 of 96"
+ }
+}
