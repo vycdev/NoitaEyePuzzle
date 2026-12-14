@@ -162,7 +162,8 @@ verified certificate, 18 stay UNKNOWN (caps), 0 survive.**
 Per-row status, node counts and times: `results/work/W706/eyes_primary_27.json`, `eyes_secondary_27.json`,
 `eyes_followup_27.json`; calibration per packet: `calib3_fresh.json` (banks: `banks_fresh.json`); verified certificates up
 to 230 KB are published in `results/work/W706/certs/`, all others are listed with SHA-256 and size in
-`certs_manifest.json` (cert3 is deterministic, so rerunning it on the same row regenerates the same file).
+`certs_manifest.json` with SHA-256 for CRLF (as written on Windows) and LF line ends (cert3 is deterministic, so
+rerunning it on the same row regenerates the same file).
 
 ## Limits
 - Only the 27-reader rows were run. The Finnish-size cell failed calibration (22/32 caps of each kind), so all 81
