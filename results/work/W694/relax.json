@@ -1,0 +1,173 @@
+{
+  "tiny": [
+    {
+      "states": 8,
+      "moves": 8
+    },
+    {
+      "states": 6,
+      "moves": 0
+    },
+    {
+      "states": 2,
+      "moves": 0
+    }
+  ],
+  "local": {
+    "W4_c89": {
+      "group": [
+        [
+          "E1",
+          83
+        ],
+        [
+          "E4",
+          31
+        ],
+        [
+          "W4",
+          89
+        ],
+        [
+          "E5",
+          31
+        ]
+      ],
+      "proposed": 57,
+      "legal": 7,
+      "alternatives": {
+        "31": 4,
+        "54": 3
+      }
+    },
+    "W1_c101": {
+      "group": [
+        [
+          "W1",
+          101
+        ]
+      ],
+      "proposed": 47,
+      "legal": 34,
+      "alternatives": {
+        "1": 1,
+        "2": 1,
+        "10": 2,
+        "11": 2,
+        "13": 2,
+        "15": 1,
+        "17": 2,
+        "18": 1,
+        "20": 1,
+        "26": 1,
+        "28": 1,
+        "30": 2,
+        "36": 1,
+        "37": 1,
+        "54": 1,
+        "59": 1,
+        "64": 1,
+        "65": 1,
+        "67": 2,
+        "68": 2,
+        "72": 2,
+        "73": 2,
+        "79": 1,
+        "81": 1,
+        "82": 1
+      }
+    }
+  },
+  "hub_distance": 758,
+  "cross_pairs": 62,
+  "endpoints_and_hub_checked": 20000,
+  "slow_audit": {
+    "proposals": 32768,
+    "singleton_moves": 10166,
+    "class_proposals": 16443,
+    "class_legality_checks": 5305,
+    "class_moves": 2388
+  },
+  "rest": {
+    "proposals": 163807232,
+    "singleton_moves": 50519687,
+    "class_proposals": 81913261,
+    "class_legality_checks": 26320069,
+    "class_moves": 12083722
+  },
+  "changed_counts": {
+    "W1_c101": 19317,
+    "W4_c89": 12110
+  },
+  "changed_at_least_once": 802,
+  "mean_distance": 769.5752787639382,
+  "scores": {
+    "either2": {
+      "observed": 2,
+      "mean": 1.8746937346867343,
+      "ge": 11237,
+      "p": 0.5619,
+      "hist": [
+        2958,
+        5804,
+        5481,
+        3425,
+        1512,
+        576,
+        194,
+        38,
+        7,
+        3,
+        1
+      ]
+    },
+    "other2": {
+      "observed": 2,
+      "mean": 1.127156357817891,
+      "ge": 6130,
+      "p": 0.30655,
+      "hist": [
+        5733,
+        8136,
+        4385,
+        1406,
+        288,
+        41,
+        9,
+        1
+      ]
+    },
+    "either3": {
+      "observed": 0,
+      "mean": 0.08890444522226111,
+      "ge": 19999,
+      "p": 1.0,
+      "hist": [
+        18261,
+        1698,
+        40
+      ]
+    },
+    "other3": {
+      "observed": 0,
+      "mean": 0.07690384519225961,
+      "ge": 19999,
+      "p": 1.0,
+      "hist": [
+        18491,
+        1478,
+        30
+      ]
+    }
+  },
+  "holm": {
+    "other2": 1.0,
+    "either2": 1.0,
+    "either3": 1.0,
+    "other3": 1.0
+  },
+  "seconds": {
+    "through_simulation": 92.42971291701542,
+    "audit": 19.70177670798148
+  }
+}
