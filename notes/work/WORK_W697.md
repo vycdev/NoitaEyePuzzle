@@ -186,4 +186,4 @@ apply list-length-dependent shifts inside the no-repeat constructor.
    else drives the cipher. Effort is better spent on tests that separate plaintext or ciphertext feedback, a second
    table and homophones.
 
-WORK_SUMMARY id=W697 verdict=NOTHING readable=no gate=none eye_data=yes minutes=12
+WORK_SUMMARY id=W697 verdict=NOTHING readable=no gate=none eye_data=yes minutes=8
