@@ -5681,3 +5681,18 @@ README.md, OPENING_MATCH.md, verify_noita_openings.py, standard library only, MI
 - Work: Count, in all nine bodies, adjacent and gapped links (gaps 1-4) for D, D^-1 and small powers, and the longest chains, under both the rounding deck and the truncation deck; compare with at least 1,000 random permutations and 1,000 decks from random seeds, with the same search menu (positions, gaps, directions, all messages), and report the menu-corrected rate of a chain at least as long as W2's. Only if the excess holds: try a fixed rule that explains the gaps (e.g. the deck changing between symbols by swaps drawn from the continuing stream, state 278659395) and test its predictions on the other eight messages. Readable text, if any, needs exact re-encryption.
 - Cost: 75 minutes; Kind: family test
 - Why here: It is the only body-level pattern anyone has reported for this deck; it either becomes the first decryption foothold or is closed quickly.
+
+### Focus mode (owner, 2026-12-14 ~07:00 UTC: "lets try to clear the queue faster, this is huge, we need to focus on this")
+
+All work now serves the seeded-shuffle lead. Rows W666-W670 (batch 32) were taken out of IDEA_QUEUE.tsv and are
+deferred until the owner ends focus mode; their sections above stay as written. W677, W678 and W679 are worked by
+Claude Opus agents on the owner's Windows machine (claimed on the Mac so Codex workers skip them); their notes use the
+same WORK_<id>.md format.
+
+### W679 — Use the identical openings after different first symbols to pin the cipher
+- From: batch 33; data/derived/messages.json; the shared-opening facts in AGENTS.md (E1/W1/E2 and E4/W4/E5 groups).
+- Claim: All nine messages start with a different dealt card and then share 66, 5, and the E1/W1/E2 and E4/W4/E5 groups share much longer runs. With the deck D known, this sharply limits how the first symbol and the deck can enter the cipher.
+- Sharpest prediction: Only a few natural rule families (first symbol as an unused label; first symbol consumed but not changing the state; state reset per message; state seeded by the message index) can give identical outputs after different first cards; one of them, run with D as the known deck, decodes the shared runs consistently in every message.
+- Work: Measure the exact shared runs and divergence points from the data. For each rule family in a declared menu (with D, D^-1, the identity deck and the generator stream after the shuffle as the known key material, and the read/update conventions of the repository's GAK/XGAK/near-class models), decide by reasoning plus a quick check whether identical continuations after different first cards are possible; keep only those that pass, then run them as known-key decoders on all bodies, read every output and check exact re-encryption. Report the full menu, which rule families the shared openings rule out (with the argument), and any readable text.
+- Cost: 90 minutes; Kind: family test
+- Why here: The shared openings are the strongest structural fact the messages give us, and with a known deck they can rule whole families in or out quickly.
