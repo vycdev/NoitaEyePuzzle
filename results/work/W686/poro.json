@@ -1,0 +1,88 @@
+{
+ "sources": {
+  "repo": "gummikana/poro",
+  "files_sha256": {
+   "2012_random.h": "d53ed9f4feca3693a6220b762b45baf1d7587f377d3538b41fda59401a4b1d4c",
+   "2012_random.cpp": "5d8f6893889e287686fac42e743a470082166393bc1e2b0c0e4f15eca66d8bed",
+   "random.h": "7638d7511c2efdae15d8bbe950d4cb46b80eb0ea48167275022e9bd7b8a45953",
+   "random.cpp": "b581eca3b7e746b7e3031c3b3106809169c721f729f6e452c3937c53dd241ae9"
+  },
+  "commits": {
+   "b18bd50 2012-03-21": "SetRandomSeeds(int); global LGM SetSeed direct; Random(lo,hi)=lo+(int)((hi-lo)*Next()+0.5)",
+   "fd625d3 2014-09-15": "Random changed to lo+(int)((hi-lo+1)*Next()) (floor)",
+   "d6b5388 2016-02-10": "CLGMRandom::SetSeed calls Next() once (warm-up); global unchanged",
+   "1036cad 2017-12-01": "VectorShuffle(vector, seed): local CLGMRandom(seed), for i=n-1..0 j=Random(0,i), swap",
+   "873a488 2019-10-04": "SetSeed halves seeds >= 2147483647"
+  }
+ },
+ "pre2014_global_rounded_loop_82_to_1": {
+  "deck_equals_D": true,
+  "tail": [
+   50,
+   80,
+   36,
+   76,
+   63,
+   34,
+   27,
+   77,
+   33
+  ],
+  "state_after": 278659395
+ },
+ "pre2014_loop_82_to_0": {
+  "deck_equals_D": true,
+  "state_after": 1914101305
+ },
+ "vectorshuffle_2017": {
+  "seed_used": 816101205,
+  "tail": [
+   51,
+   80,
+   36,
+   76,
+   63,
+   34,
+   27,
+   77,
+   33
+  ],
+  "matches_of_9": 8
+ },
+ "time_seed": {
+  "k0_date": "1977-06-11T17:44:06+00:00",
+  "window": [
+   1142294400,
+   1410739200
+  ],
+  "hits_k0_1000": 143,
+  "expected": 125.1,
+  "first": [
+   [
+    11,
+    1399008698,
+    "2014-05-02T05:31:38+00:00"
+   ],
+   [
+    15,
+    1151227587,
+    "2006-06-25T09:26:27+00:00"
+   ],
+   [
+    17,
+    1346344986,
+    "2012-08-30T16:43:06+00:00"
+   ],
+   [
+    18,
+    1169076827,
+    "2007-01-17T23:33:47+00:00"
+   ],
+   [
+    25,
+    1282980124,
+    "2010-08-28T07:22:04+00:00"
+   ]
+  ]
+ }
+}
