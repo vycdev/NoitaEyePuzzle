@@ -1,0 +1,118 @@
+"""Recompute ranks from compact tallies. Check sizes and write a bulk manifest."""
+from collections import Counter
+import json
+from pathlib import Path
+from statistics import median
+import source as s
+
+
+def load(stem):
+    return s.read(s.OUT/(stem+'.json'))
+
+
+def hist(d):
+    return Counter({int(x):n for x,n in d.items()})
+
+
+def upper(row):
+    counts=hist(row['histogram'])
+    assert row['denominator']==1+sum(counts.values())
+    assert row['ties']==counts[row['score']]
+    assert row['numerator']==1+row['ties']+row['greater']
+    assert row['numerator']==row['denominator']-sum(n for x,n in counts.items() if x<row['score'])
+    return counts
+
+
+def correct(raw,adjusted):
+    for k,v in raw.items():
+        adjusted_k=max(x*sum(y>=x for y in raw.values()) for x in raw.values() if x<=v)
+        assert adjusted[k]==min(10000,adjusted_k)
+
+
+def report():
+    cal=load('calibration')
+    assert all(s.digest(f)==h for f,h in cal['files'].items())
+    assert cal['passed'] and cal['tiny']==640
+    alt=load('width_calibration')
+    for row in cal['cases']:
+        for k in ('plant','control'):
+            upper(row[k])
+    for data,rows in ((cal,cal['cases']),(alt,alt['records'])):
+        for name,stats in data['cells'].items():
+            subset=[r for r in rows if r['lang']+str(r['size'])==name]
+            assert len(subset)==32
+            assert all(r[k]['denominator']==1000 for r in subset for k in ('plant','control'))
+            for field,test in [('hits','plant'),('flags','control')]:
+                assert stats[field]==sum(r[test]['numerator']<=5 for r in subset)
+            assert stats['passed']==(stats['hits']>=26 and stats['flags']<=2)
+            dist=[r['plant']['score'] for r in subset]
+            print(name,stats,min(dist),median(dist),max(dist))
+    print('full alphabet pairs',sum(r['all83'] for r in cal['cases']))
+    eye=load('eye')
+    assert sum(eye['nodes'])==179
+    assert upper(eye['stats']['D'])==upper(eye['stats']['D9'])
+    nums={k:r['numerator'] for k,r in eye['stats'].items()}
+    correct(nums,eye['holm_over_10000'])
+    gap=load('gap')
+    tails={}
+    for name,pair in gap['results'].items():
+        assert sum(n for x,y,n in pair['joint'])==9999
+        for k,f in zip(('D','D9','gain','loss'),(lambda x,y:x,lambda x,y:y,lambda x,y:x-y,lambda x,y:y-x)):
+            counts=Counter()
+            for a,b,n in pair['joint']:
+                counts[f(a,b)]+=n
+            test=pair['tests'][k]
+            assert counts==upper(test)
+            assert test['score']==f(eye['stats']['D']['score'],eye['stats']['D9']['score'])
+            tails[name+'/'+k]=test['numerator']
+    correct(tails,gap['holm_over_10000'])
+    print('gap',tails)
+    ref=load('reference')
+    lower=load('lower')
+    for name,d in ref['hist'].items():
+        counts=hist(d)
+        assert sum(counts.values())==1023
+        for k,r in eye['stats'].items():
+            num=1024-sum(n for x,n in counts.items() if x>r['score'])
+            assert lower['cells'][name]['numerator'][k]==num
+    assert all(a<=b for i,a,b in load('resolution')['synthetic'])
+    if all(r['passed'] for r in alt['cells'].values()):
+        w=load('width_eye')
+        assert w['counts']==alt['counts']
+        for k,r in w['stats'].items():
+            ranks=r['ranks']
+            assert len(ranks)==136 and ranks.index(min(ranks))+1==r['width']
+            assert r['observed'][31]==eye['stats'][k]['score']
+            assert r['score']==r['observed'][r['width']-1]
+            dist=hist(r['minimum_hist'])
+            assert sum(dist.values())==10000
+            assert 10000-sum(n for x,n in dist.items() if x>min(ranks))==r['numerator']
+        ext={k:r['numerator'] for k,r in w['stats'].items()}
+        correct(ext,w['holm_over_10000'])
+        correct({**ext,**{k+'32':v for k,v in nums.items()}},w['combined'])
+
+
+def manifest():
+    # Include scratch intermediates by exact name, even if they are just
+    # per-row progress checkpoints. Clean regeneration needs none of them.
+    names=['EN.json','FI.json','portable.so','width.so','extra.so','fast.so']
+    if (s.TEMP/'score.so').exists():
+        names.append('score.so')
+    names += [f'primary-{i}.json' for i in range(128)]
+    names += [f'reference-{lang}-{i}.json' for lang in ('EN','FI') for i in range(1023)]
+    def describe(path):
+        return [path.stat().st_size,s.digest(path)]
+    bulk={k:describe(s.TEMP/k) for k in names}
+    scripts={p.name:describe(p) for p in Path(__file__).parent.iterdir() if p.is_file()}
+    s.OUT.joinpath('manifest.json').write_text(json.dumps(dict(generated=bulk,scripts=scripts),
+                                                separators=(',',':'),sort_keys=True)+'\n')
+    sizes={p.name:p.stat().st_size for p in s.OUT.iterdir() if p.is_file()}
+    assert max(sizes.values())<2**20 and sum(sizes.values())<5*2**20
+    print('result bytes',sum(sizes.values()),'largest',max(sizes.values()))
+    print('generated bytes',sum(n for n,h in bulk.values()))
+
+
+if __name__=='__main__':
+    assert __debug__
+    report()
+    manifest()
