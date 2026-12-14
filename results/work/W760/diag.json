@@ -1,0 +1,41 @@
+{
+ "diag_a": [
+  "diag tier 3 root_rejected_starts 43955 physically_verified 43955 not_rejected_at_root 0 intervals_rejected 1062",
+  "diag tier 4 root_rejected_starts 16535 physically_verified 16535 not_rejected_at_root 27420 intervals_rejected 443",
+  "diag tier 5 root_rejected_starts 15592 physically_verified 15592 not_rejected_at_root 28363 intervals_rejected 433",
+  "cpu 132.228"
+ ],
+ "diag_b": [
+  "diag tier 6 root_rejected_starts 43955 physically_verified 43955 not_rejected_at_root 0 intervals_rejected 1062",
+  "diag tier 7 root_rejected_starts 17906 physically_verified 17906 not_rejected_at_root 26049 intervals_rejected 465",
+  "diag tier 8 root_rejected_starts 33214 physically_verified 33214 not_rejected_at_root 10741 intervals_rejected 735",
+  "cpu 140.978"
+ ],
+ "diag_c": [
+  "diag tier 9 root_rejected_starts 43955 physically_verified 43955 not_rejected_at_root 0 intervals_rejected 1062",
+  "diag tier 10 root_rejected_starts 43955 physically_verified 43955 not_rejected_at_root 0 intervals_rejected 1062",
+  "cpu 114.154"
+ ],
+ "diag_d": [
+  "diag tier 11 root_rejected_starts 43955 physically_verified 43955 not_rejected_at_root 0 intervals_rejected 1062",
+  "diag tier 12 root_rejected_starts 43955 physically_verified 43955 not_rejected_at_root 0 intervals_rejected 1062",
+  "cpu 113.147"
+ ],
+ "forced": [
+  "forced tier1 copy_nodes 34 singleton_readers 20 (without copies 13) reader_set_sizes min/mean/max 1 1.70588 6 singleton_pair_domains 2 (without copies 2) pair_domain_shrinks 149 (without 147)",
+  "cpu 0.332"
+ ],
+ "tiers": {
+  "3": "E4/E5 all three runs, no E1/W1",
+  "4": "E4/E5 c25..27 only",
+  "5": "E4/E5 c29..31 only",
+  "6": "E4/E5 c38..40 only",
+  "7": "E1/W1 c29..32 only",
+  "8": "E1/W1 c37..49 only",
+  "9": "false copy E4/W4 c38..40",
+  "10": "false copy W4/E5 c38..40",
+  "11": "false copy E1/E2 c37..49",
+  "12": "false copy W1/E2 c37..49"
+ },
+ "note": "Post hoc, after the Eye decision; root propagation only (no search); rejections replayed by the physical checker. Not part of the fixed verdict."
+}
