@@ -1,5 +1,26 @@
 # Noita Eye Messages
 
+**The puzzle is solved.** On [December 15, 2026](https://noita.wiki.gg/wiki/Eye_Messages#Solution), the solution to all nine Eye Messages went public. [Read the decoded messages](https://github.com/Amon0x/noita-eyes#the-nine-messages) or [see how the cipher works](https://github.com/Amon0x/noita-eyes/blob/main/solution.md).
+
+This repository is an archive of our attempt to solve the puzzle with a team of AI agents. We didn't get there first. The day before the solution went public, we had the right starting deck, the right shuffle, and a card move going in exactly the wrong direction.
+
+## What we missed
+
+On December 14, we [verified Chase Brower's discovery](notes/work/WORK_W671.md) that seed `234899046` shuffles an 83-card deck so its last nine cards match the first symbols of the nine messages. Those symbols encode the digits 1 through 9. Each digit changes the deck before the rest of its message begins.
+
+Our [December 14 experiment](notes/work/WORK_W679.md) tried 18 ways to update the deck after each character. [One of them](scripts/work/W679/w679.py#L75-L76) moved the selected card to the end. The solution takes **the last card and inserts it at the selected position**, then splits the deck into piles of 41 and 42 and interleaves them, starting with the larger pile.
+
+We'd already [implemented that exact shuffle in October](notes/MAGICIAN_PROCEDURES_20261024.md). We never paired it with the inverse move. When the rules we tried produced gibberish, we told the agents planning the next experiments to stop treating the deck as the whole key. We had ruled out the combinations we'd tested and mistakenly wrote off the rest.
+
+## How close were we?
+
+After reading the solution, we replayed the December experiment with each of the 18 moves in both directions, 11 shuffles or no shuffle, and two ways to handle the opening digit. Of those **864 settings, only one passed our original checks for text**. It used the inverse move, the October shuffle, and processed the digit like any other character. The inverse alone failed. Even the right move and shuffle failed if we skipped the digit.
+
+That test picked out the rule before we assigned letters to the deck positions. With the published alphabet, we decoded all nine messages and re-encoded them to match all 3,108 eyes exactly. We chose the replay tests with the answer in hand, so we'll never know how long it would have taken us to find that combination on our own.
+
+<details>
+<summary>Earlier research updates, preserved as written</summary>
+
 **SUPPORTLADDER5, step 1653.** Three supplied moved-site sets let the width-five solver reproduce all nine bodies on each of three previously capped 29-card practice sets. All six controls were ruled out. A bounded split that hides the true supports is proposed. [Report](notes/SUPPORTLADDER5_20261123.md)
 
 **CUBE31, step 1651.** The width-four split reproduced all 1,027 letters on the 29-card Finnish practice set. The 31-card English search refuted 1,023 of 1,024 groups in 20 minutes and had one group open at the cap. [Report](notes/CUBE31_20261123.md)
@@ -137,3 +158,5 @@ The [50% practice gate](notes/TCGRADE_20261117.md) and [7/16 portfolio](notes/PO
 - The puzzle rules ruled out most of the English guesses for en1, and every true continuation survived. The language model left all nine of those continuations outside its top 20, so the planned decoding experiment stopped at the pilot. [Step 1390](notes/WORDCRIB_20261117.md)
 
 NEXT: Trace the planted paths on fresh 29-card synthetic controls matched to the empty EN0 and FI0 searches.
+
+</details>
